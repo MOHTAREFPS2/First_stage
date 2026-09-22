@@ -4,9 +4,11 @@ import re
 import glob
 
 def clean_spans():
-    # هذا النمط يزيل وسوم سبان الناتجة عن الماركداون إن وجدت
-    pattern_md = re.compile(r'\[span_\d+\]\((?:start|end)_span\)')
-    # هذان النمطان يزيلان وسوم الـ HTML الصريحة (سواء الفتح أو الإغلاق)
+    # نمط شامل يمسح أي نص يبدأ بـ [span_ وينتهي بأي أقواس
+    pattern_md = re.compile(r'\[span_\d+\]\([^)]+\)')
+    # نمط يمسح مصادر الـ cite إذا تم نسخها بالخطأ
+    pattern_cite = re.compile(r'\')
+    # مسح وسوم الـ html المباشرة
     pattern_html_open = re.compile(r'<span[^>]*>', re.IGNORECASE)
     pattern_html_close = re.compile(r'</span>', re.IGNORECASE)
     
@@ -21,8 +23,9 @@ def clean_spans():
         except (UnicodeDecodeError, PermissionError):
             continue
             
-        # تطبيق عمليات التنظيف الثلاث
+        # تطبيق عمليات التنظيف الكاسحة
         cleaned = pattern_md.sub('', content)
+        cleaned = pattern_cite.sub('', cleaned)
         cleaned = pattern_html_open.sub('', cleaned)
         cleaned = pattern_html_close.sub('', cleaned)
         
@@ -30,7 +33,7 @@ def clean_spans():
         if cleaned != content:
             with open(filepath, 'w', encoding='utf-8') as f:
                 f.write(cleaned)
-            print(f'✓ تم تنظيف جميع شوائب الـ سبان من: {filepath}')
+            print(f'✓ تم التنظيف الشامل بنجاح لملف: {filepath}')
 
 def update_html():
     data = {}
