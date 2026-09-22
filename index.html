@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medical MCQs & T/F Hub</title>
+    <title>Medical Questions UODCOM23</title>
     <script>
         (function() {
             const savedTheme = localStorage.getItem('theme');
@@ -285,6 +285,9 @@
             border-radius: 6px;
             white-space: nowrap;
             letter-spacing: 0.03em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .badge-type-mcq {
@@ -442,7 +445,18 @@
             box-shadow: 0 0 0 2px var(--surface);
         }
 
-        /* بطاقة السؤال والخيارات */
+        /* رأس السؤال والشارة المرفقة به */
+        .question-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .question-badge {
+            display: inline-block;
+        }
+
         .question-text {
             font-size: 1.25rem;
             font-weight: 700;
@@ -757,7 +771,7 @@
 
 <script>
 // --- DATA START ---
-const siteData = {"Biochemistry labs": [], "جرائم البعث": [], "Anatomy labs": [], "Histology labs": [], "Histology lectures": [], "Physiology lectures": [], "عربي": [], "Embryology lectures": [], "Biochemistry lectures": ["1- lipids metabolism"], "Anatomy lectures": [], "Physiology labs": [], "Computer Science lectures": []}; // END_DATA
+const siteData = {"Anatomy labs": [], "Anatomy lectures": [], "Biochemistry labs": [], "Biochemistry lectures": ["1- lipids metabolism"], "Computer Science lectures": [], "Embryology lectures": [], "Histology labs": [], "Histology lectures": [], "Physiology labs": [], "Physiology lectures": [], "جرائم البعث": [], "عربي": []}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -769,23 +783,21 @@ let isMarked = [];
 let activeIndices = [];
 let currentPtr = 0;
 
-// دالة تحديد الأيموجي المخصص لكل مادة
 function getSubjectEmoji(name) {
     const lower = name.toLowerCase();
-    if (lower.includes('anatomy')) return '🦴';          // تشريح (عظام)
-    if (lower.includes('biochemistry')) return '🧪';     // كيمياء حيوية (أنبوب اختبار)
-    if (lower.includes('histology')) return '🔬';        // علم الأنسجة (مجهر)
-    if (lower.includes('physiology')) return '🫀';       // علم وظائف الأعضاء (قلب)
-    if (lower.includes('embryology')) return '🧬';       // علم الأجنة (حمض نووي)
-    if (lower.includes('computer')) return '💻';         // حاسوب
-    if (lower.includes('pathology')) return '🦠';        // علم الأمراض
-    if (lower.includes('pharmacology')) return '💊';     // علم الأدوية
-    if (name.includes('جرائم البعث')) return '⚖️';       // ميزان العدالة
-    if (name.includes('عربي')) return '📖';              // كتاب
-    return '📁';                                         // مجلد افتراضي
+    if (lower.includes('anatomy')) return '🦴';
+    if (lower.includes('biochemistry')) return '🧪';
+    if (lower.includes('histology')) return '🔬';
+    if (lower.includes('physiology')) return '🫀';
+    if (lower.includes('embryology')) return '🧬';
+    if (lower.includes('computer')) return '💻';
+    if (lower.includes('pathology')) return '🦠';
+    if (lower.includes('pharmacology')) return '💊';
+    if (name.includes('جرائم البعث')) return '⚖️';
+    if (name.includes('عربي')) return '📖';
+    return '📁';
 }
 
-// --- نظام الوضع الليلي والنهاري ---
 function updateThemeIcon(theme) {
     const btn = document.getElementById('theme-toggle');
     if (btn) {
@@ -812,7 +824,6 @@ if (window.matchMedia) {
     });
 }
 
-// --- نظام إشعارات الأسئلة الجديدة ---
 function updateNotifButton() {
     const btn = document.getElementById('notif-toggle');
     if (!btn || !("Notification" in window)) return;
@@ -871,9 +882,7 @@ function checkNewQuizzes() {
 
         if (newItems.length > 0 && "Notification" in window && Notification.permission === "granted") {
             newItems.forEach(item => {
-                const isTF = item.quiz.endsWith('_T&F');
-                const typeLabel = isTF ? 'صح وخطأ (T/F)' : 'اختيارات (MCQ)';
-                new Notification(`تمت إضافة أسئلة جديدة! 📝 [${typeLabel}]`, {
+                new Notification("تمت إضافة أسئلة جديدة! 📝", {
                     body: `أضيفت محاضرة: "${item.quiz}" في قسم: "${item.subject}"`
                 });
             });
@@ -894,7 +903,6 @@ function escapeHtml(str) {
         .replace(/'/g, '&#39;');
 }
 
-// --- Routing ---
 window.onload = function() {
     updateThemeIcon(document.documentElement.getAttribute('data-theme') || 'light');
     updateNotifButton();
@@ -954,7 +962,6 @@ function shareLink(subject, quiz = null) {
     }
 }
 
-// ترتيب المجلدات: lectures أولاً ثم labs لكل مادة، والإنجليزية أولاً ثم العربية
 function getSortedFolders() {
     return Object.keys(siteData).sort((a, b) => {
         const isAArabic = /[\u0600-\u06FF]/.test(a);
@@ -1044,22 +1051,11 @@ function renderSubjectScreen(subject) {
     }
 
     quizzes.forEach(file => {
-        const isTF = file.endsWith('_T&F');
-        const isMCQ = file.endsWith('_MCQs');
-        
-        let typeBadge = '';
-        if (isTF) {
-            typeBadge = '<div class="badge-type badge-type-tf">T / F</div>';
-        } else if (isMCQ) {
-            typeBadge = '<div class="badge-type badge-type-mcq">MCQ</div>';
-        }
-
         const item = document.createElement('div');
         item.className = 'list-item';
         item.innerHTML = `
             <button class="main-btn bidi-auto">
                 <div class="title-group">📝 ${escapeHtml(file)}</div>
-                ${typeBadge}
             </button>
             <button class="share-btn">🔗 Share</button>
         `;
@@ -1094,10 +1090,11 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
         const response = await fetch(`${subject}/${quiz}.json`);
         let rawQuestions = await response.json();
         
-        const isTF = quiz.endsWith('_T&F');
-
+        // التحقق من وسم t داخل كل سؤال
         rawQuestions.forEach(q => {
-            if (isTF) {
+            const type = (q.t || '').trim().toUpperCase();
+            if (type === 'TF') {
+                q.t = 'TF';
                 if (!q.o || q.o.length === 0) {
                     q.o = ["True", "False"];
                 }
@@ -1107,6 +1104,7 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
                     q.a = (q.a.trim().toLowerCase() === 'true') ? 0 : 1;
                 }
             } else {
+                q.t = 'MCQ';
                 shuffleOptions(q);
             }
         });
@@ -1164,8 +1162,19 @@ function renderQuestion() {
     const realIdx = activeIndices[currentPtr];
     const qData = questions[realIdx];
     const answered = userAnswers[realIdx] !== null;
+    const isTF = (qData.t === 'TF');
     
-    let html = `<div class="question-text bidi-auto">Question ${realIdx + 1}: ${qData.q}</div>`;
+    const badgeTypeHtml = isTF 
+        ? '<div class="badge-type badge-type-tf question-badge">T / F</div>'
+        : '<div class="badge-type badge-type-mcq question-badge">MCQ</div>';
+    
+    let html = `
+        <div class="question-header">
+            <div>${badgeTypeHtml}</div>
+            <div style="font-weight:700; color:var(--text-muted);">Question ${realIdx + 1} of ${TOTAL_QS}</div>
+        </div>
+        <div class="question-text bidi-auto">${qData.q}</div>
+    `;
     
     qData.o.forEach((opt, oIdx) => {
         let classes = ['option'];
@@ -1175,7 +1184,9 @@ function renderQuestion() {
             else if (oIdx === userAnswers[realIdx]) classes.push('wrong-ans');
         }
         classes.push('bidi-auto');
-        html += `<div class="${classes.join(' ')}" onclick="selectOption(${oIdx})">${String.fromCharCode(65 + oIdx)}. ${opt}</div>`;
+        
+        const prefix = isTF ? '' : `${String.fromCharCode(65 + oIdx)}. `;
+        html += `<div class="${classes.join(' ')}" onclick="selectOption(${oIdx})">${prefix}${opt}</div>`;
     });
     
     let explClasses = (answered ? 'explanation show' : 'explanation') + ' bidi-auto';
