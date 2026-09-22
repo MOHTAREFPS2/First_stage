@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medical Questions UODCOM23</title>
+    <title>Medical MCQs & T/F Questions</title>
     <script>
         (function() {
             const savedTheme = localStorage.getItem('theme');
@@ -108,13 +108,13 @@
                 radial-gradient(at 100% 100%, var(--accent-glow) 0px, transparent 50%);
             background-attachment: fixed;
             margin: 0;
-            padding: 24px 16px;
+            padding: 20px 12px;
             color: var(--text-body);
             display: flex;
             justify-content: center;
             align-items: flex-start;
             min-height: 100vh;
-            line-height: 1.6;
+            line-height: 1.5;
             transition: background-color 0.3s ease, color 0.3s ease;
         }
 
@@ -127,7 +127,7 @@
             width: 100%;
             max-width: 880px;
             background: var(--surface);
-            padding: 36px 40px;
+            padding: 30px;
             border-radius: var(--radius-lg);
             box-shadow: var(--shadow-card);
             border: 1px solid var(--border-light);
@@ -139,14 +139,14 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 16px;
-            margin-bottom: 28px;
+            gap: 12px;
+            margin-bottom: 24px;
         }
 
         .header-actions {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
         h1, h2 {
@@ -158,7 +158,7 @@
         }
 
         h1 {
-            font-size: 1.95rem;
+            font-size: 1.7rem;
             background: linear-gradient(135deg, var(--text-title) 20%, var(--primary) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -167,25 +167,25 @@
         }
 
         h2 {
-            font-size: 1.6rem;
+            font-size: 1.5rem;
             text-align: center;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
         }
 
         .icon-btn {
             background: var(--card-subtle-bg);
             border: 1.5px solid var(--border-light);
             color: var(--text-title);
-            font-size: 1.2rem;
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
+            font-size: 1.15rem;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
             flex-shrink: 0;
-            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
             box-shadow: var(--shadow-subtle);
         }
 
@@ -203,13 +203,13 @@
         .list-container {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 16px;
-            margin-top: 20px;
+            gap: 14px;
+            margin-top: 16px;
         }
 
         .list-item {
             display: flex;
-            flex-direction: row !important;
+            flex-direction: row;
             align-items: stretch;
             background: var(--surface);
             border: 1.5px solid var(--border-light);
@@ -220,74 +220,80 @@
         }
 
         .list-item:hover {
-            transform: translateY(-3px);
+            transform: translateY(-2px);
             border-color: var(--border-focus);
             box-shadow: var(--shadow-pop);
         }
 
         .list-item.is-empty {
-            opacity: 0.85;
+            opacity: 0.9;
         }
 
         .main-btn {
             flex: 1;
+            min-width: 0; /* منع تمدد flex وتجاوزه للحد */
             background: transparent;
             border: none;
-            font-size: 1.02rem;
-            font-weight: 600;
-            color: var(--text-title);
             cursor: pointer;
-            padding: 16px 18px;
+            padding: 14px 14px;
             text-align: start;
             transition: background 0.2s, color 0.2s;
-            word-break: break-word;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 10px;
+            gap: 8px;
         }
 
         .main-btn:hover {
             background: var(--surface-hover);
-            color: var(--primary);
         }
 
         .title-group {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             flex: 1;
+            min-width: 0;
         }
 
         .subject-emoji {
-            font-size: 1.35rem;
+            font-size: 1.25rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
         }
 
+        .folder-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-title);
+            line-height: 1.35;
+            white-space: normal;
+            word-break: keep-all; /* منع انقسام الكلمة الواحدة في المنتصف */
+            overflow-wrap: break-word; /* النزول لسطر جديد عند اكتمال الكلمة فقط */
+        }
+
         .badge-empty {
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             font-weight: 700;
-            padding: 3px 8px;
+            padding: 3px 6px;
             border-radius: 6px;
             background: var(--danger-bg);
             color: var(--danger-text);
             border: 1px solid var(--danger-border);
             white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .badge-type {
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             font-weight: 800;
-            padding: 2px 7px;
+            padding: 2px 6px;
             border-radius: 6px;
             white-space: nowrap;
-            letter-spacing: 0.03em;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
+            letter-spacing: 0.02em;
+            flex-shrink: 0;
         }
 
         .badge-type-mcq {
@@ -311,10 +317,10 @@
             color: var(--text-muted);
             border: none;
             border-left: 1.5px solid var(--border-light);
-            padding: 0 16px;
+            padding: 0 14px;
             cursor: pointer;
             font-weight: 600;
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             letter-spacing: 0.02em;
             transition: all 0.2s;
             white-space: nowrap;
@@ -329,16 +335,16 @@
             background: var(--card-subtle-bg);
             color: var(--text-body);
             border: 1.5px solid var(--border-light);
-            padding: 9px 18px;
+            padding: 8px 16px;
             border-radius: 50px;
             cursor: pointer;
             font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 24px;
+            font-size: 0.88rem;
+            margin-bottom: 20px;
             transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
 
         .back-btn:hover {
@@ -350,28 +356,28 @@
 
         .empty-state-card {
             grid-column: 1 / -1;
-            padding: 40px 20px;
+            padding: 35px 20px;
             text-align: center;
             background: var(--card-subtle-bg);
             border: 1.5px dashed var(--border-light);
             border-radius: var(--radius-md);
-            margin: 20px 0;
+            margin: 15px 0;
         }
 
         .empty-state-icon {
-            font-size: 2.8rem;
-            margin-bottom: 12px;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
         }
 
         .empty-state-title {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 700;
             color: var(--text-title);
-            margin-bottom: 6px;
+            margin-bottom: 5px;
         }
 
         .empty-state-desc {
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             color: var(--text-muted);
         }
 
@@ -379,24 +385,24 @@
         .nav-container {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 28px;
+            gap: 7px;
+            margin-bottom: 24px;
             justify-content: center;
-            padding: 18px;
+            padding: 14px;
             background: var(--card-subtle-bg);
             border-radius: var(--radius-md);
             border: 1.5px solid var(--border-light);
         }
 
         .nav-btn {
-            width: 40px;
-            height: 40px;
+            width: 38px;
+            height: 38px;
             border: 1.5px solid var(--border-light);
             background: var(--surface);
             cursor: pointer;
-            border-radius: 10px;
+            border-radius: 9px;
             font-weight: 700;
-            font-size: 0.92rem;
+            font-size: 0.88rem;
             color: var(--text-muted);
             transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
             position: relative;
@@ -412,8 +418,8 @@
             border-color: var(--primary);
             background: var(--primary);
             color: #ffffff;
-            box-shadow: 0 4px 14px var(--primary-glow);
-            transform: scale(1.1);
+            box-shadow: 0 4px 12px var(--primary-glow);
+            transform: scale(1.08);
             z-index: 2;
         }
 
@@ -438,14 +444,13 @@
             position: absolute;
             top: 4px;
             right: 4px;
-            width: 8px;
-            height: 8px;
+            width: 7px;
+            height: 7px;
             background: var(--warning-color);
             border-radius: 50%;
             box-shadow: 0 0 0 2px var(--surface);
         }
 
-        /* رأس السؤال والشارة المرفقة به */
         .question-header {
             display: flex;
             align-items: center;
@@ -453,40 +458,36 @@
             margin-bottom: 12px;
         }
 
-        .question-badge {
-            display: inline-block;
-        }
-
         .question-text {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 700;
-            line-height: 1.6;
+            line-height: 1.55;
             color: var(--text-title);
-            margin-bottom: 22px;
-            word-break: break-word;
-            padding-bottom: 16px;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
             border-bottom: 1.5px solid var(--border-light);
+            overflow-wrap: break-word;
         }
 
         .option {
             display: block;
-            padding: 16px 20px;
-            margin-bottom: 14px;
+            padding: 14px 18px;
+            margin-bottom: 12px;
             border: 1.5px solid var(--border-light);
             border-radius: var(--radius-md);
             cursor: pointer;
             background: var(--surface);
-            font-size: 1.05rem;
+            font-size: 1rem;
             color: var(--text-body);
             transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-            word-break: break-word;
+            overflow-wrap: break-word;
             position: relative;
         }
 
         .option:hover:not(.disabled) {
             background: var(--surface-hover);
             border-color: var(--border-focus);
-            transform: translateX(4px);
+            transform: translateX(3px);
             box-shadow: var(--shadow-subtle);
         }
 
@@ -512,49 +513,48 @@
         }
 
         .explanation {
-            margin-top: 24px;
-            padding: 20px;
+            margin-top: 20px;
+            padding: 16px 18px;
             background: var(--expl-bg);
             border: 1.5px solid var(--expl-border);
             border-radius: var(--radius-md);
-            font-size: 1rem;
+            font-size: 0.95rem;
             color: var(--expl-text);
             display: none;
-            line-height: 1.7;
+            line-height: 1.6;
             animation: fadeIn 0.3s ease;
-            word-break: break-word;
+            overflow-wrap: break-word;
         }
 
         .explanation.show {
             display: block;
         }
 
-        /* أدوات التحكم */
         .controls {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-top: 35px;
+            margin-top: 30px;
             border-top: 1.5px solid var(--border-light);
-            padding-top: 25px;
+            padding-top: 22px;
             flex-wrap: wrap;
-            gap: 14px;
+            gap: 12px;
         }
 
         .controls > div {
             display: flex;
-            gap: 10px;
+            gap: 8px;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 12px 24px;
+            padding: 10px 20px;
             border: none;
-            border-radius: 12px;
+            border-radius: 10px;
             cursor: pointer;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 600;
             color: #ffffff;
             transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -581,7 +581,7 @@
         .btn-primary:hover:not(:disabled) {
             background: var(--primary-dark);
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px var(--primary-glow);
+            box-shadow: 0 4px 12px var(--primary-glow);
         }
 
         .btn-warning {
@@ -603,7 +603,7 @@
         .btn-success:hover:not(:disabled) {
             background: #059669;
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
         }
 
         .btn-info {
@@ -613,41 +613,40 @@
         .btn-info:hover:not(:disabled) {
             background: #4f46e5;
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
         }
 
         #result-screen, #subject-screen, #quiz-screen {
             display: none;
         }
 
-        /* شاشة النتائج */
         #result-screen {
             text-align: center;
-            padding: 20px 0;
+            padding: 16px 0;
         }
 
         .score {
-            font-size: 3.6rem;
-            margin: 20px 0;
+            font-size: 3.2rem;
+            margin: 16px 0;
             color: var(--text-title);
             font-weight: 900;
             letter-spacing: -0.04em;
         }
 
         .result-details {
-            font-size: 1.05rem;
-            margin-bottom: 35px;
+            font-size: 1rem;
+            margin-bottom: 28px;
             display: flex;
             justify-content: center;
-            gap: 14px;
+            gap: 10px;
             flex-wrap: wrap;
         }
 
         .res-badge {
-            padding: 12px 22px;
+            padding: 10px 18px;
             border-radius: 50px;
             font-weight: 700;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
         }
 
         .res-correct {
@@ -669,38 +668,47 @@
         }
 
         @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(6px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
+        /* تحسينات كاملة ومخصصة للهواتف */
         @media (max-width: 640px) {
             body {
-                padding: 12px;
+                padding: 10px 8px;
             }
 
             #app {
-                padding: 24px 16px;
-                border-radius: var(--radius-md);
+                padding: 20px 14px;
+                border-radius: 18px;
             }
 
             .app-header h1 {
-                font-size: 1.45rem;
+                font-size: 1.35rem;
             }
 
             .list-container {
                 grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .main-btn {
+                padding: 12px 10px;
+                gap: 6px;
+            }
+
+            .folder-text {
+                font-size: 0.9rem;
+            }
+
+            .badge-empty {
+                font-size: 0.65rem;
+                padding: 2px 5px;
             }
 
             .share-btn {
-                border-left: 1.5px solid var(--border-light);
-                border-top: none;
-                padding: 0 14px;
+                padding: 0 10px;
+                font-size: 0.78rem;
             }
 
             .controls {
@@ -762,7 +770,7 @@
         <h2>Quiz Completed!</h2>
         <div class="score" id="score-display"></div>
         <div class="result-details" id="result-details"></div>
-        <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+        <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
             <button class="btn btn-info" onclick="startReExam()">Re-Exam False & Marked</button>
             <button class="btn btn-primary" onclick="history.back()">Return to Lectures</button>
         </div>
@@ -771,7 +779,7 @@
 
 <script>
 // --- DATA START ---
-const siteData = {"Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F"], "Biochemistry labs": [], "Anatomy labs": [], "Embryology lectures": [], "عربي": [], "Physiology lectures": [], "Physiology labs": [], "Anatomy lectures": [], "جرائم البعث": [], "Histology lectures": [], "Computer Science lectures": [], "Histology labs": []}; // END_DATA
+const siteData = {"Anatomy labs": [], "Anatomy lectures": [], "Biochemistry labs": [], "Biochemistry lectures": ["1- lipids metabolism"], "Computer Science lectures": [], "Embryology lectures": [], "Histology labs": [], "Histology lectures": [], "Physiology labs": [], "Physiology lectures": [], "جرائم البعث": [], "عربي": []}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -940,24 +948,26 @@ window.addEventListener('popstate', function() {
     }
 });
 
+// ميزة المشاركة: وضع سطر إضافي (\n\n) بين العنوان والرابط
 function shareLink(subject, quiz = null) {
     let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
-    let shareText = subject;
+    let titleMsg = subject;
     
     if (quiz) {
         url += `&quiz=${encodeURIComponent(quiz)}`;
-        shareText = `${subject} - ${quiz}`;
+        titleMsg = `${subject} - ${quiz}`;
     }
     
+    const textToShare = `${titleMsg}\n\n${url}`;
+
     if (navigator.share) {
         navigator.share({
-            title: shareText,
-            text: shareText,
-            url: url
+            title: titleMsg,
+            text: textToShare
         }).catch(err => console.log('Share canceled', err));
     } else {
-        navigator.clipboard.writeText(url).then(() => {
-            alert("تم نسخ الرابط!");
+        navigator.clipboard.writeText(textToShare).then(() => {
+            alert("تم نسخ الرسالة والرابط في سطرين!");
         });
     }
 }
@@ -1014,7 +1024,7 @@ function renderHomeScreen() {
             <button class="main-btn bidi-auto">
                 <div class="title-group">
                     <div class="subject-emoji">${emoji}</div>
-                    <div>${escapeHtml(folder)}</div>
+                    <div class="folder-text">${escapeHtml(folder)}</div>
                 </div>
                 ${isEmpty ? '<div class="badge-empty">لا توجد أسئلة</div>' : ''}
             </button>
@@ -1055,7 +1065,10 @@ function renderSubjectScreen(subject) {
         item.className = 'list-item';
         item.innerHTML = `
             <button class="main-btn bidi-auto">
-                <div class="title-group">📝 ${escapeHtml(file)}</div>
+                <div class="title-group">
+                    <div class="subject-emoji">📝</div>
+                    <div class="folder-text">${escapeHtml(file)}</div>
+                </div>
             </button>
             <button class="share-btn">🔗 Share</button>
         `;
@@ -1090,7 +1103,6 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
         const response = await fetch(`${subject}/${quiz}.json`);
         let rawQuestions = await response.json();
         
-        // التحقق من وسم t داخل كل سؤال
         rawQuestions.forEach(q => {
             const type = (q.t || '').trim().toUpperCase();
             if (type === 'TF') {
@@ -1165,13 +1177,13 @@ function renderQuestion() {
     const isTF = (qData.t === 'TF');
     
     const badgeTypeHtml = isTF 
-        ? '<div class="badge-type badge-type-tf question-badge">T / F</div>'
-        : '<div class="badge-type badge-type-mcq question-badge">MCQ</div>';
+        ? '<div class="badge-type badge-type-tf">T / F</div>'
+        : '<div class="badge-type badge-type-mcq">MCQ</div>';
     
     let html = `
         <div class="question-header">
             <div>${badgeTypeHtml}</div>
-            <div style="font-weight:700; color:var(--text-muted);">Question ${realIdx + 1} of ${TOTAL_QS}</div>
+            <div style="font-weight:700; color:var(--text-muted); font-size:0.9rem;">Question ${realIdx + 1} of ${TOTAL_QS}</div>
         </div>
         <div class="question-text bidi-auto">${qData.q}</div>
     `;
