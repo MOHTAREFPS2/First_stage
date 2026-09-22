@@ -1,86 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical MCQs Hub</title>
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f0f4f8;
-            margin: 0;
-            padding: 20px;
-            color: #333;
-            direction: ltr;
+        :root {
+            --primary: #2ecc71;
+            --primary-hover: #27ae60;
+            --secondary: #3498db;
+            --secondary-hover: #2980b9;
+            --dark: #2c3e50;
+            --light: #f8fafc;
+            --bg: #e2e8f0;
+            --danger: #e74c3c;
+            --warning: #f1c40f;
         }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 15px;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
         #app {
+            width: 100%;
             max-width: 900px;
-            margin: auto;
             background: #fff;
             padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-top: 20px;
         }
+
         h1, h2 {
             text-align: center;
-            color: #2c3e50;
+            color: var(--dark);
             margin-bottom: 25px;
+            font-weight: 700;
         }
-        
-        /* Directory & Files Styles */
+
+        /* Lists & Buttons Design */
         .list-container {
-            display: flex;
-            flex-direction: column;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 15px;
+            margin-top: 20px;
         }
+
         .list-item {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #f8fafc;
-            padding: 15px;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            transition: 0.2s;
+            background: var(--light);
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
         }
+
         .list-item:hover {
-            background: #edf2f7;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
+
         .main-btn {
             flex-grow: 1;
             text-align: left;
             background: none;
             border: none;
-            font-size: 1.2em;
-            font-weight: bold;
-            color: #2c3e50;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--dark);
             cursor: pointer;
-            padding: 10px;
+            padding: 15px 20px;
+            transition: background 0.2s;
         }
+        
+        .main-btn:hover { background: #eef2f6; }
+
         .share-btn {
-            background: #2ecc71;
+            background: var(--primary);
             color: white;
             border: none;
-            padding: 10px 15px;
-            border-radius: 6px;
+            padding: 0 20px;
             cursor: pointer;
             font-weight: bold;
-            margin-left: 10px;
+            font-size: 1em;
             transition: 0.2s;
         }
-        .share-btn:hover { background: #27ae60; }
+        
+        .share-btn:hover { background: var(--primary-hover); }
+
         .back-btn {
-            background: #7f8c8d;
+            background: #94a3b8;
             color: white;
             border: none;
             padding: 10px 20px;
-            border-radius: 6px;
+            border-radius: 8px;
             cursor: pointer;
             font-weight: bold;
             margin-bottom: 20px;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
         }
+        .back-btn:hover { background: #64748b; }
 
-        /* Quiz Styles */
+        /* Quiz Navigator */
         .nav-container {
             display: flex;
             flex-wrap: wrap;
@@ -88,97 +120,129 @@
             margin-bottom: 25px;
             justify-content: center;
             padding-bottom: 20px;
-            border-bottom: 2px solid #eee;
+            border-bottom: 2px solid #f1f5f9;
         }
+
         .nav-btn {
-            width: 38px;
-            height: 38px;
-            border: 1px solid #ccc;
+            width: 40px;
+            height: 40px;
+            border: 2px solid #e2e8f0;
             background: #fff;
             cursor: pointer;
-            border-radius: 6px;
+            border-radius: 10px;
             font-weight: bold;
-            font-size: 0.9em;
-            transition: 0.2s;
+            font-size: 0.95em;
+            transition: all 0.2s;
         }
-        .nav-btn:hover { background: #e2e8f0; }
-        .nav-btn.current { border: 2px solid #3498db; background: #ebf5fb; transform: scale(1.1); }
-        .nav-btn.correct { background: #d4edda; color: #155724; border-color: #c3e6cb; }
-        .nav-btn.wrong { background: #f8d7da; color: #721c24; border-color: #f5c6cb; }
-        .nav-btn.marked { border-bottom: 5px solid #f1c40f; }
 
+        .nav-btn:hover { background: #f8fafc; border-color: #cbd5e1; }
+        .nav-btn.current { border-color: var(--secondary); background: #eff6ff; transform: scale(1.1); }
+        .nav-btn.correct { background: #dcfce7; color: #166534; border-color: #86efac; }
+        .nav-btn.wrong { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+        .nav-btn.marked { border-bottom: 5px solid var(--warning); }
+
+        /* Questions & Options */
         .question-text {
-            font-size: 1.25em;
+            font-size: 1.3em;
             margin-bottom: 20px;
             font-weight: 600;
-            line-height: 1.4;
+            line-height: 1.5;
+            color: var(--dark);
         }
+
         .option {
             display: block;
-            padding: 12px 15px;
+            padding: 15px 20px;
             margin-bottom: 12px;
             border: 2px solid #e2e8f0;
-            border-radius: 6px;
+            border-radius: 10px;
             cursor: pointer;
-            background: #fafafa;
-            font-size: 1.05em;
-            transition: background 0.2s, border-color 0.2s;
+            background: #fff;
+            font-size: 1.1em;
+            transition: all 0.2s ease;
         }
+
         .option:hover:not(.disabled) {
-            background: #edf2f7;
-            border-color: #cbd5e0;
+            background: #f8fafc;
+            border-color: #94a3b8;
+            transform: translateX(5px);
         }
-        .option.correct-ans { background: #d4edda; border-color: #28a745; cursor: default; }
-        .option.wrong-ans { background: #f8d7da; border-color: #dc3545; cursor: default; }
-        .option.disabled { cursor: not-allowed; opacity: 0.9; }
+
+        .option.correct-ans { background: #dcfce7; border-color: #22c55e; color: #14532d; font-weight: 600; }
+        .option.wrong-ans { background: #fee2e2; border-color: #ef4444; color: #7f1d1d; font-weight: 600; }
+        .option.disabled { cursor: not-allowed; opacity: 0.9; transform: none; }
 
         .explanation {
-            margin-top: 20px;
-            padding: 15px 20px;
-            background: #e1f5fe;
-            border-left: 5px solid #03a9f4;
-            border-radius: 4px;
+            margin-top: 25px;
+            padding: 20px;
+            background: #f0f9ff;
+            border-left: 5px solid var(--secondary);
+            border-radius: 0 8px 8px 0;
             font-size: 1.05em;
             display: none;
-            animation: fadeIn 0.4s ease-in-out;
+            line-height: 1.6;
+            animation: fadeIn 0.4s ease;
         }
         .explanation.show { display: block; }
 
+        /* Controls */
         .controls {
             display: flex;
             justify-content: space-between;
+            align-items: center;
             margin-top: 30px;
-            border-top: 2px solid #eee;
-            padding-top: 20px;
+            border-top: 2px solid #f1f5f9;
+            padding-top: 25px;
+            flex-wrap: wrap;
+            gap: 15px;
         }
+
         .btn {
-            padding: 10px 20px;
+            padding: 12px 24px;
             border: none;
-            border-radius: 6px;
+            border-radius: 8px;
             cursor: pointer;
             font-size: 1em;
-            font-weight: bold;
+            font-weight: 600;
             color: #fff;
-            transition: 0.2s;
+            transition: all 0.2s;
         }
-        .btn:disabled { background: #ccc; cursor: not-allowed; }
-        .btn-primary { background: #3498db; }
-        .btn-primary:hover:not(:disabled) { background: #2980b9; }
-        .btn-warning { background: #f1c40f; color: #333; }
-        .btn-warning:hover:not(:disabled) { background: #d4ac0d; }
-        .btn-success { background: #2ecc71; }
-        .btn-success:hover:not(:disabled) { background: #27ae60; }
-        .btn-info { background: #9b59b6; }
-        .btn-info:hover:not(:disabled) { background: #8e44ad; }
+        
+        .btn:disabled { background: #cbd5e1; cursor: not-allowed; transform: none !important; }
+        .btn-primary { background: var(--secondary); }
+        .btn-primary:hover:not(:disabled) { background: var(--secondary-hover); transform: translateY(-2px); }
+        .btn-warning { background: var(--warning); color: #333; }
+        .btn-warning:hover:not(:disabled) { transform: translateY(-2px); }
+        .btn-success { background: var(--primary); }
+        .btn-success:hover:not(:disabled) { background: var(--primary-hover); transform: translateY(-2px); }
+        .btn-info { background: #8b5cf6; }
+        .btn-info:hover:not(:disabled) { background: #7c3aed; transform: translateY(-2px); }
 
         #result-screen, #subject-screen, #quiz-screen { display: none; }
+        
+        /* Results */
         #result-screen { text-align: center; }
-        .score { font-size: 2.5em; margin-bottom: 20px; color: #2c3e50; font-weight: bold; }
-        .result-details { font-size: 1.2em; margin-bottom: 30px; }
+        .score { font-size: 3em; margin: 20px 0; color: var(--dark); font-weight: 800; }
+        .result-details { font-size: 1.2em; margin-bottom: 30px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .res-badge { padding: 10px 20px; border-radius: 8px; font-weight: bold; }
+        .res-correct { background: #dcfce7; color: #166534; }
+        .res-wrong { background: #fee2e2; color: #991b1b; }
+        .res-unans { background: #f1f5f9; color: #475569; }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-5px); }
+            from { opacity: 0; transform: translateY(10px); }
             to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+            #app { padding: 20px 15px; }
+            .controls { flex-direction: column; align-items: stretch; }
+            .controls > div { display: flex; justify-content: space-between; margin-bottom: 15px; }
+            .btn { padding: 12px 15px; font-size: 0.95em; }
+            .list-item { flex-direction: column; }
+            .share-btn { width: 100%; padding: 12px; border-radius: 0 0 12px 12px; }
+            .main-btn { width: 100%; text-align: center; }
         }
     </style>
 </head>
@@ -187,20 +251,17 @@
 <div id="app">
     <h1 id="main-title">Medical MCQs Hub</h1>
 
-    <!-- Home Screen: Folders -->
     <div id="home-screen">
         <div class="list-container" id="folders-list"></div>
     </div>
 
-    <!-- Subject Screen: JSON Files -->
     <div id="subject-screen">
         <button class="back-btn" onclick="goHome()">&#8592; Back to Subjects</button>
         <div class="list-container" id="files-list"></div>
     </div>
 
-    <!-- Quiz Screen -->
     <div id="quiz-screen">
-        <button class="back-btn" onclick="goBackToSubject()">&#8592; Back to Files</button>
+        <button class="back-btn" onclick="goBackToSubject()">&#8592; Exit Quiz</button>
         <div id="nav-container" class="nav-container"></div>
         <div id="question-area"></div>
         
@@ -210,30 +271,28 @@
                 <button id="btn-mark" class="btn btn-warning" onclick="markCurrent()">Mark</button>
                 <button id="btn-next" class="btn btn-primary" onclick="nextQuestion()">Next &#8594;</button>
             </div>
-            <button class="btn btn-success" onclick="showResults()">Submit</button>
+            <button class="btn btn-success" onclick="showResults()">Submit Quiz</button>
         </div>
     </div>
 
-    <!-- Results Screen -->
     <div id="result-screen">
         <h2>Quiz Completed!</h2>
         <div class="score" id="score-display"></div>
         <div class="result-details" id="result-details"></div>
-        <button class="btn btn-info" style="font-size:1.2em; padding:15px 30px;" onclick="startReExam()">Re-Exam False & Marked</button>
-        <br><br>
-        <button class="back-btn" onclick="goBackToSubject()">Return to Lectures</button>
+        <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+            <button class="btn btn-info" onclick="startReExam()">Re-Exam False & Marked</button>
+            <button class="btn btn-primary" onclick="goBackToSubject()">Return to Lectures</button>
+        </div>
     </div>
 </div>
 
 <script>
 // --- DATA START ---
-const siteData = {"Biochemistry lectures": ["1- lipids metabolism"]}; // END_DATA
-// سيقوم كود البايثون بحقن البيانات هنا
+const siteData = {}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
 
-// Quiz Variables
 let questions = [];
 let TOTAL_QS = 0;
 let userAnswers = [];
@@ -241,7 +300,6 @@ let isMarked = [];
 let activeIndices = [];
 let currentPtr = 0;
 
-// Router Logic
 window.onload = function() {
     const urlParams = new URLSearchParams(window.location.search);
     const subject = urlParams.get('subject');
@@ -256,14 +314,28 @@ window.onload = function() {
     }
 };
 
+// Web Share API implementation
 function shareLink(subject, quiz = null) {
     let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
+    let titleMsg = subject;
+    
     if (quiz) {
         url += `&quiz=${encodeURIComponent(quiz)}`;
+        titleMsg += " - " + quiz;
     }
-    navigator.clipboard.writeText(url).then(() => {
-        alert("Link Copied! تم نسخ الرابط");
-    });
+    
+    if (navigator.share) {
+        navigator.share({
+            title: 'Medical MCQs: ' + titleMsg,
+            text: 'أختبر معلوماتك في هذه المحاضرة:',
+            url: url
+        }).catch(err => console.log('Share canceled', err));
+    } else {
+        // Fallback for devices that do not support Web Share API
+        navigator.clipboard.writeText(url).then(() => {
+            alert("تم نسخ الرابط! (متصفحك لا يدعم المشاركة المباشرة)");
+        });
+    }
 }
 
 function goHome() {
@@ -313,7 +385,6 @@ function goBackToSubject() {
     openSubject(currentSubject);
 }
 
-// Fisher-Yates Shuffle for MCQ options
 function shuffleOptions(q) {
     let options = q.o.map((opt, index) => ({ text: opt, isCorrect: index === q.a }));
     for (let i = options.length - 1; i > 0; i--) {
@@ -329,7 +400,6 @@ async function loadQuiz(subject, quiz) {
         const response = await fetch(`${subject}/${quiz}.json`);
         let rawQuestions = await response.json();
         
-        // خلط الخيارات عشوائياً لكل سؤال
         rawQuestions.forEach(q => shuffleOptions(q));
         
         questions = rawQuestions;
@@ -353,11 +423,10 @@ async function loadQuiz(subject, quiz) {
         renderNav();
         renderQuestion();
     } catch (e) {
-        alert("Error loading MCQs. Make sure the JSON file exists and is valid.");
+        alert("Error loading MCQs. Make sure the JSON file exists.");
     }
 }
 
-// Quiz Core Logic
 function renderNav() {
     const navContainer = document.getElementById('nav-container');
     navContainer.innerHTML = '';
@@ -463,9 +532,9 @@ window.showResults = function() {
     const percentage = ((correctCount / TOTAL_QS) * 100).toFixed(1);
     document.getElementById('score-display').innerText = `${correctCount} / ${TOTAL_QS} (${percentage}%)`;
     document.getElementById('result-details').innerHTML = `
-        <div>✅ Correct: <strong>${correctCount}</strong></div>
-        <div>❌ Incorrect: <strong>${wrongCount}</strong></div>
-        <div>⚪ Unanswered: <strong>${unansCount}</strong></div>
+        <div class="res-badge res-correct">✅ Correct: ${correctCount}</div>
+        <div class="res-badge res-wrong">❌ Incorrect: ${wrongCount}</div>
+        <div class="res-badge res-unans">⚪ Unanswered: ${unansCount}</div>
     `;
 };
 
