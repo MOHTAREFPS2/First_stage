@@ -1,0 +1,552 @@
+[
+  {
+    "q": "Which of the following is a common property of all lipids?",
+    "o": [
+      "Highly soluble in water",
+      "Identical chemical structures",
+      "Soluble in organic solvents",
+      "Always contain cholesterol"
+    ],
+    "a": 2,
+    "e": "Lipids have in common the property of being soluble in organic solvents and virtually insoluble in water.[span_0](start_span)[span_0](end_span)"
+  },
+  {
+    "q": "Excessive concentrations of cholesterol and triglycerides in the circulation are major factors in the development of:",
+    "o": [
+      "Atherosclerosis and cardiovascular disease",
+      "Hypoglycemia",
+      "Ketoacidosis",
+      "Carnitine deficiency"
+    ],
+    "a": 0,
+    "e": "Excessive concentrations of cholesterol and triglycerides are major factors in the development of atherosclerosis and cardiovascular disease.[span_1](start_span)[span_1](end_span)"
+  },
+  {
+    "q": "According to the major classes of lipids, what is the principal function of sphingolipids?",
+    "o": [
+      "Energy storage",
+      "Calcium homoeostasis",
+      "Activation of clotting factors",
+      "Central nervous system and blood group substances"
+    ],
+    "a": 3,
+    "e": "Sphingolipids function in the central nervous system and as blood group substances.[span_2](start_span)[span_2](end_span)"
+  },
+  {
+    "q": "Which fat-soluble vitamin is responsible for the activation of clotting factors?",
+    "o": [
+      "Vitamin A",
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin E"
+    ],
+    "a": 1,
+    "e": "Vitamin K is responsible for the activation of clotting factors.[span_3](start_span)[span_3](end_span)"
+  },
+  {
+    "q": "What is a primary function of eicosanoids?",
+    "o": [
+      "Vision maintenance",
+      "Precursor for bile acid",
+      "Effects on blood coagulation and reproduction",
+      "Antioxidant activity"
+    ],
+    "a": 2,
+    "e": "Eicosanoids have multiple functions, including effects on blood coagulation, bronchial and vascular contractility, and reproduction.[span_4](start_span)[span_4](end_span)"
+  },
+  {
+    "q": "The main route for digestion of dietary triacylglycerols involves hydrolysis into:",
+    "o": [
+      "Fatty acids and 2-monoacylglycerols",
+      "Cholesterol and esterases",
+      "Ketone bodies and acetyl-CoA",
+      "Lysophospholipids and glycerol"
+    ],
+    "a": 0,
+    "e": "The main route for digestion of triacylglycerols involves hydrolysis to fatty acids and 2-monoacylglycerols in the lumen of the intestine.[span_5](start_span)[span_5](end_span)"
+  },
+  {
+    "q": "Lingual and gastric lipases preferentially hydrolyze which type of fatty acids?",
+    "o": [
+      "Long-chain fatty acids",
+      "Short- and medium-chain fatty acids",
+      "Very long-chain fatty acids",
+      "Trans-fatty acids"
+    ],
+    "a": 1,
+    "e": "Lingual and gastric lipases preferentially hydrolyze short- and medium-chain fatty acids from dietary triacylglycerols.[span_6](start_span)[span_6](end_span)"
+  },
+  {
+    "q": "Short- and medium-chain fatty acids contain how many carbon atoms?",
+    "o": [
+      "16 to 20 carbon atoms",
+      "Exactly 14 carbon atoms",
+      "More than 20 carbon atoms",
+      "12 or fewer carbon atoms"
+    ],
+    "a": 3,
+    "e": "Short- and medium-chain fatty acids contain 12 or fewer carbon atoms.[span_7](start_span)[span_7](end_span)"
+  },
+  {
+    "q": "Dietary fat is emulsified in the small intestine by:",
+    "o": [
+      "Colipase",
+      "Gastric acid",
+      "Bile salts",
+      "Pancreatic lipase"
+    ],
+    "a": 2,
+    "e": "Dietary fat is emulsified (suspended in small particles in the aqueous environment) by bile salts in the small intestine.[span_8](start_span)[span_8](end_span)"
+  },
+  {
+    "q": "The contraction of the gallbladder and secretion of pancreatic enzymes are stimulated by:",
+    "o": [
+      "Cholecystokinin",
+      "Insulin",
+      "Catecholamines",
+      "Secretin"
+    ],
+    "a": 0,
+    "e": "The contraction of the gallbladder and secretion of pancreatic enzymes are stimulated by the gut hormone cholecystokinin.[span_9](start_span)[span_9](end_span)"
+  },
+  {
+    "q": "Bicarbonate raises the pH of the intestinal lumen to an optimal range for digestive enzymes, which is approximately:",
+    "o": [
+      "pH 2",
+      "pH 6",
+      "pH 8",
+      "pH 10"
+    ],
+    "a": 1,
+    "e": "Bicarbonate raises the pH of the contents of the intestinal lumen into a range (pH ~ 6) that is optimal for the action of all of the digestive enzymes.[span_10](start_span)[span_10](end_span)"
+  },
+  {
+    "q": "Bicarbonate secretion from the pancreas is directly stimulated by which hormone?",
+    "o": [
+      "Glucagon",
+      "Cholecystokinin",
+      "Insulin",
+      "Secretin"
+    ],
+    "a": 3,
+    "e": "Bicarbonate secretion from the pancreas is stimulated by the hormone secretin.[span_11](start_span)[span_11](end_span)"
+  },
+  {
+    "q": "What is the function of colipase in lipid digestion?",
+    "o": [
+      "It synthesizes bile salts.",
+      "It breaks down cholesterol esters.",
+      "It binds to dietary fat and lipase, increasing lipase activity.",
+      "It neutralizes stomach acid."
+    ],
+    "a": 2,
+    "e": "Colipase binds to the dietary fat and to the lipase, thereby increasing lipase activity.[span_12](start_span)[span_12](end_span)"
+  },
+  {
+    "q": "Pancreatic lipase hydrolyzes fatty acids from which positions of the glycerol moiety?",
+    "o": [
+      "Positions 1 and 3",
+      "Positions 2 and 3",
+      "Position 2 only",
+      "All three positions simultaneously"
+    ],
+    "a": 0,
+    "e": "Pancreatic lipase hydrolyzes fatty acids of all chain lengths from positions 1 and 3 of the glycerol moiety.[span_13](start_span)[span_13](end_span)"
+  },
+  {
+    "q": "Phospholipase A2 digests phospholipids to produce:",
+    "o": [
+      "Acetoacetate and acetone",
+      "A free fatty acid and a lysophospholipid",
+      "Cholesterol and esterases",
+      "Diglycerides and monoglycerides"
+    ],
+    "a": 1,
+    "e": "Phospholipase A2 digests phospholipids to a free fatty acid and a lysophospholipid.[span_14](start_span)[span_14](end_span)"
+  },
+  {
+    "q": "To reach the intestinal epithelial cells, micelles must travel through:",
+    "o": [
+      "The portal vein",
+      "The enterohepatic circulation",
+      "The lymphatic system",
+      "The unstirred water layer"
+    ],
+    "a": 3,
+    "e": "The micelles travel through a layer of water (the unstirred water layer) to the microvilli on the surface of the intestinal epithelial cells.[span_15](start_span)[span_15](end_span)"
+  },
+  {
+    "q": "Where are bile salts extensively resorbed to be recirculated?",
+    "o": [
+      "Stomach",
+      "Duodenum",
+      "Ileum",
+      "Colon"
+    ],
+    "a": 2,
+    "e": "The bile salts are extensively resorbed when they reach the ileum.[span_16](start_span)[span_16](end_span)"
+  },
+  {
+    "q": "Short- and medium-chain fatty acids (C4 to C12) enter which pathway after absorption?",
+    "o": [
+      "Portal blood",
+      "Lymphatic vessels",
+      "Bile ducts",
+      "Mitochondrial matrix"
+    ],
+    "a": 0,
+    "e": "Because they do not need to be packaged to increase their solubility, they enter the portal blood (rather than the lymph).[span_17](start_span)[span_17](end_span)"
+  },
+  {
+    "q": "In the portal blood, short- and medium-chain fatty acids are transported bound to:",
+    "o": [
+      "Chylomicrons",
+      "Serum albumin",
+      "Lipoproteins",
+      "Carnitine"
+    ],
+    "a": 1,
+    "e": "They are transported to the liver bound to serum albumin.[span_18](start_span)[span_18](end_span)"
+  },
+  {
+    "q": "The lipolysis of triglycerides in white adipose tissue is initiated by:",
+    "o": [
+      "Monoglyceride lipase (MGL)",
+      "Hormone sensitive lipase (HSL)",
+      "Pancreatic lipase",
+      "Adipose triglyceride lipase (ATGL)"
+    ],
+    "a": 3,
+    "e": "The lipolysis of triglycerides in white adipose tissue is initiated by adipose triglyceride lipase (ATGL).[span_19](start_span)[span_19](end_span)"
+  },
+  {
+    "q": "Hormone sensitive lipase (HSL) is rate-limiting for the hydrolysis of:",
+    "o": [
+      "Cholesterol esters",
+      "Triglycerides",
+      "Diglycerides",
+      "Monoglycerides"
+    ],
+    "a": 2,
+    "e": "Hormone sensitive lipase is actually rate limiting for the hydrolysis of diglycerides rather than triglycerides.[span_20](start_span)[span_20](end_span)"
+  },
+  {
+    "q": "Fatty acids are broken down to acetyl-CoA in which cellular compartment?",
+    "o": [
+      "Mitochondria",
+      "Cytoplasm",
+      "Endoplasmic reticulum",
+      "Golgi apparatus"
+    ],
+    "a": 0,
+    "e": "Fatty acids are broken down in mitochondria by oxidation to acetyl-CoA.[span_21](start_span)[span_21](end_span)"
+  },
+  {
+    "q": "When fatty acid oxidation is proceeding at a high rate, ketone bodies are produced by the:",
+    "o": [
+      "Adipose tissue",
+      "Liver",
+      "Skeletal muscle",
+      "Pancreas"
+    ],
+    "a": 1,
+    "e": "When this pathway is proceeding at a high rate, three compounds... known collectively as the ketone bodies, are produced by the liver.[span_22](start_span)[span_22](end_span)"
+  },
+  {
+    "q": "Which of the following is considered a ketone body?",
+    "o": [
+      "Acyl-CoA",
+      "Acetyl-CoA",
+      "Cholesterol",
+      "D-3-hydroxybutyrate"
+    ],
+    "a": 3,
+    "e": "Acetoacetate, D-3-hydroxybutyrate, and acetone are known collectively as the ketone bodies.[span_23](start_span)[span_23](end_span)"
+  },
+  {
+    "q": "Excessive production of ketone bodies over long periods in conditions like diabetes causes:",
+    "o": [
+      "Atherosclerosis",
+      "Alkalosis",
+      "Ketoacidosis",
+      "Hypoglycemia"
+    ],
+    "a": 2,
+    "e": "Since ketone bodies are acidic, when they are produced in excess over long periods, as in diabetes, they cause ketoacidosis, which is ultimately fatal.[span_24](start_span)[span_24](end_span)"
+  },
+  {
+    "q": "Because gluconeogenesis is dependent on fatty acid oxidation, any impairment in fatty acid oxidation leads to:",
+    "o": [
+      "Hypoglycemia",
+      "Hyperglycemia",
+      "Ketosis",
+      "Obesity"
+    ],
+    "a": 0,
+    "e": "Because gluconeogenesis is dependent on fatty acid oxidation, any impairment in fatty acid oxidation leads to hypoglycemia.[span_25](start_span)[span_25](end_span)"
+  },
+  {
+    "q": "Which of the following is a poison that inhibits fatty acid oxidation?",
+    "o": [
+      "Carnitine",
+      "Hypoglycin",
+      "Bile salts",
+      "Colipase"
+    ],
+    "a": 1,
+    "e": "Impairment in fatty acid oxidation occurs by inhibition of fatty acid oxidation by poisons, for example, hypoglycin.[span_26](start_span)[span_26](end_span)"
+  },
+  {
+    "q": "The conversion of a fatty acid to an active acyl-CoA requires:",
+    "o": [
+      "FAD and water",
+      "NADH and carnitine",
+      "Secretin and bicarbonate",
+      "ATP and coenzyme A"
+    ],
+    "a": 3,
+    "e": "In the presence of ATP and coenzyme A, the enzyme acyl-CoA synthetase catalyzes the conversion of a fatty acid to an active fatty acid.[span_27](start_span)[span_27](end_span)"
+  },
+  {
+    "q": "Which enzyme catalyzes the conversion of a free fatty acid to acyl-CoA?",
+    "o": [
+      "Thiolase",
+      "Carnitine palmitoyltransferase-I",
+      "Acyl-CoA synthetase",
+      "Enoyl-CoA hydratase"
+    ],
+    "a": 2,
+    "e": "The enzyme acyl-CoA synthetase (thiokinase) catalyzes the conversion of a fatty acid to an active fatty acid or acyl-CoA.[span_28](start_span)[span_28](end_span)"
+  },
+  {
+    "q": "Where is Carnitine palmitoyltransferase-I located?",
+    "o": [
+      "Outer mitochondrial membrane",
+      "Inner mitochondrial membrane",
+      "Cytosol",
+      "Intestinal lumen"
+    ],
+    "a": 0,
+    "e": "Carnitine palmitoyltransferase-I is located in the outer mitochondrial membrane.[span_29](start_span)[span_29](end_span)"
+  },
+  {
+    "q": "To penetrate the inner mitochondrial membrane, the long-chain acyl group is transferred to:",
+    "o": [
+      "Albumin",
+      "Carnitine",
+      "Acetone",
+      "Micelles"
+    ],
+    "a": 1,
+    "e": "Carnitine palmitoyltransferase-I transfers the long-chain acyl group from CoA to carnitine, forming acylcarnitine... which is able to penetrate the inner membrane.[span_30](start_span)[span_30](end_span)"
+  },
+  {
+    "q": "Carnitine acylcarnitine translocase transports acylcarnitine across the membrane in exchange for:",
+    "o": [
+      "ATP",
+      "Acetyl-CoA",
+      "CoA",
+      "Carnitine"
+    ],
+    "a": 3,
+    "e": "The transporter binds acylcarnitine and transports it across the membrane in exchange for carnitine.[span_31](start_span)[span_31](end_span)"
+  },
+  {
+    "q": "Inside the inner mitochondrial membrane, Carnitine palmitoyltransferase-II transfers the acyl group back to CoA to reform:",
+    "o": [
+      "Acetoacetate",
+      "Lysophospholipid",
+      "Acyl-CoA",
+      "Triacylglycerol"
+    ],
+    "a": 2,
+    "e": "The acyl group is then transferred to CoA so that acyl-CoA is reformed and carnitine is liberated. This reaction is catalyzed by carnitine palmitoyltransferase-II.[span_32](start_span)[span_32](end_span)"
+  },
+  {
+    "q": "During Beta-oxidation, the carbon chain is broken between which atoms?",
+    "o": [
+      "Alpha(2) and beta(3) carbons",
+      "Beta(3) and gamma(4) carbons",
+      "The 1st and 2nd carbons",
+      "The terminal methyl carbons"
+    ],
+    "a": 0,
+    "e": "The chain is broken between the alpha(2)- and beta(3) carbon atoms-hence the process is termed Beta-oxidation.[span_33](start_span)[span_33](end_span)"
+  },
+  {
+    "q": "The first step of the Beta-oxidation cycle is catalyzed by:",
+    "o": [
+      "Thiolase",
+      "Acyl-CoA dehydrogenase",
+      "L-3-hydroxyacyl-CoA dehydrogenase",
+      "Enoyl-CoA hydratase"
+    ],
+    "a": 1,
+    "e": "The first step is the removal of two hydrogen atoms... catalyzed by acyl-CoA dehydrogenase.[span_34](start_span)[span_34](end_span)"
+  },
+  {
+    "q": "What coenzyme is required for the first step of Beta-oxidation catalyzed by acyl-CoA dehydrogenase?",
+    "o": [
+      "ATP",
+      "NAD+",
+      "CoA-SH",
+      "FAD"
+    ],
+    "a": 3,
+    "e": "The first step is... catalyzed by acyl-CoA dehydrogenase and requiring flavin adenine dinucleotide (FAD).[span_35](start_span)[span_35](end_span)"
+  },
+  {
+    "q": "Which enzyme adds water to saturate the double bond, forming 3-hydroxyacyl-CoA?",
+    "o": [
+      "Acyl-CoA synthetase",
+      "Thiolase",
+      "Enoyl-CoA hydratase",
+      "Acyl-CoA dehydrogenase"
+    ],
+    "a": 2,
+    "e": "Water is added to saturate the double bond and form 3-hydroxyacyl-CoA, catalyzed by delta2-enoyl-CoA hydratase.[span_36](start_span)[span_36](end_span)"
+  },
+  {
+    "q": "The dehydrogenation of the 3-hydroxy derivative to form a 3-ketoacyl-CoA compound is catalyzed by:",
+    "o": [
+      "L-3-hydroxyacyl-CoA dehydrogenase",
+      "Acyl-CoA dehydrogenase",
+      "Thiolase",
+      "Carnitine acylcarnitine translocase"
+    ],
+    "a": 0,
+    "e": "The 3-hydroxy derivative undergoes further dehydrogenation... catalyzed by L-3-hydroxyacyl-CoA dehydrogenase to form the corresponding 3-ketoacyl-CoA.[span_37](start_span)[span_37](end_span)"
+  },
+  {
+    "q": "What is the coenzyme involved in the reaction catalyzed by L-3-hydroxyacyl-CoA dehydrogenase?",
+    "o": [
+      "FADH2",
+      "NAD+",
+      "ATP",
+      "Colipase"
+    ],
+    "a": 1,
+    "e": "The 3-hydroxy derivative undergoes further dehydrogenation... catalyzed by L-3-hydroxyacyl-CoA dehydrogenase... In this case, NAD+ is the coenzyme involved.[span_38](start_span)[span_38](end_span)"
+  },
+  {
+    "q": "Which enzyme splits 3-ketoacyl-CoA to form acetyl-CoA and a shorter acyl-CoA?",
+    "o": [
+      "Enoyl-CoA hydratase",
+      "Acyl-CoA dehydrogenase",
+      "Acyl-CoA synthetase",
+      "Thiolase"
+    ],
+    "a": 3,
+    "e": "Finally, 3-ketoacyl-CoA is split at the 2,3-position by thiolase (3-ketoacyl-CoA-thiolase), forming acetyl-CoA and a new acylCoA.[span_39](start_span)[span_39](end_span)"
+  },
+  {
+    "q": "Each complete cycle of Beta-oxidation generates:",
+    "o": [
+      "2 ATP directly",
+      "1 AMP and 1 PPi",
+      "1 FADH2 and 1 NADH",
+      "1 FAD and 1 NAD+"
+    ],
+    "a": 2,
+    "e": "Each cycle of Beta-oxidation generates one molecule of FADH2 and one of NADH.[span_40](start_span)[span_40](end_span)"
+  },
+  {
+    "q": "The breakdown of 1 mol of the C16 fatty acid, palmitate, requires how many cycles of Beta-oxidation?",
+    "o": [
+      "7 cycles",
+      "8 cycles",
+      "16 cycles",
+      "35 cycles"
+    ],
+    "a": 0,
+    "e": "The breakdown of 1 mol of the C16 fatty acid, palmitate, requires seven cycles.[span_41](start_span)[span_41](end_span)"
+  },
+  {
+    "q": "The complete breakdown of 1 mol of palmitate produces how many moles of acetyl-CoA?",
+    "o": [
+      "7 mol",
+      "8 mol",
+      "16 mol",
+      "129 mol"
+    ],
+    "a": 1,
+    "e": "The breakdown of 1 mol of the C16 fatty acid, palmitate, requires seven cycles and produces 8 mol of acetyl-CoA.[span_42](start_span)[span_42](end_span)"
+  },
+  {
+    "q": "Oxidation of the reducing equivalents (FADH2 and NADH) from palmitate breakdown via the respiratory chain leads to the synthesis of:",
+    "o": [
+      "7 mol of ATP",
+      "8 mol of ATP",
+      "96 mol of ATP",
+      "35 mol of ATP"
+    ],
+    "a": 3,
+    "e": "Oxidation of the reducing equivalents via the respiratory chain leads to the synthesis of 35 mol of ATP.[span_43](start_span)[span_43](end_span)"
+  },
+  {
+    "q": "Oxidation of 8 mol of acetyl-CoA via the citric acid cycle produces how much ATP?",
+    "o": [
+      "35 mol",
+      "129 mol",
+      "96 mol",
+      "131 mol"
+    ],
+    "a": 2,
+    "e": "Oxidation of acetyl-CoA via the citric acid cycle produces 96 mol of ATP.[span_44](start_span)[span_44](end_span)"
+  },
+  {
+    "q": "What is the gross total of ATP yielded from the complete breakdown of 1 mol of palmitate?",
+    "o": [
+      "131 mol",
+      "129 mol",
+      "96 mol",
+      "35 mol"
+    ],
+    "a": 0,
+    "e": "The breakdown of 1 mol of palmitate, therefore, yields a gross total of 131 mol of ATP.[span_45](start_span)[span_45](end_span)"
+  },
+  {
+    "q": "What is the net gain of ATP per mole of palmitate used after accounting for activation energy?",
+    "o": [
+      "131 mol",
+      "129 mol",
+      "96 mol",
+      "7 mol"
+    ],
+    "a": 1,
+    "e": "However, two high-energy phosphates are used in the initial activation step, thus there is a net gain of 129 mol of ATP per mole of palmitate used.[span_46](start_span)[span_46](end_span)"
+  },
+  {
+    "q": "Why is the net gain of ATP from palmitate 129 mol instead of the gross total of 131 mol?",
+    "o": [
+      "2 ATP are lost as heat.",
+      "2 ATP are consumed by Carnitine palmitoyltransferase-I.",
+      "The citric acid cycle consumes 2 ATP.",
+      "Two high-energy phosphates are used in the initial activation step."
+    ],
+    "a": 3,
+    "e": "Two high-energy phosphates are used in the initial activation step, thus there is a net gain of 129 mol of ATP.[span_47](start_span)[span_47](end_span)"
+  },
+  {
+    "q": "Although acetyl-CoA is the starting substrate for fatty acid synthesis, fatty acid breakdown is not simply the reverse of the biosynthetic pathway because:",
+    "o": [
+      "Breakdown does not use acetyl-CoA.",
+      "Breakdown uses only FAD, not NAD+.",
+      "They take place in a different compartment of the cell.",
+      "Synthesis occurs only in the stomach."
+    ],
+    "a": 2,
+    "e": "Breakdown is not simply the reverse of the biosynthetic pathway, but an entirely separate process taking place in a different compartment of the cell.[span_48](start_span)[span_48](end_span)"
+  },
+  {
+    "q": "Beta-oxidation of fatty acids is an aerobic process, which specifically means it requires the presence of:",
+    "o": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Methane"
+    ],
+    "a": 0,
+    "e": "It is an aerobic process, requiring the presence of oxygen.[span_49](start_span)[span_49](end_span)"
+  }
+]
