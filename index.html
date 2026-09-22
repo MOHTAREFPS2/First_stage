@@ -6,15 +6,31 @@
     <title>Medical MCQs Hub</title>
     <style>
         :root {
-            --primary: #2ecc71;
-            --primary-hover: #27ae60;
-            --secondary: #3498db;
-            --secondary-hover: #2980b9;
-            --dark: #2c3e50;
-            --light: #f8fafc;
-            --bg: #e2e8f0;
-            --danger: #e74c3c;
-            --warning: #f1c40f;
+            --primary: #0284c7;
+            --primary-hover: #0369a1;
+            --primary-light: #e0f2fe;
+            --secondary: #6366f1;
+            --secondary-hover: #4f46e5;
+            --dark: #0f172a;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --card-bg: #ffffff;
+            --bg: #f8fafc;
+            --border: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --success: #10b981;
+            --success-light: #ecfdf5;
+            --danger: #ef4444;
+            --danger-light: #fef2f2;
+            --warning: #f59e0b;
+            --warning-light: #fffbeb;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 16px -2px rgba(15, 23, 42, 0.08);
+            --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.08);
+            --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         *, *::before, *::after {
@@ -22,21 +38,19 @@
         }
 
         body {
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-            background-color: var(--bg);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: radial-gradient(circle at top, #f1f5f9 0%, #e2e8f0 100%);
             margin: 0;
-            padding: 15px;
-            color: #333;
+            padding: 24px 16px;
+            color: var(--text-main);
             display: flex;
             justify-content: center;
             align-items: flex-start;
             min-height: 100vh;
             -webkit-tap-highlight-color: transparent;
+            line-height: 1.6;
         }
 
-        /* Lets mixed Arabic/English text (folder names, question text)
-           align naturally according to its own content instead of
-           forcing everything to the page's ltr direction */
         .bidi-auto {
             unicode-bidi: plaintext;
             text-align: start;
@@ -44,221 +58,449 @@
 
         #app {
             width: 100%;
-            max-width: 900px;
-            background: #fff;
-            padding: 30px;
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            margin-top: 20px;
+            max-width: 860px;
+            background: var(--card-bg);
+            padding: 40px 36px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            margin: auto;
         }
 
         h1, h2 {
             text-align: center;
             color: var(--dark);
-            margin-bottom: 25px;
-            font-weight: 700;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            margin-top: 0;
+            margin-bottom: 28px;
         }
 
-        /* Lists & Buttons Design */
+        h1 {
+            font-size: 1.9rem;
+            background: linear-gradient(135deg, #0f172a 30%, #0284c7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+        }
+
+        /* القوائم والبطاقات */
         .list-container {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 15px;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 16px;
             margin-top: 20px;
         }
 
         .list-item {
             display: flex;
-            background: var(--light);
-            border: 1px solid #cbd5e1;
-            border-radius: 12px;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
             overflow: hidden;
-            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
         }
 
         .list-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+            border-color: #93c5fd;
+            box-shadow: 0 10px 20px -5px rgba(2, 132, 199, 0.12);
         }
 
         .main-btn {
             flex-grow: 1;
-            background: none;
+            background: transparent;
             border: none;
-            font-size: 1.1em;
+            font-size: 1rem;
             font-weight: 600;
-            color: var(--dark);
+            color: var(--text-main);
             cursor: pointer;
-            padding: 15px 20px;
-            transition: background 0.2s;
+            padding: 16px 18px;
+            text-align: start;
+            transition: var(--transition);
             word-break: break-word;
         }
-        
-        .main-btn:hover { background: #eef2f6; }
+
+        .main-btn:hover {
+            background: #f8fafc;
+            color: var(--primary);
+        }
 
         .share-btn {
-            background: var(--primary);
-            color: white;
+            background: #f8fafc;
+            color: var(--text-muted);
             border: none;
-            padding: 0 20px;
+            border-left: 1px solid var(--border);
+            padding: 0 16px;
             cursor: pointer;
-            font-weight: bold;
-            font-size: 1em;
-            transition: 0.2s;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.02em;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        
-        .share-btn:hover { background: var(--primary-hover); }
+
+        .share-btn:hover {
+            background: var(--primary-light);
+            color: var(--primary);
+        }
 
         .back-btn {
-            background: #94a3b8;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 8px;
+            background: #f1f5f9;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            padding: 9px 18px;
+            border-radius: 9999px;
             cursor: pointer;
-            font-weight: bold;
-            margin-bottom: 20px;
-            transition: 0.2s;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+            transition: var(--transition);
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
-        .back-btn:hover { background: #64748b; }
 
-        /* Quiz Navigator */
+        .back-btn:hover {
+            background: #e2e8f0;
+            color: var(--dark);
+            transform: translateX(-3px);
+        }
+
+        /* شريط التنقل بين الأسئلة */
         .nav-container {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
-            margin-bottom: 25px;
+            margin-bottom: 28px;
             justify-content: center;
-            padding-bottom: 20px;
-            border-bottom: 2px solid #f1f5f9;
+            padding: 16px;
+            background: #f8fafc;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
         }
 
         .nav-btn {
-            width: 40px;
-            height: 40px;
-            border: 2px solid #e2e8f0;
-            background: #fff;
+            width: 38px;
+            height: 38px;
+            border: 1.5px solid var(--border);
+            background: #ffffff;
             cursor: pointer;
-            border-radius: 10px;
-            font-weight: bold;
-            font-size: 0.95em;
-            transition: all 0.2s;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            transition: var(--transition);
         }
 
-        .nav-btn:hover { background: #f8fafc; border-color: #cbd5e1; }
-        .nav-btn.current { border-color: var(--secondary); background: #eff6ff; transform: scale(1.1); }
-        .nav-btn.correct { background: #dcfce7; color: #166534; border-color: #86efac; }
-        .nav-btn.wrong { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
-        .nav-btn.marked { border-bottom: 5px solid var(--warning); }
-
-        /* Questions & Options */
-        .question-text {
-            font-size: 1.3em;
-            margin-bottom: 20px;
-            font-weight: 600;
-            line-height: 1.5;
+        .nav-btn:hover {
+            border-color: #94a3b8;
             color: var(--dark);
+        }
+
+        .nav-btn.current {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.22);
+            transform: scale(1.08);
+        }
+
+        .nav-btn.correct {
+            background: var(--success-light);
+            color: var(--success);
+            border-color: #86efac;
+        }
+
+        .nav-btn.wrong {
+            background: var(--danger-light);
+            color: var(--danger);
+            border-color: #fca5a5;
+        }
+
+        .nav-btn.marked {
+            position: relative;
+        }
+
+        .nav-btn.marked::after {
+            content: '';
+            position: absolute;
+            top: 3px;
+            right: 3px;
+            width: 7px;
+            height: 7px;
+            background: var(--warning);
+            border-radius: 50%;
+        }
+
+        /* نصوص الأسئلة والخيارات */
+        .question-text {
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.6;
+            color: var(--dark);
+            margin-bottom: 22px;
             word-break: break-word;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border);
         }
 
         .option {
             display: block;
             padding: 15px 20px;
             margin-bottom: 12px;
-            border: 2px solid #e2e8f0;
-            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius-md);
             cursor: pointer;
-            background: #fff;
-            font-size: 1.1em;
-            transition: all 0.2s ease;
+            background: #ffffff;
+            font-size: 1.05rem;
+            color: var(--text-main);
+            transition: var(--transition);
             word-break: break-word;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
         }
 
         .option:hover:not(.disabled) {
             background: #f8fafc;
-            border-color: #94a3b8;
-            transform: translateX(5px);
+            border-color: #93c5fd;
+            transform: translateX(4px);
         }
 
-        .option.correct-ans { background: #dcfce7; border-color: #22c55e; color: #14532d; font-weight: 600; }
-        .option.wrong-ans { background: #fee2e2; border-color: #ef4444; color: #7f1d1d; font-weight: 600; }
-        .option.disabled { cursor: not-allowed; opacity: 0.9; transform: none; }
+        .option.correct-ans {
+            background: var(--success-light);
+            border-color: var(--success);
+            color: #065f46;
+            font-weight: 600;
+        }
+
+        .option.wrong-ans {
+            background: var(--danger-light);
+            border-color: var(--danger);
+            color: #991b1b;
+            font-weight: 600;
+        }
+
+        .option.disabled {
+            cursor: default;
+            transform: none !important;
+        }
 
         .explanation {
-            margin-top: 25px;
-            padding: 20px;
-            background: #f0f9ff;
-            border-left: 5px solid var(--secondary);
-            border-radius: 0 8px 8px 0;
-            font-size: 1.05em;
+            margin-top: 22px;
+            padding: 18px 20px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            color: #1e40af;
             display: none;
-            line-height: 1.6;
-            animation: fadeIn 0.4s ease;
+            line-height: 1.7;
+            animation: fadeIn 0.3s ease;
             word-break: break-word;
         }
-        .explanation.show { display: block; }
 
-        /* Controls */
+        .explanation.show {
+            display: block;
+        }
+
+        /* أدوات التحكم والأزرار */
         .controls {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-top: 30px;
-            border-top: 2px solid #f1f5f9;
-            padding-top: 25px;
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+            padding-top: 24px;
             flex-wrap: wrap;
-            gap: 15px;
+            gap: 14px;
+        }
+
+        .controls > div {
+            display: flex;
+            gap: 10px;
         }
 
         .btn {
-            padding: 12px 24px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 22px;
             border: none;
-            border-radius: 8px;
+            border-radius: var(--radius-sm);
             cursor: pointer;
-            font-size: 1em;
+            font-size: 0.95rem;
             font-weight: 600;
-            color: #fff;
-            transition: all 0.2s;
+            color: #ffffff;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
         }
-        
-        .btn:disabled { background: #cbd5e1; cursor: not-allowed; transform: none !important; }
-        .btn-primary { background: var(--secondary); }
-        .btn-primary:hover:not(:disabled) { background: var(--secondary-hover); transform: translateY(-2px); }
-        .btn-warning { background: var(--warning); color: #333; }
-        .btn-warning:hover:not(:disabled) { transform: translateY(-2px); }
-        .btn-success { background: var(--primary); }
-        .btn-success:hover:not(:disabled) { background: var(--primary-hover); transform: translateY(-2px); }
-        .btn-info { background: #8b5cf6; }
-        .btn-info:hover:not(:disabled) { background: #7c3aed; transform: translateY(-2px); }
 
-        #result-screen, #subject-screen, #quiz-screen { display: none; }
-        
-        /* Results */
-        #result-screen { text-align: center; }
-        .score { font-size: 3em; margin: 20px 0; color: var(--dark); font-weight: 800; }
-        .result-details { font-size: 1.2em; margin-bottom: 30px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-        .res-badge { padding: 10px 20px; border-radius: 8px; font-weight: bold; }
-        .res-correct { background: #dcfce7; color: #166534; }
-        .res-wrong { background: #fee2e2; color: #991b1b; }
-        .res-unans { background: #f1f5f9; color: #475569; }
+        .btn:disabled {
+            background: #e2e8f0 !important;
+            color: #94a3b8 !important;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            background: var(--primary-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-warning {
+            background: var(--warning-light);
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+
+        .btn-warning:hover:not(:disabled) {
+            background: #fde68a;
+            transform: translateY(-1px);
+        }
+
+        .btn-success {
+            background: var(--success);
+        }
+
+        .btn-success:hover:not(:disabled) {
+            background: #059669;
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-info {
+            background: var(--secondary);
+        }
+
+        .btn-info:hover:not(:disabled) {
+            background: var(--secondary-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        #result-screen, #subject-screen, #quiz-screen {
+            display: none;
+        }
+
+        /* شاشة النتيجة النهائية */
+        #result-screen {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .score {
+            font-size: 3.5rem;
+            margin: 18px 0;
+            color: var(--dark);
+            font-weight: 900;
+            letter-spacing: -0.04em;
+        }
+
+        .result-details {
+            font-size: 1.05rem;
+            margin-bottom: 34px;
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .res-badge {
+            padding: 10px 18px;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: 1px solid transparent;
+        }
+
+        .res-correct {
+            background: var(--success-light);
+            color: #065f46;
+            border-color: #a7f3d0;
+        }
+
+        .res-wrong {
+            background: var(--danger-light);
+            color: #991b1b;
+            border-color: #fecaca;
+        }
+
+        .res-unans {
+            background: #f1f5f9;
+            color: #475569;
+            border-color: var(--border);
+        }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
-        /* Mobile Responsiveness */
-        @media (max-width: 600px) {
-            #app { padding: 20px 15px; }
-            .controls { flex-direction: column; align-items: stretch; }
-            .controls > div { display: flex; justify-content: space-between; margin-bottom: 15px; }
-            .btn { padding: 12px 15px; font-size: 0.95em; }
-            .list-item { flex-direction: column; }
-            .share-btn { width: 100%; padding: 12px; border-radius: 0 0 12px 12px; }
-            .main-btn { width: 100%; text-align: center; }
+        /* التوافق مع الهواتف الذكية */
+        @media (max-width: 640px) {
+            body {
+                padding: 12px;
+            }
+
+            #app {
+                padding: 24px 16px;
+                border-radius: var(--radius-md);
+            }
+
+            .list-container {
+                grid-template-columns: 1fr;
+            }
+
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .controls > div {
+                display: flex;
+                width: 100%;
+            }
+
+            .controls > div > .btn {
+                flex: 1;
+            }
+
+            .controls > .btn-success {
+                width: 100%;
+            }
+
+            .list-item {
+                flex-direction: column;
+            }
+
+            .share-btn {
+                border-left: none;
+                border-top: 1px solid var(--border);
+                padding: 12px;
+                width: 100%;
+            }
+
+            .main-btn {
+                text-align: center;
+            }
         }
     </style>
 </head>
@@ -304,7 +546,7 @@
 
 <script>
 // --- DATA START ---
-const siteData = {"Biochemistry labs": [], "جرائم البعث": [], "Anatomy labs": [], "Histology labs": [], "Histology lectures": [], "Physiology lectures": [], "عربي": [], "Embryology lectures": [], "Biochemistry lectures": ["1- lipids metabolism"], "Anatomy lectures": [], "Physiology labs": [], "Computer Science lectures": []}; // END_DATA
+const siteData = {"Anatomy labs": [], "Anatomy lectures": [], "Biochemistry labs": [], "Biochemistry lectures": ["1- lipids metabolism"], "Computer Science lectures": [], "Embryology lectures": [], "Histology labs": [], "Histology lectures": [], "Physiology labs": [], "Physiology lectures": [], "جرائم البعث": [], "عربي": []}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -326,10 +568,6 @@ function escapeHtml(str) {
 }
 
 // --- Routing ---
-// On first load we always plant a synthetic "home" entry underneath
-// whatever screen the URL points to, so the in-app back buttons and the
-// device back button always have somewhere sane to land instead of
-// leaving the site.
 window.onload = function() {
     const urlParams = new URLSearchParams(window.location.search);
     const subject = urlParams.get('subject');
@@ -349,9 +587,6 @@ window.onload = function() {
     }
 };
 
-// Whenever the user (or the device back button) moves through history,
-// just re-render whatever screen the current URL points to — never push
-// a new entry here, or every back-press would immediately be undone.
 window.addEventListener('popstate', function() {
     const urlParams = new URLSearchParams(window.location.search);
     const subject = urlParams.get('subject');
@@ -366,7 +601,6 @@ window.addEventListener('popstate', function() {
     }
 });
 
-// Web Share API implementation
 function shareLink(subject, quiz = null) {
     let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
     let titleMsg = subject;
@@ -383,14 +617,12 @@ function shareLink(subject, quiz = null) {
             url: url
         }).catch(err => console.log('Share canceled', err));
     } else {
-        // Fallback for devices that do not support Web Share API
         navigator.clipboard.writeText(url).then(() => {
             alert("تم نسخ الرابط! (متصفحك لا يدعم المشاركة المباشرة)");
         });
     }
 }
 
-// --- Pure render functions: update the DOM only, never touch history ---
 function renderHomeScreen() {
     document.getElementById('home-screen').style.display = 'block';
     document.getElementById('subject-screen').style.display = 'none';
@@ -438,7 +670,6 @@ function renderSubjectScreen(subject) {
     });
 }
 
-// --- Navigate functions: push a new history entry, then render ---
 function goHome() {
     history.pushState({ screen: 'home' }, '', window.location.pathname);
     renderHomeScreen();
@@ -459,14 +690,11 @@ function shuffleOptions(q) {
     q.a = options.findIndex(opt => opt.isCorrect);
 }
 
-// Navigate function: pushes a new history entry, then renders the quiz.
-// If loading fails, the pushed entry is popped so history stays consistent.
 function loadQuiz(subject, quiz) {
     history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
-    renderQuizScreen(subject, quiz, /* revertOnError */ true);
+    renderQuizScreen(subject, quiz, true);
 }
 
-// Pure render function: fetches + draws the quiz screen, never pushes history.
 async function renderQuizScreen(subject, quiz, revertOnError = false) {
     try {
         const response = await fetch(`${subject}/${quiz}.json`);
