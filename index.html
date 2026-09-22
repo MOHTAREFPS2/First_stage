@@ -17,6 +17,10 @@
             --warning: #f1c40f;
         }
 
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
             background-color: var(--bg);
@@ -27,6 +31,15 @@
             justify-content: center;
             align-items: flex-start;
             min-height: 100vh;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Lets mixed Arabic/English text (folder names, question text)
+           align naturally according to its own content instead of
+           forcing everything to the page's ltr direction */
+        .bidi-auto {
+            unicode-bidi: plaintext;
+            text-align: start;
         }
 
         #app {
@@ -70,7 +83,6 @@
 
         .main-btn {
             flex-grow: 1;
-            text-align: left;
             background: none;
             border: none;
             font-size: 1.1em;
@@ -79,6 +91,7 @@
             cursor: pointer;
             padding: 15px 20px;
             transition: background 0.2s;
+            word-break: break-word;
         }
         
         .main-btn:hover { background: #eef2f6; }
@@ -148,6 +161,7 @@
             font-weight: 600;
             line-height: 1.5;
             color: var(--dark);
+            word-break: break-word;
         }
 
         .option {
@@ -160,6 +174,7 @@
             background: #fff;
             font-size: 1.1em;
             transition: all 0.2s ease;
+            word-break: break-word;
         }
 
         .option:hover:not(.disabled) {
@@ -182,6 +197,7 @@
             display: none;
             line-height: 1.6;
             animation: fadeIn 0.4s ease;
+            word-break: break-word;
         }
         .explanation.show { display: block; }
 
@@ -256,12 +272,12 @@
     </div>
 
     <div id="subject-screen">
-        <button class="back-btn" onclick="goHome()">&#8592; Back to Subjects</button>
+        <button class="back-btn" onclick="history.back()">&#8592; Back to Subjects</button>
         <div class="list-container" id="files-list"></div>
     </div>
 
     <div id="quiz-screen">
-        <button class="back-btn" onclick="goBackToSubject()">&#8592; Exit Quiz</button>
+        <button class="back-btn" onclick="history.back()">&#8592; Exit Quiz</button>
         <div id="nav-container" class="nav-container"></div>
         <div id="question-area"></div>
         
@@ -281,14 +297,14 @@
         <div class="result-details" id="result-details"></div>
         <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
             <button class="btn btn-info" onclick="startReExam()">Re-Exam False & Marked</button>
-            <button class="btn btn-primary" onclick="goBackToSubject()">Return to Lectures</button>
+            <button class="btn btn-primary" onclick="history.back()">Return to Lectures</button>
         </div>
     </div>
 </div>
 
 <script>
 // --- DATA START ---
-const siteData = {"Biochemistry lectures": ["1- lipids metabolism"]}; // END_DATA
+const siteData = {"Anatomy labs": [], "Anatomy lectures": [], "Biochemistry labs": [], "Biochemistry lectures": ["1- lipids metabolism"], "Computer Science lectures": [], "Embryology lectures": [], "Histology labs": [], "Histology lectures": [], "Physiology labs": [], "Physiology lectures": [], "جرائم البعث": [], "عربي": []}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -300,19 +316,55 @@ let isMarked = [];
 let activeIndices = [];
 let currentPtr = 0;
 
+function escapeHtml(str) {
+    return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+// --- Routing ---
+// On first load we always plant a synthetic "home" entry underneath
+// whatever screen the URL points to, so the in-app back buttons and the
+// device back button always have somewhere sane to land instead of
+// leaving the site.
 window.onload = function() {
     const urlParams = new URLSearchParams(window.location.search);
     const subject = urlParams.get('subject');
     const quiz = urlParams.get('quiz');
 
+    history.replaceState({ screen: 'home' }, '', window.location.pathname);
+
     if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
-        loadQuiz(subject, quiz);
+        history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
+        history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+        renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
-        openSubject(subject);
+        history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
+        renderSubjectScreen(subject);
     } else {
-        goHome();
+        renderHomeScreen();
     }
 };
+
+// Whenever the user (or the device back button) moves through history,
+// just re-render whatever screen the current URL points to — never push
+// a new entry here, or every back-press would immediately be undone.
+window.addEventListener('popstate', function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const subject = urlParams.get('subject');
+    const quiz = urlParams.get('quiz');
+
+    if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
+        renderQuizScreen(subject, quiz);
+    } else if (subject && siteData[subject]) {
+        renderSubjectScreen(subject);
+    } else {
+        renderHomeScreen();
+    }
+});
 
 // Web Share API implementation
 function shareLink(subject, quiz = null) {
@@ -338,51 +390,63 @@ function shareLink(subject, quiz = null) {
     }
 }
 
-function goHome() {
+// --- Pure render functions: update the DOM only, never touch history ---
+function renderHomeScreen() {
     document.getElementById('home-screen').style.display = 'block';
     document.getElementById('subject-screen').style.display = 'none';
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'none';
     document.getElementById('main-title').innerText = "Medical MCQs Hub";
-    
+
     const foldersList = document.getElementById('folders-list');
     foldersList.innerHTML = '';
-    
+
     for (const folder in siteData) {
-        foldersList.innerHTML += `
-            <div class="list-item">
-                <button class="main-btn" onclick="openSubject('${folder}')">📁 ${folder}</button>
-                <button class="share-btn" onclick="shareLink('${folder}')">🔗 Share</button>
-            </div>
+        const item = document.createElement('div');
+        item.className = 'list-item';
+        item.innerHTML = `
+            <button class="main-btn bidi-auto">📁 ${escapeHtml(folder)}</button>
+            <button class="share-btn">🔗 Share</button>
         `;
+        item.querySelector('.main-btn').addEventListener('click', () => openSubject(folder));
+        item.querySelector('.share-btn').addEventListener('click', () => shareLink(folder));
+        foldersList.appendChild(item);
     }
-    window.history.pushState({}, '', window.location.pathname);
 }
 
-function openSubject(subject) {
+function renderSubjectScreen(subject) {
     currentSubject = subject;
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('subject-screen').style.display = 'block';
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'none';
     document.getElementById('main-title').innerText = subject;
-    
+
     const filesList = document.getElementById('files-list');
     filesList.innerHTML = '';
-    
+
     siteData[subject].forEach(file => {
-        filesList.innerHTML += `
-            <div class="list-item">
-                <button class="main-btn" onclick="loadQuiz('${subject}', '${file}')">📝 ${file}</button>
-                <button class="share-btn" onclick="shareLink('${subject}', '${file}')">🔗 Share</button>
-            </div>
+        const item = document.createElement('div');
+        item.className = 'list-item';
+        item.innerHTML = `
+            <button class="main-btn bidi-auto">📝 ${escapeHtml(file)}</button>
+            <button class="share-btn">🔗 Share</button>
         `;
+        item.querySelector('.main-btn').addEventListener('click', () => loadQuiz(subject, file));
+        item.querySelector('.share-btn').addEventListener('click', () => shareLink(subject, file));
+        filesList.appendChild(item);
     });
-    window.history.pushState({}, '', `?subject=${encodeURIComponent(subject)}`);
 }
 
-function goBackToSubject() {
-    openSubject(currentSubject);
+// --- Navigate functions: push a new history entry, then render ---
+function goHome() {
+    history.pushState({ screen: 'home' }, '', window.location.pathname);
+    renderHomeScreen();
+}
+
+function openSubject(subject) {
+    history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
+    renderSubjectScreen(subject);
 }
 
 function shuffleOptions(q) {
@@ -395,7 +459,15 @@ function shuffleOptions(q) {
     q.a = options.findIndex(opt => opt.isCorrect);
 }
 
-async function loadQuiz(subject, quiz) {
+// Navigate function: pushes a new history entry, then renders the quiz.
+// If loading fails, the pushed entry is popped so history stays consistent.
+function loadQuiz(subject, quiz) {
+    history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+    renderQuizScreen(subject, quiz, /* revertOnError */ true);
+}
+
+// Pure render function: fetches + draws the quiz screen, never pushes history.
+async function renderQuizScreen(subject, quiz, revertOnError = false) {
     try {
         const response = await fetch(`${subject}/${quiz}.json`);
         let rawQuestions = await response.json();
@@ -418,12 +490,11 @@ async function loadQuiz(subject, quiz) {
         document.getElementById('quiz-screen').style.display = 'block';
         document.getElementById('main-title').innerText = quiz;
         
-        window.history.pushState({}, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
-        
         renderNav();
         renderQuestion();
     } catch (e) {
         alert("Error loading MCQs. Make sure the JSON file exists.");
+        if (revertOnError) history.back();
     }
 }
 
@@ -457,7 +528,7 @@ function renderQuestion() {
     const qData = questions[realIdx];
     const answered = userAnswers[realIdx] !== null;
     
-    let html = `<div class="question-text">Question ${realIdx + 1}: ${qData.q}</div>`;
+    let html = `<div class="question-text bidi-auto">Question ${realIdx + 1}: ${qData.q}</div>`;
     
     qData.o.forEach((opt, oIdx) => {
         let classes = ['option'];
@@ -466,10 +537,11 @@ function renderQuestion() {
             if (oIdx === qData.a) classes.push('correct-ans');
             else if (oIdx === userAnswers[realIdx]) classes.push('wrong-ans');
         }
+        classes.push('bidi-auto');
         html += `<div class="${classes.join(' ')}" onclick="selectOption(${oIdx})">${String.fromCharCode(65 + oIdx)}. ${opt}</div>`;
     });
     
-    let explClasses = answered ? 'explanation show' : 'explanation';
+    let explClasses = (answered ? 'explanation show' : 'explanation') + ' bidi-auto';
     html += `<div class="${explClasses}"><strong>Explanation:</strong> ${qData.e}</div>`;
     
     qContainer.innerHTML = html;
