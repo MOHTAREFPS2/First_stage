@@ -1,0 +1,302 @@
+[
+{
+"t": "TF",
+"q": "Lipids are highly soluble in water.",
+"a": false,
+"e": "False. Lipids have in common the property of being soluble in organic solvents and virtually insoluble in water."
+},
+{
+"t": "TF",
+"q": "Lipoproteins are macromolecular protein complexes that transport hydrophobic lipids within the circulation.",
+"a": true,
+"e": "True. They allow hydrophobic lipids to be transported within the hydrophilic environment of the circulation."
+},
+{
+"t": "TF",
+"q": "Excessive concentrations of cholesterol and triglycerides in the circulation can contribute to the development of atherosclerosis.",
+"a": true,
+"e": "True. Excessive concentrations are major factors in the development of atherosclerosis and cardiovascular disease."
+},
+{
+"t": "TF",
+"q": "The principal function of triglycerides is as a structural component of membranes.",
+"a": false,
+"e": "False. The principal function of triglycerides is as an energy store, whereas phospholipids and cholesterol serve as structural components of membranes."
+},
+{
+"t": "TF",
+"q": "Cholesterol serves as the precursor for both bile acid and steroid synthesis.",
+"a": true,
+"e": "True. Cholesterol is a structural component of membranes and the precursor for bile acid and steroid synthesis."
+},
+{
+"t": "TF",
+"q": "Sphingolipids primarily function in blood coagulation and vascular contractility.",
+"a": false,
+"e": "False. Eicosanoids affect blood coagulation and vascular contractility. Sphingolipids function in the central nervous system and act as blood group substances."
+},
+{
+"t": "TF",
+"q": "Vitamin D is essential for calcium homeostasis and the maintenance of bone integrity.",
+"a": true,
+"e": "True. Vitamin D plays a key role in calcium homeostasis and the maintenance of bone integrity."
+},
+{
+"t": "TF",
+"q": "The main role of Vitamin K is acting as a powerful antioxidant.",
+"a": false,
+"e": "False. Vitamin E acts as an antioxidant. Vitamin K is required for the activation of clotting factors."
+},
+{
+"t": "TF",
+"q": "Triacylglycerols consist of a glycerol backbone esterified to three fatty acids.",
+"a": true,
+"e": "True. Triacylglycerols contain a glycerol backbone to which three fatty acids are esterified."
+},
+{
+"t": "TF",
+"q": "The main route for digestion of triacylglycerols in the intestine involves hydrolysis into free fatty acids and 2-monoacylglycerols.",
+"a": true,
+"e": "True. They are hydrolyzed to free fatty acids and 2-monoacylglycerols in the lumen of the intestine."
+},
+{
+"t": "TF",
+"q": "Lingual and gastric lipases preferentially hydrolyze very-long-chain fatty acids.",
+"a": false,
+"e": "False. Lingual and gastric lipases preferentially hydrolyze short- and medium-chain fatty acids containing 12 or fewer carbon atoms."
+},
+{
+"t": "TF",
+"q": "Lingual and gastric lipases are highly active in infants and young children.",
+"a": true,
+"e": "True. They are most active in infants who drink relatively large quantities of cow's milk."
+},
+{
+"t": "TF",
+"q": "Bile salts are synthesized in the gallbladder.",
+"a": false,
+"e": "False. Bile salts are synthesized in the liver and only stored and secreted via the gallbladder."
+},
+{
+"t": "TF",
+"q": "Cholecystokinin stimulates the contraction of the gallbladder and secretion of pancreatic enzymes.",
+"a": true,
+"e": "True. Cholecystokinin is secreted by intestinal cells when stomach contents enter the intestine, triggering these actions."
+},
+{
+"t": "TF",
+"q": "Bile salts are purely hydrophobic molecules that repel water.",
+"a": false,
+"e": "False. Bile salts are amphipathic compounds, meaning they contain both hydrophobic and hydrophilic components."
+},
+{
+"t": "TF",
+"q": "Pancreatic lipase is secreted along with colipase, which helps increase the lipase's activity.",
+"a": true,
+"e": "True. Colipase binds to the dietary fat and to the lipase, thereby increasing lipase activity."
+},
+{
+"t": "TF",
+"q": "Bicarbonate secreted by the pancreas helps lower the pH of the intestine to make it highly acidic.",
+"a": false,
+"e": "False. Bicarbonate neutralizes the acid from the stomach, raising the pH to a range (pH ~6) that is optimal for intestinal enzymes."
+},
+{
+"t": "TF",
+"q": "Secretin is a hormone that stimulates the secretion of bicarbonate from the pancreas.",
+"a": true,
+"e": "True. Secretin is released from the intestine when acid enters the duodenum, stimulating bicarbonate secretion."
+},
+{
+"t": "TF",
+"q": "Pancreatic lipase hydrolyzes fatty acids exclusively from position 2 of the glycerol moiety.",
+"a": false,
+"e": "False. Pancreatic lipase hydrolyzes fatty acids from positions 1 and 3 of the glycerol moiety, leaving a 2-monoacylglycerol."
+},
+{
+"t": "TF",
+"q": "Phospholipase A2 digests phospholipids into a free fatty acid and a lysophospholipid.",
+"a": true,
+"e": "True. Phospholipase A2 removes one fatty acid, leaving a lysophospholipid."
+},
+{
+"t": "TF",
+"q": "Cholesterol esterase is an enzyme produced by the pancreas that removes fatty acids from cholesterol esters.",
+"a": true,
+"e": "True. The pancreas produces esterases, such as cholesterol esterase, for this specific purpose."
+},
+{
+"t": "TF",
+"q": "Following digestion, dietary lipids are packaged into large lipoproteins called chylomicrons directly within the intestinal lumen.",
+"a": false,
+"e": "False. In the intestinal lumen, they are packaged into tiny microdroplets called micelles before absorption."
+},
+{
+"t": "TF",
+"q": "Bile salts are extensively resorbed when they reach the ileum.",
+"a": true,
+"e": "True. The bile salts are left behind in the gut lumen initially and are extensively resorbed upon reaching the ileum."
+},
+{
+"t": "TF",
+"q": "More than 50% of bile salts are excreted in the feces during each digestive cycle.",
+"a": false,
+"e": "False. Greater than 95% of the bile salts are recirculated via the enterohepatic circulation; 5% or less are excreted."
+},
+{
+"t": "TF",
+"q": "Short- and medium-chain fatty acids require bile salts to be absorbed into intestinal epithelial cells.",
+"a": false,
+"e": "False. Short- and medium-chain fatty acids do not require bile salts for absorption; they are absorbed directly."
+},
+{
+"t": "TF",
+"q": "Medium-chain fatty acids travel to the liver bound to serum albumin in the portal blood.",
+"a": true,
+"e": "True. They enter the portal blood directly rather than the lymph, and are transported bound to albumin."
+},
+{
+"t": "TF",
+"q": "Triglycerides in white adipose tissue are an inert store and do not undergo continuous lipolysis.",
+"a": false,
+"e": "False. Triglycerides in white adipose tissue are continuously undergoing lipolysis and re-esterification."
+},
+{
+"t": "TF",
+"q": "Adipose triglyceride lipase (ATGL) initiates the lipolysis of triglycerides in white adipose tissue.",
+"a": true,
+"e": "True. The lipolysis of triglycerides is initiated by ATGL, producing diglycerides and free fatty acids."
+},
+{
+"t": "TF",
+"q": "Hormone-sensitive lipase (HSL) is currently considered the rate-limiting enzyme for the hydrolysis of triglycerides.",
+"a": false,
+"e": "False. HSL is actually rate-limiting for the hydrolysis of diglycerides, not triglycerides."
+},
+{
+"t": "TF",
+"q": "Monoglyceride lipase (MGL) acts on the monoglycerides resulting from the action of HSL.",
+"a": true,
+"e": "True. MGL acts on monoglycerides to completely free the remaining fatty acid and glycerol."
+},
+{
+"t": "TF",
+"q": "Insulin is a lipolytic hormone that stimulates adipocyte lipolysis.",
+"a": false,
+"e": "False. Insulin is an antilipolytic hormone. Catecholamines are examples of lipolytic hormones."
+},
+{
+"t": "TF",
+"q": "The beta-oxidation of fatty acids takes place primarily in the cytosol.",
+"a": false,
+"e": "False. Fatty acids are broken down by beta-oxidation in the mitochondria."
+},
+{
+"t": "TF",
+"q": "Fatty acid oxidation generates large amounts of acetyl-CoA.",
+"a": true,
+"e": "True. Fatty acids are oxidized to acetyl-CoA, generating large amounts of energy in the process."
+},
+{
+"t": "TF",
+"q": "Acetoacetate, D-3-hydroxybutyrate, and acetone are collectively known as ketone bodies.",
+"a": true,
+"e": "True. These three compounds are produced by the liver when fatty acid oxidation is proceeding at a high rate."
+},
+{
+"t": "TF",
+"q": "Overproduction of ketone bodies over long periods leads to severe alkalosis.",
+"a": false,
+"e": "False. Since ketone bodies are acidic, their overproduction leads to ketoacidosis, which can be fatal."
+},
+{
+"t": "TF",
+"q": "Gluconeogenesis is dependent on fatty acid oxidation.",
+"a": true,
+"e": "True. Because gluconeogenesis is dependent on fatty acid oxidation, any impairment in fatty acid oxidation leads to hypoglycemia."
+},
+{
+"t": "TF",
+"q": "The conversion of a fatty acid to an active intermediate (acyl-CoA) requires the input of ATP.",
+"a": true,
+"e": "True. This is the only step in the complete degradation of a fatty acid that requires energy from ATP."
+},
+{
+"t": "TF",
+"q": "Acyl-CoA synthetase catalyzes the conversion of a fatty acid to acyl-CoA.",
+"a": true,
+"e": "True. Acyl-CoA synthetase (thiokinase) catalyzes the conversion to an active fatty acid."
+},
+{
+"t": "TF",
+"q": "Long-chain acyl-CoA molecules can easily penetrate the inner mitochondrial membrane on their own.",
+"a": false,
+"e": "False. Long-chain acyl-CoA cannot penetrate the inner membrane directly and requires a carnitine shuttle."
+},
+{
+"t": "TF",
+"q": "Carnitine palmitoyltransferase-I is located in the outer mitochondrial membrane.",
+"a": true,
+"e": "True. It transfers the long-chain acyl group from CoA to carnitine at the outer membrane."
+},
+{
+"t": "TF",
+"q": "Carnitine acylcarnitine translocase acts as an exchange transporter across the inner mitochondrial membrane.",
+"a": true,
+"e": "True. It binds acylcarnitine and transports it across the inner membrane in exchange for carnitine."
+},
+{
+"t": "TF",
+"q": "Carnitine palmitoyltransferase-II is located on the outside of the outer mitochondrial membrane.",
+"a": false,
+"e": "False. Carnitine palmitoyltransferase-II is located on the inside of the inner mitochondrial membrane."
+},
+{
+"t": "TF",
+"q": "During beta-oxidation, the fatty acid carbon chain is cleaved three carbons at a time.",
+"a": false,
+"e": "False. Two carbons at a time are cleaved from acyl-CoA molecules, forming acetyl-CoA (C2 units)."
+},
+{
+"t": "TF",
+"q": "In beta-oxidation, the fatty acid chain is broken between the alpha (2) and beta (3) carbon atoms.",
+"a": true,
+"e": "True. The cleavage occurs between the alpha and beta carbons, hence the term 'beta-oxidation'."
+},
+{
+"t": "TF",
+"q": "The first step of the beta-oxidation cycle requires NAD+ as its primary coenzyme.",
+"a": false,
+"e": "False. The first step is catalyzed by acyl-CoA dehydrogenase and requires FAD, forming FADH2."
+},
+{
+"t": "TF",
+"q": "Delta-2-enoyl-CoA hydratase adds a water molecule to saturate the double bond formed in the first step of beta-oxidation.",
+"a": true,
+"e": "True. Water is added to form 3-hydroxyacyl-CoA."
+},
+{
+"t": "TF",
+"q": "L-3-hydroxyacyl-CoA dehydrogenase utilizes NAD+ to form 3-ketoacyl-CoA.",
+"a": true,
+"e": "True. It dehydrogenates the 3-carbon, and NAD+ is the coenzyme involved, forming NADH + H+."
+},
+{
+"t": "TF",
+"q": "Thiolase splits 3-ketoacyl-CoA to form acetyl-CoA and an acyl-CoA that is two carbons shorter.",
+"a": true,
+"e": "True. This final cleavage step releases an acetyl-CoA and a shorter fatty acid ready for the next cycle."
+},
+{
+"t": "TF",
+"q": "The breakdown of one mole of palmitate (a 16-carbon fatty acid) requires eight cycles of beta-oxidation.",
+"a": false,
+"e": "False. The breakdown of palmitate requires exactly seven cycles, producing 8 moles of acetyl-CoA."
+},
+{
+"t": "TF",
+"q": "The complete oxidation of one mole of palmitate yields a net gain of 129 moles of ATP.",
+"a": true,
+"e": "True. It yields a gross total of 131 mol, but two high-energy phosphates are used in the activation step, leaving a net gain of 129 mol."
+}
+]
