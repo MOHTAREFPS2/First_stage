@@ -1,0 +1,40 @@
+name: Send New Quiz Push Notification
+
+on:
+  push:
+    paths:
+      - '**/*.json'
+      - '!manifest.json'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install Dependencies
+        run: pip install requests
+
+      - name: Get Added or Modified JSON Files
+        id: files
+        run: |
+          # استخراج ملفات الـ JSON المضافة أو المعدلة في آخر Push
+          CHANGED_FILES=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD | grep '\.json$' | grep -v 'manifest\.json' | tr '\n' ' ')
+          echo "files=$CHANGED_FILES" >> $GITHUB_OUTPUT
+
+      - name: Trigger Push Notification
+        if: steps.files.outputs.files != ''
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        run: |
+          python send_push.py ${{ steps.files.outputs.files }}
+          
