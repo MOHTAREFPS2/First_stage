@@ -26,15 +26,18 @@ jobs:
       - name: Get Added or Modified JSON Files
         id: files
         run: |
-          # استخراج ملفات الـ JSON المضافة أو المعدلة في آخر Push
-          CHANGED_FILES=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD | grep '\.json$' | grep -v 'manifest\.json' | tr '\n' ' ')
-          echo "files=$CHANGED_FILES" >> $GITHUB_OUTPUT
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD | grep '\.json$' | grep -v 'manifest\.json' > changed_files.txt || true
+          if [ -s changed_files.txt ]; then
+            echo "has_files=true" >> $GITHUB_OUTPUT
+          else
+            echo "has_files=false" >> $GITHUB_OUTPUT
+          fi
 
       - name: Trigger Push Notification
-        if: steps.files.outputs.files != ''
+        if: steps.files.outputs.has_files == 'true'
         env:
           ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
           ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
         run: |
-          python send_push.py ${{ steps.files.outputs.files }}
+          python send_push.py changed_files.txt
           
