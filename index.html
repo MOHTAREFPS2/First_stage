@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical MCQs & T/F Questions</title>
     <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async function(OneSignal) {
+        await OneSignal.init({
+            appId: "ad04e279-b959-4c88-81fd-b10a05d2978f",
+        });
+    });
+</script>
+    
     <script>
         (function() {
             const savedTheme = localStorage.getItem('theme');
@@ -847,25 +857,11 @@ function updateNotifButton() {
 }
 
 async function requestNotificationPermission() {
-    if (!("Notification" in window)) {
-        alert("المتصفح الحالي لا يدعم الإشعارات.");
-        return;
-    }
-
-    if (Notification.permission === "granted") {
-        alert("الإشعارات مفعلة بالفعل!");
-        return;
-    }
-
-    const permission = await Notification.requestPermission();
-    updateNotifButton();
-
-    if (permission === "granted") {
-        new Notification("تم تفعيل الإشعارات بنجاح 🔔", {
-            body: "سيصلك تنبيه فوري فور رفع أي أسئلة أو محاضرات جديدة."
-        });
-        checkNewQuizzes();
-    }
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async function(OneSignal) {
+        await OneSignal.Notifications.requestPermission();
+        updateNotifButton();
+    });
 }
 
 function checkNewQuizzes() {
