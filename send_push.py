@@ -5,11 +5,12 @@ import urllib.parse
 import requests
 
 def send_notification(filepath):
-    # تجاهل الملفات غير المرتبطة بالأسئلة
-    if not filepath.endswith('.json') or filepath == 'manifest.json':
+    filepath = filepath.strip()
+    # تجاهل الملفات الفارغة أو غير المرتبطة بالأسئلة
+    if not filepath or not filepath.endswith('.json') or filepath == 'manifest.json':
         return
 
-    # استخراج اسم المادة والمحاضرة من مسار الملف
+    # معالجة المسار واستخراج اسم المادة واسم المحاضرة
     parts = filepath.replace('\\', '/').split('/')
     if len(parts) < 2:
         return
@@ -52,6 +53,11 @@ def send_notification(filepath):
     print(response.text)
 
 if __name__ == "__main__":
-    changed_files = sys.argv[1:]
-    for file in changed_files:
+    if len(sys.argv) > 1 and os.path.isfile(sys.argv[1]):
+        with open(sys.argv[1], 'r', encoding='utf-8') as f:
+            files = f.read().splitlines()
+    else:
+        files = sys.argv[1:]
+
+    for file in files:
         send_notification(file)
