@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Blood is a biological fluid responsible for delivering necessary substances like nutrients and oxygen while transporting metabolic waste products away.",
+    "a": true,
+    "e": "True. Blood delivers necessary substances such as nutrients and oxygen to the cells and transports metabolic waste products away from those cells."
+  },
+  {
+    "t": "TF",
+    "q": "Blood is composed of exactly 65% plasma fluid and 35% blood cells.",
+    "a": false,
+    "e": "False. Blood consists of 55% fluid (plasma) and 45% blood cells."
+  },
+  {
+    "t": "TF",
+    "q": "Saliva, spinal fluid, and synovial fluid are considered types of biological samples.",
+    "a": true,
+    "e": "True. Other body fluids such as saliva, spinal fluid, synovial fluid, pericardial, and peritoneal fluids are classified as biological samples."
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells make up approximately 1% of the total blood volume.",
+    "a": false,
+    "e": "False. Red blood cells make up about 44% of the total blood volume, while white blood cells and platelets together make up 1%."
+  },
+  {
+    "t": "TF",
+    "q": "Leukocytes are primarily responsible for fighting against infections in the body.",
+    "a": true,
+    "e": "True. White blood cells (Leukocytes), such as neutrophils, lymphocytes, and monocytes, fight against infections."
+  },
+  {
+    "t": "TF",
+    "q": "Thrombocytes help in oxygen and carbon dioxide exchange.",
+    "a": false,
+    "e": "False. Thrombocytes (platelets) help in blood clotting, whereas erythrocytes (red blood cells) help in O2 and CO2 exchange."
+  },
+  {
+    "t": "TF",
+    "q": "Whole blood can be collected as venous, arterial, or capillary blood in an anticoagulant tube.",
+    "a": true,
+    "e": "True. Whole blood is a venous, arterial, or capillary blood sample collected in an anticoagulant tube."
+  },
+  {
+    "t": "TF",
+    "q": "Serum is obtained by collecting blood mixed with an anticoagulant and then centrifuging it.",
+    "a": false,
+    "e": "False. Serum is collected without any anticoagulant and centrifuged. Plasma is collected with an anticoagulant."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma contains fibrinogen, whereas serum does not.",
+    "a": true,
+    "e": "True. Serum is basically plasma minus fibrinogen (clotting factors)."
+  },
+  {
+    "t": "TF",
+    "q": "Capillary blood collection is exclusively used for arterial blood gas analysis.",
+    "a": false,
+    "e": "False. Capillary blood is used for pediatric/geriatric patients and rapid analysis. Arterial blood collection is used for blood gas analysis."
+  },
+  {
+    "t": "TF",
+    "q": "Capillary blood is a mixture originating from arteries, veins, and capillaries.",
+    "a": true,
+    "e": "True. Capillary blood is a mixture of blood originating from the artery, vein, and capillary."
+  },
+  {
+    "t": "TF",
+    "q": "Venous blood collection is the most commonly used technique for clinical chemistry and serology tests.",
+    "a": true,
+    "e": "True. Venous blood collection is the most commonly used and it is used for clinical chemistry and serology."
+  },
+  {
+    "t": "TF",
+    "q": "It is acceptable to perform a blood draw while the patient is standing if they are in a hurry.",
+    "a": false,
+    "e": "False. The procedure strictly states to 'Never perform on a standing patient'; they should be comfortable, sitting or lying."
+  },
+  {
+    "t": "TF",
+    "q": "During venipuncture, the patient's arm should be extended straight from the wrist to the shoulder.",
+    "a": true,
+    "e": "True. The proper patient position requires the arm to be extended straight from the wrist to the shoulder."
+  },
+  {
+    "t": "TF",
+    "q": "The tourniquet should be applied 3 to 4 inches below the selected puncture site.",
+    "a": false,
+    "e": "False. The tourniquet should be placed 3 to 4 inches above the selected puncture site on the patient."
+  },
+  {
+    "t": "TF",
+    "q": "The tourniquet should never be left on the patient for longer than one minute.",
+    "a": true,
+    "e": "True. You should not put the tourniquet on too tightly or leave it on the patient longer than one minute."
+  },
+  {
+    "t": "TF",
+    "q": "The Median Cubital Vein and Cephalic Vein are examples of appropriate sites for venipuncture.",
+    "a": true,
+    "e": "True. The anatomical diagrams indicate the Median Cubital Vein, Cephalic Vein, and Basilic Vein as venipuncture sites."
+  },
+  {
+    "t": "TF",
+    "q": "After cleaning the venipuncture site with alcohol, it must be wiped completely dry with a cotton ball immediately before inserting the needle.",
+    "a": false,
+    "e": "False. You must allow the area to dry naturally, as wet alcohol can cause hemolysis and interfere with results."
+  },
+  {
+    "t": "TF",
+    "q": "The needle should be inserted at an angle of 15-30 degrees during venipuncture.",
+    "a": true,
+    "e": "True. The procedure states to insert the needle at about a 15-30° angle."
+  },
+  {
+    "t": "TF",
+    "q": "The tourniquet must be removed after the needle is completely removed from the vein.",
+    "a": false,
+    "e": "False. Before removing the needle from the vein, you must remove the tourniquet."
+  },
+  {
+    "t": "TF",
+    "q": "Hemolysis is the rupturing of white blood cells and the release of their cytoplasm.",
+    "a": false,
+    "e": "False. Hemolysis is the rupturing (lysis) of red blood cells, not white blood cells."
+  },
+  {
+    "t": "TF",
+    "q": "Strong mixing or rapid expansion of blood in a collecting tube can cause hemolysis.",
+    "a": true,
+    "e": "True. Causes of hemolysis include strong mixing of the blood or rapid expansion of the blood in the tube or centrifuge."
+  },
+  {
+    "t": "TF",
+    "q": "Using a needle that is too small cannot cause hemolysis; only large needles cause it.",
+    "a": false,
+    "e": "False. Incorrect needle size (both small or large) is listed as a cause of hemolysis."
+  },
+  {
+    "t": "TF",
+    "q": "EDTA acts as an anticoagulant by chelating calcium molecules in the blood.",
+    "a": true,
+    "e": "True. EDTA works by chelating the calcium molecules in the blood."
+  },
+  {
+    "t": "TF",
+    "q": "Heparin is the most commonly used anticoagulant because it has the least interference with laboratory tests.",
+    "a": true,
+    "e": "True. Heparin is the most commonly used because it has the least interference."
+  },
+  {
+    "t": "TF",
+    "q": "Citrate is the preferred anticoagulant for all enzyme assays, especially AST, ALT, and ALP.",
+    "a": false,
+    "e": "False. Citrate interferes with some enzyme assays like AST, ALT, and ALP."
+  },
+  {
+    "t": "TF",
+    "q": "Oxalate forms an insoluble complex with calcium ions to prevent blood clotting.",
+    "a": true,
+    "e": "True. Oxalate forms an insoluble complex with calcium ions, though it may interfere with ALP, amylase, and LDH."
+  },
+  {
+    "t": "TF",
+    "q": "Sodium fluoride is a powerful anticoagulant primarily used for complete blood count (CBC) tests.",
+    "a": false,
+    "e": "False. Sodium fluoride is a weak anticoagulant but is used mainly as a preservative for blood glucose samples."
+  },
+  {
+    "t": "TF",
+    "q": "The normal urinary output for a healthy individual is between 750 and 2500 ml per 24 hours.",
+    "a": true,
+    "e": "True. Normal urinary output is 750-2500 ml/24 hours."
+  },
+  {
+    "t": "TF",
+    "q": "Urine specimens must be analyzed within 24 hours of collection to avoid bacterial contamination.",
+    "a": false,
+    "e": "False. Urine must be analyzed within one hour to avoid bacterial contamination that can change pH and cause cellular lysis."
+  },
+  {
+    "t": "TF",
+    "q": "A normal light yellow color of urine is due to the presence of urochromes.",
+    "a": true,
+    "e": "True. Normal urine is light yellow due to urochromes."
+  },
+  {
+    "t": "TF",
+    "q": "The presence of bile pigments in urine typically causes it to turn a red or reddish-brown color.",
+    "a": false,
+    "e": "False. Bile pigments cause a yellowish-brown color, while RBCs (Haematuria) cause a red or reddish-brown color."
+  },
+  {
+    "t": "TF",
+    "q": "A fruity odor in urine is an indicator of ketones, commonly seen in Diabetes Mellitus (DM).",
+    "a": true,
+    "e": "True. In DM, a fruity odor is present due to ketones."
+  },
+  {
+    "t": "TF",
+    "q": "Polyuria is defined as a urine output of less than 400 ml per day.",
+    "a": false,
+    "e": "False. Polyuria is when urine output is >2500 ml/day. Oliguria is when output is <= 400 ml/day."
+  },
+  {
+    "t": "TF",
+    "q": "Anuria, the absence of urine output, can occur in end-stage renal failure or complete urinary tract obstruction.",
+    "a": true,
+    "e": "True. Anuria happens when there is no urine output/day, occurring in end-stage renal failure or complete obstruction by stones."
+  },
+  {
+    "t": "TF",
+    "q": "The normal pH of fresh urine ranges between 5 and 7.",
+    "a": true,
+    "e": "True. Normally the pH is 5-7; it might change due to diet or drugs."
+  },
+  {
+    "t": "TF",
+    "q": "Glucose is normally present in high concentrations in healthy urine.",
+    "a": false,
+    "e": "False. Glucose is normally absent in urine but increases in DM and some cases of pregnancy."
+  },
+  {
+    "t": "TF",
+    "q": "Proteinuria is defined as the presence of protein greater than 300 mg per 24 hours.",
+    "a": true,
+    "e": "True. Proteinuria is the presence of a significant amount of protein >300mg/24 hours, mostly albumin."
+  },
+  {
+    "t": "TF",
+    "q": "Normal urine contains high levels of bilirubin but no urobilinogen.",
+    "a": false,
+    "e": "False. Normal urine contains NO bilirubin and a small amount of urobilinogen."
+  },
+  {
+    "t": "TF",
+    "q": "Bilirubinuria can occur as a result of hepatitis or biliary obstruction.",
+    "a": true,
+    "e": "True. Bilirubinuria (direct, H2O soluble) occurs in hepatitis or biliary obstruction."
+  },
+  {
+    "t": "TF",
+    "q": "An increase of urobilinogen in the urine can indicate RBCs hemolysis.",
+    "a": true,
+    "e": "True. Increased urobilinogen in urine occurs in hepatitis or RBCs haemolysis."
+  },
+  {
+    "t": "TF",
+    "q": "Haematuria is solely caused by physiological factors and never by renal stones or tumors.",
+    "a": false,
+    "e": "False. Haematuria causes include renal stones, UTI, renal tract injury, and renal tract tumors."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial cells can be identified during the microscopic examination of a urine sample.",
+    "a": true,
+    "e": "True. In microscopic exam, we look for cells: RBCs, WBCs, Epithelial cells."
+  },
+  {
+    "t": "TF",
+    "q": "Calcium oxalate and triple phosphate are examples of cells found in normal urine.",
+    "a": false,
+    "e": "False. Calcium oxalate and triple phosphate are classified as crystals, not cells."
+  },
+  {
+    "t": "TF",
+    "q": "Pinworms and sperms are considered miscellaneous elements that can be found in male urine.",
+    "a": true,
+    "e": "True. Miscellaneous elements found in microscopic exam include Bacteria, Pinworms, and Sperms in male urine."
+  },
+  {
+    "t": "TF",
+    "q": "Moisture in the collecting tube during a blood draw has no effect on red blood cell integrity.",
+    "a": false,
+    "e": "False. Moisture in the collecting tube or syringe is a direct cause of hemolysis."
+  },
+  {
+    "t": "TF",
+    "q": "The normal amount of protein excreted in urine is less than 30 mg per 24 hours.",
+    "a": true,
+    "e": "True. Normally the urine contains <30 mg/24 hours of protein."
+  },
+  {
+    "t": "TF",
+    "q": "Uric acid, cholesterol, and calcium carbonate are all types of normal blood cells.",
+    "a": false,
+    "e": "False. These are all types of abnormal crystals observed during the microscopic examination of urine."
+  },
+  {
+    "t": "TF",
+    "q": "A 24-hour collection is one of the valid methods for obtaining a urine specimen.",
+    "a": true,
+    "e": "True. Urine samples could be either a fresh early morning specimen (EMS) or a 24-hour collection."
+  },
+  {
+    "t": "TF",
+    "q": "Oliguria occurs when the daily urine output falls into the range of 750-1000 ml.",
+    "a": false,
+    "e": "False. Oliguria occurs when urine output is <= 400 ml/day."
+  }
+]
