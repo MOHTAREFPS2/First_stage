@@ -1,0 +1,302 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following describes the fundamental purpose of studying human physiology?",
+    "o": [
+      "Identifying the anatomical structures of the body",
+      "Understanding the physical and chemical mechanisms responsible for life",
+      "Analyzing the psychological behaviors of human beings",
+      "Studying the pathological diseases affecting tissues"
+    ],
+    "a": 1,
+    "e": "Human physiology is defined as the study of body function, focusing specifically on the physical and chemical mechanisms responsible for life."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is considered the basic living unit of the body upon which every organ depends?",
+    "o": [
+      "The cell",
+      "The tissue",
+      "The molecule",
+      "The organ system"
+    ],
+    "a": 0,
+    "e": "The cell is the basic living unit of the body, and every organ depends on the activity of its cells to function properly."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following represents the correct hierarchical order of the levels of organization in the human body, from simplest to most complex?",
+    "o": [
+      "Tissue, Cellular, Chemical, Organism, Body system, Organ",
+      "Cellular, Tissue, Organ, Chemical, Body system, Organism",
+      "Organism, Body system, Organ, Tissue, Cellular, Chemical",
+      "Chemical, Cellular, Tissue, Organ, Body system, Organism"
+    ],
+    "a": 3,
+    "e": "The levels of organization in the body are: 1. Chemical level, 2. Cellular level, 3. Tissue level, 4. Organ level, 5. Body system level, 6. Organism level."
+  },
+  {
+    "t": "MCQ",
+    "q": "In physiology, the 'internal environment' of the body that must be maintained for cell survival is synonymous with which of the following?",
+    "o": [
+      "Intracellular fluid (ICF)",
+      "Cytoplasm",
+      "Extracellular fluid (ECF)",
+      "Blood plasma only"
+    ],
+    "a": 2,
+    "e": "The internal environment of the body is composed of the Extracellular Fluid (ECF). Cells must maintain a suitable internal environment to survive."
+  },
+  {
+    "t": "MCQ",
+    "q": "What percentage of the total body weight is made up by the intracellular fluid (ICF) compartment?",
+    "o": [
+      "40%",
+      "20%",
+      "60%",
+      "10%"
+    ],
+    "a": 0,
+    "e": "The intracellular fluid (ICF) compartment accounts for 40% of the total body weight."
+  },
+  {
+    "t": "MCQ",
+    "q": "The extracellular fluid (ECF) compartment accounts for 20% of the body weight. Which two fluids primarily make up the ECF?",
+    "o": [
+      "Cerebrospinal fluid and synovial fluid",
+      "Intracellular fluid and plasma",
+      "Lymph and intracellular fluid",
+      "Interstitial fluid and plasma"
+    ],
+    "a": 3,
+    "e": "The extracellular fluid (ECF) compartment is divided into the interstitial fluid and plasma."
+  },
+  {
+    "t": "MCQ",
+    "q": "In an average human body, what is the approximate volume of the interstitial fluid?",
+    "o": [
+      "3 Liters",
+      "12 Liters",
+      "25 Liters",
+      "40 Liters"
+    ],
+    "a": 1,
+    "e": "The interstitial fluid has a volume of approximately 12 Liters, while plasma is 3 Liters and intracellular fluid is 25 Liters."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate volume of plasma in the extracellular fluid compartment?",
+    "o": [
+      "3 Liters",
+      "12 Liters",
+      "25 Liters",
+      "40 Liters"
+    ],
+    "a": 0,
+    "e": "Plasma makes up approximately 3 Liters of the extracellular fluid compartment."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following ions are found in higher concentrations in the extracellular fluid (ECF)?",
+    "o": [
+      "Potassium and phosphate",
+      "Calcium and magnesium",
+      "Sodium and chloride",
+      "Sodium and potassium"
+    ],
+    "a": 2,
+    "e": "There are major differences in ion composition between the ECF and ICF; sodium and chloride are found in higher concentrations in the ECF."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which specific ion is found in a significantly higher concentration inside the cell (intracellular fluid) compared to the outside?",
+    "o": [
+      "Sodium",
+      "Potassium",
+      "Chloride",
+      "Calcium"
+    ],
+    "a": 1,
+    "e": "Potassium (along with phosphate) is found in higher concentrations inside the cell, in the intracellular fluid (ICF)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best defines the concept of 'homeostasis'?",
+    "o": [
+      "The absolute constancy of every physiological variable without any fluctuation.",
+      "The continuous uncontrolled increase in metabolic rates.",
+      "The irreversible change in the internal environment due to stress.",
+      "The maintenance of nearly constant conditions in the internal environment."
+    ],
+    "a": 3,
+    "e": "Homeostasis is defined as the maintenance of nearly constant conditions in the internal environment."
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding homeostasis, which of the following is true concerning physiological variables like temperature and glucose?",
+    "o": [
+      "They fluctuate randomly without any regulatory control systems.",
+      "They are fixed at an absolute and unchanging numerical value.",
+      "They are regulated within appropriate, suitable ranges rather than being absolutely constant.",
+      "They only remain stable when the body is completely at rest."
+    ],
+    "a": 2,
+    "e": "Homeostasis does not mean that every value is absolutely constant; rather, it means that physiological variables are regulated within appropriate ranges."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does oxygen efficiently travel from the lungs to a distant cell in the foot?",
+    "o": [
+      "Through blood circulation, plasma exchange, and capillary diffusion",
+      "Through the continuous flow of lymphatic fluid alone",
+      "Via nerve impulses traveling down the spinal cord",
+      "Through the direct movement of interstitial fluid across tissues"
+    ],
+    "a": 0,
+    "e": "Oxygen travels through the circulatory system via blood circulation, exchange between plasma and interstitial fluid, and diffusion across capillaries."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which body system is primarily responsible for obtaining oxygen from the external environment?",
+    "o": [
+      "The gastrointestinal tract",
+      "The respiratory system",
+      "The circulatory system",
+      "The immune system"
+    ],
+    "a": 1,
+    "e": "The respiratory system is responsible for obtaining oxygen for the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which systems are primarily responsible for obtaining and processing nutrients for the body?",
+    "o": [
+      "Respiratory system and kidneys",
+      "Nervous system and autonomic nerves",
+      "Immune system and integumentary system",
+      "Gastrointestinal tract and liver"
+    ],
+    "a": 3,
+    "e": "The body obtains nutrients through the gastrointestinal tract (nutrient absorption) and the liver (metabolic functions)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ is responsible for the removal of carbon dioxide, a metabolic waste product, from the body?",
+    "o": [
+      "The lungs",
+      "The kidneys",
+      "The liver",
+      "The skin"
+    ],
+    "a": 0,
+    "e": "Carbon dioxide is a metabolic waste product that is removed from the body by the lungs."
+  },
+  {
+    "t": "MCQ",
+    "q": "The regulation of body functions involves sensory input, integration, motor output, and the autonomic nervous system. Which system performs these roles?",
+    "o": [
+      "Integumentary system",
+      "Endocrine system",
+      "Nervous system",
+      "Immune system"
+    ],
+    "a": 2,
+    "e": "The nervous system regulates body functions through sensory input, integration, motor output, and the autonomic nervous system."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does hormonal regulation generally differ from nervous system regulation?",
+    "o": [
+      "Hormones act instantly and stop immediately when the stimulus ends.",
+      "Hormones provide chemical regulation with effects that differ in timing and duration from nervous signals.",
+      "Hormonal regulation solely relies on electrical impulses.",
+      "Hormonal regulation only controls the gastrointestinal tract."
+    ],
+    "a": 1,
+    "e": "Hormones provide chemical regulation, often with effects that differ in timing and duration from nervous system signals."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which body system helps distinguish the body's own cells from foreign substances and protects against pathogens using phagocytosis and antibodies?",
+    "o": [
+      "Nervous system",
+      "Integumentary system",
+      "Immune system",
+      "Endocrine system"
+    ],
+    "a": 2,
+    "e": "The immune system protects against pathogens, helps distinguish the body's own cells from foreign substances, and uses mechanisms such as phagocytosis and antibodies."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following structures belong to the integumentary system?",
+    "o": [
+      "Skin, hair, nails, and glands",
+      "Heart, blood vessels, and blood",
+      "Brain, spinal cord, and peripheral nerves",
+      "Kidneys, ureters, and bladder"
+    ],
+    "a": 0,
+    "e": "The integumentary system includes the skin, hair, nails, and glands."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is one of the primary functions of the integumentary system besides protecting deeper tissues?",
+    "o": [
+      "Digesting and absorbing complex carbohydrates",
+      "Pumping oxygenated blood to the brain",
+      "Generating electrical impulses for movement",
+      "Contributing to temperature regulation and providing a sensory interface"
+    ],
+    "a": 3,
+    "e": "The integumentary system contributes to temperature regulation, excretion, and provides a sensory interface with the external environment."
+  },
+  {
+    "t": "MCQ",
+    "q": "Most homeostatic control systems operate through negative feedback. What is the fundamental mechanism of negative feedback?",
+    "o": [
+      "It amplifies the original change to accelerate a physiological process.",
+      "It initiates responses that oppose the original change in a variable.",
+      "It completely shuts down the organ system experiencing the change.",
+      "It ensures that a process continues in the exact same direction as the stimulus."
+    ],
+    "a": 1,
+    "e": "Negative feedback means that a change in a variable initiates responses that oppose the original change, bringing it back toward normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an example of a negative feedback mechanism?",
+    "o": [
+      "Uterine contractions stretching the cervix to promote stronger contractions",
+      "Activation of clotting factors promoting further blood clotting",
+      "Increased carbon dioxide initiating increased respiratory activity to exhale more carbon dioxide",
+      "A wound bleeding continuously without clotting"
+    ],
+    "a": 2,
+    "e": "An example of negative feedback is when carbon dioxide concentration increases, respiratory activity increases to exhale more carbon dioxide, thus moving the concentration toward normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does positive feedback differ from negative feedback in physiological systems?",
+    "o": [
+      "Positive feedback causes a process to continue in the same direction as the initiating stimulus.",
+      "Positive feedback always brings a variable back toward its normal set point.",
+      "Positive feedback is the mechanism by which body temperature is regulated.",
+      "Positive feedback opposes the original change in the internal environment."
+    ],
+    "a": 0,
+    "e": "Positive feedback causes a process to continue in the same direction as the initiating stimulus, unlike negative feedback which opposes the change."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following processes are regulated by positive feedback mechanisms?",
+    "o": [
+      "Carbon dioxide removal and blood glucose regulation",
+      "Temperature regulation and fluid balance",
+      "Oxygen transport and nutrient absorption",
+      "Blood clotting and childbirth"
+    ],
+    "a": 3,
+    "e": "Examples of positive feedback include blood clotting (activation of clotting factors promotes further clotting) and childbirth (stretch of the cervix promotes stronger uterine contractions)."
+  }
+]
