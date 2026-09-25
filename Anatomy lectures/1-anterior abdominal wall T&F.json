@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The transpyloric plane (of Addison) is located at the L1 vertebral level.",
+    "a": true,
+    "e": "True. The transpyloric plane is located at the L1 level."
+  },
+  {
+    "t": "TF",
+    "q": "The supracristal plane is located at the L5 vertebral level.",
+    "a": false,
+    "e": "False. The supracristal plane is located at the level of the L4 vertebra."
+  },
+  {
+    "t": "TF",
+    "q": "The xiphisternal plane lies at the level of the T9 vertebra.",
+    "a": true,
+    "e": "True. The xiphisternal plane is at the xiphoid at the level of T9."
+  },
+  {
+    "t": "TF",
+    "q": "The subcostal plane marks the origin of the inferior mesenteric artery at the L3 vertebral level.",
+    "a": true,
+    "e": "True. The subcostal plane lies at L3 and marks the origin of the inferior mesenteric artery."
+  },
+  {
+    "t": "TF",
+    "q": "The transtubercular plane marks the origin of the abdominal aorta.",
+    "a": false,
+    "e": "False. The transtubercular plane at L5 marks the confluence of the common iliac veins and the origin of the inferior vena cava."
+  },
+  {
+    "t": "TF",
+    "q": "The mid-inguinal point marks the position of the femoral pulse.",
+    "a": true,
+    "e": "True. The mid-inguinal point marks the position of the femoral pulse, which is the continuation of the external iliac artery."
+  },
+  {
+    "t": "TF",
+    "q": "The deep inguinal ring is a hole in the aponeurosis of the external oblique muscle.",
+    "a": false,
+    "e": "False. The deep inguinal ring is a hole in the transversalis fascia."
+  },
+  {
+    "t": "TF",
+    "q": "The superficial inguinal ring is a hiatus in the aponeurosis of the external oblique muscle.",
+    "a": true,
+    "e": "True. The superficial inguinal ring is a hiatus in the aponeurosis of the external oblique muscle."
+  },
+  {
+    "t": "TF",
+    "q": "In males, the dartos muscle is formed by the thin layer of the superficial fascia devoid of adipose tissue in the scrotum.",
+    "a": true,
+    "e": "True. In the scrotum, the superficial layer changes character, becoming thin, devoid of adipose tissue, and contains smooth muscle fibers forming the dartos muscle."
+  },
+  {
+    "t": "TF",
+    "q": "The inguinal ligament stretches from the anterior superior iliac spine to the pubic symphysis.",
+    "a": false,
+    "e": "False. The inguinal ligament stretches from the anterior superior iliac spine to the pubic tubercle."
+  },
+  {
+    "t": "TF",
+    "q": "The internal spermatic fascia is derived from the transversalis fascia.",
+    "a": true,
+    "e": "True. The internal spermatic fascia is a thin, loose layer derived from the transversalis fascia."
+  },
+  {
+    "t": "TF",
+    "q": "The cremasteric fascia is derived entirely from the external oblique aponeurosis.",
+    "a": false,
+    "e": "False. The cremasteric fascia is continuous with the obliquus internus abdominis and transversus abdominis."
+  },
+  {
+    "t": "TF",
+    "q": "The external spermatic fascia is continuous above with the aponeurosis of the external oblique abdominis.",
+    "a": true,
+    "e": "True. The external spermatic fascia is continuous above with the aponeurosis of the obliquus externus abdominis."
+  },
+  {
+    "t": "TF",
+    "q": "The falx inguinalis (conjoint tendon) inserts into the crest and pecten of the pubis.",
+    "a": true,
+    "e": "True. The falx inguinalis inserts into the crest and pecten of the pubis."
+  },
+  {
+    "t": "TF",
+    "q": "The median umbilical ligament is the remnant of the obliterated umbilical artery.",
+    "a": false,
+    "e": "False. The median umbilical ligament is the remnant of the urachus."
+  },
+  {
+    "t": "TF",
+    "q": "The medial umbilical ligament is the remnant of the obliterated umbilical artery.",
+    "a": true,
+    "e": "True. The medial umbilical ligament is the remnant of the obliterated umbilical artery."
+  },
+  {
+    "t": "TF",
+    "q": "The ligamentum teres is the obliterated umbilical vein.",
+    "a": true,
+    "e": "True. The ligamentum teres is the obliterated umbilical vein."
+  },
+  {
+    "t": "TF",
+    "q": "The inferior epigastric artery raises the parietal peritoneum to form the lateral umbilical fold.",
+    "a": true,
+    "e": "True. The inferior epigastric artery raises the parietal peritoneum as the lateral umbilical fold."
+  },
+  {
+    "t": "TF",
+    "q": "The pyramidalis muscle assists in respiration and accommodating viscera during coughing.",
+    "a": true,
+    "e": "True. The pyramidalis assists in respiration, accommodates viscera, and helps in coughing and sneezing by pulling ribs downward."
+  },
+  {
+    "t": "TF",
+    "q": "From the costoxiphoid margin to the umbilical level, the anterior wall of the rectus sheath is trilaminar.",
+    "a": true,
+    "e": "True. From the costoxiphoid margin to the umbilical level, the anterior wall of the rectus sheath is trilaminar."
+  },
+  {
+    "t": "TF",
+    "q": "Below the arcuate line, the posterior aspect of the rectus abdominis muscle is in direct contact with the transversalis fascia.",
+    "a": true,
+    "e": "True. At the arcuate line, the transversalis fascia comes into contact with the posterior aspect of the rectus abdominis muscle."
+  },
+  {
+    "t": "TF",
+    "q": "The T10 dermatome supplies the region of the umbilicus.",
+    "a": true,
+    "e": "True. The T10 anterior cutaneous nerve supplies the region of the umbilicus."
+  },
+  {
+    "t": "TF",
+    "q": "Referred pain from the gallbladder and liver is typically felt in the left shoulder.",
+    "a": false,
+    "e": "False. Referred pain from the liver and gallbladder is typically felt in the right shoulder and scapula region."
+  },
+  {
+    "t": "TF",
+    "q": "The transpyloric plane marks the termination of the spinal cord.",
+    "a": true,
+    "e": "True. The termination of the spinal cord is located at the level of the transpyloric plane."
+  },
+  {
+    "t": "TF",
+    "q": "The suspensory muscle of the duodenum is also known as the ligament of Treitz.",
+    "a": true,
+    "e": "True. The suspensory muscle of the duodenum is also known as the ligament of Treitz."
+  },
+  {
+    "t": "TF",
+    "q": "The liver is the largest gland in the body.",
+    "a": true,
+    "e": "True. The liver is the largest gland in the body."
+  },
+  {
+    "t": "TF",
+    "q": "The right lobe of the liver is subdivided into quadrate and caudate lobes.",
+    "a": true,
+    "e": "True. The right lobe is subdivided into quadrate and caudate lobes."
+  },
+  {
+    "t": "TF",
+    "q": "The porta hepatis is located on the superior diaphragmatic surface of the liver.",
+    "a": false,
+    "e": "False. The porta hepatis is located on the posteroinferior surface between the caudate and quadrate lobes."
+  },
+  {
+    "t": "TF",
+    "q": "At the porta hepatis, the portal vein is located anterior to the hepatic duct.",
+    "a": false,
+    "e": "False. At the porta hepatis, the structures from anterior to posterior are the duct, artery, and vein."
+  },
+  {
+    "t": "TF",
+    "q": "The ligamentum venosum is the remnant of the ductus venosus.",
+    "a": true,
+    "e": "True. The ligamentum venosum remains as the remnant of the ductus venosus."
+  },
+  {
+    "t": "TF",
+    "q": "The bare area of the liver is completely covered by peritoneum.",
+    "a": false,
+    "e": "False. The bare area of the liver is widely separated by the coronary ligament layers and is devoid of peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "The portal vein supplies approximately 70% of the blood to the liver.",
+    "a": true,
+    "e": "True. The portal vein supplies 70% of the liver's blood supply."
+  },
+  {
+    "t": "TF",
+    "q": "The left triangular ligament of the liver is formed by the upward extension of the right layer of the falciform ligament.",
+    "a": false,
+    "e": "False. The left triangular ligament is formed by the extension of the left layer of the falciform ligament upward."
+  },
+  {
+    "t": "TF",
+    "q": "The superior recess of the omental bursa lies between the liver and the posterior attachment of the diaphragm.",
+    "a": true,
+    "e": "True. The superior recess of the omental bursa is between the liver and the posterior attachment of the diaphragm."
+  },
+  {
+    "t": "TF",
+    "q": "The omental (epiploic) foramen connects the greater sac and the lesser sac (omental bursa).",
+    "a": true,
+    "e": "True. The omental (epiploic) foramen is the passage connecting the greater sac to the omental bursa (lesser sac)."
+  },
+  {
+    "t": "TF",
+    "q": "The free margin of the lesser omentum attaches to the porta hepatis and contains the portal triad.",
+    "a": true,
+    "e": "True. The free margin of the lesser omentum attaches to the porta hepatis and contains the right and left hepatic duct, hepatic artery, and portal vein."
+  },
+  {
+    "t": "TF",
+    "q": "Internal hemorrhoids (piles interna) are varicosities of the inferior rectal vein.",
+    "a": false,
+    "e": "False. Hemorrhoids (piles interna) are varicosities of the superior rectal vein."
+  },
+  {
+    "t": "TF",
+    "q": "The inferior mesenteric artery originates at the level of the L3 vertebra.",
+    "a": true,
+    "e": "True. The inferior mesenteric artery commences at the level of L3."
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk arises from the aorta at the level of the T12 vertebra.",
+    "a": true,
+    "e": "True. The coeliac trunk arises from the aorta immediately after it enters the abdomen at the level of T12."
+  },
+  {
+    "t": "TF",
+    "q": "The left kidney normally extends lower than the right kidney.",
+    "a": false,
+    "e": "False. The right kidney is lower than the left kidney."
+  },
+  {
+    "t": "TF",
+    "q": "The piriformis muscle leaves the pelvis minor through the lesser sciatic foramen.",
+    "a": false,
+    "e": "False. The piriformis muscle leaves the pelvis through the greater sciatic foramen."
+  },
+  {
+    "t": "TF",
+    "q": "The obturator internus muscle leaves the pelvis minor through the lesser sciatic foramen.",
+    "a": true,
+    "e": "True. The obturator internus muscle leaves the pelvis minor through the lesser sciatic foramen."
+  },
+  {
+    "t": "TF",
+    "q": "The pubococcygeus muscle is the chief and strongest part of the levator ani muscle.",
+    "a": true,
+    "e": "True. The pubococcygeus muscle is the chief and strongest part of the levator ani muscle."
+  },
+  {
+    "t": "TF",
+    "q": "The pelvic splanchnic nerves receive contributions from the L4 and L5 spinal roots.",
+    "a": false,
+    "e": "False. The S2, S3, and S4 roots each contribute a branch to the formation of the pelvic splanchnic nerves."
+  },
+  {
+    "t": "TF",
+    "q": "The deep dorsal vein of the penis ends in the prostatic venous plexus.",
+    "a": true,
+    "e": "True. The deep dorsal vein ends in the prostatic venous plexus."
+  },
+  {
+    "t": "TF",
+    "q": "The superficial circumflex iliac artery is a branch of the femoral artery.",
+    "a": true,
+    "e": "True. The superficial circumflex iliac artery is one of the branches of the femoral artery to the anterior abdominal wall."
+  },
+  {
+    "t": "TF",
+    "q": "The ilioinguinal nerve perforates the lateral crus of the superficial inguinal ring.",
+    "a": false,
+    "e": "False. The ilioinguinal nerve perforates the medial crus of the superficial inguinal ring."
+  },
+  {
+    "t": "TF",
+    "q": "The round ligament of the uterus passes through the superficial inguinal ring in females.",
+    "a": true,
+    "e": "True. In females, structures passing through the superficial inguinal ring include the round ligament of the uterus."
+  },
+  {
+    "t": "TF",
+    "q": "In females, the cremaster muscle extends deep into the labia majora.",
+    "a": false,
+    "e": "False. In females, the cremaster muscle does not extend beyond the superficial inguinal ring."
+  },
+  {
+    "t": "TF",
+    "q": "The abdominal aorta bifurcates into the common iliac arteries at the supracristal plane (L4).",
+    "a": true,
+    "e": "True. The supracristal plane (L4) marks the bifurcation of the abdominal aorta."
+  }
+]
