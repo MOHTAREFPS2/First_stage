@@ -39,6 +39,6 @@ jobs:
           ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
           ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
         run: |
-          sleep 10
+          sleep 20
           python send_push.py changed_files.txt
           
