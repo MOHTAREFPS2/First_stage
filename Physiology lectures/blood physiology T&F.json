@@ -210,7 +210,7 @@
     "e": "True. When blood is exposed to oxidizing agents, ferrous iron is converted to ferric iron, forming Methemoglobin."
   },
   {
-    "t": "MCQ",
+    "t": "TF",
     "q": "A methemoglobin level of 10-25% in the blood typically causes cyanosis.",
     "a": true,
     "e": "True. 10-25% Methemoglobin causes Cyanosis."
