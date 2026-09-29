@@ -1,0 +1,2547 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What type of tissue is blood considered?",
+    "o": [
+      "Epithelial tissue",
+      "Muscle tissue",
+      "Fluid connective tissue",
+      "Nervous tissue"
+    ],
+    "a": 2,
+    "e": "Blood is a fluid connective tissue that circulates continually around the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is arterial blood scarlet red in color?",
+    "o": [
+      "More CO2",
+      "More O2",
+      "More nitrogen",
+      "Less hemoglobin"
+    ],
+    "a": 1,
+    "e": "Arterial blood is scarlet red because it contains more O2."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the average volume of blood in a normal adult?",
+    "o": [
+      "3 L",
+      "4.5 L",
+      "5 L",
+      "6 L"
+    ],
+    "a": 2,
+    "e": "The average volume of blood in a normal adult is 5 L."
+  },
+  {
+    "t": "MCQ",
+    "q": "What percentage of body weight does blood account for in a normal healthy adult?",
+    "o": [
+      "5%",
+      "8%",
+      "10%",
+      "12%"
+    ],
+    "a": 1,
+    "e": "Blood is about 8% of the body weight in a normal young healthy adult."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal pH range of blood?",
+    "o": [
+      "7.00 - 7.10",
+      "7.25 - 7.35",
+      "7.35 - 7.45",
+      "7.45 - 7.55"
+    ],
+    "a": 2,
+    "e": "Blood is slightly alkaline and its pH ranges from 7.35 to 7.45."
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood is how many times more viscous than water?",
+    "o": [
+      "2 times",
+      "3 times",
+      "4 times",
+      "5 times"
+    ],
+    "a": 3,
+    "e": "Blood is five times more viscous than water, mainly due to RBCs and plasma proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which components act as buffers to regulate acid-base balance in blood?",
+    "o": [
+      "Lipids and carbohydrates",
+      "Plasma proteins and hemoglobin",
+      "Platelets and WBCs",
+      "Water and electrolytes"
+    ],
+    "a": 1,
+    "e": "Plasma proteins and hemoglobin act as buffers and help in the regulation of acid-base balance."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which white blood cells engulf bacteria by phagocytosis?",
+    "o": [
+      "Neutrophils and monocytes",
+      "Eosinophils and basophils",
+      "Lymphocytes and platelets",
+      "Eosinophils and monocytes"
+    ],
+    "a": 0,
+    "e": "Neutrophils and monocytes engulf bacteria by phagocytosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells provide cellular and humoral immunity?",
+    "o": [
+      "Neutrophils",
+      "Lymphocytes",
+      "Monocytes",
+      "Basophils"
+    ],
+    "a": 1,
+    "e": "Lymphocytes provide cellular and humoral immunity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells protect the body by detoxification and removal of foreign proteins?",
+    "o": [
+      "Eosinophils",
+      "Neutrophils",
+      "Monocytes",
+      "Lymphocytes"
+    ],
+    "a": 0,
+    "e": "Eosinophils protect the body by detoxification, disintegration and removal of foreign proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary difference between plasma and serum?",
+    "o": [
+      "Serum has more water",
+      "Plasma lacks albumin",
+      "Serum lacks fibrinogen",
+      "Plasma lacks globulin"
+    ],
+    "a": 2,
+    "e": "Serum contains all the other constituents of plasma except fibrinogen, which is converted to fibrin during clotting."
+  },
+  {
+    "t": "MCQ",
+    "q": "What percentage of plasma is water?",
+    "o": [
+      "50-60%",
+      "70-80%",
+      "91-92%",
+      "99%"
+    ],
+    "a": 2,
+    "e": "Plasma is a pale yellow colloidal solution containing 91 to 92% water."
+  },
+  {
+    "t": "MCQ",
+    "q": "What percentage of whole blood is plasma?",
+    "o": [
+      "45%",
+      "55%",
+      "65%",
+      "75%"
+    ],
+    "a": 1,
+    "e": "Plasma makes up 55% of whole blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which plasma proteins are most important in maintaining osmotic balance?",
+    "o": [
+      "Albumins",
+      "Globulins",
+      "Fibrinogens",
+      "Immunoglobulins"
+    ],
+    "a": 0,
+    "e": "Albumins form 60-80% of plasma proteins and are most important in maintaining osmotic balance."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are albumins primarily produced?",
+    "o": [
+      "Kidneys",
+      "Bone marrow",
+      "Liver",
+      "Spleen"
+    ],
+    "a": 2,
+    "e": "Albumins are produced by the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "Gamma globulins (antibodies) are produced by which cells?",
+    "o": [
+      "Liver cells",
+      "Lymphocytes",
+      "Neutrophils",
+      "Erythrocytes"
+    ],
+    "a": 1,
+    "e": "Gamma globulins are immunoglobulins produced by lymphocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does hematocrit measure?",
+    "o": [
+      "Percentage of plasma in blood",
+      "Percentage of WBCs in blood",
+      "Percentage of erythrocytes in blood volume",
+      "Percentage of water in plasma"
+    ],
+    "a": 2,
+    "e": "Hematocrit is the percentage by volume of erythrocytes when blood is centrifuged."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal mean hematocrit for males?",
+    "o": [
+      "37% - 48%",
+      "45% - 52%",
+      "55% - 60%",
+      "30% - 40%"
+    ],
+    "a": 1,
+    "e": "The normal mean hematocrit for males is 45% - 52%."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal mean salinity of blood?",
+    "o": [
+      "0.5%",
+      "0.9%",
+      "1.5%",
+      "2.0%"
+    ],
+    "a": 1,
+    "e": "The mean salinity (mainly NaCl) of blood is 0.9%."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal total WBC count per microliter?",
+    "o": [
+      "1,000 - 3,000",
+      "5,000 - 10,000",
+      "10,000 - 15,000",
+      "130,000 - 360,000"
+    ],
+    "a": 1,
+    "e": "The total WBC count is 5,000 - 10,000/µL."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal platelet count per microliter?",
+    "o": [
+      "5,000 - 10,000",
+      "50,000 - 100,000",
+      "130,000 - 360,000",
+      "400,000 - 600,000"
+    ],
+    "a": 2,
+    "e": "The normal platelet count is 130,000 - 360,000/µL."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the hematopoietic stem cell called?",
+    "o": [
+      "Proerythroblast",
+      "Hemocytoblast",
+      "Megakaryoblast",
+      "Myeloblast"
+    ],
+    "a": 1,
+    "e": "Production of all types of blood cells comes from hemopoietic stem cells in the bone marrow called Hemocytoblasts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are nucleated RBCs formed in the early few weeks of the embryo?",
+    "o": [
+      "Liver",
+      "Spleen",
+      "Yolk sac",
+      "Bone marrow"
+    ],
+    "a": 2,
+    "e": "In the early few weeks of the embryo, nucleated RBCs are formed in the yolk sac."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what stage of life does the shaft of long bones stop producing RBCs?",
+    "o": [
+      "Birth",
+      "Childhood",
+      "Puberty",
+      "Adulthood"
+    ],
+    "a": 2,
+    "e": "The shaft of long bones stop producing RBCs at puberty, while the epiphysis continues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone stimulates erythropoiesis in the bone marrow?",
+    "o": [
+      "Thrombopoietin",
+      "Erythropoietin",
+      "Thyroxine",
+      "Cortisol"
+    ],
+    "a": 1,
+    "e": "Hypoxia is detected by kidney cells which release erythropoietin to stimulate erythropoiesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What triggers the release of erythropoietin from the kidneys?",
+    "o": [
+      "Hyperoxia",
+      "Hypoxemia",
+      "High blood pressure",
+      "Low blood glucose"
+    ],
+    "a": 1,
+    "e": "Decreased blood oxygen (hypoxemia) causes kidney cells to release erythropoietin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the shape of a normal red blood cell?",
+    "o": [
+      "Spherical",
+      "Biconvex disk",
+      "Biconcave disk",
+      "Irregular"
+    ],
+    "a": 2,
+    "e": "RBCs are biconcave disks with edges thicker than the center."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the average lifespan of an RBC?",
+    "o": [
+      "30 days",
+      "60 days",
+      "120 days",
+      "180 days"
+    ],
+    "a": 2,
+    "e": "RBCs are non-nucleated and cannot reproduce, having an average lifespan of about 120 days."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many hemoglobin molecules does each RBC contain?",
+    "o": [
+      "100 million",
+      "250 million",
+      "500 million",
+      "1 billion"
+    ],
+    "a": 1,
+    "e": "Each cell contains 250 million molecules of hemoglobin (Hb)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme in RBCs is critical for the transport of carbon dioxide?",
+    "o": [
+      "Carbonic anhydrase",
+      "Kallikrein",
+      "Plasmin",
+      "Erythropoietin"
+    ],
+    "a": 0,
+    "e": "RBCs contain carbonic anhydrase, which is critical for the transport of carbon dioxide."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate diameter of a normal RBC?",
+    "o": [
+      "5 µm",
+      "7 µm",
+      "10 µm",
+      "15 µm"
+    ],
+    "a": 1,
+    "e": "A normal RBC is approximately 7 µm in diameter as shown in the top view diagram."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to an RBC placed in a hypertonic solution?",
+    "o": [
+      "It swells",
+      "It bursts immediately",
+      "It shrinks",
+      "It remains normal"
+    ],
+    "a": 2,
+    "e": "In a hypertonic solution, the RBC shrinks as fluid moves out."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to an RBC placed in a hypotonic solution?",
+    "o": [
+      "It shrinks",
+      "It swells",
+      "It forms a biconcave shape",
+      "It loses hemoglobin"
+    ],
+    "a": 1,
+    "e": "In a hypotonic solution, swelling occurs as fluid moves into the RBC."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the molecular weight of the hemoglobin protein?",
+    "o": [
+      "32,000",
+      "64,450",
+      "100,000",
+      "120,500"
+    ],
+    "a": 1,
+    "e": "Hemoglobin is a protein with a molecular weight of 64,450."
+  },
+  {
+    "t": "MCQ",
+    "q": "What ion is at the center of the heme group in hemoglobin?",
+    "o": [
+      "Calcium (Ca+2)",
+      "Magnesium (Mg+2)",
+      "Ferric iron (Fe+3)",
+      "Ferrous iron (Fe+2)"
+    ],
+    "a": 3,
+    "e": "Each chain is conjugated with a heme group that has an iron (ferrous Fe+2) at its center."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the polypeptide composition of normal adult hemoglobin A (HbA)?",
+    "o": [
+      "Two alpha, two delta",
+      "Two alpha, two gamma",
+      "Two alpha, two beta",
+      "Two zeta, two epsilon"
+    ],
+    "a": 2,
+    "e": "Hemoglobin A is designated α2β2, containing two alpha and two beta chains."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many amino acid residues are in an alpha chain of hemoglobin?",
+    "o": [
+      "141",
+      "146",
+      "37",
+      "10"
+    ],
+    "a": 0,
+    "e": "The alpha chains each contain 141 amino acid residues."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many amino acid residues are in a beta chain of hemoglobin?",
+    "o": [
+      "141",
+      "146",
+      "150",
+      "156"
+    ],
+    "a": 1,
+    "e": "The beta chains each contain 146 amino acid residues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hemoglobin type makes up about 2.5% of adult hemoglobin?",
+    "o": [
+      "HbA",
+      "HbA2",
+      "HbF",
+      "Gower I"
+    ],
+    "a": 1,
+    "e": "HbA2 (α2δ2) forms about 2.5% of the hemoglobin in adults."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is glycosylated hemoglobin attached to?",
+    "o": [
+      "Lipids",
+      "Amino acids",
+      "Glucose",
+      "Iron"
+    ],
+    "a": 2,
+    "e": "Glycosylated Hb is Hb attached to glucose in the terminal portion of the β chains."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the structure of Fetal Hemoglobin (HbF)?",
+    "o": [
+      "α2β2",
+      "α2δ2",
+      "α2γ2",
+      "ζ2ε2"
+    ],
+    "a": 2,
+    "e": "Hemoglobin F is structurally α2γ2."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hemoglobin binds oxygen more rapidly?",
+    "o": [
+      "HbA",
+      "HbF",
+      "HbA2",
+      "Methemoglobin"
+    ],
+    "a": 1,
+    "e": "Fetal hemoglobin (HbF) binds to O2 more rapidly than HbA."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the structure of Gower 1 embryonic hemoglobin?",
+    "o": [
+      "α2ε2",
+      "ζ2γ2",
+      "ζ2ε2",
+      "α2γ2"
+    ],
+    "a": 2,
+    "e": "Gower 1 hemoglobin is formed of ζ2ε2."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the reaction of hemoglobin with oxygen called?",
+    "o": [
+      "Oxidation",
+      "Oxygenation",
+      "Reduction",
+      "Carboxylation"
+    ],
+    "a": 1,
+    "e": "The reaction Hb + O2 → HbO2 is called oxygenation, not oxidation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substances compete with O2 for binding with Hb, causing release of O2 to tissues?",
+    "o": [
+      "CO2 and Na+",
+      "H+ and 2,3-DPG",
+      "Ca++ and Cl-",
+      "K+ and HCO3-"
+    ],
+    "a": 1,
+    "e": "H+ & 2,3-DPG compete with O2 for binding with Hb causing the release of O2 to tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "What forms when carbon monoxide binds to hemoglobin?",
+    "o": [
+      "Oxyhemoglobin",
+      "Methemoglobin",
+      "Carboxyhemoglobin",
+      "Cyanoglobin"
+    ],
+    "a": 2,
+    "e": "Hb + CO forms Carboxyhemoglobin (HbCO)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens when the ferrous iron (Fe2+) in hemoglobin is oxidized to ferric iron (Fe3+)?",
+    "o": [
+      "It forms oxyhemoglobin",
+      "It forms carboxyhemoglobin",
+      "It forms methemoglobin",
+      "It forms glycosylated Hb"
+    ],
+    "a": 2,
+    "e": "When ferrous iron is converted to ferric iron, it forms Methemoglobin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the color of methemoglobin?",
+    "o": [
+      "Scarlet red",
+      "Bright pink",
+      "Purple",
+      "Dark-colored"
+    ],
+    "a": 3,
+    "e": "Methemoglobin is dark-colored and causes a dusky discoloration resembling cyanosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme converts methemoglobin back to hemoglobin?",
+    "o": [
+      "Carbonic anhydrase",
+      "NADH-methemoglobin reductase",
+      "Thrombin",
+      "Kallikrein"
+    ],
+    "a": 1,
+    "e": "An enzyme system in the red cells, the NADH-methemoglobin reductase system, converts methemoglobin back to hemoglobin."
+  },
+  {
+    "t": "MCQ",
+    "q": "A methemoglobin level of 35% causes which symptom?",
+    "o": [
+      "Cyanosis",
+      "Dyspnea",
+      "Death",
+      "Asymptomatic"
+    ],
+    "a": 1,
+    "e": "Methemoglobinemia levels: 10-25% causes Cyanosis, 35% causes Dyspnea."
+  },
+  {
+    "t": "MCQ",
+    "q": "How much hemoglobin is destroyed and synthesized every hour in a normal adult?",
+    "o": [
+      "0.1 g",
+      "0.3 g",
+      "1.0 g",
+      "3.0 g"
+    ],
+    "a": 1,
+    "e": "0.3 g of hemoglobin is destroyed and 0.3 g synthesized every hour."
+  },
+  {
+    "t": "MCQ",
+    "q": "During hemoglobin catabolism, heme is converted into what insoluble substance?",
+    "o": [
+      "Urobilinogen",
+      "Stercobilinogen",
+      "Bilirubin",
+      "Iron"
+    ],
+    "a": 2,
+    "e": "Heme is converted into insoluble bilirubin, which is transported to the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "What substance conjugates with bilirubin in the liver to make it soluble?",
+    "o": [
+      "Glucuronic acid",
+      "Amino acids",
+      "Albumin",
+      "Urea"
+    ],
+    "a": 0,
+    "e": "Bilirubin is transported to the liver to be conjugated with glucuronic acid to become soluble bilirubin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What gives feces its brown color?",
+    "o": [
+      "Unconjugated bilirubin",
+      "Urobilinogen",
+      "Iron",
+      "Globin"
+    ],
+    "a": 1,
+    "e": "Some urobilinogen is excreted with feces (giving brown color of feces)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the antigens on RBC membranes responsible for ABO grouping called?",
+    "o": [
+      "Agglutinins",
+      "Agglutinogens",
+      "Immunoglobulins",
+      "Thromboxanes"
+    ],
+    "a": 1,
+    "e": "ABO blood group is based on the presence of agglutinogens (antigens) on RBC membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "A person with only agglutinogen B on their RBCs has which blood type?",
+    "o": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "a": 1,
+    "e": "A person with only agglutinogen B has type B blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood type lacks both A and B agglutinogens?",
+    "o": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "a": 3,
+    "e": "A person with neither agglutinogen A nor B has type O blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "What antibodies are present in the plasma of a person with Type A blood?",
+    "o": [
+      "Anti-A",
+      "Anti-B",
+      "Both Anti-A and Anti-B",
+      "Neither antibody"
+    ],
+    "a": 1,
+    "e": "If a person has type A blood, his blood will contain anti-B antibodies."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood type is considered the universal recipient?",
+    "o": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "a": 2,
+    "e": "Type AB has neither antibody and can have any type of blood (universal recipient)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood type is considered the universal donor?",
+    "o": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "a": 3,
+    "e": "Type O is the universal donor as it has neither A nor B antigens."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the Rh factor antigen often called?",
+    "o": [
+      "Antigen A",
+      "Antigen B",
+      "Antigen C",
+      "Antigen D"
+    ],
+    "a": 3,
+    "e": "The Rh factor is another antigen (often called D) that may be present on RBCs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Do Rh-negative individuals have natural antibodies to the Rh antigen?",
+    "o": [
+      "Yes, from birth",
+      "No, they lack natural Rh antibodies",
+      "Yes, but only in females",
+      "Yes, if they have Type O blood"
+    ],
+    "a": 1,
+    "e": "Rh-ve people do not have natural antibodies to Rh antigen."
+  },
+  {
+    "t": "MCQ",
+    "q": "What causes Hemolytic Disease of the Newborn?",
+    "o": [
+      "Mother is Rh+, Fetus is Rh-",
+      "Mother is Rh-, Fetus is Rh+",
+      "Mother is Type O, Fetus is Type O",
+      "Mother is Rh-, Fetus is Rh-"
+    ],
+    "a": 1,
+    "e": "It occurs when an Rh-ve mother is sensitized to an Rh+ve fetus, producing antibodies that attack subsequent Rh+ve fetuses."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the first Rh+ pregnancy in an Rh- mother usually not affect the fetus?",
+    "o": [
+      "The fetus has no blood",
+      "The mother already has antibodies",
+      "Sensitization and antibody production usually happen after delivery",
+      "Rh antigens are destroyed by the placenta"
+    ],
+    "a": 2,
+    "e": "Mother is sensitized and produces antibodies usually after delivery, so there is no effect in the first pregnancy."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a prenatal complication of Hemolytic Disease of the Newborn?",
+    "o": [
+      "Jaundice",
+      "Hydrops fetalis",
+      "Hepatosplenomegaly",
+      "Leukocytosis"
+    ],
+    "a": 1,
+    "e": "Prenatal complication includes hydrops fetalis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an agranulocytic leukocyte?",
+    "o": [
+      "Neutrophil",
+      "Eosinophil",
+      "Monocyte",
+      "Basophil"
+    ],
+    "a": 2,
+    "e": "Agranulocytic type is divided into two types: Monocytes and Lymphocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are granular white blood cells primarily produced?",
+    "o": [
+      "Lymph nodes",
+      "Spleen",
+      "Bone marrow",
+      "Thymus"
+    ],
+    "a": 2,
+    "e": "Granular white blood cells are produced in the bone marrow."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the definition of Leukocytosis?",
+    "o": [
+      "Decreased WBC count",
+      "Increased WBC count in response to infection",
+      "Abnormal RBC shape",
+      "Low platelet count"
+    ],
+    "a": 1,
+    "e": "Leukocytosis is the increased 'white blood cell count' in response to bacterial/viral infection."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which leukocyte is the most numerous in the blood?",
+    "o": [
+      "Lymphocytes",
+      "Neutrophils",
+      "Eosinophils",
+      "Monocytes"
+    ],
+    "a": 1,
+    "e": "Neutrophils are the most numerous WBC, accounting for 60-70%."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which WBC has a multilobulated nucleus with 2-6 lobes?",
+    "o": [
+      "Basophil",
+      "Lymphocyte",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "a": 2,
+    "e": "Neutrophils have many-lobed nuclei (multilobulated) with 2-6 lobes."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many bacteria can a single neutrophil ingest before dying?",
+    "o": [
+      "1-2",
+      "5-25",
+      "50-75",
+      "100"
+    ],
+    "a": 1,
+    "e": "A neutrophil ingests 5-25 bacteria before becoming inactivated and dying."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which leukocyte is the largest, reaching up to 18 microns?",
+    "o": [
+      "Neutrophil",
+      "Lymphocyte",
+      "Monocyte",
+      "Eosinophil"
+    ],
+    "a": 2,
+    "e": "Monocytes are the largest of all leukocytes (18 microns)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What shape is the nucleus of a monocyte?",
+    "o": [
+      "Spherical",
+      "S-shaped",
+      "Multilobulated",
+      "Kidney shaped"
+    ],
+    "a": 3,
+    "e": "Monocytes have a dark purple, kidney shaped nucleus."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many bacteria can a macrophage (tissue monocyte) engulf?",
+    "o": [
+      "5-25",
+      "50",
+      "100",
+      "1000"
+    ],
+    "a": 2,
+    "e": "A macrophage can engulf 100 bacteria, making them more powerful phagocytes than neutrophils."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which leukocyte increases in response to parasitic manifestations?",
+    "o": [
+      "Neutrophils",
+      "Eosinophils",
+      "Basophils",
+      "Lymphocytes"
+    ],
+    "a": 1,
+    "e": "Eosinophils increase in parasitic manifestations and detoxify foreign proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which WBC contains plasminogen, playing a role in fibrinolytic activity?",
+    "o": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Monocyte"
+    ],
+    "a": 1,
+    "e": "Eosinophils contain plasminogen, which is concerned in fibrinolytic activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the nuclear shape of a basophil?",
+    "o": [
+      "Kidney shaped",
+      "S-shaped or irregular lobes",
+      "Perfectly spherical",
+      "Multilobulated (5 lobes)"
+    ],
+    "a": 1,
+    "e": "The basophil nucleus is divided into irregular lobes or S shaped."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which granules in basophils cause inflammation?",
+    "o": [
+      "Plasminogen",
+      "Heparin",
+      "Histamine",
+      "Serotonin"
+    ],
+    "a": 2,
+    "e": "Basophils contain histamine, which causes inflammation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells play a major role in chronic infections like tuberculosis?",
+    "o": [
+      "Neutrophils",
+      "Eosinophils",
+      "Basophils",
+      "Lymphocytes"
+    ],
+    "a": 3,
+    "e": "Lymphocytes play a major role in chronic infections such as tuberculosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do T lymphocytes originate/mature?",
+    "o": [
+      "Thymus",
+      "Thyroid",
+      "Tonsils",
+      "Spleen"
+    ],
+    "a": 0,
+    "e": "T lymphocytes refer to the thymus, where they mature."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the process by which WBCs squeeze through pores of blood capillaries?",
+    "o": [
+      "Chemotaxis",
+      "Diapedesis",
+      "Phagocytosis",
+      "Hemostasis"
+    ],
+    "a": 1,
+    "e": "Diapedesis is the process where WBCs squeeze through pores of blood capillaries."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is chemotaxis?",
+    "o": [
+      "Movement of WBCs through tissues",
+      "Ingestion of offending agents",
+      "Attraction of WBCs to inflamed tissue",
+      "Squeezing through capillary pores"
+    ],
+    "a": 2,
+    "e": "Chemotaxis is the process by which WBCs are attracted to inflamed tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the free-floating vesicle formed during phagocytosis called?",
+    "o": [
+      "Lysosome",
+      "Peroxisome",
+      "Phagosome",
+      "Endosome"
+    ],
+    "a": 2,
+    "e": "The invaginated chamber forms a free-floating phagocytic vesicle (phagosome)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which powerful oxidizing agents are formed by phagosomes?",
+    "o": [
+      "Superoxide, hydrogen peroxide, hydroxyl ions",
+      "Nitric oxide and carbon monoxide",
+      "Histamine and heparin",
+      "Lactic acid and urea"
+    ],
+    "a": 0,
+    "e": "Oxidizing agents include superoxide, hydrogen peroxide, & hydroxyl ions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can macrophages digest the thick lipid membranes of the tuberculosis bacillus while neutrophils cannot?",
+    "o": [
+      "They contain hydrogen peroxide",
+      "They have large amounts of lipases in their lysosomes",
+      "They use chemotaxis faster",
+      "They have multilobulated nuclei"
+    ],
+    "a": 1,
+    "e": "Lysosomes of macrophages contain large amounts of lipases, digesting thick lipid membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The total combination of monocytes, mobile and fixed macrophages, and specialized endothelial cells is called?",
+    "o": [
+      "Lymphatic system",
+      "Reticulo-Endothelial System (RES)",
+      "Hemopoietic system",
+      "Endocrine system"
+    ],
+    "a": 1,
+    "e": "This combination is called the reticuloendothelial system."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells fragment to form platelets in the bone marrow?",
+    "o": [
+      "Proerythroblasts",
+      "Megakaryocytes",
+      "Monoblasts",
+      "Lymphoblasts"
+    ],
+    "a": 1,
+    "e": "Platelets are formed in the bone marrow from megakaryocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the half-life of a platelet?",
+    "o": [
+      "1-2 days",
+      "8-12 days",
+      "30-40 days",
+      "120 days"
+    ],
+    "a": 1,
+    "e": "Platelets have a half-life of 8-12 days."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can platelets contract?",
+    "o": [
+      "They contain an extensive nervous network",
+      "They contain actin and myosin",
+      "They have a large nucleus",
+      "They are attached to muscle fibers"
+    ],
+    "a": 1,
+    "e": "Platelets can contract because they contain actin & myosin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the first action during hemostasis when a blood vessel is damaged?",
+    "o": [
+      "Platelet plug formation",
+      "Vascular spasm (Vasoconstriction)",
+      "Fibrin clot formation",
+      "Fibrinolysis"
+    ],
+    "a": 1,
+    "e": "Vascular spasm (vasoconstriction) is the first response to reduce blood loss."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which vasoconstrictor is produced by platelets during vascular spasm?",
+    "o": [
+      "Heparin",
+      "Serotonin",
+      "Plasmin",
+      "Histamine"
+    ],
+    "a": 1,
+    "e": "Serotonin is produced by platelets and acts as a vasoconstrictor."
+  },
+  {
+    "t": "MCQ",
+    "q": "To which exposed fibers do platelets adhere to form a plug?",
+    "o": [
+      "Elastin fibers",
+      "Muscle fibers",
+      "Collagen fibers",
+      "Fibrin fibers"
+    ],
+    "a": 2,
+    "e": "Platelets adhere to the exposed collagen fibers of a vessel wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substance promotes platelet aggregation during plug formation?",
+    "o": [
+      "Thromboxane A2",
+      "Heparin",
+      "Plasminogen",
+      "Nitric oxide"
+    ],
+    "a": 0,
+    "e": "Thromboxane A2 promotes platelet aggregation and degranulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor initiates the extrinsic mechanism of coagulation?",
+    "o": [
+      "Factor XII",
+      "Factor III (Tissue Factor)",
+      "Factor VIII",
+      "Factor X"
+    ],
+    "a": 1,
+    "e": "Damaged tissue releases factor III, initiating the extrinsic mechanism."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor initiates the intrinsic mechanism of coagulation?",
+    "o": [
+      "Factor III",
+      "Factor VII",
+      "Factor XII",
+      "Factor V"
+    ],
+    "a": 2,
+    "e": "Factor XII from active platelets will activate factor XI, initiating the intrinsic mechanism."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does prothrombinase activate?",
+    "o": [
+      "Fibrinogen to fibrin",
+      "Prothrombin to thrombin",
+      "Plasminogen to plasmin",
+      "Factor X to Xa"
+    ],
+    "a": 1,
+    "e": "Prothrombin is activated by prothrombinase to form thrombin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of thrombin in the clotting cascade?",
+    "o": [
+      "Activates prothrombin",
+      "Activates fibrinogen to form fibrin",
+      "Dissolves the clot",
+      "Causes vascular spasm"
+    ],
+    "a": 1,
+    "e": "Fibrinogen is activated by thrombin to form fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor causes the formation of covalent cross links to stabilize the fibrin mesh?",
+    "o": [
+      "Factor X",
+      "Factor XII",
+      "Factor XIII",
+      "Factor III"
+    ],
+    "a": 2,
+    "e": "Factor XIII causes the formation of covalent cross links, making a dense aggregation of fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Factor I also known as?",
+    "o": [
+      "Prothrombin",
+      "Fibrinogen",
+      "Calcium ions",
+      "Stable Factor"
+    ],
+    "a": 1,
+    "e": "Factor I is Fibrinogen."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Factor IV?",
+    "o": [
+      "Calcium ions",
+      "Prothrombin",
+      "Tissue Thromboplastin",
+      "Labile Factor"
+    ],
+    "a": 0,
+    "e": "Factor IV is Calcium Ions."
+  },
+  {
+    "t": "MCQ",
+    "q": "What enzyme is responsible for fibrinolysis (dissolving the clot)?",
+    "o": [
+      "Thrombin",
+      "Kallikrein",
+      "Plasmin",
+      "Prothrombinase"
+    ],
+    "a": 2,
+    "e": "Plasmin breaks down fibrin molecules to dissolve the clot."
+  },
+  {
+    "t": "MCQ",
+    "q": "What converts inactive plasminogen into active plasmin?",
+    "o": [
+      "Thrombin",
+      "Kallikrein",
+      "Factor XIII",
+      "Fibrin"
+    ],
+    "a": 1,
+    "e": "Kallikrein converts inactive protein plasminogen into plasmin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a function of the lymphatic system?",
+    "o": [
+      "Carries fluid lost from capillaries",
+      "Transports products of fat digestion",
+      "Produces red blood cells in adults",
+      "Acts as a major component of the immune system"
+    ],
+    "a": 2,
+    "e": "RBC production in adults happens in bone marrow, not the lymphatic system."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does lymph ultimately re-enter the blood circulation?",
+    "o": [
+      "Thoracic duct and right lymphatic duct",
+      "Hepatic portal vein",
+      "Pulmonary artery",
+      "Renal vein"
+    ],
+    "a": 0,
+    "e": "Fluid returns to blood in the right lymphatic & thoracic ducts."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of lymph nodes?",
+    "o": [
+      "To produce erythropoietin",
+      "To pump lymph",
+      "To filter lymph and trap germs",
+      "To transport oxygen"
+    ],
+    "a": 2,
+    "e": "Lymph nodes filter lymph, trapping germs and damaged cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two organs are considered major lymph organs in the provided text?",
+    "o": [
+      "Liver and Kidneys",
+      "Spleen and Thymus",
+      "Heart and Lungs",
+      "Pancreas and Gallbladder"
+    ],
+    "a": 1,
+    "e": "The Spleen and Thymus are described as major lymph organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "What type of anemia results from acute hemorrhage?",
+    "o": [
+      "Microcytic, hypochromic",
+      "Macrocytic, hypochromic",
+      "Normocytic, normochromic",
+      "Megaloblastic"
+    ],
+    "a": 2,
+    "e": "Acute hemorrhage causes normocytic, normochromic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What RBC morphology is seen in Iron Deficiency Anemia?",
+    "o": [
+      "Normocytic, normochromic",
+      "Microcytic, hypochromic",
+      "Macrocytic, hypochromic",
+      "Megaloblastic"
+    ],
+    "a": 1,
+    "e": "Iron deficiency anemia leads to microcytic, hypochromic RBCs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Vitamin B12 deficiency leads to what type of RBC morphology?",
+    "o": [
+      "Microcytic, hypochromic",
+      "Macrocytic, normochromic/hypochromic",
+      "Sickle shaped",
+      "Normocytic, normochromic"
+    ],
+    "a": 1,
+    "e": "Vitamin B12 deficiency causes macrocytic, normochromic/hypochromic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the RBC morphology in Thalassemia?",
+    "o": [
+      "Small, irregular and hypochromic",
+      "Macrocytic and normochromic",
+      "Sickle shape",
+      "Large and hyperchromic"
+    ],
+    "a": 0,
+    "e": "Thalassemia presents with small, irregular, and hypochromic RBCs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Aplastic anemia is caused by?",
+    "o": [
+      "Iron deficiency",
+      "Bone marrow disorder",
+      "Acute blood loss",
+      "Vitamin B12 deficiency"
+    ],
+    "a": 1,
+    "e": "Aplastic anemia is caused by a bone marrow disorder."
+  },
+  {
+    "t": "MCQ",
+    "q": "Rheumatoid arthritis and tuberculosis can cause which type of anemia?",
+    "o": [
+      "Hemolytic anemia",
+      "Anemia of chronic diseases",
+      "Aplastic anemia",
+      "Hemorrhagic anemia"
+    ],
+    "a": 1,
+    "e": "Rheumatoid arthritis and TB cause anemia of chronic diseases."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hemoglobin type is associated with Portland I?",
+    "o": [
+      "Zeta2 Epsilon2",
+      "Alpha2 Epsilon2",
+      "Zeta2 Gamma2",
+      "Alpha2 Gamma2"
+    ],
+    "a": 2,
+    "e": "Portland I is composed of Zeta2 Gamma2 chains."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal percentage of HbA in adults?",
+    "o": [
+      "<1%",
+      "2-3%",
+      "50-60%",
+      "97-98%"
+    ],
+    "a": 3,
+    "e": "Adult hemoglobin A (HbA) makes up 97-98% of normal adult hemoglobin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Factor VIII known as?",
+    "o": [
+      "Antihemophilic Factor",
+      "Stable Factor",
+      "Christmas Factor",
+      "Stuart-Prower Factor"
+    ],
+    "a": 0,
+    "e": "Factor VIII is the Antihemophilic Factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Factor IX known as?",
+    "o": [
+      "Hageman Factor",
+      "Fibrin Stabilizing Factor",
+      "Christmas Factor",
+      "Labile Factor"
+    ],
+    "a": 2,
+    "e": "Factor IX is known as the Christmas Factor or PTC."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the thymus located according to the diagram?",
+    "o": [
+      "Above the heart",
+      "Below the diaphragm",
+      "Behind the stomach",
+      "In the neck"
+    ],
+    "a": 0,
+    "e": "The thymus is located above the heart, near the trachea."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the liver during a severe hemolytic disease of the newborn?",
+    "o": [
+      "Cirrhosis",
+      "Hepatosplenomegaly",
+      "Atrophy",
+      "Nothing"
+    ],
+    "a": 1,
+    "e": "Postnatal complications of HDN include hepatosplenomegaly (enlargement of liver and spleen)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What percentage of white blood cells do basophils constitute?",
+    "o": [
+      "Less than 1%",
+      "1-4%",
+      "4-11%",
+      "60-70%"
+    ],
+    "a": 0,
+    "e": "Basophils make up less than 1% of blood leukocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which immunoglobulins do basophils have receptors for?",
+    "o": [
+      "IgA",
+      "IgG",
+      "IgM",
+      "IgE"
+    ],
+    "a": 3,
+    "e": "Basophils contain receptors for immunoglobulin E (IgE)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What kind of granules are found in eosinophils?",
+    "o": [
+      "Acidophilic (red) granules",
+      "Basophilic (blue) granules",
+      "Neutrophilic (purple) granules",
+      "No granules"
+    ],
+    "a": 0,
+    "e": "Eosinophils have acidophilic (red) granules with digest enzymes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which condition can lead to hemolytic anemia?",
+    "o": [
+      "Iron deficiency",
+      "Malaria and septicemia",
+      "Vitamin B12 deficiency",
+      "Acute blood loss"
+    ],
+    "a": 1,
+    "e": "Infections like malaria and septicemia cause hemolytic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a major function of the spleen's red pulp?",
+    "o": [
+      "Produce antibodies",
+      "Destroy worn-out RBCs",
+      "Mature T cells",
+      "Filter lymph"
+    ],
+    "a": 1,
+    "e": "The spleen's red pulp consists of sinuses and destroys worn-out RBCs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormones does the thymus secrete to mature T lymphocytes?",
+    "o": [
+      "Thyroxine and Triiodothyronine",
+      "Thymopoietin and Thymosins",
+      "Cortisol and Aldosterone",
+      "Erythropoietin and Thrombopoietin"
+    ],
+    "a": 1,
+    "e": "Thymus secretes thymopoietin and thymosins to stimulate development of T lymphocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "What forms the 'Waldeyer's Ring'?",
+    "o": [
+      "Lymph nodes in the neck",
+      "Groups of tonsils in oral cavity & nasopharynx",
+      "Peyer's patches in the intestine",
+      "Valves in the lymphatic vessels"
+    ],
+    "a": 1,
+    "e": "Tonsils (pharyngeal, tubal, palatine, lingual) form Waldeyer's Ring in the oral cavity & nasopharynx."
+  },
+  {
+    "t": "MCQ",
+    "q": "How long do monocytes typically remain in the blood before migrating to tissues?",
+    "o": [
+      "Few hours",
+      "24 hours",
+      "8-12 days",
+      "120 days"
+    ],
+    "a": 1,
+    "e": "Monocytes remain in blood for 24 hrs after which they migrate to tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the half-life of a neutrophil in the blood?",
+    "o": [
+      "6 hours",
+      "24 hours",
+      "8 days",
+      "120 days"
+    ],
+    "a": 0,
+    "e": "Neutrophils have a plasma half-life of 6 hrs, then migrate to tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor is also known as Stuart-Prower Factor?",
+    "o": [
+      "Factor V",
+      "Factor VII",
+      "Factor X",
+      "Factor XII"
+    ],
+    "a": 2,
+    "e": "Factor X is the Stuart-Prower Factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor activates Factor XI in the intrinsic pathway?",
+    "o": [
+      "Factor Xa",
+      "Factor VIIa",
+      "Factor XIIa",
+      "Thrombin"
+    ],
+    "a": 2,
+    "e": "Factor XIIa activates Factor XI in the intrinsic pathway."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the role of Kininogen in the intrinsic pathway?",
+    "o": [
+      "Acts as a prothrombinase",
+      "Helps Kallikrein activate Factor XII",
+      "Cross-links fibrin",
+      "Inhibits plasmin"
+    ],
+    "a": 1,
+    "e": "Kininogen acts with Kallikrein to activate Factor XII into XIIa."
+  },
+  {
+    "t": "MCQ",
+    "q": "What causes the aggregation of platelets to the damaged blood vessel?",
+    "o": [
+      "Thrombin",
+      "Fibrinogen",
+      "ADP and Thromboxane A2",
+      "Kallikrein"
+    ],
+    "a": 2,
+    "e": "ADP attracts platelets, and Thromboxane A2 promotes platelet aggregation and degranulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which white blood cells are completely agranular?",
+    "o": [
+      "Eosinophils and basophils",
+      "Neutrophils and monocytes",
+      "Monocytes and lymphocytes",
+      "Lymphocytes and eosinophils"
+    ],
+    "a": 2,
+    "e": "Agranulocytic types are divided into Monocytes and Lymphocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of the germinal centers in lymph nodes?",
+    "o": [
+      "Erythropoiesis",
+      "Lymphocyte proliferation and differentiation",
+      "Fat digestion",
+      "Platelet storage"
+    ],
+    "a": 1,
+    "e": "The germinal centers are sites of lymphocyte proliferation and differentiation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What condition causes macrocytic, hypochromic RBCs?",
+    "o": [
+      "Iron deficiency",
+      "Protein deficiency",
+      "Vitamin B12 deficiency",
+      "Folic acid deficiency"
+    ],
+    "a": 1,
+    "e": "Protein deficiency leads to macrocytic, hypochromic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What condition causes megaloblastic, hypochromic RBCs?",
+    "o": [
+      "Iron deficiency",
+      "Protein deficiency",
+      "Vitamin B12 deficiency",
+      "Folic acid deficiency"
+    ],
+    "a": 3,
+    "e": "Folic acid deficiency leads to megaloblastic, hypochromic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which component makes up 0.9% of formed elements?",
+    "o": [
+      "Erythrocytes",
+      "Leukocytes and platelets",
+      "Plasma proteins",
+      "Water"
+    ],
+    "a": 1,
+    "e": "Leukocytes and platelets make up 0.9% of the formed elements."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which is the smallest type of lymphocyte?",
+    "o": [
+      "2-4 µm",
+      "6-8 µm",
+      "10-12 µm",
+      "15-18 µm"
+    ],
+    "a": 1,
+    "e": "There are small lymphocytes with a diameter of 6-8 µm."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does a mature erythrocyte lack that prevents it from reproducing?",
+    "o": [
+      "Hemoglobin",
+      "Cell membrane",
+      "Cytoplasm",
+      "Nucleus"
+    ],
+    "a": 3,
+    "e": "RBCs are non-nucleated and cannot reproduce."
+  },
+  {
+    "t": "MCQ",
+    "q": "What structure of the RBC allows it to pass easily through small vessels?",
+    "o": [
+      "Spherical shape",
+      "Rigid cytoskeleton",
+      "Ability to bend around its thin center",
+      "Absence of hemoglobin"
+    ],
+    "a": 2,
+    "e": "It can bend around its thin center, altering its size and enabling it to pass easily through small vessels."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal hemoglobin range for males?",
+    "o": [
+      "10-14 g/dL",
+      "12-16 g/dL",
+      "13-18 g/dL",
+      "15-20 g/dL"
+    ],
+    "a": 2,
+    "e": "The mean hemoglobin for males is 13-18 g/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens when Rh-positive blood is mistakenly transfused into an Rh-negative person for the SECOND time?",
+    "o": [
+      "No reaction",
+      "Slow antibody production",
+      "Transfusion reaction with hemolysis",
+      "The blood type changes"
+    ],
+    "a": 2,
+    "e": "A second transfusion, when anti-Rh antibodies are already present, leads to a transfusion reaction with hemolysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ releases erythropoietin?",
+    "o": [
+      "Liver",
+      "Spleen",
+      "Kidney",
+      "Bone marrow"
+    ],
+    "a": 2,
+    "e": "Kidney cells release erythropoietin into the blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood acts as a transport medium for hormones secreted by which type of glands?",
+    "o": [
+      "Exocrine glands",
+      "Endocrine glands",
+      "Apocrine glands",
+      "Salivary glands"
+    ],
+    "a": 1,
+    "e": "Hormones which are secreted by ductless (endocrine) glands are released directly into the blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which property of blood allows it to maintain the thermoregulatory mechanism in the body?",
+    "o": [
+      "High viscosity",
+      "High specific heat",
+      "Slightly alkaline pH",
+      "Presence of leukocytes"
+    ],
+    "a": 1,
+    "e": "Because of the high specific heat of blood, it is responsible for maintaining the thermoregulatory mechanism in the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "During starvation or fluid loss, which of the following substances stored in the blood are taken up by tissues?",
+    "o": [
+      "Hemoglobin and Iron",
+      "Urea and Creatinine",
+      "Water, proteins, glucose, sodium, and potassium",
+      "Fibrinogen and Plasmin"
+    ],
+    "a": 2,
+    "e": "Water and some important substances like proteins, glucose, sodium and potassium are present in the blood and taken by the tissues during conditions like starvation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal RBC count in females?",
+    "o": [
+      "4.3 to 5.2 million",
+      "4.8 to 5.4 million",
+      "5.0 to 5.8 million",
+      "5.5 to 6.2 million"
+    ],
+    "a": 0,
+    "e": "Normal Range for RBCs is 5 to 5.8 million in male, and 4.3 to 5.2 million in female."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the mean temperature of blood?",
+    "o": [
+      "37.0 °C (98.6 °F)",
+      "37.5 °C (99.5 °F)",
+      "38.0 °C (100.4 °F)",
+      "38.5 °C (101.3 °F)"
+    ],
+    "a": 2,
+    "e": "The mean temperature of blood is 38 °C (100.4 °F)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal osmolarity range of blood?",
+    "o": [
+      "250-270 mOsm/L",
+      "280-296 mOsm/L",
+      "300-320 mOsm/L",
+      "320-350 mOsm/L"
+    ],
+    "a": 1,
+    "e": "The osmolarity of blood is 280-296 mOsm/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal blood volume in a newborn baby?",
+    "o": [
+      "250 ml",
+      "450 ml",
+      "650 ml",
+      "850 ml"
+    ],
+    "a": 1,
+    "e": "In a newborn baby, the blood volume is 450 ml."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which stem cell gives rise to platelets?",
+    "o": [
+      "Proerythroblast",
+      "Megakaryoblast",
+      "Myeloblast",
+      "Monoblast"
+    ],
+    "a": 1,
+    "e": "According to the hemopoiesis diagram, Hemocytoblasts differentiate into Megakaryoblasts, which become Megakaryocytes and then Platelets."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which progenitor cell directly gives rise to Basophils, Neutrophils, and Eosinophils?",
+    "o": [
+      "Monoblast",
+      "Myeloblast",
+      "Proerythroblast",
+      "T progenitor"
+    ],
+    "a": 1,
+    "e": "The Myeloblast lineage gives rise to Basophils, Neutrophils, and Eosinophils."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cell differentiates into a Plasma cell?",
+    "o": [
+      "Monocyte",
+      "T lymphocyte",
+      "B lymphocyte",
+      "Macrophage"
+    ],
+    "a": 2,
+    "e": "According to the hemopoiesis diagram, B lymphocytes differentiate into Plasma cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does erythropoiesis mainly occur during the middle trimester of gestation?",
+    "o": [
+      "Yolk sac",
+      "Liver, spleen, and lymph nodes",
+      "Bone marrow of all bones",
+      "Kidneys"
+    ],
+    "a": 1,
+    "e": "During the middle trimester, erythropoiesis occurs mainly in the liver, spleen, & lymph nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does erythropoiesis mainly occur in adults?",
+    "o": [
+      "Shafts of long bones",
+      "Marrow of the sternum, ribs, vertebral processes, and skull bones",
+      "Liver and spleen",
+      "Lymph nodes"
+    ],
+    "a": 1,
+    "e": "In adults, erythropoiesis occurs mainly in the marrow of the sternum, ribs, vertebral processes, and skull bones."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which component competes with oxygen for binding to hemoglobin, causing the release of O2 to tissues?",
+    "o": [
+      "Nitrogen",
+      "Glucose",
+      "2,3-DPG",
+      "Carbon monoxide"
+    ],
+    "a": 2,
+    "e": "H+ & 2,3DPG compete with O2 for binding with Hb causing release of O2 to tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the affinity of hemoglobin for carbon monoxide compared to its affinity for oxygen?",
+    "o": [
+      "Lower",
+      "Much greater",
+      "Equal",
+      "Zero"
+    ],
+    "a": 1,
+    "e": "CO affinity to Hb is greater than O2 & is very stable. Hemoglobin's affinity for O2 is much lower than its affinity for carbon monoxide."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the average normal hemoglobin content in the blood of women?",
+    "o": [
+      "12 g/dL",
+      "14 g/dL",
+      "16 g/dL",
+      "18 g/dL"
+    ],
+    "a": 1,
+    "e": "The average normal hemoglobin content of blood is 14 g/dL in women."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the total mass of hemoglobin in a normal 70-kg man?",
+    "o": [
+      "500 g",
+      "700 g",
+      "900 g",
+      "1200 g"
+    ],
+    "a": 2,
+    "e": "In the body of a 70-kg man, there are about 900 g of hemoglobin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the globin portion of hemoglobin during catabolism?",
+    "o": [
+      "It is excreted in bile",
+      "It is broken into amino acids in the liver",
+      "It is converted into bilirubin",
+      "It is transformed into urobilinogen"
+    ],
+    "a": 1,
+    "e": "During Hb catabolism, Globin will be broken into amino acids in the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is insoluble bilirubin transported in the circulation to the liver?",
+    "o": [
+      "Attached to globin",
+      "Attached to albumin",
+      "As free bilirubin",
+      "As urobilinogen"
+    ],
+    "a": 1,
+    "e": "The diagram shows 'Bilirubin-albumin' in the circulation being transported to the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "A person with blood type A can receive blood from which of the following blood types?",
+    "o": [
+      "A and AB",
+      "A and O",
+      "B and O",
+      "AB and O"
+    ],
+    "a": 1,
+    "e": "A person with Type A blood can have A or O blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following blood types can a person with Type AB blood receive?",
+    "o": [
+      "Only A or B",
+      "Only AB",
+      "Only O",
+      "Any type of blood"
+    ],
+    "a": 3,
+    "e": "Type AB blood can have any type of blood (Is the universal recipient)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of eosinophils?",
+    "o": [
+      "Phagocytosis of bacteria",
+      "Detoxification of foreign proteins in allergic conditions",
+      "Release of histamine",
+      "Production of antibodies"
+    ],
+    "a": 1,
+    "e": "Eosinophils mainly detoxify foreign proteins as in allergic conditions."
+  },
+  {
+    "t": "MCQ",
+    "q": "How long do eosinophils remain in the blood before migrating to tissues?",
+    "o": [
+      "A few hours",
+      "6 hours",
+      "8-12 hours",
+      "24 hours"
+    ],
+    "a": 2,
+    "e": "Eosinophils remain in the blood 8-12 hrs, then migrate to tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cell type increases during the healing process due to its heparin content?",
+    "o": [
+      "Neutrophils",
+      "Eosinophils",
+      "Basophils",
+      "Lymphocytes"
+    ],
+    "a": 2,
+    "e": "Basophils contain heparin (anticoagulant) so they increase in the healing process."
+  },
+  {
+    "t": "MCQ",
+    "q": "What size are typical basophils?",
+    "o": [
+      "6-8 µm",
+      "12-15 µm",
+      "18 µm",
+      "20-25 µm"
+    ],
+    "a": 1,
+    "e": "There are about 12-15 µm basophils."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do a few lymphocytes originate at birth?",
+    "o": [
+      "Liver",
+      "Spleen",
+      "Bone marrow",
+      "Lymph nodes"
+    ],
+    "a": 2,
+    "e": "At birth, few lymphocytes originate in bone marrow."
+  },
+  {
+    "t": "MCQ",
+    "q": "What do neutrophils and macrophages project during phagocytosis to enclose a particle?",
+    "o": [
+      "Cilia",
+      "Flagella",
+      "Pseudopodia",
+      "Microvilli"
+    ],
+    "a": 2,
+    "e": "The cell projects pseudopodia in all directions around the particle during phagocytosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organelle in phagocytes fuses with the phagocytic vesicle to empty digestive enzymes?",
+    "o": [
+      "Mitochondria",
+      "Golgi apparatus",
+      "Lysosome",
+      "Endoplasmic reticulum"
+    ],
+    "a": 2,
+    "e": "Lysosomes and other cytoplasmic granules fuse with the phagocytic vesicle, emptying digestive enzymes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which WBC type has lysosomes containing large amounts of lipases?",
+    "o": [
+      "Neutrophils",
+      "Macrophages (Monocytes)",
+      "Eosinophils",
+      "Lymphocytes"
+    ],
+    "a": 1,
+    "e": "Lysosomes of macrophages (not of neutrophils) contain large amounts of lipases, which digest thick lipid membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the total combination of monocytes, mobile macrophages, fixed tissue macrophages, and specialized endothelial cells called?",
+    "o": [
+      "Immune System",
+      "Reticulo-Endothelial System (RES)",
+      "Lymphatic System",
+      "Hemopoietic System"
+    ],
+    "a": 1,
+    "e": "This total combination is called the reticuloendothelial system (RES)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of the glycoprotein coat on the surface of platelets?",
+    "o": [
+      "Binds oxygen",
+      "Repulses adherence to normal endothelium but causes adherence to injured areas",
+      "Causes vasodilation",
+      "Releases histamine"
+    ],
+    "a": 1,
+    "e": "A coat of glycoproteins repulses adherence to normal endothelium, but causes adherence to injured areas of the vessel wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which component of the platelet membrane activates multiple stages in the clotting process?",
+    "o": [
+      "Glycoproteins",
+      "Phospholipids",
+      "Cholesterol",
+      "Actin and myosin"
+    ],
+    "a": 1,
+    "e": "Platelets contain large amounts of phospholipids that activate multiple stages in the clotting process."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the first step in Hemostasis when blood vessels are damaged?",
+    "o": [
+      "Formation of Platelets Plug",
+      "Vascular Spasm",
+      "Fibrin Clot Formation",
+      "Fibrinolysis"
+    ],
+    "a": 1,
+    "e": "Vascular Spasm (vasoconstriction) is the first action described in hemostasis, reducing blood loss."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which chemical substance produced by platelets helps cause vascular spasm?",
+    "o": [
+      "Plasmin",
+      "Heparin",
+      "Serotonin",
+      "Histamine"
+    ],
+    "a": 2,
+    "e": "Chemical substances like serotonin produced by platelets that aggregate on damaged blood vessel cause vascular spasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substance released by platelets attracts MORE platelets to the area?",
+    "o": [
+      "Serotonin",
+      "ADP",
+      "Thromboxane A2",
+      "Calcium ions"
+    ],
+    "a": 1,
+    "e": "ADP attracts more platelets to the area."
+  },
+  {
+    "t": "MCQ",
+    "q": "What role does Thromboxane A2 play during the formation of a platelet plug?",
+    "o": [
+      "It dissolves the clot",
+      "It repels platelets",
+      "It promotes platelet aggregation and degranulation",
+      "It converts fibrinogen to fibrin"
+    ],
+    "a": 2,
+    "e": "Thromboxane A2 promotes platelet aggregation and degranulation, forming the platelet plug."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor from active platelets initiates the intrinsic mechanism of coagulation?",
+    "o": [
+      "Factor III",
+      "Factor VII",
+      "Factor X",
+      "Factor XII"
+    ],
+    "a": 3,
+    "e": "Factor XII from active platelets will activate factor XI, thus initiating the intrinsic mechanism."
+  },
+  {
+    "t": "MCQ",
+    "q": "Damaged tissue releases Factor III, which activates which factor to initiate the extrinsic mechanism?",
+    "o": [
+      "Factor V",
+      "Factor VII",
+      "Factor IX",
+      "Factor XI"
+    ],
+    "a": 1,
+    "e": "Damaged tissue releases factor III, which with the aid of Ca++ will activate factor VII, thus initiating the extrinsic mechanism."
+  },
+  {
+    "t": "MCQ",
+    "q": "What converts fibrinogen into a loose mesh of fibrin?",
+    "o": [
+      "Prothrombinase",
+      "Prothrombin",
+      "Thrombin",
+      "Plasmin"
+    ],
+    "a": 2,
+    "e": "Fibrinogen is activated by thrombin to form fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which clotting factor causes the formation of covalent cross links to convert fibrin into a dense aggregation of fibers?",
+    "o": [
+      "Factor V",
+      "Factor X",
+      "Factor XII",
+      "Factor XIII"
+    ],
+    "a": 3,
+    "e": "Factor XIII causes formation of covalent cross links, which convert fibrin to a dense aggregation of fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the common name for Clotting Factor V?",
+    "o": [
+      "Stable Factor",
+      "Labile Factor",
+      "Christmas Factor",
+      "Hageman Factor"
+    ],
+    "a": 1,
+    "e": "Factor V is known as the Labile Factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the common name for Clotting Factor VII?",
+    "o": [
+      "Stable Factor",
+      "Antihemophilic Factor",
+      "Stuart-Prower Factor",
+      "Hageman Factor"
+    ],
+    "a": 0,
+    "e": "Factor VII is known as the Stable Factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the common name for Clotting Factor IX?",
+    "o": [
+      "Antihemophilic Factor",
+      "Christmas Factor (PTC)",
+      "Stuart-Prower Factor",
+      "Plasma Thromboplastin Antecedent (PTA)"
+    ],
+    "a": 1,
+    "e": "Factor IX is the Christmas Factor, or Plasma Thromboplastin Component (PTC)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the common name for Clotting Factor XI?",
+    "o": [
+      "Stuart-Prower Factor",
+      "Plasma Thromboplastin Antecedent (PTA)",
+      "Hageman Factor",
+      "Fibrin Stabilizing Factor"
+    ],
+    "a": 1,
+    "e": "Factor XI is the Plasma Thromboplastin Antecedent (PTA)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the common name for Clotting Factor XII?",
+    "o": [
+      "Labile Factor",
+      "Antihemophilic Factor",
+      "Hageman Factor",
+      "Fibrin Stabilizing Factor"
+    ],
+    "a": 2,
+    "e": "Factor XII is the Hageman Factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "During fibrinolysis, Factor XII catalyzes the formation of which plasma enzyme?",
+    "o": [
+      "Thrombin",
+      "Kallikrein",
+      "Plasminogen",
+      "Prothrombinase"
+    ],
+    "a": 1,
+    "e": "Factor XII also catalyzes the formation of a plasma enzyme (kallikrein)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of Plasmin in the blood?",
+    "o": [
+      "Forms a clot",
+      "Causes vasoconstriction",
+      "Breaks down fibrin molecules to dissolve the clot",
+      "Activates Factor X"
+    ],
+    "a": 2,
+    "e": "Plasmin breaks down fibrin molecules & therefore the clot into smaller pieces."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the fibrinolytic pathway, what is the role of the positive feedback loop?",
+    "o": [
+      "Kallikrein promotes more plasminogen",
+      "Plasmin directly promotes the formation of more kallikrein",
+      "Factor XII inhibits kallikrein",
+      "Fibrin degradation products activate thrombin"
+    ],
+    "a": 1,
+    "e": "Plasmin directly promotes the formation of more kallikrein, creating a positive feedback loop."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fluid that is lost from capillaries and accumulates in interstitial spaces is returned to the blood by which system?",
+    "o": [
+      "Digestive system",
+      "Endocrine system",
+      "Lymphatic system",
+      "Respiratory system"
+    ],
+    "a": 2,
+    "e": "The lymphatic system carries fluid lost from capillaries and recycles excess tissue fluid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does lymph ultimately re-enter the blood circulation?",
+    "o": [
+      "Through the aorta",
+      "In the right lymphatic & thoracic ducts",
+      "Through the pulmonary vein",
+      "Through the hepatic portal vein"
+    ],
+    "a": 1,
+    "e": "Fluid returns to the blood in the right lymphatic & thoracic ducts."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do the walls of lymphatic vessels control fluid movement?",
+    "o": [
+      "They pump fluid actively",
+      "They act as one-way valves, only letting fluid enter",
+      "They act as two-way osmotic membranes",
+      "They are completely impermeable"
+    ],
+    "a": 1,
+    "e": "The walls of lymphatic vessels act as one-way valves, only letting fluid enter."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical length of a lymph node?",
+    "o": [
+      "1 to 2 mm",
+      "1 to 2 cm",
+      "5 to 10 cm",
+      "10 to 15 cm"
+    ],
+    "a": 1,
+    "e": "Lymph nodes are small, bean-shaped structures. They are usually 1 to 2 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where in the body are lymph nodes NOT found?",
+    "o": [
+      "Neck and armpits",
+      "Brain and spinal cord",
+      "Chest and abdomen",
+      "Groin and legs"
+    ],
+    "a": 1,
+    "e": "You have hundreds of lymph nodes, found all over your body, except in your brain and spinal cord."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens inside a lymph node when you have an infection?",
+    "o": [
+      "Erythrocytes multiply",
+      "Lymphocytes multiply, causing the node to swell",
+      "The node shrinks",
+      "The node stops filtering lymph"
+    ],
+    "a": 1,
+    "e": "If you have an infection, the lymphocytes multiply inside your lymph nodes, causing them to swell."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tonsil is described as a single tonsil located in the nasopharynx?",
+    "o": [
+      "Palatine tonsil",
+      "Lingual tonsil",
+      "Pharyngeal tonsil",
+      "Tubal tonsil"
+    ],
+    "a": 2,
+    "e": "The three groups of tonsils are palatine tonsils, lingual tonsils, & a single pharyngeal tonsil."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tissue in the spleen consists of sinuses and destroys worn-out RBCs?",
+    "o": [
+      "White pulp",
+      "Yellow pulp",
+      "Red pulp",
+      "Capsule"
+    ],
+    "a": 2,
+    "e": "Red pulp consists of sinuses & destroys worn-out RBC."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary cellular component of the white pulp in the spleen?",
+    "o": [
+      "Erythrocytes and platelets",
+      "Lymphocytes and macrophages",
+      "Megakaryocytes",
+      "Neutrophils and eosinophils"
+    ],
+    "a": 1,
+    "e": "White pulp consists primarily of lymphocytes & macrophages."
+  },
+  {
+    "t": "MCQ",
+    "q": "What hormones are secreted by the Thymus to stimulate the development of T lymphocytes?",
+    "o": [
+      "Thymopoietin and Thymosins",
+      "Erythropoietin and Thrombopoietin",
+      "Cortisol and Aldosterone",
+      "Thyroxine and Calcitonin"
+    ],
+    "a": 0,
+    "e": "Thymus secretes 2 Hs, thymopoietin & thymosins, which stimulate development & activity of T lymphocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the classification of anemia, what morphology of RBC is seen with chronic hemorrhage?",
+    "o": [
+      "Normocytic, normochromic",
+      "Microcytic, hypochromic",
+      "Macrocytic, hypochromic",
+      "Megaloblastic, hypochromic"
+    ],
+    "a": 1,
+    "e": "Chronic hemorrhage causes microcytic, hypochromic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Burns, malaria, and penicillin drugs can all lead to which category of anemia?",
+    "o": [
+      "Hemorrhagic anemia",
+      "Hemolytic anemia",
+      "Nutrition deficiency anemia",
+      "Aplastic anemia"
+    ],
+    "a": 1,
+    "e": "Burns, infections (malaria), and drugs (penicillin) are listed under causes of Hemolytic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Isoagglutinins, such as anti-Rh, are listed as a cause of which type of anemia?",
+    "o": [
+      "Nutrition deficiency anemia",
+      "Aplastic anemia",
+      "Hemolytic anemia",
+      "Anemia of chronic diseases"
+    ],
+    "a": 2,
+    "e": "Isoagglutinins - anti-Rh are listed under causes for Hemolytic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Sickle cell anemia and Thalassemia fall under which major classification of anemia?",
+    "o": [
+      "Hemorrhagic anemia",
+      "Hemolytic anemia (Hereditary disorders)",
+      "Nutrition deficiency anemia",
+      "Anemia of chronic diseases"
+    ],
+    "a": 1,
+    "e": "Sickle cell anemia and Thalassemia are listed under Hereditary disorders as a subcategory of Hemolytic anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the RBC morphology associated with Sickle cell anemia?",
+    "o": [
+      "Small, irregular and hypochromic",
+      "Sickle shape and hypochromic",
+      "Macrocytic and normochromic",
+      "Normocytic, normochromic"
+    ],
+    "a": 1,
+    "e": "Sickle cell anemia leads to a sickle shape and hypochromic RBC morphology."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the RBC morphology in Aplastic anemia?",
+    "o": [
+      "Microcytic, hypochromic",
+      "Macrocytic, hypochromic",
+      "Megaloblastic, hypochromic",
+      "Normocytic, normochromic"
+    ],
+    "a": 3,
+    "e": "Aplastic anemia caused by bone marrow disorder has normocytic, normochromic RBCs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following conditions is a cause of 'Anemia of chronic diseases'?",
+    "o": [
+      "Vitamin B12 deficiency",
+      "Lead poisoning",
+      "Chronic renal failure",
+      "Acute blood loss"
+    ],
+    "a": 2,
+    "e": "Chronic renal failure is listed as a cause under Anemia of chronic diseases."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood component transports products of fat digestion?",
+    "o": [
+      "Erythrocytes",
+      "Lymphatic system",
+      "Platelets",
+      "Basophils"
+    ],
+    "a": 1,
+    "e": "The Lymphatic System transports products of fat digestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "What do megakaryocytes do?",
+    "o": [
+      "They perform phagocytosis",
+      "They transport oxygen",
+      "They fragment into minute platelets",
+      "They differentiate into T cells"
+    ],
+    "a": 2,
+    "e": "Megakaryocytes are large cells which fragment into minute platelets either in bone marrow or after entering blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "What stimulates the conversion of Kallikrein from Prekallikrein?",
+    "o": [
+      "Factor Xa",
+      "Factor XII",
+      "Thrombin",
+      "Plasminogen"
+    ],
+    "a": 1,
+    "e": "Factor XII catalyzes formation of a plasma enzyme (kallikrein)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the breakdown of globin into amino acids primarily occur?",
+    "o": [
+      "Spleen",
+      "Kidneys",
+      "Liver",
+      "Intestines"
+    ],
+    "a": 2,
+    "e": "Globin will be broken into amino acids in the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to a portion of urobilinogen after it is transformed in the small intestine?",
+    "o": [
+      "It binds with oxygen",
+      "It is reabsorbed to be re-excreted with bile",
+      "It becomes a red blood cell",
+      "It is exhaled through the lungs"
+    ],
+    "a": 1,
+    "e": "Some urobilinogen is absorbed to be re-excreted again with bile."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following describes the shape of a normal blood platelet?",
+    "o": [
+      "Spherical",
+      "Biconcave",
+      "Disk shaped",
+      "Kidney shaped"
+    ],
+    "a": 2,
+    "e": "Thrombocytes (Platelets) are minute structures, with a regular shape (disk shaped)."
+  }
+]
+

@@ -1,0 +1,902 @@
+[
+  {
+    "t": "TF",
+    "q": "Blood is classified as a fluid connective tissue.",
+    "a": true,
+    "e": "True. Blood is a fluid connective tissue that circulates continually around the body."
+  },
+  {
+    "t": "TF",
+    "q": "Venous blood is purple red because it contains more oxygen than arterial blood.",
+    "a": false,
+    "e": "False. Venous blood is purple red because of more CO2, while arterial blood is scarlet red because of more O2."
+  },
+  {
+    "t": "TF",
+    "q": "The average volume of blood in a normal adult is approximately 5 Liters.",
+    "a": true,
+    "e": "True. The average volume of blood in a normal adult is 5 L."
+  },
+  {
+    "t": "TF",
+    "q": "Blood accounts for about 15% of the body weight in a normal young healthy adult.",
+    "a": false,
+    "e": "False. It is about 8% of the body weight in a normal young healthy adult weighing about 70 kg."
+  },
+  {
+    "t": "TF",
+    "q": "The normal pH of blood is slightly acidic, ranging from 6.35 to 6.45.",
+    "a": false,
+    "e": "False. Blood is slightly alkaline and its pH in normal conditions is 7.4 (Ranges from 7.35 to 7.45)."
+  },
+  {
+    "t": "TF",
+    "q": "Blood is five times more viscous than water mainly due to red blood cells and plasma proteins.",
+    "a": true,
+    "e": "True. Blood is five times more viscous than water, mainly due to red blood cells and plasma proteins."
+  },
+  {
+    "t": "TF",
+    "q": "Blood transports hormones directly from exocrine glands to their target organs.",
+    "a": false,
+    "e": "False. Hormones which are secreted by ductless (endocrine) glands are released directly into the blood."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma proteins and hemoglobin act as buffers to help regulate acid-base balance.",
+    "a": true,
+    "e": "True. Plasma proteins and hemoglobin act as buffers and help in regulation of acid-base balance."
+  },
+  {
+    "t": "TF",
+    "q": "Serum contains all the constituents of plasma, including fibrinogen.",
+    "a": false,
+    "e": "False. Serum contains all the other constituents of plasma except fibrinogen."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma is a pale yellow colloidal solution containing 91 to 92% water.",
+    "a": true,
+    "e": "True. Plasma is a pale yellow colloidal solution that contains 91 to 92% of water."
+  },
+  {
+    "t": "TF",
+    "q": "Albumins form 60-80% of plasma proteins and are most important in maintaining osmotic balance.",
+    "a": true,
+    "e": "True. Albumins form 60-80% of plasma proteins and are most important in maintaining osmotic balance."
+  },
+  {
+    "t": "TF",
+    "q": "Albumins are primarily produced by the kidneys.",
+    "a": false,
+    "e": "False. Albumins are produced by the liver."
+  },
+  {
+    "t": "TF",
+    "q": "Gamma globulins are immunoglobulins produced by lymphocytes.",
+    "a": true,
+    "e": "True. Gamma globulins are immunoglobulins (IgG, or antibodies) produced by lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "Fibrinogen is an important clotting protein produced by the spleen.",
+    "a": false,
+    "e": "False. Fibrinogen is important in clotting and is produced by the liver."
+  },
+  {
+    "t": "TF",
+    "q": "Hematocrit is the percentage by volume of erythrocytes when blood is centrifuged.",
+    "a": true,
+    "e": "True. Hematocrit is the percentage by volume of erythrocytes when blood is centrifuged."
+  },
+  {
+    "t": "TF",
+    "q": "The normal mean hematocrit for males is 37%-48%.",
+    "a": false,
+    "e": "False. The normal hematocrit for a male is 45%-52%, while for a female it is 37%-48%."
+  },
+  {
+    "t": "TF",
+    "q": "The mean salinity of blood is primarily due to NaCl and is about 0.9%.",
+    "a": true,
+    "e": "True. Mean salinity (mainly NaCl) is 0.9%."
+  },
+  {
+    "t": "TF",
+    "q": "The normal total WBC count ranges from 130,000 to 360,000 per microliter.",
+    "a": false,
+    "e": "False. The total WBC count is 5,000-10,000/µL, whereas 130,000-360,000/µL is the platelet count."
+  },
+  {
+    "t": "TF",
+    "q": "Hemopoietic stem cells in the bone marrow are also known as hemocytoblasts.",
+    "a": true,
+    "e": "True. Production of all types of blood cells comes from hemopoietic stem cells in the bone marrow, also identified as hemocytoblasts."
+  },
+  {
+    "t": "TF",
+    "q": "In the early weeks of the embryo, nucleated RBCs are primarily formed in the bone marrow.",
+    "a": false,
+    "e": "False. In the early few weeks of the embryo, nucleated RBCs are formed in the yolk sac."
+  },
+  {
+    "t": "TF",
+    "q": "Hypoxemia stimulates cells in the kidney to release erythropoietin.",
+    "a": true,
+    "e": "True. Hypoxia is detected by cells in the kidney, which release erythropoietin into the blood to stimulate erythropoiesis."
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells are nucleated and have an average lifespan of 60 days.",
+    "a": false,
+    "e": "False. RBCs are non-nucleated, cannot reproduce, and have an average lifespan of about 120 days."
+  },
+  {
+    "t": "TF",
+    "q": "The biconcave shape of an RBC increases its surface area for more rapid movement of gases.",
+    "a": true,
+    "e": "True. This shape increases their surface area making the movement of gases into & out of the erythrocyte more rapid."
+  },
+  {
+    "t": "TF",
+    "q": "Each red blood cell contains approximately 250 million molecules of hemoglobin.",
+    "a": true,
+    "e": "True. Each cell contains 250 million molecules of hemoglobin (Hb)."
+  },
+  {
+    "t": "TF",
+    "q": "RBCs contain an enzyme called carbonic anhydrase which is critical for transporting carbon dioxide.",
+    "a": true,
+    "e": "True. RBCs contain carbonic anhydrase, which is critical for the transport of carbon dioxide."
+  },
+  {
+    "t": "TF",
+    "q": "When an RBC is placed in a hypertonic solution, it swells and bursts.",
+    "a": false,
+    "e": "False. In a hypertonic solution, the RBC shrinks as fluid moves out."
+  },
+  {
+    "t": "TF",
+    "q": "Hemoglobin has a molecular weight of 64,450.",
+    "a": true,
+    "e": "True. Hemoglobin is a protein with a molecular weight of 64,450."
+  },
+  {
+    "t": "TF",
+    "q": "The iron at the center of the heme group in hemoglobin is in the ferric (Fe+3) state.",
+    "a": false,
+    "e": "False. Each chain is conjugated with a heme group that has an iron (ferrous Fe+2) at its center."
+  },
+  {
+    "t": "TF",
+    "q": "Normal adult hemoglobin A (HbA) consists of two alpha chains and two beta chains.",
+    "a": true,
+    "e": "True. Hemoglobin A is designated α2β2."
+  },
+  {
+    "t": "TF",
+    "q": "The alpha chains of hemoglobin contain 146 amino acid residues.",
+    "a": false,
+    "e": "False. The alpha chains each contain 141 amino acid residues, while the beta chains contain 146."
+  },
+  {
+    "t": "TF",
+    "q": "Hemoglobin A2 (HbA2) forms about 2.5% of adult hemoglobin and consists of two alpha and two delta chains.",
+    "a": true,
+    "e": "True. HbA2 forms about 2.5% of the hemoglobin, in which β chains are replaced by δ chains (α2δ2)."
+  },
+  {
+    "t": "TF",
+    "q": "Fetal hemoglobin (HbF) binds to oxygen much more slowly than adult hemoglobin (HbA).",
+    "a": false,
+    "e": "False. Fetal hemoglobin binds to O2 more rapidly than HbA."
+  },
+  {
+    "t": "TF",
+    "q": "The reaction of hemoglobin with oxygen is properly called oxygenation, not oxidation.",
+    "a": true,
+    "e": "True. The reaction Hb + O2 → HbO2 is called oxygenation (not oxidation)."
+  },
+  {
+    "t": "TF",
+    "q": "Carbon monoxide has a much lower affinity for hemoglobin than oxygen does.",
+    "a": false,
+    "e": "False. The affinity of hemoglobin for O2 is much lower than its affinity for carbon monoxide."
+  },
+  {
+    "t": "TF",
+    "q": "Methemoglobin is formed when ferrous iron (Fe+2) is oxidized to ferric iron (Fe+3).",
+    "a": true,
+    "e": "True. When blood is exposed to oxidizing agents, ferrous iron is converted to ferric iron, forming Methemoglobin."
+  },
+  {
+    "t": "MCQ",
+    "q": "A methemoglobin level of 10-25% in the blood typically causes cyanosis.",
+    "a": true,
+    "e": "True. 10-25% Methemoglobin causes Cyanosis."
+  },
+  {
+    "t": "TF",
+    "q": "Approximately 0.3 g of hemoglobin is destroyed and synthesized every hour in a 70-kg man.",
+    "a": true,
+    "e": "True. In a 70-kg man, 0.3 g of hemoglobin is destroyed and 0.3 g synthesized every hour."
+  },
+  {
+    "t": "TF",
+    "q": "During hemoglobin catabolism, globin is converted into bilirubin in the spleen.",
+    "a": false,
+    "e": "False. Globin will be broken into amino acids in the liver, whereas heme is converted into bilirubin."
+  },
+  {
+    "t": "TF",
+    "q": "Bilirubin is conjugated with glucuronic acid in the liver to become soluble.",
+    "a": true,
+    "e": "True. Heme is converted into insoluble bilirubin, transported to the liver, and conjugated with glucuronic acid to become soluble bilirubin."
+  },
+  {
+    "t": "TF",
+    "q": "Urobilinogen excreted in the feces gives feces its brown color.",
+    "a": true,
+    "e": "True. Some urobilinogen is excreted with feces (giving brown color of feces)."
+  },
+  {
+    "t": "TF",
+    "q": "The ABO blood group system is based on the presence or absence of agglutinins on the RBC membrane.",
+    "a": false,
+    "e": "False. The ABO blood group is based on the presence (or absence) of agglutinogens (antigens) on RBC membranes."
+  },
+  {
+    "t": "TF",
+    "q": "A person with blood type O lacks both A and B antigens on their erythrocytes.",
+    "a": true,
+    "e": "True. A person with neither agglutinogen A nor B has type O blood."
+  },
+  {
+    "t": "TF",
+    "q": "Individuals with type AB blood have both anti-A and anti-B antibodies in their plasma.",
+    "a": false,
+    "e": "False. Individuals with type AB blood have neither antibody in their plasma."
+  },
+  {
+    "t": "TF",
+    "q": "Rh-negative individuals naturally possess anti-Rh antibodies from birth.",
+    "a": false,
+    "e": "False. Rh-ve people do not have natural antibodies to the Rh antigen."
+  },
+  {
+    "t": "TF",
+    "q": "In Hemolytic Disease of the Newborn, the mother's Rh antibodies cross the placenta and destroy the fetus's Rh-positive RBCs.",
+    "a": true,
+    "e": "True. Rh antibodies from the mother cross the placenta, causing agglutination and hemolysis of fetal Rh+ RBCs."
+  },
+  {
+    "t": "TF",
+    "q": "Granular white blood cells are primarily produced in the lymph nodes.",
+    "a": false,
+    "e": "False. Granular white blood cells are produced in the bone marrow."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils are the most numerous white blood cells, making up 60-70% of leukocytes.",
+    "a": true,
+    "e": "True. Neutrophils are the most numerous WBC (60-70%)."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils typically have a single, spherical nucleus.",
+    "a": false,
+    "e": "False. Neutrophils have many-lobed nuclei (multilobulated) with 2-6 lobes."
+  },
+  {
+    "t": "TF",
+    "q": "Monocytes are the largest of all leukocytes and have a kidney-shaped nucleus.",
+    "a": true,
+    "e": "True. Monocytes are the largest of all leukocytes (18 microns) with a dark purple, kidney-shaped nucleus."
+  },
+  {
+    "t": "TF",
+    "q": "Eosinophils play a major role in detoxifying foreign proteins, such as in allergic conditions.",
+    "a": true,
+    "e": "True. The function of eosinophils is mainly detoxification of foreign proteins as in allergic conditions."
+  },
+  {
+    "t": "TF",
+    "q": "Eosinophils contain heparin, which acts as an anticoagulant during the healing process.",
+    "a": false,
+    "e": "False. Basophils contain heparin, while eosinophils contain plasminogen."
+  },
+  {
+    "t": "TF",
+    "q": "Basophils contain histamine and receptors for immunoglobulin E (IgE).",
+    "a": true,
+    "e": "True. Basophils contain histamine and receptors for immunoglobulin E (IgE)."
+  },
+  {
+    "t": "TF",
+    "q": "T lymphocytes originate and mature entirely in the bone marrow.",
+    "a": false,
+    "e": "False. T lymphocytes refer to the thymus (T), where they are matured."
+  },
+  {
+    "t": "TF",
+    "q": "Diapedesis is the process by which WBCs squeeze through the pores of blood capillaries.",
+    "a": true,
+    "e": "True. Diapedesis: WBCs can squeeze through pores of blood capillaries."
+  },
+  {
+    "t": "TF",
+    "q": "Chemotaxis refers to the cellular ingestion of an offending agent by a white blood cell.",
+    "a": false,
+    "e": "False. Chemotaxis is the process by which WBCs are attracted to inflamed tissue. Phagocytosis is the ingestion."
+  },
+  {
+    "t": "TF",
+    "q": "During phagocytosis, lysosomes fuse with the phagosome to empty digestive enzymes into the vesicle.",
+    "a": true,
+    "e": "True. Lysosomes come in contact with the phagocytic vesicle, fuse, and empty digestive enzymes into the vesicle."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils are more powerful phagocytes than macrophages.",
+    "a": false,
+    "e": "False. Macrophages (Monocytes) are more powerful phagocytes than Microphages (Neutrophils)."
+  },
+  {
+    "t": "TF",
+    "q": "Macrophages contain large amounts of lipases, enabling them to digest thick lipid membranes like those of the tuberculosis bacillus.",
+    "a": true,
+    "e": "True. Lysosomes of macrophages contain large amounts of lipases, which digest thick lipid membranes possessed by some bacteria such as tuberculosis bacillus."
+  },
+  {
+    "t": "TF",
+    "q": "Platelets are formed in the bone marrow from megakaryocytes.",
+    "a": true,
+    "e": "True. Platelets are formed in bone marrow from megakaryocytes."
+  },
+  {
+    "t": "TF",
+    "q": "Platelets possess a nucleus and can reproduce rapidly in the blood.",
+    "a": false,
+    "e": "False. Platelets do not have nuclei and cannot reproduce."
+  },
+  {
+    "t": "TF",
+    "q": "Platelets contain actin and myosin, which allow them to contract.",
+    "a": true,
+    "e": "True. Platelets can also contract (because they contain actin & myosin)."
+  },
+  {
+    "t": "TF",
+    "q": "The first stage of hemostasis is the formation of a platelet plug.",
+    "a": false,
+    "e": "False. The first stage is Vascular Spasm (vasoconstriction)."
+  },
+  {
+    "t": "TF",
+    "q": "Serotonin produced by platelets causes vasodilation to increase blood flow to a wound.",
+    "a": false,
+    "e": "False. Serotonin produced by platelets causes vasoconstriction to reduce blood loss."
+  },
+  {
+    "t": "TF",
+    "q": "Platelets adhere to the exposed collagen fibers of a damaged blood vessel wall.",
+    "a": true,
+    "e": "True. Platelets adhere to the exposed collagen fibers of a vessel wall, forming a platelet plug."
+  },
+  {
+    "t": "TF",
+    "q": "Thromboxane A2 promotes platelet aggregation and degranulation.",
+    "a": true,
+    "e": "True. Thromboxane A2 promotes platelet aggregation, degranulation, promoting formation of a platelet plug."
+  },
+  {
+    "t": "TF",
+    "q": "The extrinsic mechanism of coagulation is initiated by Factor XII from active platelets.",
+    "a": false,
+    "e": "False. The extrinsic mechanism is initiated by Factor III (tissue factor) from damaged tissue. Factor XII initiates the intrinsic mechanism."
+  },
+  {
+    "t": "TF",
+    "q": "Prothrombin is activated by prothrombinase to form thrombin.",
+    "a": true,
+    "e": "True. Prothrombin is activated by prothrombinase to form thrombin."
+  },
+  {
+    "t": "TF",
+    "q": "Thrombin activates fibrinogen to form fibrin.",
+    "a": true,
+    "e": "True. Fibrinogen is activated by thrombin to form fibrin, which forms the clot."
+  },
+  {
+    "t": "TF",
+    "q": "Factor XIII converts fibrin into fibrinogen.",
+    "a": false,
+    "e": "False. Factor XIII causes the formation of covalent cross links, which convert fibrin to a dense aggregation of fibers."
+  },
+  {
+    "t": "TF",
+    "q": "Factor I is also known as Prothrombin.",
+    "a": false,
+    "e": "False. Factor I is Fibrinogen. Factor II is Prothrombin."
+  },
+  {
+    "t": "TF",
+    "q": "Factor VIII is known as the Antihemophilic Factor.",
+    "a": true,
+    "e": "True. Factor VIII is the Antihemophilic Factor."
+  },
+  {
+    "t": "TF",
+    "q": "Fibrinolysis is the process of forming a stable blood clot.",
+    "a": false,
+    "e": "False. Fibrinolysis is the dissolution of a blood clot."
+  },
+  {
+    "t": "TF",
+    "q": "Kallikrein converts the inactive protein plasminogen into active plasmin.",
+    "a": true,
+    "e": "True. Kallikrein converts inactive protein plasminogen into plasmin."
+  },
+  {
+    "t": "TF",
+    "q": "Plasmin breaks down fibrin molecules to dissolve the blood clot.",
+    "a": true,
+    "e": "True. Plasmin breaks down fibrin molecules and therefore the clot into smaller pieces."
+  },
+  {
+    "t": "TF",
+    "q": "The lymphatic system is responsible for producing the majority of red blood cells in adults.",
+    "a": false,
+    "e": "False. The lymphatic system carries fluid lost from capillaries, transports fat products, and is part of the immune system. RBCs are produced in the bone marrow."
+  },
+  {
+    "t": "TF",
+    "q": "Lymph fluid returns to the blood circulation via the right lymphatic and thoracic ducts.",
+    "a": true,
+    "e": "True. This fluid returns to blood in right lymphatic & thoracic ducts."
+  },
+  {
+    "t": "TF",
+    "q": "Lymphatic capillaries are closed-ended tubes that begin in interstitial spaces.",
+    "a": true,
+    "e": "True. Lymphatic capillaries are microscopic, closed-ended tubes that begin in interstitial spaces."
+  },
+  {
+    "t": "TF",
+    "q": "Lymph nodes contain large numbers of lymphocytes and macrophages that fight invading microorganisms.",
+    "a": true,
+    "e": "True. They contain large numbers of lymphocytes & macrophages that fight invading microorganisms, as lymph moves through."
+  },
+  {
+    "t": "TF",
+    "q": "Lymph nodes are found all over the body, including the brain and spinal cord.",
+    "a": false,
+    "e": "False. You have hundreds of lymph nodes, found all over your body, except in your brain and spinal cord."
+  },
+  {
+    "t": "TF",
+    "q": "The spleen's red pulp consists primarily of lymphocytes and macrophages.",
+    "a": false,
+    "e": "False. The red pulp consists of sinuses & destroys worn-out RBCs. The white pulp consists primarily of lymphocytes & macrophages."
+  },
+  {
+    "t": "TF",
+    "q": "The thymus produces and matures B lymphocytes.",
+    "a": false,
+    "e": "False. The thymus produces & matures T lymphocytes, which then move to other lymphatic tissues."
+  },
+  {
+    "t": "TF",
+    "q": "Thymopoietin and thymosins are hormones secreted by the thymus.",
+    "a": true,
+    "e": "True. The thymus secretes 2 Hs, thymopoietin & thymosins, which stimulate development & activity of T lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "The pharyngeal tonsil is a single tonsil located in the nasopharynx.",
+    "a": true,
+    "e": "True. There are three groups of tonsils including a single pharyngeal tonsil located in the nasopharynx."
+  },
+  {
+    "t": "TF",
+    "q": "Waldeyer's Ring includes the palatine, lingual, pharyngeal, and tubal tonsils.",
+    "a": true,
+    "e": "True. The diagram shows Waldeyer's Ring consisting of Pharyngeal (Adenoids), Tubal, Palatine, and Lingual Tonsils."
+  },
+  {
+    "t": "TF",
+    "q": "Acute hemorrhage causes microcytic, hypochromic anemia.",
+    "a": false,
+    "e": "False. Acute hemorrhage causes normocytic, normochromic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "Chronic blood loss leads to microcytic, hypochromic anemia.",
+    "a": true,
+    "e": "True. Chronic hemorrhage (chronic loss of blood) causes microcytic, hypochromic RBC morphology."
+  },
+  {
+    "t": "TF",
+    "q": "Hemolytic anemias generally result in macrocytic, hypochromic RBCs.",
+    "a": false,
+    "e": "False. Hemolytic anemias generally result in normocytic, normochromic RBCs (with some hereditary exceptions like Sickle cell and Thalassemia)."
+  },
+  {
+    "t": "TF",
+    "q": "Sickle cell anemia is a hereditary disorder classified under hemolytic anemia.",
+    "a": true,
+    "e": "True. Sickle cell anemia is listed under Hereditary disorders, which is a subcategory of Hemolytic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "Thalassemia is characterized by large, hyperchromic RBCs.",
+    "a": false,
+    "e": "False. Thalassemia is characterized by small, irregular and hypochromic RBCs."
+  },
+  {
+    "t": "TF",
+    "q": "Iron deficiency causes microcytic, hypochromic anemia.",
+    "a": true,
+    "e": "True. Iron deficiency leads to a microcytic, hypochromic morphology."
+  },
+  {
+    "t": "TF",
+    "q": "Protein deficiency causes macrocytic, hypochromic anemia.",
+    "a": true,
+    "e": "True. Protein deficiency results in a macrocytic, hypochromic RBC morphology."
+  },
+  {
+    "t": "TF",
+    "q": "Vitamin B12 deficiency leads to megaloblastic, hypochromic anemia.",
+    "a": false,
+    "e": "False. Vitamin B12 deficiency leads to macrocytic, normochromic/hypochromic anemia. Folic acid deficiency leads to megaloblastic, hypochromic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "Folic acid deficiency leads to megaloblastic, hypochromic anemia.",
+    "a": true,
+    "e": "True. Folic acid deficiency results in megaloblastic, hypochromic RBCs."
+  },
+  {
+    "t": "TF",
+    "q": "Aplastic anemia is caused by a bone marrow disorder and presents with normocytic, normochromic RBCs.",
+    "a": true,
+    "e": "True. Aplastic anemia is caused by a bone marrow disorder and has normocytic, normochromic RBC morphology."
+  },
+  {
+    "t": "TF",
+    "q": "Rheumatoid arthritis and tuberculosis are causes of hemorrhagic anemia.",
+    "a": false,
+    "e": "False. Rheumatoid arthritis and tuberculosis are causes of Anemia of chronic diseases."
+  },
+  {
+    "t": "TF",
+    "q": "Anemia of chronic diseases typically presents with microcytic, hypochromic RBCs.",
+    "a": false,
+    "e": "False. Anemia of chronic diseases presents with normocytic, normochromic RBC morphology."
+  },
+  {
+    "t": "TF",
+    "q": "The average normal hemoglobin content in men is 16 g/dL.",
+    "a": true,
+    "e": "True. The average normal hemoglobin content of blood is 16 g/dL in men."
+  },
+  {
+    "t": "TF",
+    "q": "The delta chains in hemoglobin A2 contain 146 amino acid residues, but 10 differ from the beta chains.",
+    "a": true,
+    "e": "True. The δ chains also contain 146 amino acid residues, but 10 individual residues differ from those in the β chains."
+  },
+  {
+    "t": "TF",
+    "q": "Fetal hemoglobin is entirely replaced by adult hemoglobin before birth.",
+    "a": false,
+    "e": "False. Fetal hemoglobin is normally replaced by adult hemoglobin soon after birth, not before."
+  },
+  {
+    "t": "TF",
+    "q": "Gower 1 embryonic hemoglobin is composed of two zeta and two epsilon chains (ζ2ε2).",
+    "a": true,
+    "e": "True. Gower 1 hemoglobin is formed of ζ2ε2."
+  },
+  {
+    "t": "TF",
+    "q": "Gower 2 embryonic hemoglobin is composed of two alpha and two epsilon chains (α2ε2).",
+    "a": true,
+    "e": "True. Gower 2 hemoglobin is formed of α2ε2."
+  },
+  {
+    "t": "TF",
+    "q": "Portland I embryonic hemoglobin is composed of two zeta and two gamma chains (ζ2γ2).",
+    "a": true,
+    "e": "True. Portland I hemoglobin has the structure ζ2γ2."
+  },
+  {
+    "t": "TF",
+    "q": "The proportion of Hemoglobin A in a normal adult is 97-98%.",
+    "a": true,
+    "e": "True. The proportion of Adult Hemoglobin A (α2β2) is 97-98%."
+  },
+  {
+    "t": "TF",
+    "q": "A normal healthy adult male has 5.4 million RBCs per microliter on average.",
+    "a": true,
+    "e": "True. Mean RBC count for a male is 5.4 million/µL."
+  },
+  {
+    "t": "TF",
+    "q": "The average RBC count for a female is higher than that of a male.",
+    "a": false,
+    "e": "False. The average RBC count for a female is 4.8 million/µL, which is lower than the male's 5.4 million/µL."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils ingest 5-25 bacteria before becoming inactivated and dying.",
+    "a": true,
+    "e": "True. A neutrophil ingests (5-25 bacteria) before it becomes inactivated and dies."
+  },
+  {
+    "t": "TF",
+    "q": "Macrophages can extrude residual products of phagocytosis and survive for many months.",
+    "a": true,
+    "e": "True. Macrophages can extrude residual products of phagocytosis & survive for many more months."
+  },
+  {
+    "t": "TF",
+    "q": "Macrophages can engulf up to 100 bacteria.",
+    "a": true,
+    "e": "True. Macrophage phagocytize 100 bacteria, making them more powerful than neutrophils."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils are also known as tissue macrophages.",
+    "a": false,
+    "e": "False. Monocytes are known as Tissue Macrophages."
+  },
+  {
+    "t": "TF",
+    "q": "Neutrophils are the first cells to migrate to the site of infection.",
+    "a": true,
+    "e": "True. Neutrophils have a major role in inflammation, it is the 1st cells to migrate to site of infection."
+  },
+  {
+    "t": "TF",
+    "q": "The plasma half-life of a neutrophil is about 24 hours.",
+    "a": false,
+    "e": "False. The plasma half-life of a neutrophil is 6 hrs, then they migrate to tissues."
+  },
+  {
+    "t": "TF",
+    "q": "Eosinophils predominate in tissues after spending 8-12 hours in the blood.",
+    "a": true,
+    "e": "True. Eosinophils remain in blood 8-12 hrs, then migrate to tissues where they predominate."
+  },
+  {
+    "t": "TF",
+    "q": "Basophils increase in number during the healing process.",
+    "a": true,
+    "e": "True. Basophils contain heparin (anticoagulant) so they increase in the healing process."
+  },
+  {
+    "t": "TF",
+    "q": "B lymphocytes are named after the \"Bursa of Fabricous\".",
+    "a": true,
+    "e": "True. B lymphocytes are named B (Bursa of Fabricous)."
+  },
+  {
+    "t": "TF",
+    "q": "All types of lymphocytes are related to immune reactions.",
+    "a": true,
+    "e": "True. All types of lymphocytes are related to immune reactions in defending against invading microorganisms, foreign macromolecules, and cancer cells."
+  },
+  {
+    "t": "TF",
+    "q": "Agranulocytic white blood cells are produced in the bone marrow.",
+    "a": false,
+    "e": "False. Agranular white blood cells are produced in lymph tissue, e.g., Lymph nodes."
+  },
+  {
+    "t": "TF",
+    "q": "All white blood cells contain a nucleus and hemoglobin.",
+    "a": false,
+    "e": "False. All WBC contain a nucleus, but they do not contain hemoglobin."
+  },
+  {
+    "t": "TF",
+    "q": "A person with type B blood will have anti-B antibodies in their plasma.",
+    "a": false,
+    "e": "False. A type B person will have anti-A antibodies in their plasma."
+  },
+  {
+    "t": "TF",
+    "q": "Type AB blood is considered the universal recipient because it has both anti-A and anti-B antibodies.",
+    "a": false,
+    "e": "False. Type AB blood is the universal recipient because it has neither anti-A nor anti-B antibodies."
+  },
+  {
+    "t": "TF",
+    "q": "A person with Type O blood can receive blood from any blood type.",
+    "a": false,
+    "e": "False. A person with Type O blood can only have O blood."
+  },
+  {
+    "t": "TF",
+    "q": "The first transfusion of Rh+ blood into an Rh- person usually causes an immediate and severe transfusion reaction.",
+    "a": false,
+    "e": "False. A 1st mistaken transfusion often does not cause problems, because antibody production is slow upon the 1st exposure."
+  },
+  {
+    "t": "TF",
+    "q": "Hemolytic disease of the newborn typically affects the first pregnancy of an Rh- mother with an Rh+ fetus.",
+    "a": false,
+    "e": "False. Because sensitization usually happens after delivery, there is no effect on fetus in the first pregnancy."
+  },
+  {
+    "t": "TF",
+    "q": "Jaundice and hepatosplenomegaly are postnatal complications of Hemolytic Disease of the Newborn.",
+    "a": true,
+    "e": "True. Postnatal complications include anemia, jaundice, and hepatosplenomegaly."
+  },
+  {
+    "t": "TF",
+    "q": "Hydrops fetalis is a prenatal complication of Hemolytic Disease of the Newborn.",
+    "a": true,
+    "e": "True. Prenatal complication includes hydrops fetalis."
+  },
+  {
+    "t": "TF",
+    "q": "Factor III is also known as Tissue Thromboplastin.",
+    "a": true,
+    "e": "True. Factor III is Tissue Thromboplastin."
+  },
+  {
+    "t": "TF",
+    "q": "Factor IV in the blood clotting cascade refers to potassium ions.",
+    "a": false,
+    "e": "False. Factor IV is Calcium Ions."
+  },
+  {
+    "t": "TF",
+    "q": "The intrinsic pathway of blood coagulation is initiated by contact with a strange surface.",
+    "a": true,
+    "e": "True. The diagram indicates the intrinsic pathway is initiated by \"Contact with a strange surface\"."
+  },
+  {
+    "t": "TF",
+    "q": "The extrinsic pathway of blood coagulation is initiated by a tissue lesion.",
+    "a": true,
+    "e": "True. The diagram indicates the extrinsic pathway is initiated by \"Tissular lesion\"."
+  },
+  {
+    "t": "TF",
+    "q": "In the intrinsic pathway, Factor XII activates Factor XI.",
+    "a": true,
+    "e": "True. Factor XII from active platelets will activate factor XI, thus initiating the intrinsic mechanism."
+  },
+  {
+    "t": "TF",
+    "q": "In the extrinsic pathway, Factor VII is activated by Factor III and Calcium ions.",
+    "a": true,
+    "e": "True. Damaged tissue releases factor III, which with the aid of Ca++ will activate factor VII."
+  },
+  {
+    "t": "TF",
+    "q": "Factor X is activated by both the intrinsic and extrinsic pathways.",
+    "a": true,
+    "e": "True. The diagram shows both the intrinsic pathway (via IXa) and extrinsic pathway (via VIIa) converging to activate Factor X to Xa."
+  },
+  {
+    "t": "TF",
+    "q": "Prothrombinase converts fibrinogen into fibrin.",
+    "a": false,
+    "e": "False. Prothrombinase activates prothrombin to form thrombin. Thrombin then activates fibrinogen to form fibrin."
+  },
+  {
+    "t": "TF",
+    "q": "Factor XIII is known as the Fibrin Stabilizing Factor.",
+    "a": true,
+    "e": "True. Factor XIII is the Fibrin Stabilizing Factor."
+  },
+  {
+    "t": "TF",
+    "q": "Plasmin directly promotes the formation of more kallikrein in a positive feedback loop.",
+    "a": true,
+    "e": "True. Plasmin directly promotes the formation of more kallikrein, creating a positive feedback loop."
+  },
+  {
+    "t": "TF",
+    "q": "Fibrin degradation products are formed when plasmin dissolves the clot.",
+    "a": true,
+    "e": "True. Plasmin breaks down fibrin molecules into Fibrin degradation products leading to clot dissolution."
+  },
+  {
+    "t": "TF",
+    "q": "Lymphatic capillaries are open-ended tubes that begin in interstitial spaces.",
+    "a": false,
+    "e": "False. Lymphatic capillaries are microscopic, closed-ended tubes that begin in interstitial spaces."
+  },
+  {
+    "t": "TF",
+    "q": "Lymph nodes are typically 1 to 2 millimeters long.",
+    "a": false,
+    "e": "False. Lymph nodes are usually 1 to 2 cm long."
+  },
+  {
+    "t": "TF",
+    "q": "The spleen contains white pulp which consists primarily of red blood cells.",
+    "a": false,
+    "e": "False. White pulp consists primarily of lymphocytes & macrophage. Red pulp consists of sinuses & destroys worn-out RBCs."
+  },
+  {
+    "t": "TF",
+    "q": "The right lymphatic and thoracic ducts return lymph fluid to the blood circulation.",
+    "a": true,
+    "e": "True. Fluid returns to blood in right lymphatic & thoracic ducts."
+  },
+  {
+    "t": "TF",
+    "q": "Water acts as a transport medium and carries heat in blood plasma.",
+    "a": true,
+    "e": "True. Water serves as a transport medium; carries heat."
+  },
+  {
+    "t": "TF",
+    "q": "Nitrogenous wastes like urea are transported by blood plasma.",
+    "a": true,
+    "e": "True. Plasma transports waste products, e.g., nitrogenous wastes like urea."
+  },
+  {
+    "t": "TF",
+    "q": "White blood cells make up about 1% of the total blood volume.",
+    "a": true,
+    "e": "True. WBCs represent 1% of blood volume."
+  },
+  {
+    "t": "TF",
+    "q": "In a centrifuged blood tube, the layer containing leukocytes and platelets forms about 5% of the total volume.",
+    "a": false,
+    "e": "False. Leukocytes and platelets form 0.9% of the formed elements."
+  },
+  {
+    "t": "TF",
+    "q": "Hypersplenism is a cause of hemolytic anemia.",
+    "a": true,
+    "e": "True. Hypersplenism is listed as a cause of Hemolytic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "Liver failure and renal disorders can lead to hemolytic anemia.",
+    "a": true,
+    "e": "True. Liver failure and renal disorders are listed under the causes of Hemolytic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "Lead poisoning causes aplastic anemia.",
+    "a": false,
+    "e": "False. Poisoning by lead, coal and tar is listed under the causes of Hemolytic anemia."
+  },
+  {
+    "t": "TF",
+    "q": "The volume of serum is almost the same as that of plasma (55%).",
+    "a": true,
+    "e": "True. Volume of the serum is almost the same as that of plasma (55%)."
+  },
+  {
+    "t": "TF",
+    "q": "Globulins are divided into alpha, beta, and gamma types.",
+    "a": true,
+    "e": "True. Globulin is of three types: α-globulin, β-globulin, and γ-globulin."
+  },
+  {
+    "t": "TF",
+    "q": "Platelets are eliminated from circulation by the tissue macrophage system and the spleen.",
+    "a": true,
+    "e": "True. Platelets are eliminated from circulation by the tissue macrophage system, and spleen."
+  },
+  {
+    "t": "TF",
+    "q": "Ameboid motion allows white blood cells to move through tissues.",
+    "a": true,
+    "e": "True. Ameboid motion is the process by which WBC can move through the tissues."
+  }
+]
