@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Ketogenesis occurs when there is a high rate of fatty acid oxidation in the liver.",
+    "a": true,
+    "e": "True. Ketogenesis occurs under metabolic conditions associated with a high rate of fatty acid oxidation in the liver."
+  },
+  {
+    "t": "TF",
+    "q": "Acetoacetate continually undergoes spontaneous carboxylation to yield acetone.",
+    "a": false,
+    "e": "False. Acetoacetate continually undergoes spontaneous decarboxylation, not carboxylation, to yield acetone."
+  },
+  {
+    "t": "TF",
+    "q": "D-3-hydroxybutyrate dehydrogenase is a cytosolic enzyme.",
+    "a": false,
+    "e": "False. D-3-hydroxybutyrate dehydrogenase is a mitochondrial enzyme."
+  },
+  {
+    "t": "TF",
+    "q": "The concentration of total ketone bodies in the blood of well-fed mammals normally exceeds 0.2 mmol/L.",
+    "a": false,
+    "e": "False. The concentration of total ketone bodies in the blood of well-fed mammals does not normally exceed 0.2 mmol/L."
+  },
+  {
+    "t": "TF",
+    "q": "In ruminants, 3-hydroxybutyrate is formed continuously from butyric acid in the rumen wall.",
+    "a": true,
+    "e": "True. In ruminants, 3-hydroxybutyrate is formed continuously from butyric acid, a product of ruminal fermentation, in the rumen wall."
+  },
+  {
+    "t": "TF",
+    "q": "Extrahepatic tissues utilize acetoacetate and 3-hydroxybutyrate as respiratory substrates.",
+    "a": true,
+    "e": "True. Extrahepatic tissues utilize acetoacetate and 3-hydroxybutyrate as respiratory substrates."
+  },
+  {
+    "t": "TF",
+    "q": "Acetone is a volatile waste product that is mainly excreted via the kidneys.",
+    "a": false,
+    "e": "False. Acetone is a volatile waste product that is excreted via the lungs."
+  },
+  {
+    "t": "TF",
+    "q": "There is active synthesis and high utilization of ketone bodies in the liver.",
+    "a": false,
+    "e": "False. There is active synthesis but little utilization of ketone bodies in the liver."
+  },
+  {
+    "t": "TF",
+    "q": "Acetoacetyl-CoA is the primary substrate for ketogenesis.",
+    "a": true,
+    "e": "True. Acetoacetyl-CoA is the substrate for ketogenesis."
+  },
+  {
+    "t": "TF",
+    "q": "HMG-CoA lyase splits HMG-CoA into acetyl-CoA and free acetoacetate.",
+    "a": true,
+    "e": "True. HMG-CoA lyase causes acetyl-CoA to split off from the HMG-CoA, leaving free acetoacetate."
+  },
+  {
+    "t": "TF",
+    "q": "D-3-Hydroxybutyrate is quantitatively the predominant ketone body present in the blood and urine in ketosis.",
+    "a": true,
+    "e": "True. D-3-Hydroxybutyrate is quantitatively the predominant ketone body present in the blood and urine in ketosis."
+  },
+  {
+    "t": "TF",
+    "q": "Acetoacetate once formed can only be reactivated directly in the mitochondria for cholesterol synthesis.",
+    "a": false,
+    "e": "False. Acetoacetate once formed can only be reactivated directly in the cytosol for cholesterol synthesis."
+  },
+  {
+    "t": "TF",
+    "q": "Succinyl-CoA-acetoacetate-CoA transferase activates acetoacetate to acetoacetyl-CoA in extrahepatic tissues.",
+    "a": true,
+    "e": "True. In extrahepatic tissues, acetoacetate is activated to acetoacetyl-CoA by succinyl-CoA-acetoacetate-CoA transferase."
+  },
+  {
+    "t": "TF",
+    "q": "Oxidation of 1 mol of acetoacetate yields 21.5 mol of ATP.",
+    "a": false,
+    "e": "False. 1 mol of acetoacetate yields 19 mol of ATP, whereas 1 mol of 3-hydroxybutyrate yields 21.5 mol of ATP."
+  },
+  {
+    "t": "TF",
+    "q": "Measurement of ketonemia is the preferred method of assessing the severity of ketosis over ketonuria.",
+    "a": true,
+    "e": "True. Measurement of the ketonemia, not the ketonuria, is the preferred method of assessing the severity of ketosis due to renal threshold-like effects."
+  },
+  {
+    "t": "TF",
+    "q": "De novo fatty acid synthesis predominantly produces palmitic acid, a 16-carbon saturated fatty acid.",
+    "a": true,
+    "e": "True. The pathway predominantly produces palmitic acid (palmitate), a 16-carbon saturated fatty acid."
+  },
+  {
+    "t": "TF",
+    "q": "Acetyl-CoA is generated in the cytosol and transported to the mitochondria for fatty acid synthesis.",
+    "a": false,
+    "e": "False. Acetyl-CoA is generated inside the mitochondria and must be transported across the membrane to the cytosol where fatty acid synthesis occurs."
+  },
+  {
+    "t": "TF",
+    "q": "ATP-citrate lyase (ACL) cleaves citrate back into acetyl-CoA and oxaloacetate in the cytosol.",
+    "a": true,
+    "e": "True. In the cytosol, the enzyme ATP-citrate lyase (ACL) cleaves citrate back into acetyl-CoA and oxaloacetate."
+  },
+  {
+    "t": "TF",
+    "q": "The production of malonyl-CoA is the rate-limiting and primary regulated stage of fatty acid synthesis.",
+    "a": true,
+    "e": "True. The production of malonyl-CoA is the rate-limiting and primary regulated stage of the pathway."
+  },
+  {
+    "t": "TF",
+    "q": "Acetyl-CoA Carboxylase (ACC) requires Vitamin B7 (biotin) to function.",
+    "a": true,
+    "e": "True. This step requires CO2, biotin (Vitamin B7), and energy from ATP."
+  },
+  {
+    "t": "TF",
+    "q": "Fatty Acid Synthase (FAS) operates as a monomeric complex to elongate the fatty acid chain.",
+    "a": false,
+    "e": "False. Fatty Acid Synthase (FAS) is a massive multifunctional homodimer complex."
+  },
+  {
+    "t": "TF",
+    "q": "The 4-step chain-building mechanism in the FAS cycle is condensation, reduction, dehydration, and reduction.",
+    "a": true,
+    "e": "True. Elongation operates as a cyclical 4-step chain-building mechanism: Condensation, Reduction, Dehydration, Reduction."
+  },
+  {
+    "t": "TF",
+    "q": "The reductions in the FAS cycle use NADH as the primary electron donor.",
+    "a": false,
+    "e": "False. The reduction steps use NADPH as an electron donor, not NADH."
+  },
+  {
+    "t": "TF",
+    "q": "The FAS elongation cycle must run 7 times to build a 16-carbon palmitate chain.",
+    "a": true,
+    "e": "True. The cycle runs 7 times until a 16-carbon palmitate chain is built."
+  },
+  {
+    "t": "TF",
+    "q": "A thioesterase enzyme releases the palmitate chain from Fatty Acid Synthase once it reaches 16 carbons.",
+    "a": true,
+    "e": "True. The chain is subsequently released by a thioesterase enzyme."
+  },
+  {
+    "t": "TF",
+    "q": "Triglycerides serve as the primary chemical reservoir of metabolic energy in mammals.",
+    "a": true,
+    "e": "True. Triglycerides (TAGs) serve as the primary chemical reservoir of metabolic energy in mammals."
+  },
+  {
+    "t": "TF",
+    "q": "Triglyceride synthesis occurs predominantly in the mitochondria of the liver and adipose tissue.",
+    "a": false,
+    "e": "False. The intracellular reactions are localized primarily within the smooth endoplasmic reticulum (ER) and cytoplasm."
+  },
+  {
+    "t": "TF",
+    "q": "The Kennedy Pathway contributes over 90% of de novo triglyceride synthesis in most mammalian cell types.",
+    "a": true,
+    "e": "True. The Kennedy Pathway contributes over 90% of de novo triglyceride synthesis in most mammalian cell types."
+  },
+  {
+    "t": "TF",
+    "q": "Adipose tissue lacks the enzyme glycerol kinase, preventing direct phosphorylation of free glycerol.",
+    "a": true,
+    "e": "True. Adipose tissue lacks glycerol kinase, which is used in the liver for direct phosphorylation of free glycerol."
+  },
+  {
+    "t": "TF",
+    "q": "In adipose tissue, Glycerol-3-Phosphate (G3P) is generated from the glycolysis intermediate DHAP.",
+    "a": true,
+    "e": "True. In adipose tissue, G3P must be generated from the glycolysis intermediate Dihydroxyacetone Phosphate (DHAP) via Glycerol-3-Phosphate Dehydrogenase."
+  },
+  {
+    "t": "TF",
+    "q": "Glycerol-3-Phosphate Acyltransferase (GPAT) forms Lysophosphatidic Acid (LPA) in a non-committed step.",
+    "a": false,
+    "e": "False. GPAT forming Lysophosphatidic Acid (LPA) is the committed, rate-limiting step."
+  },
+  {
+    "t": "TF",
+    "q": "Acylglycerol-3-Phosphate Acyltransferase (AGPAT) attaches a second fatty acyl group to the sn-1 position.",
+    "a": false,
+    "e": "False. AGPAT attaches a second fatty acyl group to the sn-2 position, yielding Phosphatidic Acid (PA)."
+  },
+  {
+    "t": "TF",
+    "q": "Phosphatidic Acid Phosphatase (PAP, or Lipin) hydrolyzes the phosphate ester group to generate 1,2-Diacylglycerol (DAG).",
+    "a": true,
+    "e": "True. PAP (Lipin) hydrolyzes the phosphate ester group at the sn-3 position, generating 1,2-Diacylglycerol (DAG)."
+  },
+  {
+    "t": "TF",
+    "q": "Diacylglycerol Acyltransferase (DGAT) adds the third fatty acyl group to form a fully formed Triacylglycerol.",
+    "a": true,
+    "e": "True. DGAT completes the molecule by adding the third fatty acyl group to the sn-3 position, yielding a fully formed Triacylglycerol."
+  },
+  {
+    "t": "TF",
+    "q": "The Monoacylglycerol Pathway accounts for up to 75% of triglyceride assembly in the small intestine.",
+    "a": true,
+    "e": "True. In the small intestine, the Monoacylglycerol Pathway accounts for up to 75% of triglyceride assembly."
+  },
+  {
+    "t": "TF",
+    "q": "Pancreatic lipases break down dietary triglycerides into 3-monoacylglycerols and free fatty acids.",
+    "a": false,
+    "e": "False. Pancreatic lipases break dietary triglycerides down into 2-monoacylglycerols (2-MAG) and free fatty acids."
+  },
+  {
+    "t": "TF",
+    "q": "White Adipose Tissue (WAT) cells typically contain a single large lipid droplet and a peripheral nucleus.",
+    "a": true,
+    "e": "True. White Adipose Tissue morphology is unilocular (single large lipid droplet) with a peripheral nucleus."
+  },
+  {
+    "t": "TF",
+    "q": "Brown Adipose Tissue (BAT) is primarily responsible for energy storage and endocrine signaling.",
+    "a": false,
+    "e": "False. The primary function of Brown Adipose Tissue is thermogenesis (heat production) and energy dissipation."
+  },
+  {
+    "t": "TF",
+    "q": "Brown adipocytes have abundant mitochondria packed with cristae, giving them their characteristic color.",
+    "a": true,
+    "e": "True. Brown adipocytes have abundant mitochondria packed with cristae, which gives them their brown color."
+  },
+  {
+    "t": "TF",
+    "q": "Uncoupling Protein 1 (UCP1) is a key protein in Brown Adipose Tissue responsible for thermogenesis.",
+    "a": true,
+    "e": "True. Uncoupling Protein 1 (UCP1 / Thermogenin) is the key protein in Brown Adipose Tissue used to dissipate energy as heat."
+  },
+  {
+    "t": "TF",
+    "q": "Insulin stimulates glucose uptake via GLUT4 receptors during lipogenesis in the fed state.",
+    "a": true,
+    "e": "True. Insulin stimulates glucose uptake via GLUT4 receptors and activates pathways to convert excess calories into triacylglycerols."
+  },
+  {
+    "t": "TF",
+    "q": "Lipoprotein lipase (LPL) activates the breakdown of stored TAGs into free fatty acids during starvation.",
+    "a": false,
+    "e": "False. LPL breaks down circulating lipoproteins (chylomicrons and VLDL) to allow fatty acid entry, whereas HSL and ATGL break down stored TAGs during starvation."
+  },
+  {
+    "t": "TF",
+    "q": "Hormone-sensitive lipase (HSL) and adipose triglyceride lipase (ATGL) are activated by catecholamines during lipolysis.",
+    "a": true,
+    "e": "True. Catecholamines and glucagon activate hormone-sensitive lipase (HSL) and adipose triglyceride lipase (ATGL) to break down stored TAGs."
+  },
+  {
+    "t": "TF",
+    "q": "Leptin is an adipokine that decreases appetite and is secreted in proportion to fat mass.",
+    "a": true,
+    "e": "True. Leptin is the 'satiety hormone' secreted in proportion to fat mass that acts on the hypothalamus to decrease appetite."
+  },
+  {
+    "t": "TF",
+    "q": "Most obese patients exhibit a complete lack of leptin, known as leptin deficiency.",
+    "a": false,
+    "e": "False. Most obese patients exhibit 'leptin resistance' rather than a lack of leptin."
+  },
+  {
+    "t": "TF",
+    "q": "Adiponectin is an insulin-sensitizing hormone whose levels increase as adipose tissue expands.",
+    "a": false,
+    "e": "False. Unlike leptin, adiponectin levels decrease as adipose tissue expands."
+  },
+  {
+    "t": "TF",
+    "q": "Hypoxia in enlarged adipocytes leads to the secretion of pro-inflammatory cytokines like TNF-a and IL-6.",
+    "a": true,
+    "e": "True. Enlarged adipocytes suffer hypoxia and secrete pro-inflammatory cytokines like TNF-a and IL-6, recruiting M1 macrophages."
+  },
+  {
+    "t": "TF",
+    "q": "Ectopic lipid deposition in the liver and skeletal muscle enhances insulin receptor substrate (IRS-1) signaling.",
+    "a": false,
+    "e": "False. Ectopic lipid deposition disrupts, rather than enhances, insulin receptor substrate (IRS-1) signaling through the accumulation of diacylglycerols and ceramides."
+  },
+  {
+    "t": "TF",
+    "q": "High basal lipolysis yields excess free fatty acids, which inhibit glucose utilization in skeletal muscles via the Randle cycle.",
+    "a": true,
+    "e": "True. High basal lipolysis yields excess systemic free fatty acids, directly inhibiting glucose utilization in skeletal muscles via the Randle cycle mechanisms."
+  },
+  {
+    "t": "TF",
+    "q": "Beige adipocytes can be induced within subcutaneous and inguinal WAT by cold and adrenergic stimuli.",
+    "a": true,
+    "e": "True. Beige adipocytes are induced within subcutaneous and inguinal WAT by cold and adrenergic stimuli."
+  }
+]
