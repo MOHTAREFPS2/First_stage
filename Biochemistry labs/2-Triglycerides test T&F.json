@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "A lipid profile test measures the amount of certain fat molecules called lipids in the blood.",
+    "a": true,
+    "e": "True. A lipid profile test is a test that measures the amount of certain fat molecules called lipids in blood."
+  },
+  {
+    "t": "TF",
+    "q": "Total cholesterol and lipoproteins are typically excluded from a lipid profile.",
+    "a": false,
+    "e": "False. A lipid profile usually includes the levels of Total cholesterol, Triglycerides, and Lipoproteins (HDL, LDL, VLDL)."
+  },
+  {
+    "t": "TF",
+    "q": "The primary purpose of a lipid profile test is to determine the risks of heart disease.",
+    "a": true,
+    "e": "True. Lipid profile tests are used to determine the risks of heart disease."
+  },
+  {
+    "t": "TF",
+    "q": "Triglycerides serve as the body's main storage form of carbohydrates.",
+    "a": false,
+    "e": "False. Triglyceride is the body's storage form of fat and energy."
+  },
+  {
+    "t": "TF",
+    "q": "Most triglycerides in the human body are found in adipose tissue.",
+    "a": true,
+    "e": "True. Most TG is found in adipose tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Triglycerides provide energy to the body only when carbohydrates are abundant.",
+    "a": false,
+    "e": "False. Triglycerides give energy in case of absence of carbohydrates."
+  },
+  {
+    "t": "TF",
+    "q": "Some triglycerides circulate in the blood to provide fuel for muscles to work.",
+    "a": true,
+    "e": "True. Some triglycerides circulate in the blood to provide fuel for muscles to work."
+  },
+  {
+    "t": "TF",
+    "q": "Extra triglycerides are typically found in the blood before meals.",
+    "a": false,
+    "e": "False. Extra triglycerides are found in the blood after meals."
+  },
+  {
+    "t": "TF",
+    "q": "A single triglyceride molecule contains three glycerol backbones.",
+    "a": false,
+    "e": "False. The structure of a triglyceride consists of one glycerol molecule attached to three fatty acids."
+  },
+  {
+    "t": "TF",
+    "q": "Excess calorie consumption is a common cause of high circulating triglyceride levels.",
+    "a": true,
+    "e": "True. High levels of triglycerides in the blood are often caused by excess calorie consumption, sugar, or alcohol."
+  },
+  {
+    "t": "TF",
+    "q": "High levels of triglycerides are linked to an increased risk of pancreas inflammation.",
+    "a": true,
+    "e": "True. High triglycerides are linked to increased risks of heart disease, stroke, and pancreas inflammation."
+  },
+  {
+    "t": "TF",
+    "q": "Lack of physical activity and smoking are considered common causes of high triglycerides.",
+    "a": true,
+    "e": "True. Common factors include obesity, lack of physical activity, smoking, and excessive alcohol consumption."
+  },
+  {
+    "t": "TF",
+    "q": "Low-carb diets are explicitly listed as a common cause of high triglycerides.",
+    "a": false,
+    "e": "False. High-carb diets, not low-carb diets, are listed as a common cause of high triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "Uncontrolled type 2 diabetes can lead to high triglyceride levels.",
+    "a": true,
+    "e": "True. Uncontrolled type 2 diabetes is a common factor that causes high triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "High triglycerides help prevent the buildup of plaque in arteries.",
+    "a": false,
+    "e": "False. High triglycerides contribute to the buildup of plaque in arteries, causing carotid, coronary, and peripheral artery disease."
+  },
+  {
+    "t": "TF",
+    "q": "Elevated triglycerides, particularly when combined with low HDL, can be a marker for metabolic syndrome.",
+    "a": true,
+    "e": "True. Elevated TGs combined with low HDL often indicate insulin resistance, obesity, and type 2 diabetes, marking metabolic syndrome."
+  },
+  {
+    "t": "TF",
+    "q": "HDL is often referred to as 'bad' cholesterol.",
+    "a": false,
+    "e": "False. HDL is referred to as 'good' cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "Elevated triglycerides combined with low HDL often indicate insulin resistance.",
+    "a": true,
+    "e": "True. This combination often indicates insulin resistance, obesity, and type 2 diabetes."
+  },
+  {
+    "t": "TF",
+    "q": "A triglyceride level of 400 mg/dL significantly increases the risk of acute pancreatitis.",
+    "a": false,
+    "e": "False. It is triglyceride levels above 500 mg/dL that significantly increase the risk of acute pancreatitis."
+  },
+  {
+    "t": "TF",
+    "q": "Acute pancreatitis is a life-threatening inflammation of the pancreas.",
+    "a": true,
+    "e": "True. Acute pancreatitis is described as a life-threatening inflammation of the pancreas."
+  },
+  {
+    "t": "TF",
+    "q": "Reducing sugar intake and avoiding refined carbs are recommended ways to lower triglycerides.",
+    "a": true,
+    "e": "True. 'Reducing Sugar' and 'Say No to Refined Carbs' are listed as ways to lower triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "Introducing garlic in your diet is recommended to help lower triglycerides.",
+    "a": true,
+    "e": "True. 'Introduce Garlic in Your Diet' is explicitly listed as a way to lower triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "Drinking less water is advised as a method to lower triglycerides.",
+    "a": false,
+    "e": "False. The text recommends to 'Drink More Water' to help lower triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "Managing stress and getting enough sleep can help lower triglyceride levels.",
+    "a": true,
+    "e": "True. 'Manage Stress Properly' and 'Get Enough Sleep' are listed as ways to lower triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "The first step in the principle of the triglyceride test is the phosphorylation of glycerol.",
+    "a": false,
+    "e": "False. The first step is the hydrolysis of triglycerides into glycerol and fatty acids."
+  },
+  {
+    "t": "TF",
+    "q": "Lipoprotein Lipase (LPL) is the enzyme responsible for hydrolyzing triglycerides.",
+    "a": true,
+    "e": "True. Lipoprotein Lipase (LPL) catalyzes the hydrolysis of triglycerides into glycerol and fatty acids."
+  },
+  {
+    "t": "TF",
+    "q": "The hydrolysis of triglycerides requires ATP to proceed.",
+    "a": false,
+    "e": "False. The hydrolysis of triglycerides requires H2O, not ATP."
+  },
+  {
+    "t": "TF",
+    "q": "Glycerol Kinase (GK) catalyzes the conversion of glycerol to Glycerol-3-Phosphate.",
+    "a": true,
+    "e": "True. Glycerol Kinase (GK) catalyzes the phosphorylation of glycerol into Glycerol-3-Phosphate."
+  },
+  {
+    "t": "TF",
+    "q": "The phosphorylation of glycerol produces ATP as a byproduct.",
+    "a": false,
+    "e": "False. The phosphorylation of glycerol consumes ATP and produces ADP as a byproduct."
+  },
+  {
+    "t": "TF",
+    "q": "Glycerolphosphate oxidase (GPO) catalyzes the oxidation of Glycerol-3-Phosphate.",
+    "a": true,
+    "e": "True. Glycerolphosphate oxidase (GPO) catalyzes the oxidation of Glycerol-3-Phosphate."
+  },
+  {
+    "t": "TF",
+    "q": "The oxidation of Glycerol-3-Phosphate produces Dihydroxyacetone and H2O2.",
+    "a": true,
+    "e": "True. The oxidation of Glycerol-3-Phosphate produces Dihydroxyacetone and H2O2."
+  },
+  {
+    "t": "TF",
+    "q": "The Color Formulation step in the triglyceride test is known as the Benedict Reaction.",
+    "a": false,
+    "e": "False. The Color Formulation step is known as the Trinder Reaction."
+  },
+  {
+    "t": "TF",
+    "q": "The Trinder Reaction is catalyzed by the enzyme Peroxidase (POD).",
+    "a": true,
+    "e": "True. The Trinder Reaction is catalyzed by Peroxidase (POD)."
+  },
+  {
+    "t": "TF",
+    "q": "In the Trinder Reaction, H2O2 reacts with 4-aminoantipyrine and 4-chlorophenol.",
+    "a": true,
+    "e": "True. H2O2 reacts with 4-aminoantipyrine and 4-chlorophenol in the presence of Peroxidase."
+  },
+  {
+    "t": "TF",
+    "q": "Quinoneimine Dye is the final colored product formed in the Trinder Reaction.",
+    "a": true,
+    "e": "True. The Trinder Reaction produces Quinoneimine Dye and 2H2O."
+  },
+  {
+    "t": "TF",
+    "q": "To prepare the working reagent (W.R), the buffer (R1) is dissolved in the enzymes (R2).",
+    "a": false,
+    "e": "False. The contents of one vial R2 (enzymes) are dissolved in one bottle of R1 (buffer)."
+  },
+  {
+    "t": "TF",
+    "q": "A 12-hour fasting period is required before performing a triglyceride test.",
+    "a": true,
+    "e": "True. The TG test needs 12 hrs fasting because its level is affected by a meal."
+  },
+  {
+    "t": "TF",
+    "q": "A fatty meal or high carbohydrates meal does not impact the triglyceride test results.",
+    "a": false,
+    "e": "False. The triglyceride level is affected by a fatty meal or high carbohydrates meal."
+  },
+  {
+    "t": "TF",
+    "q": "A triglyceride level of 140 mg/dL is considered normal.",
+    "a": true,
+    "e": "True. A normal triglyceride level is < 150 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "A triglyceride level of 175 mg/dL is classified as 'High'.",
+    "a": false,
+    "e": "False. A triglyceride level of 150-199 mg/dL is classified as 'Borderline High'."
+  },
+  {
+    "t": "TF",
+    "q": "A triglyceride level of 300 mg/dL is classified as 'High'.",
+    "a": true,
+    "e": "True. A triglyceride level between 200-499 mg/dL is classified as 'High'."
+  },
+  {
+    "t": "TF",
+    "q": "A triglyceride level of 500 mg/dL is classified as 'Very High'.",
+    "a": true,
+    "e": "True. A triglyceride level of 500 mg/dL is classified as 'Very High'."
+  },
+  {
+    "t": "TF",
+    "q": "In the test procedure, 1.0 ml of Working Reagent is pipetted into the blank, standard, and sample cuvettes.",
+    "a": true,
+    "e": "True. The procedure requires pipetting 1.0 ml of WR into the blank, standard, and sample cuvettes."
+  },
+  {
+    "t": "TF",
+    "q": "10 ml of standard solution is pipetted into the standard cuvette during the test procedure.",
+    "a": false,
+    "e": "False. 10 μl (microliters) of standard is pipetted into the standard cuvette, not 10 ml."
+  },
+  {
+    "t": "TF",
+    "q": "The test procedure requires the mixture to be incubated for 15 minutes.",
+    "a": false,
+    "e": "False. The procedure states to mix and incubate for 10 minutes."
+  },
+  {
+    "t": "TF",
+    "q": "The incubation temperature for the triglyceride test procedure is 37°C.",
+    "a": true,
+    "e": "True. The mixture should be incubated for 10 min at 37°C."
+  },
+  {
+    "t": "TF",
+    "q": "The absorbance of the samples and standard should be read against the Blank at a wavelength of 505 nm.",
+    "a": true,
+    "e": "True. The procedure requires reading the absorbance against the Blank at 505nm."
+  },
+  {
+    "t": "TF",
+    "q": "To calculate the triglyceride concentration, the absorbance of the blank is divided by the absorbance of the standard.",
+    "a": false,
+    "e": "False. The triglyceride concentration is calculated by dividing the absorbance of the sample by the absorbance of the standard (A sample / A standard)."
+  },
+  {
+    "t": "TF",
+    "q": "The triglyceride calculation formula multiplies the absorbance ratio by the standard concentration.",
+    "a": true,
+    "e": "True. The calculation is A sample / A standard x standard conc."
+  },
+  {
+    "t": "TF",
+    "q": "To convert triglyceride values from mg/dL to mmol/L, the mg/dL value is divided by a conversion factor 'n'.",
+    "a": false,
+    "e": "False. The conversion formula provided is mg/dL x n = mmol/L, indicating multiplication by the conversion factor 'n'."
+  }
+]
