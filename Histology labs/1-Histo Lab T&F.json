@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Histology is the study of the gross, visible anatomy of the human body.",
+    "a": false,
+    "e": "False. Histology studies the cell contents, shapes, tissues types, layers, organelles, organs, and systems."
+  },
+  {
+    "t": "TF",
+    "q": "A microscope is an optical instrument designed to magnify and resolve fine details of small objects.",
+    "a": true,
+    "e": "True. It is designed to observe specimens that are otherwise too small to be seen by the naked eye."
+  },
+  {
+    "t": "TF",
+    "q": "The eyepiece (ocular lens) is the part of the microscope you look through to observe the magnified image.",
+    "a": true,
+    "e": "True. It contains the lens you look through and magnifies the image."
+  },
+  {
+    "t": "TF",
+    "q": "Eyepieces are always strictly fixed in place and can never be adjusted for focus.",
+    "a": false,
+    "e": "False. While usually fixed in place, the eyepiece can sometimes be adjustable for focus."
+  },
+  {
+    "t": "TF",
+    "q": "Objective lenses typically magnify the specimen at levels such as 4x, 10x, 40x, and 100x.",
+    "a": true,
+    "e": "True. You rotate the turret to select these different levels of magnification."
+  },
+  {
+    "t": "TF",
+    "q": "The fine focus knob is primarily used for the initial rough focusing of a specimen.",
+    "a": false,
+    "e": "False. The coarse focus knob (larger knob) is used for initial focusing, while the fine focus is for precise focusing."
+  },
+  {
+    "t": "TF",
+    "q": "The stage of the microscope supports the specimen being observed.",
+    "a": true,
+    "e": "True. You place the specimen on the stage and secure it with clips or a mechanical stage."
+  },
+  {
+    "t": "TF",
+    "q": "To bring a specimen into focus, the stage is typically moved horizontally from side to side.",
+    "a": false,
+    "e": "False. You adjust focus by moving the stage vertically (up and down)."
+  },
+  {
+    "t": "TF",
+    "q": "The condenser is responsible for focusing and directing light onto the specimen.",
+    "a": true,
+    "e": "True. It directs the light from the illuminator onto the specimen."
+  },
+  {
+    "t": "TF",
+    "q": "The height of the condenser cannot be adjusted on a standard microscope.",
+    "a": false,
+    "e": "False. You can raise or lower the condenser to control the intensity of light passing through the specimen."
+  },
+  {
+    "t": "TF",
+    "q": "The illuminator provides the primary light source for the microscope.",
+    "a": true,
+    "e": "True. Turning on the illuminator provides the light needed to see the specimen."
+  },
+  {
+    "t": "TF",
+    "q": "All microscope illuminators have a fixed light intensity that cannot be changed.",
+    "a": false,
+    "e": "False. Some microscopes have adjustable light intensity settings to control brightness."
+  },
+  {
+    "t": "TF",
+    "q": "The diaphragm controls the amount of light entering the condenser.",
+    "a": true,
+    "e": "True. Adjusting it optimizes the contrast and brightness of the image."
+  },
+  {
+    "t": "TF",
+    "q": "Structurally, the diaphragm is usually a solid glass lens.",
+    "a": false,
+    "e": "False. The diaphragm is typically a rotating disk with different-sized openings."
+  },
+  {
+    "t": "TF",
+    "q": "The coarse focus knobs allow for the precise, fine-tuning of an image's focus.",
+    "a": false,
+    "e": "False. The coarse focus knob is for rough focusing, while the fine focus knob is for fine-tuning."
+  },
+  {
+    "t": "TF",
+    "q": "The mechanical stage is a movable platform that helps in scanning different regions of the specimen.",
+    "a": true,
+    "e": "True. It holds the specimen slide and allows for precise positioning."
+  },
+  {
+    "t": "TF",
+    "q": "Stage clips are used to secure the objective lenses in place.",
+    "a": false,
+    "e": "False. Stage clips hold the specimen slide in place on the stage to prevent it from shifting."
+  },
+  {
+    "t": "TF",
+    "q": "The fine focus adjustment is especially useful when using high magnification objectives.",
+    "a": true,
+    "e": "True. It allows for convenient and precise focusing under high magnification."
+  },
+  {
+    "t": "TF",
+    "q": "The revolving nosepiece holds multiple objective lenses simultaneously.",
+    "a": true,
+    "e": "True. It is a rotating platform equipped with multiple lenses (e.g., 4x, 10x, 40x, 100x)."
+  },
+  {
+    "t": "TF",
+    "q": "To change the magnification, you must manually unscrew the objective lens and screw in a new one.",
+    "a": false,
+    "e": "False. You simply rotate the revolving nosepiece to select the desired objective lens."
+  },
+  {
+    "t": "TF",
+    "q": "The body tube houses a series of lenses and prisms.",
+    "a": true,
+    "e": "True. These lenses and prisms help transmit the image from the objective lens to the eyepiece."
+  },
+  {
+    "t": "TF",
+    "q": "The body tube ensures that the image is correctly oriented and remains in focus.",
+    "a": true,
+    "e": "True. This is the primary function of the body tube before the image reaches the eyepiece."
+  },
+  {
+    "t": "TF",
+    "q": "In a Hematoxylin and Eosin (H&E) stain, nuclei appear pink.",
+    "a": false,
+    "e": "False. In the H&E stain, nuclei are stained a blue color."
+  },
+  {
+    "t": "TF",
+    "q": "Cytoplasm, muscles, and collagen fibers appear pink in an H&E stain.",
+    "a": true,
+    "e": "True. The eosin component of the H&E stain colors these structures pink."
+  },
+  {
+    "t": "TF",
+    "q": "Masson's Trichrome stain colors both nuclei and collagen blue.",
+    "a": true,
+    "e": "True. In Masson's Trichrome, nuclei and collagen fibers take on a blue color."
+  },
+  {
+    "t": "TF",
+    "q": "In Masson's Trichrome stain, muscles and cytoplasm appear blue.",
+    "a": false,
+    "e": "False. In Masson's Trichrome, muscles and cytoplasm are stained red."
+  },
+  {
+    "t": "TF",
+    "q": "The Periodic Acid-Schiff (PAS) reaction is used to stain basement membranes and glycogen.",
+    "a": true,
+    "e": "True. PAS is specifically used for basement membranes, kidney tubules, glycogen, and respiratory epithelia."
+  },
+  {
+    "t": "TF",
+    "q": "Structures stained with the PAS reaction typically appear blue or black.",
+    "a": false,
+    "e": "False. The PAS reaction stains these structures red or pink."
+  },
+  {
+    "t": "TF",
+    "q": "Verhoeff's stain is specifically used to highlight elastic tissue.",
+    "a": true,
+    "e": "True. It is known as Verhoeff's stain for Elastic Tissue."
+  },
+  {
+    "t": "TF",
+    "q": "When using Verhoeff's stain, elastic fibers appear bright red.",
+    "a": false,
+    "e": "False. In Verhoeff's stain, nuclei and elastic fibers appear gray or black."
+  },
+  {
+    "t": "TF",
+    "q": "In the Mallory-Azan stain, fibrous connective tissue and hyaline cartilage appear blue.",
+    "a": true,
+    "e": "True. Mallory-Azan stains fibrous connective tissue, mucus, and hyaline cartilage a blue color."
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells (RBCs) appear blue when stained with the Mallory-Azan stain.",
+    "a": false,
+    "e": "False. RBCs, nuclei, and cytoplasm appear red or pink with the Mallory-Azan stain."
+  },
+  {
+    "t": "TF",
+    "q": "Wrights' or Giemsa's stains are commonly used to differentiate types of blood cells.",
+    "a": true,
+    "e": "True. They are used to stain RBCs, lymphocytes, monocytes, neutrophils, eosinophils, and basophils."
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells (RBCs) appear pink when stained with Wrights' or Giemsa's stain.",
+    "a": true,
+    "e": "True. Wrights' or Giemsa's stain colors RBCs pink."
+  },
+  {
+    "t": "TF",
+    "q": "The nuclei of white blood cells appear pale blue in a Wrights' or Giemsa's stain.",
+    "a": false,
+    "e": "False. The nuclei of white blood cells appear dark blue, while their cytoplasm appears pale blue."
+  },
+  {
+    "t": "TF",
+    "q": "In Wrights' or Giemsa's stain, white blood cell granules appear bright pink and purple.",
+    "a": true,
+    "e": "True. The granules take on bright pink and purple colors respectively."
+  },
+  {
+    "t": "TF",
+    "q": "Cajal's and Del Rio Hortega's methods are also known as Silver and Gold stains.",
+    "a": true,
+    "e": "True. These methods utilize silver and gold for staining tissues."
+  },
+  {
+    "t": "TF",
+    "q": "Cajal's and Del Rio Hortega's methods are used to stain muscle fibers red.",
+    "a": false,
+    "e": "False. They are used to stain myelinated and unmyelinated nerve fibers blue."
+  },
+  {
+    "t": "TF",
+    "q": "A colorless background is a characteristic result of Cajal's and Del Rio Hortega's staining methods.",
+    "a": true,
+    "e": "True. Myelinated and unmyelinated fibers appear blue with a colorless background."
+  },
+  {
+    "t": "TF",
+    "q": "Osmic Acid (Osmium Tetroxide) is primarily used to stain glycogen in cells.",
+    "a": false,
+    "e": "False. Osmic Acid is used to stain lipids and the myelin sheath."
+  },
+  {
+    "t": "TF",
+    "q": "Lipids and myelin sheaths appear black when stained with Osmic Acid.",
+    "a": true,
+    "e": "True. Osmium Tetroxide stains these structures a black color."
+  },
+  {
+    "t": "TF",
+    "q": "The coarse focus knob is smaller than the fine focus knob.",
+    "a": false,
+    "e": "False. The coarse focus knob is the larger knob, and the fine focus knob is the smaller one."
+  },
+  {
+    "t": "TF",
+    "q": "Turning the focus knobs clockwise or counterclockwise moves the stage to adjust focus.",
+    "a": true,
+    "e": "True. Rotating the coarse or fine focus knobs adjusts the vertical position of the stage."
+  },
+  {
+    "t": "TF",
+    "q": "Kidney tubules can be effectively stained using the Periodic Acid-Schiff (PAS) reaction.",
+    "a": true,
+    "e": "True. PAS highlights kidney tubules in red or pink."
+  },
+  {
+    "t": "TF",
+    "q": "In Verhoeff's stain, cytoplasm is heavily stained black.",
+    "a": false,
+    "e": "False. Verhoeff's stain primarily targets nuclei and elastic fibers, turning them gray or black."
+  },
+  {
+    "t": "TF",
+    "q": "Mucus appears blue when stained with the Mallory-Azan method.",
+    "a": true,
+    "e": "True. Mallory-Azan stains mucus, hyaline cartilage, and fibrous connective tissue blue."
+  },
+  {
+    "t": "TF",
+    "q": "The turret is another name for the revolving nosepiece that holds the objective lenses.",
+    "a": true,
+    "e": "True. You rotate the turret (revolving nosepiece) to select the desired objective lens."
+  },
+  {
+    "t": "TF",
+    "q": "A mechanical stage requires you to push the glass slide directly with your fingers to scan it.",
+    "a": false,
+    "e": "False. A mechanical stage has stage controls that allow precise positioning without pushing the slide manually."
+  },
+  {
+    "t": "TF",
+    "q": "Both Hematoxylin and Masson's Trichrome stain the cell nuclei blue.",
+    "a": true,
+    "e": "True. Nuclei appear blue in both the H&E stain and Masson's Trichrome stain."
+  },
+  {
+    "t": "TF",
+    "q": "Histology is only concerned with identifying healthy cells, not their layers or types.",
+    "a": false,
+    "e": "False. Histology studies cell contents, shapes, types, tissue layers, and organs extensively."
+  }
+]
