@@ -1,0 +1,302 @@
+[
+{
+"t": "TF",
+"q": "The primary purpose of microtechniques is to prepare stained sections for microscopic examination.",
+"a": true,
+"e": "True. Microtechniques are defined as the methods of preparation of stained sections for microscopic examination and histological study."
+},
+{
+"t": "TF",
+"q": "Tissue samples for the paraffin technique should be larger than 1 cm³.",
+"a": false,
+"e": "False. The size of the tissue sample for the paraffin technique should be less than 1 cm³."
+},
+{
+"t": "TF",
+"q": "10% formaldehyde is a commonly used fixative in the paraffin technique.",
+"a": true,
+"e": "True. The most commonly used fixative in the paraffin technique is 10% formaldehyde (formalin)."
+},
+{
+"t": "TF",
+"q": "Fixation preserves the fine structure of the tissues and promotes autolysis.",
+"a": false,
+"e": "False. Fixation preserves the fine structure of the tissues and prevents autolysis by inhibition of hydrolytic enzymes of lysosomes."
+},
+{
+"t": "TF",
+"q": "Dehydration in the paraffin technique involves placing the sample in descending grades of alcohol.",
+"a": false,
+"e": "False. Dehydration involves placing the sample in ascending grades of alcohol (from 50% to 100%)."
+},
+{
+"t": "TF",
+"q": "Gradual dehydration is used to prevent shrinkage of tissues.",
+"a": true,
+"e": "True. Gradual dehydration prevents shrinkage of tissues while removing water from tissue spaces."
+},
+{
+"t": "TF",
+"q": "Xylol is used as a clearing agent because it is miscible with paraffin.",
+"a": true,
+"e": "True. Xylol is used to replace alcohol because it is miscible with paraffin and makes the tissue transparent."
+},
+{
+"t": "TF",
+"q": "Impregnation involves placing the sample in melted hard paraffin.",
+"a": false,
+"e": "False. Impregnation involves placing the sample in melted soft paraffin, in an oven."
+},
+{
+"t": "TF",
+"q": "The purpose of embedding is to form a hard paraffin block around the tissue.",
+"a": true,
+"e": "True. Tissue sample is placed and oriented in melted hard paraffin and then left to cool to form a hard paraffin block."
+},
+{
+"t": "TF",
+"q": "Sections cut using a microtome in the paraffin technique are usually 5 to 8 mm thick.",
+"a": false,
+"e": "False. Sections are cut to be 5 to 8 µm (micrometers) thin, not millimeters."
+},
+{
+"t": "TF",
+"q": "Thin sections are necessary to allow light transmission and avoid superimposition of cells.",
+"a": true,
+"e": "True. The aim of sectioning thin slices is to allow light transmission and avoid superimposition of cells."
+},
+{
+"t": "TF",
+"q": "Sections are mounted on glass slides and dried at room temperature.",
+"a": false,
+"e": "False. Sections are mounted on glass slides and left to dry in incubators at 37 C."
+},
+{
+"t": "TF",
+"q": "Staining is usually performed in an aqueous medium.",
+"a": true,
+"e": "True. Staining is usually done in aqueous media, requiring the wax to be removed and replaced by water."
+},
+{
+"t": "TF",
+"q": "To prepare sections for staining, they are passed through descending grades of alcohol.",
+"a": true,
+"e": "True. After xylol removes the paraffin, sections are passed through descending grades of alcohol (100%, 90%, 70%, 50%) to rehydrate them."
+},
+{
+"t": "TF",
+"q": "Unstained tissue sections naturally exhibit varied optical densities.",
+"a": false,
+"e": "False. Unstained sections have uniform optical density. Staining is required to distinguish various tissue components."
+},
+{
+"t": "TF",
+"q": "The paraffin technique is advantageous because it takes a short time and allows for easily stained, thin serial sections.",
+"a": true,
+"e": "True. Advantages of the paraffin technique include a short preparation time (few days), easy staining (mordanting effect), and the ability to obtain thin serial sections."
+},
+{
+"t": "TF",
+"q": "The paraffin technique is excellent for demonstrating lipids and enzymes.",
+"a": false,
+"e": "False. It is a disadvantage of the paraffin technique that it is not suitable for demonstrating lipids (dissolved by xylol) or most enzymes (destroyed by heat)."
+},
+{
+"t": "TF",
+"q": "The freezing technique uses rapid freezing for fixation.",
+"a": true,
+"e": "True. In the freezing technique, fixation is achieved by rapid freezing."
+},
+{
+"t": "TF",
+"q": "A cryostat is a type of freezing microtome used in the freezing technique.",
+"a": true,
+"e": "True. Sectioning in the freezing technique is done using a Cryostat, which is a freezing microtome."
+},
+{
+"t": "TF",
+"q": "The freezing technique is a slow process, often taking days.",
+"a": false,
+"e": "False. The freezing technique is rapid (takes a few minutes), making it suitable for use during surgical procedures."
+},
+{
+"t": "TF",
+"q": "The freezing technique is suitable for demonstrating lipids and enzymes in histochemical staining.",
+"a": true,
+"e": "True. Unlike the paraffin technique, the freezing technique is suitable for the demonstration of lipids and enzymes."
+},
+{
+"t": "TF",
+"q": "Sections obtained from the freezing technique are typically thinner than those from the paraffin technique.",
+"a": false,
+"e": "False. A disadvantage of the freezing technique is that it produces thick sections, more than 10 µm."
+},
+{
+"t": "TF",
+"q": "Basic stains bind with basic components of the tissue.",
+"a": false,
+"e": "False. Basic stains bind with acidic components of the tissue, such as nucleic acids."
+},
+{
+"t": "TF",
+"q": "The nucleus is an example of an acidophilic structure.",
+"a": false,
+"e": "False. The nucleus is an example of a basophilic structure because it has an affinity for basic stains."
+},
+{
+"t": "TF",
+"q": "Eosin is a common example of an acidic stain.",
+"a": true,
+"e": "True. Eosin is an acidic stain that binds with basic components of the tissue."
+},
+{
+"t": "TF",
+"q": "Acidophilic structures include cytoplasmic proteins, collagen fibers, and mitochondria.",
+"a": true,
+"e": "True. Acidophilic structures are tissue components that have an affinity to acidic stains, including cytoplasmic protein, collagen fibers, muscle fibers, mitochondria, and secretory granules."
+},
+{
+"t": "TF",
+"q": "In H&E staining, hematoxylin stains basophilic structures pink to red.",
+"a": false,
+"e": "False. Hematoxylin stains basophilic structures blue-purple, while eosin stains acidophilic structures pink to red."
+},
+{
+"t": "TF",
+"q": "A neutral stain is composed of both an acidic and a basic dye in the same solution.",
+"a": true,
+"e": "True. A neutral stain is composed of both an acidic dye and a basic dye in the same solution, used to stain both basic and acidic structures in one step (e.g., Leishman's stain)."
+},
+{
+"t": "TF",
+"q": "Vital staining technique involves staining living cells outside the body (in vitro).",
+"a": false,
+"e": "False. Vital staining is the staining of living cells inside the living body (in vivo). Supra-vital staining is for living cells outside the body (in vitro)."
+},
+{
+"t": "TF",
+"q": "Meta-chromic staining produces a color different from the color of the original dye.",
+"a": true,
+"e": "True. Meta-chromic staining results in a color different from the original dye due to interaction between the dye and the cell component (e.g., toluidine blue giving a red to purple color)."
+},
+{
+"t": "TF",
+"q": "Periodic acid Schiff reaction (PAS) is a histochemical stain used for localizing glycogen.",
+"a": true,
+"e": "True. PAS is a histochemical stain specifically used for the localization of glycogen."
+},
+{
+"t": "TF",
+"q": "Tissue culture involves the growth of living cells outside the body (in vitro).",
+"a": true,
+"e": "True. Tissue culture is the growth of living cells which are separated from a tissue outside the body (in vitro)."
+},
+{
+"t": "TF",
+"q": "Cultured cells in tissue culture are typically examined using an electron microscope.",
+"a": false,
+"e": "False. Cultured cells are examined by a phase contrast microscope, which is used to examine living cells without stain."
+},
+{
+"t": "TF",
+"q": "The light microscope uses natural or electric light as a source of illumination.",
+"a": true,
+"e": "True. The source of illumination for a light microscope (LM) is natural or electric light."
+},
+{
+"t": "TF",
+"q": "The objective lens of a light microscope collects and focuses light to illuminate the object.",
+"a": false,
+"e": "False. The condenser collects and focuses light to illuminate the object. The objective lens enlarges and projects the object's image."
+},
+{
+"t": "TF",
+"q": "The total magnification power of a light microscope is the sum of the magnification powers of the objective and ocular lenses.",
+"a": false,
+"e": "False. The magnification power is calculated by multiplying the magnification power of the objective lens by the magnification power of the ocular lens."
+},
+{
+"t": "TF",
+"q": "The maximum resolving power of a typical light microscope is about 0.2 µm.",
+"a": true,
+"e": "True. The resolution power of a Light Microscope (LM) is 0.2 µm, which is the smallest distance between two adjacent particles at which they can be seen as separate objects."
+},
+{
+"t": "TF",
+"q": "Transmission Electron Microscopy (TEM) provides high resolution up to 0.1 nm.",
+"a": true,
+"e": "True. TEM is used to study fine internal structures of cells with high resolution (0.1nm)."
+},
+{
+"t": "TF",
+"q": "The image produced by a Transmission Electron Microscope is typically in color.",
+"a": false,
+"e": "False. The resulting image in a TEM is always black and white, based on electron-dense (black) and electron-lucent (white) areas."
+},
+{
+"t": "TF",
+"q": "Tissue samples for Transmission Electron Microscopy should be fixed in 10% formalin.",
+"a": false,
+"e": "False. Tissue samples for TEM are fixed in 4% glutaraldehyde followed by 1% osmic acid. Formalin is used for Light Microscopy."
+},
+{
+"t": "TF",
+"q": "Epoxy resin is used for embedding tissues prepared for Transmission Electron Microscopy.",
+"a": true,
+"e": "True. In TEM preparation, tissue is embedded in Epoxy resin, unlike the paraffin used in LM."
+},
+{
+"t": "TF",
+"q": "Ultra-thin sections for TEM are typically 5-8 µm thick.",
+"a": false,
+"e": "False. Ultra-thin sections for TEM are 60-80 nm (nanometers) thick, significantly thinner than sections for LM (which are 5-8 µm)."
+},
+{
+"t": "TF",
+"q": "Scanning Electron Microscopy (SEM) is designed for directly studying the surfaces of solid objects.",
+"a": true,
+"e": "True. SEM is a type of electron microscope designed for directly studying the surfaces of solid objects."
+},
+{
+"t": "TF",
+"q": "SEM produces two-dimensional views of the internal structures of cells.",
+"a": false,
+"e": "False. SEM shows pseudo-three-dimensional views of the surfaces of cells, not internal structures."
+},
+{
+"t": "TF",
+"q": "In SEM, the electron beam is scanned from point to point across the surface of the specimen.",
+"a": true,
+"e": "True. In SEM, the electron beam is moved (scanned) from point to point across the surface of the specimen."
+},
+{
+"t": "TF",
+"q": "TEM is based on scattered electron capture techniques.",
+"a": false,
+"e": "False. TEM is based on electron transmission techniques, while SEM is based on scattered electron capture."
+},
+{
+"t": "TF",
+"q": "The phase contrast microscope is a specialized light microscope that enhances the observation of unstained, transparent biological specimens.",
+"a": true,
+"e": "True. The phase contrast microscope enhances the observation of transparent biological specimens without staining."
+},
+{
+"t": "TF",
+"q": "The phase contrast microscope requires the use of basic stains to visualize living cells.",
+"a": false,
+"e": "False. The phase contrast microscope is specifically used to examine living unstained cells."
+},
+{
+"t": "TF",
+"q": "In negative phase contrast, the specimen appears dark against a bright background.",
+"a": false,
+"e": "False. In negative phase contrast, the specimen is bright against a dark background. Positive phase contrast is where the specimen appears dark against a bright background."
+},
+{
+"t": "TF",
+"q": "A phase contrast microscope utilizes an annular ring and phase plate to enhance contrast.",
+"a": true,
+"e": "True. It contains all the components of a compound microscope in addition to an annular ring and a phase plate to magnify changes in brightness."
+}
+]
