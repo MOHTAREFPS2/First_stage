@@ -1076,9 +1076,16 @@ function renderSubjectScreen(subject) {
 }
 
 function openSubject(subject) {
-    history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
-    renderSubjectScreen(subject);
+    // 1. توليد رقم زمني عشوائي لضمان عدم قراءة المتصفح للصفحة من الذاكرة المؤقتة (Cache-Busting)
+    const noCacheToken = new Date().getTime();
+    
+    // 2. بناء الرابط الجديد مع إضافة المتغير الزمني
+    const targetUrl = `${window.location.pathname}?subject=${encodeURIComponent(subject)}&_t=${noCacheToken}`;
+    
+    // 3. توجيه المستخدم للرابط الجديد، مما سيجبر المتصفح على عمل Refresh فعلي وتحديث البيانات
+    window.location.href = targetUrl;
 }
+
 
 function shuffleOptions(q) {
     let options = q.o.map((opt, index) => ({ text: opt, isCorrect: index === q.a }));
