@@ -210,7 +210,6 @@
             background: var(--primary-glow);
         }
 
-        /* قوائم المواد والمحاضرات */
         .list-container {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -242,7 +241,7 @@
 
         .main-btn {
             flex: 1;
-            min-width: 0; /* منع تمدد flex وتجاوزه للحد */
+            min-width: 0;
             background: transparent;
             border: none;
             cursor: pointer;
@@ -281,8 +280,8 @@
             color: var(--text-title);
             line-height: 1.35;
             white-space: normal;
-            word-break: keep-all; /* منع انقسام الكلمة الواحدة في المنتصف */
-            overflow-wrap: break-word; /* النزول لسطر جديد عند اكتمال الكلمة فقط */
+            word-break: keep-all;
+            overflow-wrap: break-word;
         }
 
         .badge-empty {
@@ -392,7 +391,6 @@
             color: var(--text-muted);
         }
 
-        /* شريط التنقل بين الأسئلة */
         .nav-container {
             display: flex;
             flex-wrap: wrap;
@@ -627,7 +625,7 @@
             box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
         }
 
-        #result-screen, #subject-screen, #quiz-screen {
+        #result-screen, #subject-screen, #quiz-screen, #random-setup-screen {
             display: none;
         }
 
@@ -683,62 +681,19 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        /* تحسينات كاملة ومخصصة للهواتف */
         @media (max-width: 640px) {
-            body {
-                padding: 10px 8px;
-            }
-
-            #app {
-                padding: 20px 14px;
-                border-radius: 18px;
-            }
-
-            .app-header h1 {
-                font-size: 1.35rem;
-            }
-
-            .list-container {
-                grid-template-columns: 1fr;
-                gap: 10px;
-            }
-
-            .main-btn {
-                padding: 12px 10px;
-                gap: 6px;
-            }
-
-            .folder-text {
-                font-size: 0.9rem;
-            }
-
-            .badge-empty {
-                font-size: 0.65rem;
-                padding: 2px 5px;
-            }
-
-            .share-btn {
-                padding: 0 10px;
-                font-size: 0.78rem;
-            }
-
-            .controls {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .controls > div {
-                display: flex;
-                width: 100%;
-            }
-
-            .controls > div > .btn {
-                flex: 1;
-            }
-
-            .controls > .btn-success {
-                width: 100%;
-            }
+            body { padding: 10px 8px; }
+            #app { padding: 20px 14px; border-radius: 18px; }
+            .app-header h1 { font-size: 1.35rem; }
+            .list-container { grid-template-columns: 1fr; gap: 10px; }
+            .main-btn { padding: 12px 10px; gap: 6px; }
+            .folder-text { font-size: 0.9rem; }
+            .badge-empty { font-size: 0.65rem; padding: 2px 5px; }
+            .share-btn { padding: 0 10px; font-size: 0.78rem; }
+            .controls { flex-direction: column; align-items: stretch; }
+            .controls > div { display: flex; width: 100%; }
+            .controls > div > .btn { flex: 1; }
+            .controls > .btn-success { width: 100%; }
         }
     </style>
 </head>
@@ -750,6 +705,7 @@
         <div class="header-actions">
             <button id="notif-toggle" class="icon-btn" onclick="requestNotificationPermission()" aria-label="Notifications" title="إشعارات الأسئلة الجديدة">🔔</button>
             <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
+            <button id="install-btn" class="icon-btn" style="display: none;" aria-label="Install App" title="تثبيت كتطبيق">📱</button>
         </div>
     </header>
 
@@ -786,11 +742,85 @@
             <button class="btn btn-primary" onclick="history.back()">Return to Lectures</button>
         </div>
     </div>
+
+    <div id="random-setup-screen">
+        <button class="back-btn" onclick="history.back()">&#8592; Back to Home</button>
+        <h2>إعداد الاختبار العشوائي</h2>
+        
+        <div style="background: var(--surface); padding: 20px; border-radius: var(--radius-lg); border: 1.5px solid var(--border-light); margin-bottom: 20px;">
+            <label style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--text-title);">اختر المادة:</label>
+            <select id="random-subject-select" style="width: 100%; padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--border-light); background: var(--bg-page); color: var(--text-body); margin-bottom: 20px;" onchange="loadLecturesForRandom()">
+                <option value="">-- اختر مادة --</option>
+            </select>
+
+            <label style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--text-title);">اختر المحاضرات:</label>
+            <div id="random-lectures-container" style="display: grid; gap: 10px; margin-bottom: 20px; max-height: 200px; overflow-y: auto; padding: 10px; border: 1px solid var(--border-light); border-radius: var(--radius-md);">
+                <!-- يتم تعبئة المحاضرات هنا -->
+            </div>
+
+            <label style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--text-title);">عدد الأسئلة الكلي:</label>
+            <input type="number" id="random-q-count" min="1" value="20" style="width: 100%; padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--border-light); background: var(--bg-page); color: var(--text-body); margin-bottom: 20px;">
+
+            <button class="btn btn-primary" style="width: 100%;" onclick="startGeneratedRandomExam()">بدء الاختبار العشوائي 🚀</button>
+        </div>
+    </div>
 </div>
 
 <script>
+let deferredPrompt;
+const installBtn = document.getElementById('install-btn');
+
+// اكتشاف نظام الآيفون
+// اكتشاف دقيق للآيفون والآيباد (يعالج مشكلة iPadOS الذي يظهر كجهاز ماك)
+const isIOS = (/iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+// اكتشاف ما إذا كان الموقع يعمل كتطبيق مثبت (في وضع الشاشة الكاملة)
+const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js');
+    });
+}
+
+// إذا كان التطبيق مثبتاً بالفعل، يتم إخفاء الزر نهائياً
+if (isStandalone) {
+    if (installBtn) installBtn.style.display = 'none';
+} else {
+    // إذا لم يكن مثبتاً
+    if (isIOS) {
+        // في الآيفون: إظهار الزر وفتح رابط تيليجرام عند الضغط
+        if (installBtn) {
+            installBtn.style.display = 'flex';
+            installBtn.addEventListener('click', () => {
+                window.open('https://t.me/thingsmaybeimportant/5324', '_blank');
+            });
+        }
+    } else {
+        // في الأندرويد: إظهار نافذة التثبيت الرسمية للنظام
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            if (installBtn) installBtn.style.display = 'flex';
+        });
+
+        if (installBtn) {
+            installBtn.addEventListener('click', async () => {
+                if (deferredPrompt) {
+                    deferredPrompt.prompt();
+                    const { outcome } = await deferredPrompt.userChoice;
+                    if (outcome === 'accepted') {
+                        installBtn.style.display = 'none';
+                    }
+                    deferredPrompt = null;
+                }
+            });
+        }
+    }
+}
+
 // --- DATA START ---
-const siteData = {"Biochemistry labs": ["1-Collection and handling MCQs", "1-Collection and handling T&F", "2-Triglycerides test MCQs", "2-Triglycerides test T&F"], "جرائم البعث": [], "Histology labs": ["1-Histo Lab MCQs", "1-Histo Lab T&F"], "Histology lectures": ["1-intro Histology MCQs", "1-intro Histology T&F"], "Physiology lectures": ["Cell physiology MCQs", "Cell physiology T&F", "Introductionand Homeostasis MCQs", "Part1 Mechanics & Circulation MCQs", "Part1 Mechanics & Circulation T&F", "blood physiology MCQs", "blood physiology T&F"], "عربي": [], "Embryology lectures": ["1-Gametogenesis"], "Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F", "2- Lipid Metabolism MCQs", "2- Lipid Metabolism T&F"], "Anatomy lectures": ["0-anterior abdominal wall MCQs(للإطلاع)", "0-anterior abdominal wall T&F(للإطلاع)", "1-anterior abdominal wall and inguinal canal MCQs", "1-anterior abdominal wall and inguinal canal T&F"], "Physiology labs": ["1-RBC_Cunt MCQs", "1-RBC_Cunt T&F"], "Computer Science lectures": []}; // END_DATA
+const siteData = {"Biochemistry labs": ["1-Collection and handling MCQs", "1-Collection and handling T&F", "2-Triglycerides test MCQs", "2-Triglycerides test T&F"], "جرائم البعث": ["test (2)"], "Histology labs": ["1-Histo Lab MCQs", "1-Histo Lab T&F"], "Histology lectures": ["1-intro Histology MCQs", "1-intro Histology T&F"], "Physiology lectures": ["Cell physiology MCQs", "Cell physiology T&F", "Introductionand Homeostasis MCQs", "Part1 Mechanics & Circulation MCQs", "Part1 Mechanics & Circulation T&F", "blood physiology MCQs", "blood physiology T&F", "test (2)"], "عربي": ["test"], "Embryology lectures": ["1-Gametogenesis", "test (2)"], "Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F", "2- Lipid Metabolism MCQs", "2- Lipid Metabolism T&F"], "Anatomy lectures": ["0-anterior abdominal wall MCQs(للإطلاع)", "0-anterior abdominal wall T&F(للإطلاع)", "1-anterior abdominal wall and inguinal canal MCQs", "1-anterior abdominal wall and inguinal canal T&F"], "Physiology labs": ["1-RBC_Cunt MCQs", "1-RBC_Cunt T&F"], "Computer Science lectures": []}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -864,7 +894,7 @@ async function requestNotificationPermission() {
     });
 }
 
-function checkNewQuizzes() {
+async function checkNewQuizzes() {
     const cachedDataRaw = localStorage.getItem('cached_site_data');
     if (!cachedDataRaw) {
         localStorage.setItem('cached_site_data', JSON.stringify(siteData));
@@ -882,17 +912,17 @@ function checkNewQuizzes() {
 
             diff.forEach(quiz => {
                 newItems.push({ subject, quiz });
+                downloadSpecificFile(subject, quiz);
             });
         }
-
+        
         if (newItems.length > 0 && "Notification" in window && Notification.permission === "granted") {
             newItems.forEach(item => {
-                new Notification("تمت إضافة أسئلة جديدة! 📝", {
+                new Notification("تمت إضافة وتحميل أسئلة جديدة! 📝", {
                     body: `أضيفت محاضرة: "${item.quiz}" في قسم: "${item.subject}"`
                 });
             });
         }
-
         localStorage.setItem('cached_site_data', JSON.stringify(siteData));
     } catch (e) {
         localStorage.setItem('cached_site_data', JSON.stringify(siteData));
@@ -912,6 +942,7 @@ window.onload = function() {
     updateThemeIcon(document.documentElement.getAttribute('data-theme') || 'light');
     updateNotifButton();
     checkNewQuizzes();
+    downloadAllFilesAutomatically(); 
 
     const urlParams = new URLSearchParams(window.location.search);
     const subject = urlParams.get('subject');
@@ -931,12 +962,26 @@ window.onload = function() {
     }
 };
 
-window.addEventListener('popstate', function() {
+window.addEventListener('popstate', function(event) {
+    const state = event.state;
     const urlParams = new URLSearchParams(window.location.search);
-    const subject = urlParams.get('subject');
-    const quiz = urlParams.get('quiz');
+    const screen = urlParams.get('screen') || (state && state.screen);
+    const subject = urlParams.get('subject') || (state && state.subject);
+    const quiz = urlParams.get('quiz') || (state && state.quiz);
 
-    if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
+    if (screen === 'random-setup') {
+        openRandomSetup(false);
+    } else if (screen === 'random-quiz') {
+        if (questions.length > 0) {
+            document.getElementById('home-screen').style.display = 'none';
+            document.getElementById('subject-screen').style.display = 'none';
+            document.getElementById('result-screen').style.display = 'none';
+            document.getElementById('random-setup-screen').style.display = 'none';
+            document.getElementById('quiz-screen').style.display = 'block';
+        } else {
+            renderHomeScreen();
+        }
+    } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
         renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
         renderSubjectScreen(subject);
@@ -945,7 +990,7 @@ window.addEventListener('popstate', function() {
     }
 });
 
-// ميزة المشاركة: وضع سطر إضافي (\n\n) بين العنوان والرابط
+
 function shareLink(subject, quiz = null) {
     let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
     let titleMsg = subject;
@@ -1000,15 +1045,148 @@ function getSortedFolders() {
     });
 }
 
+function openRandomSetup(pushHistory = true) {
+    if (pushHistory) {
+        history.pushState({ screen: 'random-setup' }, '', '?screen=random-setup');
+    }
+    // التعديل هنا: إخفاء جميع الشاشات الأخرى لضمان عدم التداخل
+    document.getElementById('home-screen').style.display = 'none';
+    document.getElementById('subject-screen').style.display = 'none';
+    document.getElementById('quiz-screen').style.display = 'none';
+    document.getElementById('result-screen').style.display = 'none';
+    
+    // إظهار شاشة الإعداد العشوائي فقط
+    document.getElementById('random-setup-screen').style.display = 'block';
+    document.getElementById('main-title').innerText = "الاختبار العشوائي";
+    
+    const subjectSelect = document.getElementById('random-subject-select');
+    subjectSelect.innerHTML = '<option value="">-- اختر مادة --</option>';
+    document.getElementById('random-lectures-container').innerHTML = '';
+    document.getElementById('random-q-count').value = '20';
+    getSortedFolders().forEach(folder => {
+        if (siteData[folder] && siteData[folder].length > 0) {
+            const option = document.createElement('option');
+            option.value = folder;
+            option.textContent = folder;
+            subjectSelect.appendChild(option);
+        }
+    });
+}
+
+function loadLecturesForRandom() {
+    const subject = document.getElementById('random-subject-select').value;
+    const container = document.getElementById('random-lectures-container');
+    container.innerHTML = '';
+    
+    if (!subject) return;
+    
+    siteData[subject].forEach((lec, idx) => {
+        const div = document.createElement('div');
+        div.style.display = 'flex';
+        div.style.alignItems = 'center';
+        div.style.gap = '8px';
+        
+        div.innerHTML = `
+            <input type="checkbox" id="lec-chk-${idx}" value="${lec}" checked>
+            <label for="lec-chk-${idx}" style="color: var(--text-body); cursor: pointer; user-select: none;">${escapeHtml(lec)}</label>
+        `;
+        container.appendChild(div);
+    });
+}
+
+async function startGeneratedRandomExam() {
+    const subject = document.getElementById('random-subject-select').value;
+    if (!subject) return alert("الرجاء اختيار مادة.");
+
+    const checkboxes = document.querySelectorAll('#random-lectures-container input[type="checkbox"]:checked');
+    const selectedLectures = Array.from(checkboxes).map(cb => cb.value);
+    
+    if (selectedLectures.length === 0) return alert("الرجاء اختيار محاضرة واحدة على الأقل.");
+
+    const totalRequested = parseInt(document.getElementById('random-q-count').value);
+    if (isNaN(totalRequested) || totalRequested < 1) return alert("رقم الأسئلة غير صحيح.");
+
+    let allQuestions = [];
+    const baseQCount = Math.floor(totalRequested / selectedLectures.length);
+    const remainder = totalRequested % selectedLectures.length;
+
+    try {
+        for (let i = 0; i < selectedLectures.length; i++) {
+            const lec = selectedLectures[i];
+            // التعديل هنا: تشفير الرابط لكي يتجاهل مشكلة علامة &
+            const response = await fetch(`${encodeURIComponent(subject)}/${encodeURIComponent(lec)}.json`);
+            let lecQs = await response.json();
+            
+            lecQs = lecQs.sort(() => 0.5 - Math.random());
+            const amountToTake = baseQCount + (i < remainder ? 1 : 0);
+            
+            const takenQs = lecQs.slice(0, amountToTake).map(q => {
+                const type = (q.t || '').trim().toUpperCase();
+                if (type === 'TF') {
+                    q.t = 'TF';
+                    if (!q.o || q.o.length === 0) q.o = ["True", "False"];
+                    if (typeof q.a === 'boolean') q.a = q.a ? 0 : 1;
+                    else if (typeof q.a === 'string') q.a = (q.a.trim().toLowerCase() === 'true') ? 0 : 1;
+                } else {
+                    q.t = 'MCQ';
+                    shuffleOptions(q);
+                }
+                return q;
+            });
+            
+            allQuestions = allQuestions.concat(takenQs);
+        }
+
+        allQuestions = allQuestions.sort(() => 0.5 - Math.random());
+        questions = allQuestions;
+        TOTAL_QS = questions.length;
+        userAnswers = new Array(TOTAL_QS).fill(null);
+        isMarked = new Array(TOTAL_QS).fill(false);
+        activeIndices = Array.from({length: TOTAL_QS}, (_, i) => i);
+        currentPtr = 0;
+        
+        currentSubject = subject;
+        currentQuiz = "Random Exam";
+
+        // التعديل هنا: إضافة الاختبار العشوائي لسجل المتصفح
+        history.pushState({ screen: 'random-quiz' }, '', '?screen=random-quiz');
+
+        document.getElementById('random-setup-screen').style.display = 'none';
+        document.getElementById('quiz-screen').style.display = 'block';
+        document.getElementById('main-title').innerText = currentQuiz;
+        
+        renderNav();
+        renderQuestion();
+        saveQuizProgress();
+
+    } catch (e) {
+        alert("حدث خطأ أثناء تجميع الأسئلة. تأكد من توفر الملفات (أو تحميلها مسبقاً للعمل أوفلاين).");
+    }
+}
+
 function renderHomeScreen() {
     document.getElementById('home-screen').style.display = 'block';
     document.getElementById('subject-screen').style.display = 'none';
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'none';
+    document.getElementById('random-setup-screen').style.display = 'none';
     document.getElementById('main-title').innerText = "Medical MCQs & T/F Hub";
 
     const foldersList = document.getElementById('folders-list');
     foldersList.innerHTML = '';
+
+    const randomItem = document.createElement('div');
+    randomItem.className = 'list-item';
+    randomItem.innerHTML = `
+        <button class="main-btn bidi-auto" onclick="openRandomSetup()">
+            <div class="title-group">
+                <div class="subject-emoji">🎲</div>
+                <div class="folder-text">Random Exam Generator</div>
+            </div>
+        </button>
+        <button class="share-btn" onclick="shareLink('RandomExam')">🔗 Share</button>
+    `;
+    foldersList.appendChild(randomItem);
 
     const sortedFolders = getSortedFolders();
 
@@ -1033,12 +1211,13 @@ function renderHomeScreen() {
     });
 }
 
-function renderSubjectScreen(subject) {
+async function renderSubjectScreen(subject) {
     currentSubject = subject;
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('subject-screen').style.display = 'block';
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'none';
+    document.getElementById('random-setup-screen').style.display = 'none';
     document.getElementById('main-title').innerText = subject;
 
     const filesList = document.getElementById('files-list');
@@ -1057,35 +1236,75 @@ function renderSubjectScreen(subject) {
         return;
     }
 
-    quizzes.forEach(file => {
+    const dynamicCache = await caches.open('mcq-cache-v3');
+
+    for (const file of quizzes) {
         const item = document.createElement('div');
         item.className = 'list-item';
+        
+        const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
+        const cachedResponse = await dynamicCache.match(fileUrl);
+        const isDownloaded = cachedResponse && cachedResponse.ok;
+        
+        const safeId = file.replace(/[^a-zA-Z0-9]/g, '');
+        
         item.innerHTML = `
-            <button class="main-btn bidi-auto">
+            <button class="main-btn bidi-auto" onclick="loadQuiz('${subject}', '${file}')">
                 <div class="title-group">
                     <div class="subject-emoji">📝</div>
                     <div class="folder-text">${escapeHtml(file)}</div>
                 </div>
             </button>
-            <button class="share-btn">🔗 Share</button>
+            <button class="share-btn" id="dl-btn-${safeId}" onclick="downloadSpecificFile('${subject}', '${file}')" style="color: ${isDownloaded ? 'var(--success-text)' : 'inherit'}">
+                ${isDownloaded ? '✅' : '⬇️'}
+            </button>
+            <button class="share-btn" onclick="shareLink('${subject}', '${file}')">🔗 Share</button>
         `;
-        item.querySelector('.main-btn').addEventListener('click', () => loadQuiz(subject, file));
-        item.querySelector('.share-btn').addEventListener('click', () => shareLink(subject, file));
         filesList.appendChild(item);
-    });
+    }
+}
+
+async function downloadSpecificFile(subject, file) {
+    const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
+    try {
+        const cache = await caches.open('mcq-cache-v3');
+        const response = await fetch(fileUrl);
+        if (response.ok) {
+            await cache.put(fileUrl, response);
+            const safeId = file.replace(/[^a-zA-Z0-9]/g, '');
+            const btn = document.getElementById(`dl-btn-${safeId}`);
+            if (btn) {
+                btn.innerHTML = '✅';
+                btn.style.color = 'var(--success-text)';
+            }
+        }
+    } catch (e) {
+        console.log("غير متصل بالإنترنت، تعذر تحميل الملف.");
+    }
+}
+
+
+function saveQuizProgress() {
+    const state = {
+        subject: currentSubject,
+        quiz: currentQuiz,
+        userAnswers,
+        isMarked,
+        currentPtr,
+        activeIndices,
+        questions
+    };
+    localStorage.setItem('saved_quiz_state', JSON.stringify(state));
 }
 
 function openSubject(subject) {
-    // 1. توليد رقم زمني عشوائي لضمان عدم قراءة المتصفح للصفحة من الذاكرة المؤقتة (Cache-Busting)
-    const noCacheToken = new Date().getTime();
+    // إضافة الرابط لسجل المتصفح (لكي يعمل زر الرجوع) بدون إعادة تحميل الصفحة
+    history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
     
-    // 2. بناء الرابط الجديد مع إضافة المتغير الزمني
-    const targetUrl = `${window.location.pathname}?subject=${encodeURIComponent(subject)}&_t=${noCacheToken}`;
-    
-    // 3. توجيه المستخدم للرابط الجديد، مما سيجبر المتصفح على عمل Refresh فعلي وتحديث البيانات
-    window.location.href = targetUrl;
+    // تشغيل واجهة المادة مباشرة
+    renderSubjectScreen(subject);
 }
-
+    
 
 function shuffleOptions(q) {
     let options = q.o.map((opt, index) => ({ text: opt, isCorrect: index === q.a }));
@@ -1098,13 +1317,48 @@ function shuffleOptions(q) {
 }
 
 function loadQuiz(subject, quiz) {
+    const savedStateRaw = localStorage.getItem('saved_quiz_state');
+    if (savedStateRaw) {
+        const state = JSON.parse(savedStateRaw);
+        if (state.subject === subject && state.quiz === quiz) {
+            if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
+                restoreQuizState(state);
+                history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+                return;
+            } else {
+                localStorage.removeItem('saved_quiz_state');
+            }
+        }
+    }
     history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
     renderQuizScreen(subject, quiz, true);
 }
 
+function restoreQuizState(state) {
+    currentSubject = state.subject;
+    currentQuiz = state.quiz;
+    questions = state.questions;
+    TOTAL_QS = questions.length;
+    userAnswers = state.userAnswers;
+    isMarked = state.isMarked;
+    activeIndices = state.activeIndices;
+    currentPtr = state.currentPtr;
+
+    document.getElementById('home-screen').style.display = 'none';
+    document.getElementById('subject-screen').style.display = 'none';
+    document.getElementById('result-screen').style.display = 'none';
+    document.getElementById('random-setup-screen').style.display = 'none';
+    document.getElementById('quiz-screen').style.display = 'block';
+    document.getElementById('main-title').innerText = currentQuiz;
+
+    renderNav();
+    renderQuestion();
+}
+
 async function renderQuizScreen(subject, quiz, revertOnError = false) {
     try {
-        const response = await fetch(`${subject}/${quiz}.json`);
+        // التعديل هنا: تشفير الرابط لمطابقة الموجود في الكاش وتفادي مشكلة &
+        const response = await fetch(`${encodeURIComponent(subject)}/${encodeURIComponent(quiz)}.json`);
         let rawQuestions = await response.json();
         
         rawQuestions.forEach(q => {
@@ -1138,16 +1392,19 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
         document.getElementById('home-screen').style.display = 'none';
         document.getElementById('subject-screen').style.display = 'none';
         document.getElementById('result-screen').style.display = 'none';
+        document.getElementById('random-setup-screen').style.display = 'none';
         document.getElementById('quiz-screen').style.display = 'block';
         document.getElementById('main-title').innerText = quiz;
         
         renderNav();
         renderQuestion();
+        saveQuizProgress();
     } catch (e) {
         alert("Error loading quiz questions. Make sure the JSON file exists.");
         if (revertOnError) history.back();
     }
 }
+
 
 function renderNav() {
     const navContainer = document.getElementById('nav-container');
@@ -1168,11 +1425,37 @@ function renderNav() {
             currentPtr = ptr;
             renderNav();
             renderQuestion();
+            saveQuizProgress();
         };
         navContainer.appendChild(btn);
     });
 }
 
+async function downloadAllFilesAutomatically() {
+    try {
+        const cache = await caches.open('mcq-cache-v3'); // استخدام نفس الكاش الموحد
+        for (const subject in siteData) {
+            const quizzes = siteData[subject] || [];
+            for (const file of quizzes) {
+                const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
+                
+                // التحقق مما إذا كان الملف موجوداً مسبقاً لتجنب إعادة التحميل واستهلاك الباقة
+                const cachedResponse = await cache.match(fileUrl);
+                if (!cachedResponse) {
+                    // إذا لم يكن موجوداً، قم بتحميله وحفظه
+                    const response = await fetch(fileUrl);
+                    if (response.ok) {
+                        await cache.put(fileUrl, response);
+                    }
+                }
+            }
+        }
+        console.log("تم التأكد من تحميل جميع الملفات للأوفلاين.");
+    } catch (e) {
+        console.log("تعذر فحص جميع الملفات، ربما لا يوجد اتصال بالإنترنت حالياً.");
+    }
+}
+    
 function renderQuestion() {
     const qContainer = document.getElementById('question-area');
     const realIdx = activeIndices[currentPtr];
@@ -1221,6 +1504,7 @@ window.selectOption = function(oIdx) {
     userAnswers[realIdx] = oIdx;
     renderNav();
     renderQuestion();
+    saveQuizProgress();
 };
 
 window.markCurrent = function() {
@@ -1228,6 +1512,7 @@ window.markCurrent = function() {
     isMarked[realIdx] = !isMarked[realIdx];
     renderNav();
     renderQuestion();
+    saveQuizProgress();
 };
 
 window.prevQuestion = function() {
@@ -1235,6 +1520,7 @@ window.prevQuestion = function() {
         currentPtr--;
         renderNav();
         renderQuestion();
+        saveQuizProgress();
     }
 };
 
@@ -1243,6 +1529,7 @@ window.nextQuestion = function() {
         currentPtr++;
         renderNav();
         renderQuestion();
+        saveQuizProgress();
     }
 };
 
@@ -1251,6 +1538,8 @@ window.showResults = function() {
     if (missed.length > 0) {
         if (!confirm(`You have ${missed.length} unanswered questions. Are you sure you want to submit?`)) return;
     }
+
+    localStorage.removeItem('saved_quiz_state');
 
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'block';
@@ -1297,6 +1586,7 @@ window.startReExam = function() {
     
     renderNav();
     renderQuestion();
+    saveQuizProgress();
 };
 </script>
 </body>
