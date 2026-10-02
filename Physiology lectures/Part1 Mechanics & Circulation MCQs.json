@@ -1,0 +1,1202 @@
+[
+{
+"t": "MCQ",
+"q": "Which of the following is NOT one of the major functional events of respiration?",
+"o": [
+"Pulmonary ventilation",
+"Diffusion of O2 and CO2 between the blood and alveoli",
+"Synthesis of pulmonary surfactant in the liver",
+"Transport of O2 and CO2 to and from peripheral tissues"
+],
+"a": 2,
+"e": "The major functional events of respiration are pulmonary ventilation, diffusion of gases, transport of gases in the blood, and regulation of ventilation."
+},
+{
+"t": "MCQ",
+"q": "Normal quiet breathing is accomplished primarily by the action of which muscle?",
+"o": [
+"External intercostals",
+"Diaphragm",
+"Abdominal recti",
+"Sternocleidomastoid"
+],
+"a": 1,
+"e": "Normal quiet breathing is accomplished with the diaphragm. During inspiration, its contraction increases chest volume."
+},
+{
+"t": "MCQ",
+"q": "During heavy breathing, rapid expiration is achieved mainly through the contraction of which muscles?",
+"o": [
+"Abdominal muscles",
+"Diaphragm",
+"Scaleni",
+"Anterior serrati"
+],
+"a": 0,
+"e": "During heavy breathing, the extra force for rapid expiration is achieved mainly through contraction of the abdominal muscles."
+},
+{
+"t": "MCQ",
+"q": "Which of the following muscles acts to raise the rib cage during inspiration?",
+"o": [
+"Internal intercostals",
+"External intercostals",
+"Abdominal recti",
+"Diaphragm"
+],
+"a": 1,
+"e": "Contraction of the external intercostals causes the ribs to move upward and forward in a bucket handle motion, raising the rib cage."
+},
+{
+"t": "MCQ",
+"q": "What is the normal pleural pressure at the beginning of a resting inspiration?",
+"o": [
+"0 cm H2O",
+"-2 cm H2O",
+"-5 cm H2O",
+"-7.5 cm H2O"
+],
+"a": 2,
+"e": "The normal pleural pressure at the beginning of inspiration is about -5 cm H2O."
+},
+{
+"t": "MCQ",
+"q": "During inspiration, the expansion of the chest cage pulls the lung surface with greater force, changing the pleural pressure to approximately:",
+"o": [
+"0 cm H2O",
+"-1 cm H2O",
+"-5 cm H2O",
+"-7.5 cm H2O"
+],
+"a": 3,
+"e": "During inspiration, pleural pressure becomes more negative, averaging about -7.5 cm H2O."
+},
+{
+"t": "MCQ",
+"q": "When the glottis is open and there is no movement of air, what is the alveolar pressure?",
+"o": [
+"-5 cm H2O",
+"-1 cm H2O",
+"0 cm H2O",
+"+1 cm H2O"
+],
+"a": 2,
+"e": "When there is no movement of air, the pressures in all parts of the respiratory tree are equal to atmospheric pressure, considered to be 0 cm H2O."
+},
+{
+"t": "MCQ",
+"q": "What pressure is required in the alveoli to move about 0.5 L of air into the lungs during inspiration?",
+"o": [
+"-5 cm H2O",
+"-1 cm H2O",
+"0 cm H2O",
+"+1 cm H2O"
+],
+"a": 1,
+"e": "During inspiration, pressure in the alveoli decreases to about -1 cm H2O, which is sufficient to move 0.5 L of air into the lungs."
+},
+{
+"t": "MCQ",
+"q": "Transpulmonary pressure is defined as the difference between:",
+"o": [
+"Atmospheric pressure and pleural pressure",
+"Alveolar pressure and atmospheric pressure",
+"Alveolar pressure and pleural pressure",
+"Pleural pressure and capillary pressure"
+],
+"a": 2,
+"e": "Transpulmonary pressure is the difference between the alveolar and pleural pressures."
+},
+{
+"t": "MCQ",
+"q": "What is the normal total lung compliance in an average adult?",
+"o": [
+"50 ml/cm H2O",
+"100 ml/cm H2O",
+"200 ml/cm H2O",
+"500 ml/cm H2O"
+],
+"a": 2,
+"e": "The normal total compliance of both lungs together in the average adult is about 200 ml/cm H2O."
+},
+{
+"t": "MCQ",
+"q": "Which force accounts for about two-thirds of the total elastic forces in normal lungs?",
+"o": [
+"Elastin fibers",
+"Collagen fibers",
+"Surface tension in the alveoli",
+"Pleural fluid pressure"
+],
+"a": 2,
+"e": "Elastic forces caused by surface tension in the alveoli account for about two-thirds of the total elastic forces in normal lungs."
+},
+{
+"t": "MCQ",
+"q": "Which cells secrete pulmonary surfactant?",
+"o": [
+"Type I alveolar epithelial cells",
+"Type II alveolar epithelial cells",
+"Goblet cells",
+"Macrophages"
+],
+"a": 1,
+"e": "Surfactant is secreted by type II alveolar epithelial cells."
+},
+{
+"t": "MCQ",
+"q": "What is the most important phospholipid component of pulmonary surfactant?",
+"o": [
+"Sphingomyelin",
+"Dipalmitoyl phosphatidylcholine",
+"Phosphatidylinositol",
+"Cholesterol"
+],
+"a": 1,
+"e": "The most important components of surfactant are phospholipid dipalmitoyl phosphatidylcholine, surfactant apoproteins, and calcium ion."
+},
+{
+"t": "MCQ",
+"q": "According to the Law of Laplace, which of the following statements is true regarding alveolar collapse?",
+"o": [
+"Larger alveoli have a greater tendency to collapse.",
+"Smaller alveoli have a greater tendency to collapse.",
+"Collapse pressure is directly proportional to alveolar radius.",
+"Collapse pressure is independent of surface tension."
+],
+"a": 1,
+"e": "The collapse pressure generated in the alveoli is inversely related to the radius, meaning smaller alveoli have a greater tendency to collapse."
+},
+{
+"t": "MCQ",
+"q": "How does surfactant stabilize the size of alveoli as they become smaller?",
+"o": [
+"It decreases the concentration of surfactant molecules.",
+"It increases the surface tension exponentially.",
+"Surfactant molecules are squeezed together, increasing their concentration and further reducing surface tension.",
+"It converts surface tension into hydrostatic pressure."
+],
+"a": 2,
+"e": "As an alveolus becomes smaller, surfactant molecules are squeezed together, increasing their concentration and further reducing surface tension to prevent collapse."
+},
+{
+"t": "MCQ",
+"q": "Which of the following lung volumes or capacities CANNOT be measured directly with a simple spirometer?",
+"o": [
+"Tidal volume",
+"Inspiratory capacity",
+"Vital capacity",
+"Residual volume"
+],
+"a": 3,
+"e": "The total lung capacity (TLC), functional residual capacity (FRC), and residual volume (RV) cannot be measured with a spirometer."
+},
+{
+"t": "MCQ",
+"q": "What is the volume of air inspired and expired with each normal breath called?",
+"o": [
+"Inspiratory reserve volume",
+"Tidal volume",
+"Vital capacity",
+"Functional residual capacity"
+],
+"a": 1,
+"e": "Tidal volume (VT) is the volume of air (about 500 ml) inspired and expired with each normal breath."
+},
+{
+"t": "MCQ",
+"q": "In an average healthy adult male, what is the approximate volume of the Expiratory Reserve Volume (ERV)?",
+"o": [
+"500 ml",
+"1100 ml",
+"1200 ml",
+"3000 ml"
+],
+"a": 1,
+"e": "Expiratory reserve volume (ERV) is the extra amount of air (about 1100 ml) that can be expired by forceful expiration after a normal tidal expiration."
+},
+{
+"t": "MCQ",
+"q": "Vital Capacity (VC) is equal to the sum of which lung volumes?",
+"o": [
+"VT + IRV",
+"ERV + RV",
+"IRV + VT + ERV",
+"IRV + VT + ERV + RV"
+],
+"a": 2,
+"e": "Vital capacity (VC) is equal to the IRV plus the VT plus the ERV (about 4600 ml)."
+},
+{
+"t": "MCQ",
+"q": "Which of the following defines Functional Residual Capacity (FRC)?",
+"o": [
+"VT + IRV",
+"ERV + RV",
+"VC + RV",
+"IRV + ERV"
+],
+"a": 1,
+"e": "Functional residual capacity (FRC) is equal to the ERV plus the RV (about 2300 ml)."
+},
+{
+"t": "MCQ",
+"q": "If a person has a tidal volume of 500 ml and a respiratory rate of 12 breaths/min, what is their Minute Respiratory Volume?",
+"o": [
+"4.2 L/min",
+"5.0 L/min",
+"6.0 L/min",
+"7.2 L/min"
+],
+"a": 2,
+"e": "Minute respiratory volume is equal to VT multiplied by respiratory rate: 500 ml x 12 = 6000 ml/min or 6 L/min."
+},
+{
+"t": "MCQ",
+"q": "What is anatomical dead space?",
+"o": [
+"Air in the gas exchange portions of the lung that cannot exchange gas.",
+"The sum of alveolar and physiological dead space.",
+"Air in the conducting airways that does not engage in gas exchange.",
+"The volume of air remaining in the lungs after forceful expiration."
+],
+"a": 2,
+"e": "Anatomical dead space is the air in conducting airways that does not engage in gas exchange."
+},
+{
+"t": "MCQ",
+"q": "How is Alveolar Ventilation calculated?",
+"o": [
+"Respiratory rate x Tidal volume",
+"Respiratory rate x (Tidal volume + Dead space volume)",
+"Respiratory rate x (Tidal volume - Dead space volume)",
+"(Tidal volume - Residual volume) x Respiratory rate"
+],
+"a": 2,
+"e": "Alveolar ventilation is equal to the respiratory rate multiplied by the amount of new air that enters the alveoli with each breath (VT - VD)."
+},
+{
+"t": "MCQ",
+"q": "Assuming a normal VT of 500 ml, dead space of 150 ml, and a respiratory rate of 12 breaths/min, what is the alveolar ventilation?",
+"o": [
+"3500 ml/min",
+"4200 ml/min",
+"6000 ml/min",
+"7800 ml/min"
+],
+"a": 1,
+"e": "Alveolar ventilation = 12 x (500 - 150) = 4200 ml/min."
+},
+{
+"t": "MCQ",
+"q": "How many generations of passageways typically occur before inspired air reaches the alveoli?",
+"o": [
+"5 to 10",
+"10 to 15",
+"20 to 25",
+"35 to 40"
+],
+"a": 2,
+"e": "Between 20 and 25 generations occur before inspired air reaches the alveoli."
+},
+{
+"t": "MCQ",
+"q": "The walls of the bronchioles are almost entirely composed of:",
+"o": [
+"Cartilaginous plates",
+"Skeletal muscle",
+"Smooth muscle",
+"Fibrous septa"
+],
+"a": 2,
+"e": "The walls of the bronchioles are almost entirely smooth muscle, except for the most terminal respiratory bronchioles."
+},
+{
+"t": "MCQ",
+"q": "Under NORMAL conditions, where is resistance to air flow the greatest?",
+"o": [
+"In the trachea",
+"In the larger bronchi",
+"In the terminal bronchioles",
+"In the alveoli"
+],
+"a": 1,
+"e": "Resistance to air flow is greatest in the larger bronchi because there are relatively few of them compared to the 65,000 parallel terminal bronchioles."
+},
+{
+"t": "MCQ",
+"q": "Why do smaller bronchioles often play a greater role in determining air flow resistance under disease conditions?",
+"o": [
+"They have cartilage rings that easily collapse.",
+"They are few in number compared to large bronchi.",
+"They are easily occluded and have a greater proportion of smooth muscle.",
+"They lack ciliated epithelium."
+],
+"a": 2,
+"e": "Smaller bronchioles are easily occluded due to their small size and easily constricted because they have a greater proportion of smooth muscle fibers in relation to their diameter."
+},
+{
+"t": "MCQ",
+"q": "How does circulating epinephrine affect the bronchial tree?",
+"o": [
+"It causes bronchiolar constriction.",
+"It causes dilation of the bronchial tree.",
+"It increases mucus secretion significantly.",
+"It stops the beating of cilia."
+],
+"a": 1,
+"e": "Epinephrine, because of its greater stimulation of beta-adrenergic receptors, causes dilation of the bronchial tree."
+},
+{
+"t": "MCQ",
+"q": "Parasympathetic nerve fibers penetrating the lung parenchyma secrete which neurotransmitter?",
+"o": [
+"Epinephrine",
+"Norepinephrine",
+"Acetylcholine",
+"Dopamine"
+],
+"a": 2,
+"e": "These nerves secrete acetylcholine, which causes mild to moderate bronchiolar constriction."
+},
+{
+"t": "MCQ",
+"q": "Which cells are responsible for secreting mucus in the respiratory passageways?",
+"o": [
+"Type I alveolar cells",
+"Type II alveolar cells",
+"Mucous goblet cells and submucosal glands",
+"Macrophages"
+],
+"a": 2,
+"e": "Mucus is secreted by individual mucous goblet cells in the epithelial lining and by small submucosal glands."
+},
+{
+"t": "MCQ",
+"q": "In which direction do the cilia in the lungs beat?",
+"o": [
+"Downward toward the alveoli",
+"Upward toward the pharynx",
+"Sideways toward the lymphatic vessels",
+"Randomly to mix air"
+],
+"a": 1,
+"e": "The cilia in the lungs beat upward toward the pharynx to clear mucus and entrapped particles."
+},
+{
+"t": "MCQ",
+"q": "The bronchial circulation supplies blood to the supportive tissues of the lungs. What percentage of the total cardiac output is the bronchial blood flow?",
+"o": [
+"1% to 2%",
+"5% to 10%",
+"15% to 20%",
+"25% to 30%"
+],
+"a": 0,
+"e": "Bronchial blood flow amounts to about 1% to 2% of the total cardiac output."
+},
+{
+"t": "MCQ",
+"q": "Because bronchial blood empties into the pulmonary veins and bypasses the right heart, the left ventricular output is:",
+"o": [
+"1% to 2% less than the right ventricular output",
+"1% to 2% greater than the right ventricular output",
+"Exactly equal to the right ventricular output",
+"10% greater than the right ventricular output"
+],
+"a": 1,
+"e": "The left ventricular output is about 1% to 2% greater than the right ventricular output because bronchial blood bypasses the right heart."
+},
+{
+"t": "MCQ",
+"q": "What is the normal average systolic pulmonary arterial pressure in humans?",
+"o": [
+"8 mm Hg",
+"15 mm Hg",
+"25 mm Hg",
+"120 mm Hg"
+],
+"a": 2,
+"e": "The normal average systolic pulmonary arterial pressure is about 25 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "What is the normal mean pulmonary arterial pressure?",
+"o": [
+"7 mm Hg",
+"8 mm Hg",
+"15 mm Hg",
+"25 mm Hg"
+],
+"a": 2,
+"e": "The mean pulmonary arterial pressure is about 15 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "Mean pulmonary capillary pressure is estimated to be about:",
+"o": [
+"2 mm Hg",
+"7 mm Hg",
+"15 mm Hg",
+"25 mm Hg"
+],
+"a": 1,
+"e": "The mean pulmonary capillary pressure has been estimated to be about 7 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "What measurement is clinically used to estimate Left Atrial Pressure?",
+"o": [
+"Pulmonary wedge pressure",
+"Systemic arterial pressure",
+"Right atrial pressure",
+"Pulmonary artery systolic pressure"
+],
+"a": 0,
+"e": "The pulmonary wedge pressure is usually only 2 to 3 mm Hg higher than left atrial pressure and is used to estimate it."
+},
+{
+"t": "MCQ",
+"q": "What is the approximate normal pulmonary blood volume?",
+"o": [
+"150 ml",
+"450 ml",
+"1000 ml",
+"5000 ml"
+],
+"a": 1,
+"e": "The pulmonary blood volume is about 450 ml, or about 9% of the total blood volume."
+},
+{
+"t": "MCQ",
+"q": "Which of the following conditions can cause blood to dam up in the pulmonary circulation, shifting blood from the systemic circulation?",
+"o": [
+"Right-sided heart failure",
+"Left-sided heart failure",
+"Cor pulmonale",
+"Hemorrhage"
+],
+"a": 1,
+"e": "Left-sided heart failure, mitral stenosis, and mitral regurgitation can cause blood to dam up in the pulmonary circulation."
+},
+{
+"t": "MCQ",
+"q": "How do pulmonary blood vessels react when the alveolar O2 concentration decreases below normal?",
+"o": [
+"They dilate",
+"They constrict",
+"They become highly permeable to proteins",
+"They do not respond to O2 levels"
+],
+"a": 1,
+"e": "When alveolar O2 concentration decreases, the adjacent blood vessels constrict, distributing blood flow away from poorly ventilated areas."
+},
+{
+"t": "MCQ",
+"q": "What is the significant effect of sympathetic stimulation on the pulmonary vasculature?",
+"o": [
+"Dilation of pulmonary capillaries",
+"Constriction of large pulmonary capacitative vessels, especially veins",
+"Decreasing overall pulmonary blood flow by 50%",
+"Complete closure of the pulmonary artery"
+],
+"a": 1,
+"e": "Sympathetic stimulation constricts large pulmonary capacitative vessels, displacing extra blood in the lungs into other segments of the circulation."
+},
+{
+"t": "MCQ",
+"q": "In the average adult, what is the approximate difference in blood pressure caused by gravity between the apex and base of the lungs?",
+"o": [
+"5 mm Hg",
+"10 mm Hg",
+"23 mm Hg",
+"50 mm Hg"
+],
+"a": 2,
+"e": "The distance of about 30 cm between the apex and base creates a 23-mm Hg difference in blood pressure."
+},
+{
+"t": "MCQ",
+"q": "Which zone of pulmonary blood flow is characterized by no blood flow because alveolar pressure is greater than arterial pressure?",
+"o": [
+"Zone 1",
+"Zone 2",
+"Zone 3",
+"Zone 4"
+],
+"a": 0,
+"e": "Zone 1 has no blood flow because the capillary pressure never rises higher than the alveolar pressure."
+},
+{
+"t": "MCQ",
+"q": "Which zone is characterized by intermittent blood flow that occurs only during systole?",
+"o": [
+"Zone 1",
+"Zone 2",
+"Zone 3",
+"Zone 4"
+],
+"a": 1,
+"e": "Zone 2 has intermittent blood flow that occurs during systole when arterial pressure is greater than alveolar pressure."
+},
+{
+"t": "MCQ",
+"q": "When a healthy person is lying down (recumbent), blood flow in the lungs is entirely:",
+"o": [
+"Zone 1",
+"Zone 2",
+"Zone 3",
+"A mix of Zone 1 and 2"
+],
+"a": 2,
+"e": "When a person is lying down, no part of the lung is more than a few centimeters above the heart level, resulting entirely in zone 3 blood flow."
+},
+{
+"t": "MCQ",
+"q": "During heavy exercise, blood flow through the lungs increases 4- to 7-fold. How is this extra flow primarily accommodated without a large increase in pulmonary arterial pressure?",
+"o": [
+"By increasing the heart rate excessively",
+"By opening new capillaries and distending existing ones",
+"By increasing sympathetic tone to constrict veins",
+"By shunting blood directly from arteries to veins"
+],
+"a": 1,
+"e": "The extra flow is accommodated by increasing the number of open capillaries and distending the capillaries, which drops pulmonary vascular resistance."
+},
+{
+"t": "MCQ",
+"q": "What is the normal pulmonary interstitial fluid pressure?",
+"o": [
+"+5 to +8 mm Hg",
+"0 mm Hg",
+"-5 to -8 mm Hg",
+"-15 to -20 mm Hg"
+],
+"a": 2,
+"e": "Interstitial fluid pressure is about -5 to -8 mm Hg, slightly more negative than in peripheral subcutaneous tissue."
+},
+{
+"t": "MCQ",
+"q": "The pulmonary interstitial fluid colloid osmotic pressure averages about:",
+"o": [
+"2 mm Hg",
+"7 mm Hg",
+"14 mm Hg",
+"28 mm Hg"
+],
+"a": 2,
+"e": "Because capillary permeability is high allowing proteins to leak, interstitial fluid colloid osmotic pressure is high, averaging about 14 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "At what interstitial fluid hydrostatic pressure does the alveolar epithelium rupture, allowing fluid dumping into the alveoli?",
+"o": [
+"More than -8 mm Hg",
+"More than 0 mm Hg",
+"More than +10 mm Hg",
+"More than +28 mm Hg"
+],
+"a": 1,
+"e": "The alveolar epithelium ruptures when interstitial fluid hydrostatic pressure becomes greater than atmospheric pressure (more than 0 mm Hg)."
+},
+{
+"t": "MCQ",
+"q": "What is the Net Mean Filtration Pressure at the pulmonary capillaries?",
+"o": [
+"0 mm Hg",
+"+1 mm Hg",
+"+7 mm Hg",
+"+28 mm Hg"
+],
+"a": 1,
+"e": "The total outward force (29) minus the total inward force (28) equals a net mean filtration pressure of +1 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "Which force provides the only major INWARD force (absorption) at the pulmonary capillary?",
+"o": [
+"Capillary hydrostatic pressure",
+"Interstitial fluid pressure",
+"Plasma colloid osmotic pressure",
+"Interstitial fluid colloid osmotic pressure"
+],
+"a": 2,
+"e": "Only the plasma colloid osmotic pressure (28 mm Hg) tends to cause absorption of fluid into the capillaries."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is a common cause of pulmonary edema?",
+"o": [
+"Right-sided heart failure",
+"Left-sided heart failure",
+"Hypovolemic shock",
+"Decreased capillary permeability"
+],
+"a": 1,
+"e": "Left-sided heart failure or mitral valve disease can cause large increases in pulmonary capillary pressure, leading to pulmonary edema."
+},
+{
+"t": "MCQ",
+"q": "At what point does edema fluid start to pour rapidly into the alveoli?",
+"o": [
+"When pulmonary blood flow doubles",
+"When interstitial fluid volume increases by more than 50%",
+"When plasma colloid osmotic pressure drops by 1 mm Hg",
+"When Zone 1 flow occurs"
+],
+"a": 1,
+"e": "When the pulmonary interstitial fluid volume increases by more than 50%, fluid pours into the alveoli."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is an ACUTE safety factor that tends to prevent pulmonary edema?",
+"o": [
+"Proliferation of the lymphatic system",
+"High capillary hydrostatic pressure",
+"Decreased colloid osmotic pressure of interstitial fluid due to protein washout",
+"Thickening of the alveolar-capillary membrane"
+],
+"a": 2,
+"e": "Acute safety factors include normal negative interstitial pressure, lymphatic pumping, and decreased interstitial colloid osmotic pressure (protein washout)."
+},
+{
+"t": "MCQ",
+"q": "In a healthy human with a plasma colloid osmotic pressure of 28 mm Hg, to what level must the pulmonary capillary pressure generally rise to cause significant pulmonary edema?",
+"o": [
+"8 mm Hg",
+"15 mm Hg",
+"21 mm Hg",
+"More than 28 mm Hg"
+],
+"a": 3,
+"e": "Pulmonary capillary pressure must rise from a normal 7 mm Hg to more than 28 mm Hg to overcome the plasma colloid osmotic pressure and cause edema."
+},
+{
+"t": "MCQ",
+"q": "What represents the CHRONIC safety factor against pulmonary edema?",
+"o": [
+"Constriction of pulmonary veins",
+"Growth and expansion of the lymphatic system",
+"Hypertrophy of the right ventricle",
+"Decrease in plasma proteins"
+],
+"a": 1,
+"e": "Growth of the lymphatic system, expanding up to 10-fold over weeks to months, provides a chronic safety factor."
+},
+{
+"t": "MCQ",
+"q": "Which statement about the pleural cavity space is true?",
+"o": [
+"It typically contains 100-200 ml of fluid.",
+"It is a potential space normally so narrow it is not an obvious physical space.",
+"It does not contain any proteins.",
+"It is formed between the diaphragm and the liver."
+],
+"a": 1,
+"e": "The pleural space is called a potential space because normally it is so narrow it is not an obvious physical space, containing only a few milliliters of fluid."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is a cause of pleural effusion?",
+"o": [
+"Blockage of lymphatic drainage from the pleural cavity",
+"Increased plasma colloid osmotic pressure",
+"Decreased capillary permeability",
+"Bronchiolar dilation"
+],
+"a": 0,
+"e": "Blockage of lymphatic drainage allows excess fluid to accumulate, causing a pleural effusion."
+},
+{
+"t": "MCQ",
+"q": "In pulmonary physiology, what is the role of the 'interdependence' phenomenon?",
+"o": [
+"It coordinates heart rate and respiratory rate.",
+"It supports adjacent alveoli structurally to prevent individual alveolar collapse.",
+"It ensures equal blood flow to all lung zones.",
+"It allows bronchioles to dilate during exercise."
+],
+"a": 1,
+"e": "Adjacent alveoli, alveolar ducts, and spaces support each other (interdependence) so a large alveolus usually cannot exist alongside a small one, preventing instability."
+},
+{
+"t": "MCQ",
+"q": "What acts as an additional support surrounding the roughly 50,000 functional units of the lung?",
+"o": [
+"Cartilage rings",
+"Fibrous septa",
+"Smooth muscle bands",
+"Pleural fluid"
+],
+"a": 1,
+"e": "All of the functional units are surrounded by fibrous septa that act as additional supports to stabilize alveoli."
+},
+{
+"t": "MCQ",
+"q": "How does the compliance of the pulmonary arterial tree compare to the systemic arterial tree?",
+"o": [
+"It has a large amount of compliance to accommodate stroke volume with small pressure increases.",
+"It is very rigid to maintain high pressures.",
+"It has zero compliance.",
+"It is identical to the systemic arterial tree."
+],
+"a": 0,
+"e": "The pulmonary artery has a thin wall and is distensible, giving it a large amount of compliance to accommodate right ventricular stroke volume."
+},
+{
+"t": "MCQ",
+"q": "Which part of the lung removes particulate materials entering the alveoli and leaked plasma proteins?",
+"o": [
+"Bronchial veins",
+"Lymphatic circulation",
+"Pulmonary arteries",
+"Ciliated epithelium of the trachea"
+],
+"a": 1,
+"e": "Lymph vessels in all supportive tissues remove particulate materials from alveoli and leaked plasma proteins from lung tissues."
+},
+{
+"t": "MCQ",
+"q": "In a normal lung, Zone 2 blood flow begins approximately where?",
+"o": [
+"At the very base of the lung",
+"10 cm above the midlevel of the heart",
+"At the level of the diaphragm",
+"In the trachea"
+],
+"a": 1,
+"e": "Zone 2 blood flow begins in normal lungs about 10 cm above the midlevel of the heart and extends to the top of the lungs."
+},
+{
+"t": "MCQ",
+"q": "In an average healthy adult, Total Lung Capacity (TLC) is approximately:",
+"o": [
+"3000 ml",
+"4600 ml",
+"5800 ml",
+"7000 ml"
+],
+"a": 2,
+"e": "TLC is the maximum volume to which lungs can be expanded, averaging about 5800 ml in healthy adult men."
+},
+{
+"t": "MCQ",
+"q": "Physiological dead space is calculated as:",
+"o": [
+"Tidal volume - Residual volume",
+"Anatomical dead space + Alveolar dead space",
+"Vital capacity - Inspiratory capacity",
+"Minute ventilation / Respiratory rate"
+],
+"a": 1,
+"e": "Physiological dead space is the sum of the anatomical dead space and the alveolar dead space."
+},
+{
+"t": "MCQ",
+"q": "What happens to the alveolar dead space in completely normal, healthy individuals?",
+"o": [
+"It is equal to anatomical dead space.",
+"It is roughly 150 ml.",
+"It is nearly zero.",
+"It makes up the entirety of the physiological dead space."
+],
+"a": 2,
+"e": "Alveolar dead space is the air in gas exchange portions that cannot engage in exchange; it is nearly zero in normal individuals."
+},
+{
+"t": "MCQ",
+"q": "The surface of the respiratory passages down to the terminal bronchioles is lined with:",
+"o": [
+"Stratified squamous epithelium",
+"Ciliated epithelium",
+"Transitional epithelium",
+"Simple squamous epithelium"
+],
+"a": 1,
+"e": "The entire surface of the respiratory passages, down as far as the terminal bronchioles, is lined with ciliated epithelium."
+},
+{
+"t": "MCQ",
+"q": "At what rate do the cilia in the respiratory passages continually beat?",
+"o": [
+"1 to 2 times per second",
+"10 to 20 times per second",
+"50 to 100 times per second",
+"Once every minute"
+],
+"a": 1,
+"e": "The cilia beat continually at a rate of 10 to 20 times per second."
+},
+{
+"t": "MCQ",
+"q": "Which generation passageways are the two main right and left bronchi?",
+"o": [
+"First-generation",
+"Second-generation",
+"Tenth-generation",
+"Twentieth-generation"
+],
+"a": 1,
+"e": "The trachea is the first-generation passageway, and the two main right and left bronchi are the second-generation passageways."
+},
+{
+"t": "MCQ",
+"q": "Cartilaginous plates are absent in which of the following structures, allowing them to be composed almost entirely of smooth muscle?",
+"o": [
+"Trachea",
+"Main bronchi",
+"Bronchioles",
+"Larynx"
+],
+"a": 2,
+"e": "The walls of the bronchioles are almost entirely smooth muscle and lack cartilaginous plates."
+},
+{
+"t": "MCQ",
+"q": "Which division of the autonomic nervous system provides relatively weak direct control of the bronchioles because few fibers penetrate the central portions of the lung?",
+"o": [
+"Sympathetic nervous system",
+"Parasympathetic nervous system",
+"Enteric nervous system",
+"Somatic nervous system"
+],
+"a": 0,
+"e": "Direct control of the bronchioles by sympathetic nerve fibers is relatively weak because few penetrate far into the lung."
+},
+{
+"t": "MCQ",
+"q": "Under resting conditions, which of the following best describes the capillaries of the alveolar walls?",
+"o": [
+"They are highly constricted and resist flow.",
+"They touch each other so closely that blood flows as a 'sheet'.",
+"They are separated by thick bands of skeletal muscle.",
+"They do not allow any plasma proteins to leak."
+],
+"a": 1,
+"e": "The alveolar walls have so many capillaries that they almost touch each other, causing blood to flow as a 'sheet'."
+},
+{
+"t": "MCQ",
+"q": "The normal negativity of the interstitial fluid pressure in the lungs (-5 to -8 mm Hg) acts primarily as:",
+"o": [
+"An acute safety factor against pulmonary edema",
+"A mechanism to collapse alveoli",
+"A promoter of pleural effusion",
+"A cause of Zone 1 blood flow"
+],
+"a": 0,
+"e": "The normal negativity of the interstitial fluid pressure is one of the acute safety factors that must be overcome before pulmonary edema occurs."
+},
+{
+"t": "MCQ",
+"q": "Which event leads to a 'protein washout' in the pulmonary interstitial fluid?",
+"o": [
+"Decreased capillary hydrostatic pressure",
+"Increased loss of fluid from pulmonary capillaries washing proteins into lymphatics",
+"Decreased lymphatic pumping",
+"Rupture of the alveolar epithelium"
+],
+"a": 1,
+"e": "Increased loss of fluid from the pulmonary capillaries causes a protein washout, decreasing the colloid osmotic pressure of the interstitial fluid (an acute safety factor)."
+},
+{
+"t": "MCQ",
+"q": "Lethal pulmonary edema can occur how rapidly if the pulmonary capillary pressure rises significantly above the safety factor level?",
+"o": [
+"Within seconds",
+"Within minutes to hours",
+"Over several weeks",
+"Over many years"
+],
+"a": 1,
+"e": "When the pulmonary capillary pressure rises even slightly above the safety factor level, lethal pulmonary edema can occur within minutes to hours."
+},
+{
+"t": "MCQ",
+"q": "Which of the following describes the fluid normally found in the pleural cavity?",
+"o": [
+"It is pure water.",
+"It is a transudate containing proteins that give it a mucoid character.",
+"It is identical to whole blood.",
+"It contains high concentrations of surfactant."
+],
+"a": 1,
+"e": "Small amounts of interstitial fluid transudate containing proteins give the pleural fluid a mucoid character, allowing easy slippage of the moving lungs."
+},
+{
+"t": "MCQ",
+"q": "If a person develops an infection of the pleural surfaces, what is the likely mechanism causing a pleural effusion?",
+"o": [
+"Blockage of lymphatic drainage",
+"Increased capillary permeability",
+"Decreased plasma colloid osmotic pressure",
+"Cardiac failure"
+],
+"a": 1,
+"e": "Inflammation of the pleural surfaces from an infection increases capillary permeability, allowing rapid dumping of proteins and fluid into the cavity."
+},
+{
+"t": "MCQ",
+"q": "What distinguishes the distensibility of pulmonary veins from that of pulmonary arteries?",
+"o": [
+"Pulmonary veins are highly muscular and rigid.",
+"Pulmonary veins have distensibility characteristics similar to systemic veins.",
+"Pulmonary veins have zero compliance.",
+"Pulmonary veins cannot constrict under sympathetic stimulation."
+],
+"a": 1,
+"e": "The pulmonary veins have distensibility characteristics similar to those of veins in the systemic circulation."
+},
+{
+"t": "MCQ",
+"q": "Which of the following defines the Inspiratory Reserve Volume (IRV)?",
+"o": [
+"The volume of air inspired during a normal breath.",
+"The extra volume of air that can be inspired over and above the normal tidal volume.",
+"The volume of air remaining after a forceful expiration.",
+"The maximum volume of air a person can expel from the lungs."
+],
+"a": 1,
+"e": "IRV is the extra volume of air (about 3000 ml) that can be inspired over and above the normal tidal volume."
+},
+{
+"t": "MCQ",
+"q": "A patient with asthma is experiencing bronchoconstriction. Her physician administers a drug that stimulates beta-adrenergic receptors. Which endogenous hormone normally provides this same bronchodilating effect?",
+"o": [
+"Acetylcholine",
+"Epinephrine",
+"Histamine",
+"Serotonin"
+],
+"a": 1,
+"e": "Epinephrine, released from the adrenal gland medullae, causes dilation of the bronchial tree via greater stimulation of beta-adrenergic receptors."
+},
+{
+"t": "MCQ",
+"q": "A 55-year-old male develops sudden left-sided heart failure following a myocardial infarction. As blood dams up, his pulmonary capillary pressure acutely reaches 45 mm Hg. What is the most likely immediate outcome?",
+"o": [
+"Rapid development of lethal pulmonary edema",
+"Proliferation of lymphatic vessels to absorb the fluid",
+"Shift of blood from the pulmonary to the systemic circulation",
+"Development of Zone 1 blood flow"
+],
+"a": 0,
+"e": "With acute left heart failure, if capillary pressure rises to 40-50 mm Hg (well above the 28 mm Hg safety factor), lethal pulmonary edema can occur within 30 minutes."
+},
+{
+"t": "MCQ",
+"q": "A patient suffers a severe hemorrhage resulting in very low pulmonary artery pressure. What change in pulmonary blood flow zones is most likely to occur at the apices of the lungs?",
+"o": [
+"Development of Zone 3 flow",
+"Development of Zone 1 flow",
+"No change in blood flow zones",
+"Excessive pulmonary edema"
+],
+"a": 1,
+"e": "Zone 1 (no flow) does not normally occur but can occur when pulmonary artery pressure is decreased, such as after a severe hemorrhage."
+},
+{
+"t": "MCQ",
+"q": "An asthmatic patient has an exacerbation causing narrowing of their smaller airways. A parasympathetic antagonist (like atropine) is given to relieve the obstruction. By blocking which neurotransmitter does this drug work?",
+"o": [
+"Norepinephrine",
+"Acetylcholine",
+"Dopamine",
+"Epinephrine"
+],
+"a": 1,
+"e": "Parasympathetic nerves secrete acetylcholine, causing bronchiolar constriction. Blocking acetylcholine with atropine relaxes the respiratory passages."
+},
+{
+"t": "MCQ",
+"q": "A premature infant is born lacking functional type II alveolar epithelial cells. What mechanical problem will primarily affect their alveoli?",
+"o": [
+"Excessive expansion of small alveoli",
+"Decreased surface tension",
+"Increased tendency for smaller alveoli to collapse",
+"Decreased transpulmonary pressure"
+],
+"a": 2,
+"e": "Without surfactant from type II cells, surface tension remains high. According to the Law of Laplace, this generates high collapse pressure, especially in small alveoli."
+},
+{
+"t": "MCQ",
+"q": "An athlete undergoes a VO2 max test on a treadmill. As cardiac output increases 5-fold, her pulmonary arterial pressure only rises slightly. What physiological mechanism explains this?",
+"o": [
+"Sympathetic constriction of pulmonary arteries",
+"Increasing the number of open capillaries and distending them",
+"Shunting blood to the bronchial circulation",
+"Increasing alveolar dead space"
+],
+"a": 1,
+"e": "During heavy exercise, extra flow is accommodated by increasing the number of open capillaries (up to 3-fold) and distending them, drastically dropping resistance."
+},
+{
+"t": "MCQ",
+"q": "A patient with liver cirrhosis has severe hypoalbuminemia, causing his plasma colloid osmotic pressure to drop to 15 mm Hg. He complains of shortness of breath. Based on Starling forces in the lung, what is he at highest risk for?",
+"o": [
+"Pleural effusion and pulmonary edema",
+"Bronchospasm",
+"Zone 1 blood flow",
+"Increased pulmonary compliance"
+],
+"a": 0,
+"e": "Decreased plasma colloid osmotic pressure allows excessive transudation of fluid from the capillaries, leading to both pulmonary edema and pleural effusion."
+},
+{
+"t": "MCQ",
+"q": "A patient with chronic mitral stenosis has had elevated left atrial pressures for two years. A catheterization reveals a pulmonary capillary pressure of 42 mm Hg, yet the patient does not have acute lethal pulmonary edema. What chronic safety factor explains this?",
+"o": [
+"Decreased right ventricular output",
+"Growth and proliferation of the lymphatic system",
+"Thickening of the visceral pleura",
+"Complete collapse of alveolar spaces"
+],
+"a": 1,
+"e": "Over weeks to months, lymph vessels expand and proliferate, increasing fluid removal capacity up to 10-fold, allowing patients to tolerate pressures of 40-45 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "A patient undergoes spirometry testing. The technician reports values for Tidal Volume, Inspiratory Reserve Volume, and Expiratory Reserve Volume. Which of the following lung capacities can the physician definitively calculate from these numbers alone?",
+"o": [
+"Total Lung Capacity (TLC)",
+"Functional Residual Capacity (FRC)",
+"Vital Capacity (VC)",
+"Residual Volume (RV)"
+],
+"a": 2,
+"e": "Vital capacity (VC) is equal to IRV + VT + ERV, all of which are measured by a spirometer. RV, FRC, and TLC require RV measurement, which a simple spirometer cannot do."
+},
+{
+"t": "MCQ",
+"q": "A patient with a mucous plug has completely obstructed an airway leading to a specific lung segment, causing alveolar O2 to drop drastically in that area. How will the local pulmonary blood vessels react?",
+"o": [
+"They will dilate to bring more oxygen.",
+"They will constrict to distribute blood away from the poorly ventilated area.",
+"They will rupture.",
+"They will not change their diameter."
+],
+"a": 1,
+"e": "When alveolar O2 decreases, adjacent blood vessels constrict (hypoxic vasoconstriction) to distribute blood flow away from poorly ventilated areas."
+},
+{
+"t": "MCQ",
+"q": "A patient placed on a mechanical ventilator receives positive-pressure ventilation, which significantly increases his alveolar pressure above his pulmonary arterial pressure at the lung apices. What physiological zone is artificially created?",
+"o": [
+"Zone 1",
+"Zone 2",
+"Zone 3",
+"Zone 4"
+],
+"a": 0,
+"e": "Zone 1 (no blood flow) is created when alveolar pressure is artificially increased above arterial pressure, such as during positive-pressure ventilation."
+},
+{
+"t": "MCQ",
+"q": "During a routine surgery, a patient is lying completely recumbent (supine) on the operating table. Which zone(s) of pulmonary blood flow are predominantly present in this patient's lungs?",
+"o": [
+"Zone 1 only",
+"Zone 2 only",
+"Zone 3 only",
+"Zones 1 and 2"
+],
+"a": 2,
+"e": "When a person is lying down, no part of the lung is more than a few centimeters above the heart, so blood flow is entirely Zone 3 (continuous)."
+},
+{
+"t": "MCQ",
+"q": "A patient suffering from acute left-sided heart failure has an intense shift of blood. From where to where does this blood shift occur?",
+"o": [
+"From the pulmonary circulation to the systemic circulation",
+"From the systemic circulation to the pulmonary circulation",
+"From the bronchial circulation to the lymphatic circulation",
+"From the pulmonary arteries to the pulmonary capillaries only"
+],
+"a": 1,
+"e": "Left-sided heart failure causes blood to dam up in the pulmonary circulation, shifting blood from the systemic system into the pulmonary system."
+},
+{
+"t": "MCQ",
+"q": "To estimate the left atrial pressure of a patient in the ICU, a physician floats a balloon-tipped catheter through the right heart into a small branch of the pulmonary artery until it wedges. The measured wedge pressure is 15 mm Hg. What is the estimated left atrial pressure?",
+"o": [
+"12 to 13 mm Hg",
+"15 mm Hg exactly",
+"17 to 18 mm Hg",
+"25 mm Hg"
+],
+"a": 0,
+"e": "The wedge pressure is usually only 2 to 3 mm Hg higher than the left atrial pressure, making the estimated left atrial pressure ~12-13 mm Hg."
+},
+{
+"t": "MCQ",
+"q": "A factory worker accidentally inhales a noxious gas that rapidly damages his pulmonary capillary membranes. What is the primary cause of the resulting pulmonary edema?",
+"o": [
+"Increased left atrial pressure",
+"Rapid leakage of plasma proteins and fluid out of the capillaries",
+"Blockage of the lymphatic pump",
+"Increased plasma colloid osmotic pressure"
+],
+"a": 1,
+"e": "Damage to the pulmonary capillary membrane by noxious gases increases permeability, causing rapid leakage of plasma proteins and fluid into the interstitial space."
+},
+{
+"t": "MCQ",
+"q": "A patient with a tumor compressing the thoracic lymphatic ducts develops a collection of large amounts of free fluid in the pleural space. This condition is known as:",
+"o": [
+"Pulmonary edema",
+"Pleural effusion",
+"Pneumothorax",
+"Cor pulmonale"
+],
+"a": 1,
+"e": "Blockage of lymphatic drainage from the pleural cavity allows excess fluid to accumulate, causing a pleural effusion."
+},
+{
+"t": "MCQ",
+"q": "During a heavy lifting exercise, a person forcibly expires against a closed glottis (Valsalva maneuver). Which muscles are primarily responsible for generating the massive force pushing the abdominal contents upward against the diaphragm?",
+"o": [
+"External intercostals",
+"Sternocleidomastoids",
+"Abdominal muscles (e.g., recti)",
+"Scaleni"
+],
+"a": 2,
+"e": "During heavy/forceful expiration, the extra force is achieved mainly through contraction of the abdominal muscles, pushing contents upward against the diaphragm."
+},
+{
+"t": "MCQ",
+"q": "A patient’s pulmonary interstitial fluid volume has increased by 60% due to heart failure. What physical event is most likely occurring at the alveolar membrane?",
+"o": [
+"The alveolar epithelium thickens to prevent leakage.",
+"Surfactant production ceases entirely.",
+"The alveolar epithelium ruptures, dumping fluid into the alveoli.",
+"Lymphatic vessels immediately absorb all the excess fluid."
+],
+"a": 2,
+"e": "When the pulmonary interstitial fluid volume increases by more than 50%, the weak alveolar epithelium ruptures, and fluid pours into the alveoli."
+},
+{
+"t": "MCQ",
+"q": "A patient is given a drug that completely paralyzes their cilia. What respiratory function will be directly and most severely compromised?",
+"o": [
+"The ability to contract the diaphragm.",
+"The ability to move mucus and trapped particles toward the pharynx.",
+"The secretion of surfactant by Type II cells.",
+"The diffusion of oxygen across the alveolar membrane."
+],
+"a": 1,
+"e": "The beating of cilia causes the coat of mucus (and trapped particles) to flow toward the pharynx to be swallowed or coughed out."
+},
+{
+"t": "MCQ",
+"q": "A trauma patient experiences severe hypotension. Her sympathetic nervous system fires maximally to increase systemic blood pressure. What specific action does the sympathetic nervous system take in her lungs to aid this?",
+"o": [
+"It constricts large pulmonary veins to displace blood into the systemic circulation.",
+"It heavily constricts all terminal bronchioles.",
+"It stops all pulmonary blood flow.",
+"It increases the production of pleural fluid."
+],
+"a": 0,
+"e": "Sympathetic stimulation constricts the large pulmonary capacitative vessels, especially veins, displacing extra blood from the lungs into other segments to counteract low BP."
+}
+]

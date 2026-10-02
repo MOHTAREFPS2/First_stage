@@ -1,0 +1,362 @@
+[
+  {
+    "t": "TF",
+    "q": "During normal quiet breathing, expiration is an active process requiring the contraction of abdominal muscles.",
+    "a": false,
+    "e": "False. During normal quiet breathing, expiration is a passive process caused by the relaxation of the diaphragm and the elastic recoil of the lungs and chest wall."
+  },
+  {
+    "t": "TF",
+    "q": "Contraction of the external intercostals raises the rib cage and acts as a muscle of inspiration.",
+    "a": true,
+    "e": "True. External intercostals cause the ribs to move upward and forward (bucket handle motion), increasing chest volume during inspiration."
+  },
+  {
+    "t": "TF",
+    "q": "The normal pleural pressure at the beginning of inspiration is approximately +5 cm H2O.",
+    "a": false,
+    "e": "False. It is a NEGATIVE pressure, normally about -5 cm H2O at the beginning of inspiration, and drops further to -7.5 cm H2O during inspiration."
+  },
+  {
+    "t": "TF",
+    "q": "Alveolar pressure is exactly equal to atmospheric pressure (0 cm H2O) when the glottis is open and no air is flowing.",
+    "a": true,
+    "e": "True. When there is no air movement and the glottis is open, alveolar pressure equilibrates with atmospheric pressure."
+  },
+  {
+    "t": "TF",
+    "q": "Transpulmonary pressure is defined as the difference between atmospheric pressure and pleural pressure.",
+    "a": false,
+    "e": "False. Transpulmonary pressure is the difference between the ALVEOLAR pressure and the PLEURAL pressure."
+  },
+  {
+    "t": "TF",
+    "q": "Elastic forces caused by surface tension account for about two-thirds of the total elastic forces in normal lungs.",
+    "a": true,
+    "e": "True. Surface tension is the major contributor to the lung's elastic recoil, accounting for 2/3 of the total force."
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary surfactant increases the surface tension of the alveoli to prevent them from expanding too much.",
+    "a": false,
+    "e": "False. Surfactant greatly REDUCES the surface tension, increasing lung compliance and decreasing the work of breathing."
+  },
+  {
+    "t": "TF",
+    "q": "According to the Law of Laplace, smaller alveoli have a greater tendency to collapse compared to larger alveoli.",
+    "a": true,
+    "e": "True. The collapse pressure is inversely related to the radius of the alveolus, so smaller alveoli naturally have a higher tendency to collapse."
+  },
+  {
+    "t": "TF",
+    "q": "As an alveolus becomes smaller, the concentration of surfactant on its surface decreases.",
+    "a": false,
+    "e": "False. As an alveolus shrinks, surfactant molecules are squeezed together, INCREASING their concentration and further reducing surface tension to prevent collapse."
+  },
+  {
+    "t": "TF",
+    "q": "The Residual Volume (RV) and Functional Residual Capacity (FRC) can be easily and directly measured using a standard spirometer.",
+    "a": false,
+    "e": "False. This is a common trap. A spirometer CANNOT measure RV, and therefore cannot measure any capacity that includes RV (like FRC and Total Lung Capacity)."
+  },
+  {
+    "t": "TF",
+    "q": "Vital capacity (VC) is equal to the sum of Inspiratory Reserve Volume (IRV), Tidal Volume (VT), and Expiratory Reserve Volume (ERV).",
+    "a": true,
+    "e": "True. VC = IRV + VT + ERV, representing the maximum amount of air a person can expel after maximal filling."
+  },
+  {
+    "t": "TF",
+    "q": "Alveolar ventilation is calculated by multiplying the respiratory rate by the Tidal Volume (VT).",
+    "a": false,
+    "e": "False. Minute Respiratory Volume is RR x VT. Alveolar Ventilation takes dead space into account: RR x (VT - VD)."
+  },
+  {
+    "t": "TF",
+    "q": "In a completely healthy individual, the alveolar dead space is nearly zero.",
+    "a": true,
+    "e": "True. Healthy individuals normally have fully functioning gas exchange areas, making alveolar dead space practically zero."
+  },
+  {
+    "t": "TF",
+    "q": "Under normal conditions, airway resistance is highest in the small terminal bronchioles because of their tiny diameter.",
+    "a": false,
+    "e": "False. Resistance is actually greatest in the LARGER bronchi because there are relatively few of them compared to the 65,000 parallel terminal bronchioles."
+  },
+  {
+    "t": "TF",
+    "q": "Sympathetic nerve fibers directly innervate and strongly dilate the entire bronchial tree.",
+    "a": false,
+    "e": "False. Direct sympathetic nerve innervation is weak. Dilation is primarily caused by CIRCULATING epinephrine/norepinephrine from the adrenal medulla."
+  },
+  {
+    "t": "TF",
+    "q": "Epinephrine causes bronchiolar dilation mainly by stimulating beta-adrenergic receptors.",
+    "a": true,
+    "e": "True. Epinephrine strongly stimulates beta-adrenergic receptors in the smooth muscle, leading to profound bronchodilation."
+  },
+  {
+    "t": "TF",
+    "q": "Parasympathetic nerve fibers secrete acetylcholine, which causes mild to moderate bronchiolar constriction.",
+    "a": true,
+    "e": "True. Parasympathetic stimulation (via the vagus nerve) causes bronchoconstriction, which can be blocked by atropine."
+  },
+  {
+    "t": "TF",
+    "q": "The cilia in the lower respiratory tract (lungs) beat downward to push mucus into the alveoli for macrophage digestion.",
+    "a": false,
+    "e": "False. Cilia in the lungs beat UPWARD toward the pharynx so mucus and trapped particles can be coughed out or swallowed."
+  },
+  {
+    "t": "TF",
+    "q": "The pulmonary circulation is a high-pressure, low-flow system compared to the systemic circulation.",
+    "a": false,
+    "e": "False. The pulmonary circulation is a LOW-pressure, HIGH-flow system."
+  },
+  {
+    "t": "TF",
+    "q": "Because the bronchial circulation empties oxygenated blood into the pulmonary veins, the left ventricular output is slightly greater than the right ventricular output.",
+    "a": true,
+    "e": "True. Bronchial venous blood bypasses the right heart and dumps into the left heart, making LV output 1% to 2% greater than RV output."
+  },
+  {
+    "t": "TF",
+    "q": "The normal mean pulmonary arterial pressure is about 15 mm Hg.",
+    "a": true,
+    "e": "True. The normal systolic is 25, diastolic is 8, and the mean pulmonary arterial pressure is 15 mm Hg."
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary wedge pressure is used clinically to estimate the pressure in the right atrium.",
+    "a": false,
+    "e": "False. Pulmonary wedge pressure is used to estimate the pressure in the LEFT atrium (and left-sided heart failure)."
+  },
+  {
+    "t": "TF",
+    "q": "A shift of blood from the systemic circulation to the pulmonary circulation commonly occurs in left-sided heart failure.",
+    "a": true,
+    "e": "True. Conditions like left heart failure or mitral stenosis cause blood to dam up in the lungs, shifting volume from the systemic system."
+  },
+  {
+    "t": "TF",
+    "q": "When alveolar oxygen concentration decreases in a specific lung segment, the adjacent pulmonary blood vessels dilate to bring more oxygen to the area.",
+    "a": false,
+    "e": "False. This is a classic trap. Unlike systemic vessels, pulmonary vessels CONSTRICT when exposed to hypoxia to shunt blood away from poorly ventilated areas."
+  },
+  {
+    "t": "TF",
+    "q": "Sympathetic stimulation can constrict large pulmonary veins, displacing blood into the systemic circulation to counteract low blood pressure.",
+    "a": true,
+    "e": "True. Constriction of these capacitative vessels pushes the lung's blood reservoir into the systemic circulation during emergencies."
+  },
+  {
+    "t": "TF",
+    "q": "Because of gravity, the hydrostatic pressure is higher at the apex (top) of the lungs compared to the base (bottom) in a standing person.",
+    "a": false,
+    "e": "False. Gravity causes blood pressure to be higher at the BASE (bottom) of the lungs and lowest at the apex."
+  },
+  {
+    "t": "TF",
+    "q": "Zone 1 pulmonary blood flow (no blood flow) is a normal physiological finding in the apices of healthy, resting individuals.",
+    "a": false,
+    "e": "False. Zone 1 does NOT occur under normal conditions. It only happens in pathology (severe hemorrhage) or abnormal states (positive-pressure ventilation)."
+  },
+  {
+    "t": "TF",
+    "q": "Zone 2 blood flow is characterized by intermittent flow that occurs during systole but not during diastole.",
+    "a": true,
+    "e": "True. In Zone 2, arterial pressure exceeds alveolar pressure during systole (flow occurs), but falls below it during diastole (flow stops)."
+  },
+  {
+    "t": "TF",
+    "q": "When a healthy person is lying completely flat (recumbent), blood flow in the entire lung becomes Zone 3 continuous flow.",
+    "a": true,
+    "e": "True. Gravity's effect is equalized, so arterial pressure remains higher than alveolar pressure throughout the lung, resulting in Zone 3 flow everywhere."
+  },
+  {
+    "t": "TF",
+    "q": "During heavy exercise, pulmonary vascular resistance sharply increases due to the massive increase in cardiac output.",
+    "a": false,
+    "e": "False. Pulmonary vascular resistance actually DECREASES during exercise because capillaries distend and closed capillaries open (recruitment), keeping pressure low."
+  },
+  {
+    "t": "TF",
+    "q": "The normal pulmonary capillary hydrostatic pressure is approximately 17 mm Hg.",
+    "a": false,
+    "e": "False. The mean pulmonary capillary pressure is very low, about 7 mm Hg (17 mm Hg is the pressure for peripheral tissues)."
+  },
+  {
+    "t": "TF",
+    "q": "The pulmonary interstitial fluid pressure is normally negative, ranging from -5 to -8 mm Hg.",
+    "a": true,
+    "e": "True. This negative pressure is created by lymphatic pumping and acts as a suction force keeping alveoli dry."
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary capillaries are highly permeable to proteins, resulting in a high interstitial fluid colloid osmotic pressure (~14 mm Hg).",
+    "a": true,
+    "e": "True. This high permeability means more proteins leak out compared to peripheral tissues, raising the interstitial colloid osmotic pressure."
+  },
+  {
+    "t": "TF",
+    "q": "The net mean filtration pressure at the pulmonary capillaries is slightly inward (-1 mm Hg), causing constant absorption of fluid.",
+    "a": false,
+    "e": "False. The net mean filtration pressure is slightly OUTWARD (+1 mm Hg), causing a continual tiny loss of fluid to the interstitium, which is then removed by lymphatics."
+  },
+  {
+    "t": "TF",
+    "q": "The alveolar epithelium is structurally weak and can rupture if the interstitial fluid hydrostatic pressure rises above 0 mm Hg.",
+    "a": true,
+    "e": "True. If interstitial pressure becomes positive (above atmospheric), the weak alveolar walls rupture, dumping fluid into the alveoli."
+  },
+  {
+    "t": "TF",
+    "q": "Right-sided heart failure is the most common cardiac cause of pulmonary edema.",
+    "a": false,
+    "e": "False. LEFT-sided heart failure or mitral valve disease is the common cause, as it dams blood back into the pulmonary veins."
+  },
+  {
+    "t": "TF",
+    "q": "For significant pulmonary edema to occur, the pulmonary capillary pressure must usually rise to equal or exceed the plasma colloid osmotic pressure (~28 mm Hg).",
+    "a": true,
+    "e": "True. The plasma colloid osmotic pressure provides a 21 mm Hg safety margin against edema."
+  },
+  {
+    "t": "TF",
+    "q": "Protein washout (the loss of interstitial proteins into the lymphatics) serves as an acute safety factor against pulmonary edema.",
+    "a": true,
+    "e": "True. As fluid leaks, it washes proteins away, decreasing the interstitial colloid osmotic pressure and reducing the outward pull on fluid."
+  },
+  {
+    "t": "TF",
+    "q": "The proliferation and expansion of the lymphatic system is considered an acute safety factor against pulmonary edema.",
+    "a": false,
+    "e": "False. Lymphatic expansion takes weeks to months, making it a CHRONIC safety factor, not an acute one."
+  },
+  {
+    "t": "TF",
+    "q": "A patient adapted to chronic mitral stenosis may tolerate a pulmonary capillary pressure of 40 mm Hg without developing lethal pulmonary edema.",
+    "a": true,
+    "e": "True. The chronic expansion of their lymphatic system (up to 10-fold) protects them from edema at pressures that would rapidly kill a normal person."
+  },
+  {
+    "t": "TF",
+    "q": "Lethal pulmonary edema resulting from acute left-sided heart failure can develop and cause death within 30 minutes.",
+    "a": true,
+    "e": "True. If the pressure rises suddenly and sharply exceeds the acute safety factors, lethal edema happens within minutes to hours."
+  },
+  {
+    "t": "TF",
+    "q": "The pleural space normally contains 100 to 200 ml of fluid to provide adequate lubrication for the lungs.",
+    "a": false,
+    "e": "False. The pleural space normally contains only a FEW milliliters of fluid. It is a 'potential space'."
+  },
+  {
+    "t": "TF",
+    "q": "Pleural fluid normally contains proteins that give it a mucoid character, facilitating the easy slippage of moving lungs.",
+    "a": true,
+    "e": "True. It is a transudate containing proteins that act as a lubricant."
+  },
+  {
+    "t": "TF",
+    "q": "A pleural effusion can be caused by the blockage of lymphatic drainage from the pleural cavity.",
+    "a": true,
+    "e": "True. Blocked lymphatics prevent the reabsorption of the constantly produced pleural transudate, leading to effusion."
+  },
+  {
+    "t": "TF",
+    "q": "Decreased plasma colloid osmotic pressure provides protection against the development of pleural effusion.",
+    "a": false,
+    "e": "False. Decreased plasma colloid osmotic pressure actually CAUSES/ALLOWS excessive transudation of fluid into the pleural cavity, leading to effusion."
+  },
+  {
+    "t": "TF",
+    "q": "Inflammation of the pleural surfaces (e.g., from infection) decreases capillary permeability to isolate the infection.",
+    "a": false,
+    "e": "False. Inflammation INCREASES capillary permeability, rapidly dumping plasma proteins and fluid into the pleural cavity (causing effusion)."
+  },
+  {
+    "t": "TF",
+    "q": "Interdependence refers to adjacent alveoli supporting each other structurally so that large alveoli do not simply collapse small ones.",
+    "a": true,
+    "e": "True. They share common septal walls, so the mechanical tethering prevents individual alveolar instability."
+  },
+  {
+    "t": "TF",
+    "q": "The lungs are constructed of about 50,000 functional units, each heavily supported by cartilaginous plates.",
+    "a": false,
+    "e": "False. The 50,000 functional units are surrounded and supported by FIBROUS septa, not cartilaginous plates."
+  },
+  {
+    "t": "TF",
+    "q": "Because the normal pleural pressure is negative, it acts as a suction force to hold the lungs open against their resting volume.",
+    "a": true,
+    "e": "True. The -5 cm H2O pressure is the exact amount of suction required to hold the lungs open at their resting volume."
+  },
+  {
+    "t": "TF",
+    "q": "During forceful expiration, alveolar pressure can rise to +1 cm H2O to expel air rapidly.",
+    "a": true,
+    "e": "True. The alveolar pressure rises to about +1 cm H2O, which forces the 0.5 L of inspired air out of the lungs."
+  },
+  {
+    "t": "TF",
+    "q": "Elastin and collagen fibers represent the only forces responsible for the lung's tendency to collapse.",
+    "a": false,
+    "e": "False. Surface tension in the alveoli is a major force (2/3 of total) causing the lungs' tendency to collapse, in addition to elastin and collagen (1/3)."
+  },
+  {
+    "t": "TF",
+    "q": "Total Lung Capacity (TLC) is simply the sum of Vital Capacity (VC) and Residual Volume (RV).",
+    "a": true,
+    "e": "True. TLC = VC + RV. It represents the maximum volume to which the lungs can be expanded."
+  },
+  {
+    "t": "TF",
+    "q": "Functional Residual Capacity (FRC) represents the amount of air remaining in the lungs at the end of a maximal forced expiration.",
+    "a": false,
+    "e": "False. FRC is the air remaining at the end of a NORMAL expiration. The air remaining after a MAXIMAL forced expiration is the Residual Volume (RV)."
+  },
+  {
+    "t": "TF",
+    "q": "In physiological dead space calculations, the alveolar dead space is considered part of the total dead space.",
+    "a": true,
+    "e": "True. Physiological dead space = Anatomical dead space + Alveolar dead space."
+  },
+  {
+    "t": "TF",
+    "q": "Between 20 and 25 generations of passageways occur before inspired air reaches the alveoli.",
+    "a": true,
+    "e": "True. The trachea is the 1st generation, bronchi 2nd, dividing 20-25 times down to the alveoli."
+  },
+  {
+    "t": "TF",
+    "q": "The walls of the trachea and major bronchi are composed entirely of smooth muscle without any cartilage.",
+    "a": false,
+    "e": "False. The trachea and bronchi contain cartilaginous plates; only the areas not occupied by cartilage are smooth muscle. Bronchioles lack cartilage."
+  },
+  {
+    "t": "TF",
+    "q": "During asthma, excessive contraction of the smooth muscle in the small bronchioles is a major cause of airway obstruction.",
+    "a": true,
+    "e": "True. Narrowing of smaller bronchioles due to smooth muscle contraction is a primary feature of obstructive diseases like asthma."
+  },
+  {
+    "t": "TF",
+    "q": "Atropine blocks the effects of acetylcholine and can be used to relax respiratory passages during an asthma attack.",
+    "a": true,
+    "e": "True. By blocking the parasympathetic constrictor effect of acetylcholine, atropine helps relieve obstruction."
+  },
+  {
+    "t": "TF",
+    "q": "The pulmonary arterial tree has very low compliance because it must withstand high systemic blood pressures.",
+    "a": false,
+    "e": "False. The pulmonary artery has a thin wall and is highly distensible (large compliance) to accommodate stroke volume at low pressures."
+  },
+  {
+    "t": "TF",
+    "q": "If the interstitial fluid volume in the lung increases by 20%, lethal fluid immediately pours into the alveoli causing drowning.",
+    "a": false,
+    "e": "False. Fluid does not pour into the alveoli until the interstitial fluid volume increases by MORE THAN 50% (overcoming the safety factors)."
+  }
+]
