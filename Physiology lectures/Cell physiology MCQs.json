@@ -1,0 +1,602 @@
+[
+{
+"t": "MCQ",
+"q": "What is the study of normal functions of living organisms called?",
+"o": [
+"Pathology",
+"Anatomy",
+"Physiology",
+"Histology"
+],
+"a": 2,
+"e": "Physiology is defined as the study of normal functions of living organisms, from subcellular components to entire systems."
+},
+{
+"t": "MCQ",
+"q": "Approximately what percentage of total body weight is water?",
+"o": [
+"40%",
+"50%",
+"60%",
+"80%"
+],
+"a": 2,
+"e": "According to the lecture, 60% of the body weight is composed of water."
+},
+{
+"t": "MCQ",
+"q": "Which fluid compartment contains approximately two-thirds of the total body water?",
+"o": [
+"Extracellular Fluid (ECF)",
+"Intracellular Fluid (ICF)",
+"Interstitial Fluid",
+"Intravascular Fluid"
+],
+"a": 1,
+"e": "Intracellular Fluid (ICF) makes up about 2/3rd of the total body water."
+},
+{
+"t": "MCQ",
+"q": "How is the Extracellular Fluid (ECF) distributed between its sub-compartments?",
+"o": [
+"1/2 interstitial, 1/2 intravascular",
+"1/4 interstitial, 3/4 intravascular",
+"3/4 interstitial, 1/4 intravascular",
+"2/3 interstitial, 1/3 intravascular"
+],
+"a": 2,
+"e": "The ECF is divided into 3/4 interstitial fluid and 1/4 intravascular fluid."
+},
+{
+"t": "MCQ",
+"q": "According to Claude Bernard, the 'internal environment' of the body corresponds to which of the following?",
+"o": [
+"Cytoplasm",
+"Intracellular Fluid (ICF)",
+"Extracellular Fluid (ECF)",
+"The external world"
+],
+"a": 2,
+"e": "Claude Bernard described the fluids surrounding the body's cells, the Extracellular Fluid (ECF), as the internal environment."
+},
+{
+"t": "MCQ",
+"q": "Which term describes the maintenance of relatively constant internal conditions in the body?",
+"o": [
+"Hemostasis",
+"Homeostasis",
+"Osmosis",
+"Autophagy"
+],
+"a": 1,
+"e": "Homeostasis is the maintenance of relatively constant internal conditions such as temperature, pH, and blood glucose."
+},
+{
+"t": "MCQ",
+"q": "Which component makes up the largest percentage of the cell membrane by weight?",
+"o": [
+"Phospholipids",
+"Cholesterol",
+"Carbohydrates",
+"Proteins"
+],
+"a": 3,
+"e": "Proteins make up approximately 50% of the cell membrane by weight, followed by phospholipids at 25%."
+},
+{
+"t": "MCQ",
+"q": "What is the approximate thickness of the cell membrane?",
+"o": [
+"2.5 nm",
+"7.5 nm",
+"15 nm",
+"75 nm"
+],
+"a": 1,
+"e": "The cell membrane has a thickness of approximately 7.5 nm (75 Å)."
+},
+{
+"t": "MCQ",
+"q": "In the phospholipid bilayer, how are the molecules arranged?",
+"o": [
+"Hydrophilic heads point inward, hydrophobic tails point outward",
+"Hydrophilic heads point outward, hydrophobic tails point inward",
+"Both heads and tails point outward",
+"Both heads and tails point inward"
+],
+"a": 1,
+"e": "The hydrophilic (phosphate) heads face the outside (water), while the hydrophobic (fatty acid) tails face the inside of the bilayer."
+},
+{
+"t": "MCQ",
+"q": "Which type of membrane proteins span throughout the entire cell membrane?",
+"o": [
+"Peripheral proteins",
+"Integral proteins",
+"Glycoproteins",
+"Cytoskeletal proteins"
+],
+"a": 1,
+"e": "Integral proteins span (throughout) the membrane, whereas peripheral proteins are typically present on only one side."
+},
+{
+"t": "MCQ",
+"q": "Which type of membrane protein usually acts as enzymes on the inner surface of the membrane?",
+"o": [
+"Integral proteins",
+"Peripheral proteins",
+"Receptor proteins",
+"Ion channels"
+],
+"a": 1,
+"e": "Peripheral proteins, which are present on one side (usually the inner surface), typically act as enzymes."
+},
+{
+"t": "MCQ",
+"q": "Human Leukocyte Antigens (HLA) are found on the surface of all nucleated cells. What type of molecule are they?",
+"o": [
+"Glycolipids",
+"Phospholipids",
+"Glycoproteins",
+"Lipoproteins"
+],
+"a": 2,
+"e": "HLA antigens are glycoproteins on the surface of cells, acting as unique identifiers for the immune system."
+},
+{
+"t": "MCQ",
+"q": "The genes encoding the HLA (MHC) antigens are located on the short arm of which chromosome?",
+"o": [
+"Chromosome 4",
+"Chromosome 6",
+"Chromosome 12",
+"Chromosome 21"
+],
+"a": 1,
+"e": "HLA antigens are encoded by a group of genes in the short arm (p arm) of chromosome 6."
+},
+{
+"t": "MCQ",
+"q": "Carbohydrates on the cell membrane surface are primarily attached to:",
+"o": [
+"Nucleic acids and proteins",
+"Proteins and lipids",
+"Cholesterol and phospholipids",
+"ATP and enzymes"
+],
+"a": 1,
+"e": "Carbohydrates on the surface of the cell membrane are either attached to proteins (forming glycoproteins) or lipids (forming glycolipids)."
+},
+{
+"t": "MCQ",
+"q": "Which structure inside the nucleus is particularly rich in ribosomal RNA (rRNA)?",
+"o": [
+"Chromosomes",
+"Nuclear envelope",
+"Nucleoli",
+"Histones"
+],
+"a": 2,
+"e": "Nucleoli are structures within the nucleus that are rich in rRNA."
+},
+{
+"t": "MCQ",
+"q": "Chromatin is formed by DNA wrapped around which type of proteins?",
+"o": [
+"Clathrin",
+"Dynamin",
+"Histones",
+"SNAREs"
+],
+"a": 2,
+"e": "Chromatin is the combination of DNA and proteins, mainly histone proteins, inside the nucleus."
+},
+{
+"t": "MCQ",
+"q": "How many chromosomes are found in a normal human somatic (body) cell?",
+"o": [
+"23",
+"46",
+"69",
+"92"
+],
+"a": 1,
+"e": "In humans, a body (somatic) cell contains 46 chromosomes, while gametes contain 23."
+},
+{
+"t": "MCQ",
+"q": "Which of the following nitrogenous bases are classified as purines (having 2 rings)?",
+"o": [
+"Cytosine and Thymine",
+"Cytosine and Uracil",
+"Adenine and Guanine",
+"Thymine and Guanine"
+],
+"a": 2,
+"e": "Purines have 2 rings and include Adenine (A) and Guanine (G)."
+},
+{
+"t": "MCQ",
+"q": "Which nitrogenous base is found exclusively in RNA and not in DNA?",
+"o": [
+"Adenine",
+"Thymine",
+"Cytosine",
+"Uracil"
+],
+"a": 3,
+"e": "Uracil (U) is a pyrimidine found only in RNA, where it replaces Thymine (T)."
+},
+{
+"t": "MCQ",
+"q": "A nucleotide is composed of which three parts?",
+"o": [
+"Base + Amino acid + Phosphate",
+"Base + Sugar + Phosphate",
+"Base + Lipid + Sugar",
+"Sugar + Phosphate + Histone"
+],
+"a": 1,
+"e": "A nucleotide consists of a nitrogenous base, a sugar (ribose or deoxyribose), and a phosphate group."
+},
+{
+"t": "MCQ",
+"q": "What is the primary function of transfer RNA (tRNA)?",
+"o": [
+"Carrying the genetic code for protein synthesis",
+"Linking amino acids to form a protein",
+"Transferring amino acids to the ribosome",
+"Replicating DNA"
+],
+"a": 2,
+"e": "tRNA transfers specific amino acids to the ribosome during translation to build proteins."
+},
+{
+"t": "MCQ",
+"q": "Which enzyme is responsible for copying genetic information from DNA into RNA during transcription?",
+"o": [
+"DNA polymerase",
+"RNA polymerase",
+"Protease",
+"Lipase"
+],
+"a": 1,
+"e": "Transcription is catalyzed by RNA polymerase, which copies DNA into RNA (mainly mRNA)."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is a primary function of the Smooth Endoplasmic Reticulum (SER)?",
+"o": [
+"Protein synthesis",
+"Production of ATP",
+"Detoxification of drugs and toxins",
+"Ribosome assembly"
+],
+"a": 2,
+"e": "The Smooth ER is responsible for lipid synthesis, steroid synthesis, and the detoxification of drugs and toxins."
+},
+{
+"t": "MCQ",
+"q": "Why does the Rough Endoplasmic Reticulum (RER) appear 'rough'?",
+"o": [
+"Due to attached ribosomes",
+"Due to embedded cholesterol",
+"Due to high concentrations of ATP",
+"Due to clathrin coats"
+],
+"a": 0,
+"e": "The Rough ER has ribosomes attached to its surface, making it 'rough' and functioning primarily in protein synthesis."
+},
+{
+"t": "MCQ",
+"q": "Which organelle receives proteins from the ER, modifies them, and packages them for their final destinations?",
+"o": [
+"Lysosome",
+"Golgi apparatus",
+"Mitochondrion",
+"Nucleolus"
+],
+"a": 1,
+"e": "The Golgi apparatus acts as the cell's processing, packaging, and shipping center, receiving materials from the ER."
+},
+{
+"t": "MCQ",
+"q": "Mitochondria produce ATP primarily through which process?",
+"o": [
+"Glycolysis",
+"Oxidative phosphorylation",
+"Fermentation",
+"Transcription"
+],
+"a": 1,
+"e": "ATP is mainly produced in the mitochondria by oxidative phosphorylation."
+},
+{
+"t": "MCQ",
+"q": "In which type of cells would you expect to find the highest number of mitochondria?",
+"o": [
+"Cells that require very little energy",
+"Red blood cells",
+"Parietal cells of the stomach and muscle cells",
+"Adipose tissue"
+],
+"a": 2,
+"e": "Mitochondria are abundant in cells requiring high energy, such as endocrine cells, parietal cells, renal cells, and muscle cells."
+},
+{
+"t": "MCQ",
+"q": "The inner membrane of a mitochondrion is folded into structures called:",
+"o": [
+"Cisternae",
+"Matrix",
+"Cristae",
+"Vesicles"
+],
+"a": 2,
+"e": "The inner mitochondrial membrane is folded into cristae to increase the surface area for oxidative phosphorylation."
+},
+{
+"t": "MCQ",
+"q": "How is mitochondrial DNA (mtDNA) inherited?",
+"o": [
+"Equally from both parents",
+"Exclusively from the father",
+"Almost entirely from the mother",
+"Randomly from environmental factors"
+],
+"a": 2,
+"e": "Mitochondrial inheritance is non-Mendelian and uniparental, coming almost exclusively from the mother because sperm mitochondria are eliminated."
+},
+{
+"t": "MCQ",
+"q": "Which organelles are considered the digestive organelles of the cell, containing powerful hydrolytic enzymes?",
+"o": [
+"Peroxisomes",
+"Lysosomes",
+"Secretory vesicles",
+"Ribosomes"
+],
+"a": 1,
+"e": "Lysosomes contain hydrolytic enzymes (proteases, lipases, etc.) to digest damaged organelles, particles, or bacteria."
+},
+{
+"t": "MCQ",
+"q": "What is the process called when lysosomes digest damaged or old cellular organelles?",
+"o": [
+"Exocytosis",
+"Pinocytosis",
+"Autophagy",
+"Apoptosis"
+],
+"a": 2,
+"e": "Autophagy is the process by which lysosomes digest damaged or old cellular organelles."
+},
+{
+"t": "MCQ",
+"q": "Which of the following substances can cross the cell membrane easily via simple diffusion?",
+"o": [
+"Glucose",
+"Sodium ions",
+"Amino acids",
+"Steroid hormones"
+],
+"a": 3,
+"e": "Nonpolar, lipid-soluble molecules like O2, CO2, and steroid hormones can easily cross the lipid bilayer without a carrier."
+},
+{
+"t": "MCQ",
+"q": "How do ions like Na+ and K+ typically cross the cell membrane passively?",
+"o": [
+"Directly through the lipid bilayer",
+"Through specific ion channels",
+"Via simple diffusion",
+"Through aquaporins"
+],
+"a": 1,
+"e": "Polar substances and ions cannot easily pass through the lipid bilayer and require specific ion channels to cross."
+},
+{
+"t": "MCQ",
+"q": "During osmosis, water primarily moves across the cell membrane through specialized channels called:",
+"o": [
+"GLUT transporters",
+"Aquaporins",
+"SNARE proteins",
+"Ionophores"
+],
+"a": 1,
+"e": "While water can cross the membrane directly, it moves mainly through specialized water channels known as aquaporins."
+},
+{
+"t": "MCQ",
+"q": "What determines the direction of water movement during osmosis?",
+"o": [
+"Water moves from high solute concentration to low solute concentration",
+"Water moves from low solute concentration to high solute concentration",
+"Water moves against its electrochemical gradient",
+"Water movement is random and bidirectional"
+],
+"a": 1,
+"e": "In osmosis, water follows the solute, moving from an area of low solute concentration to an area of high solute concentration."
+},
+{
+"t": "MCQ",
+"q": "How does facilitated diffusion differ from simple diffusion?",
+"o": [
+"Facilitated diffusion requires ATP",
+"Facilitated diffusion moves substances against their gradient",
+"Facilitated diffusion requires a membrane transport protein (carrier)",
+"Facilitated diffusion only transports nonpolar molecules"
+],
+"a": 2,
+"e": "Facilitated diffusion requires a membrane transport protein (carrier) but, like simple diffusion, does not require ATP and moves down a gradient."
+},
+{
+"t": "MCQ",
+"q": "Why does facilitated diffusion exhibit a maximum transport rate (Vmax)?",
+"o": [
+"Because ATP is depleted",
+"Because the concentration gradient disappears",
+"Because all available carrier proteins become saturated",
+"Because the cell membrane ruptures"
+],
+"a": 2,
+"e": "The transport rate is limited by the number of available carriers; when all are occupied, the system reaches its maximum capacity (Vmax)."
+},
+{
+"t": "MCQ",
+"q": "Which family of transporters is responsible for glucose uptake into muscle and adipose cells via facilitated diffusion?",
+"o": [
+"SGLT transporters",
+"GLUT transporters",
+"Aquaporins",
+"Na+/K+ ATPase"
+],
+"a": 1,
+"e": "Glucose enters many cells, such as muscle and adipose tissue, through facilitated diffusion using GLUT transporters."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is a key characteristic of active transport?",
+"o": [
+"It never requires transport proteins",
+"It moves substances down their concentration gradient",
+"It requires energy (ATP) directly or indirectly",
+"It is driven entirely by osmosis"
+],
+"a": 2,
+"e": "Active transport requires energy (ATP directly or indirectly) and transport proteins to move substances against their concentration/electrical gradients."
+},
+{
+"t": "MCQ",
+"q": "In the primary active transport mechanism of the Na+/K+ ATPase pump, what is the transport ratio per ATP molecule?",
+"o": [
+"3 Na+ in, 2 K+ out",
+"2 Na+ out, 3 K+ in",
+"3 Na+ out, 2 K+ in",
+"2 Na+ in, 2 K+ out"
+],
+"a": 2,
+"e": "For each ATP utilized, the Na+/K+ ATPase pumps 3 Na+ out of the cell and 2 K+ into the cell."
+},
+{
+"t": "MCQ",
+"q": "What provides the energy for secondary active transport?",
+"o": [
+"Direct hydrolysis of ATP by the transporter",
+"Thermal energy from the cytoplasm",
+"An ion gradient created by primary active transport",
+"The breakdown of glucose in the mitochondria"
+],
+"a": 2,
+"e": "Secondary active transport does not use ATP directly; it uses the energy stored in the ion gradient (usually Na+) created by primary active transport."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is an example of a symport (cotransport) mechanism?",
+"o": [
+"Na+/K+ ATPase",
+"Na+/H+ exchanger",
+"SGLT (Sodium-glucose linked transporter)",
+"GLUT transporter"
+],
+"a": 2,
+"e": "SGLT is a symporter that moves both Na+ and glucose in the same direction (into the cell)."
+},
+{
+"t": "MCQ",
+"q": "In a Na+/H+ exchanger, Na+ moves into the cell while H+ moves out of the cell. This type of transport is known as:",
+"o": [
+"Symport",
+"Antiport",
+"Facilitated diffusion",
+"Osmosis"
+],
+"a": 1,
+"e": "Antiport (countertransport) occurs when two substances are moved in opposite directions across the membrane."
+},
+{
+"t": "MCQ",
+"q": "What term describes the process where a cell takes in extracellular fluid and dissolved substances in small vesicles ('cell drinking')?",
+"o": [
+"Phagocytosis",
+"Pinocytosis",
+"Exocytosis",
+"Autophagy"
+],
+"a": 1,
+"e": "Pinocytosis is the endocytotic process where the cell takes in fluids and dissolved substances ('cell drinking')."
+},
+{
+"t": "MCQ",
+"q": "Phagocytosis ('cell eating') is a highly important function in which of the following cell types?",
+"o": [
+"Red blood cells",
+"Neurons",
+"Macrophages and neutrophils",
+"Adipocytes"
+],
+"a": 2,
+"e": "Phagocytosis is crucial for immune cells like macrophages and neutrophils to engulf bacteria and cellular debris."
+},
+{
+"t": "MCQ",
+"q": "During endocytosis, which protein is primarily responsible for helping to form the vesicle by coating the membrane?",
+"o": [
+"Clathrin",
+"Dynamin",
+"Actin",
+"SNARE"
+],
+"a": 0,
+"e": "Clathrin coats the membrane pit to help form the vesicle, while Dynamin pinches it off."
+},
+{
+"t": "MCQ",
+"q": "Which protein acts like scissors to pinch off the newly formed vesicle from the cell membrane during endocytosis?",
+"o": [
+"Myosin",
+"Clathrin",
+"Dynamin",
+"Histone"
+],
+"a": 2,
+"e": "Dynamin is the protein that helps pinch off the vesicle from the cell membrane after it is formed."
+},
+{
+"t": "MCQ",
+"q": "Regulated exocytosis, such as the release of neurotransmitters, heavily depends on the influx of which ion?",
+"o": [
+"Sodium (Na+)",
+"Potassium (K+)",
+"Calcium (Ca2+)",
+"Chloride (Cl-)"
+],
+"a": 2,
+"e": "Calcium (Ca2+) influx is the trigger that causes secretory vesicles to fuse with the membrane and release their contents."
+},
+{
+"t": "MCQ",
+"q": "What is the specific function of SNARE proteins in cellular transport?",
+"o": [
+"They pump sodium out of the cell",
+"They form the structure of chromatin",
+"They help secretory vesicles fuse with the target membrane",
+"They synthesize ATP in mitochondria"
+],
+"a": 2,
+"e": "SNARE proteins interact on the vesicle and plasma membrane to pull them close together, enabling membrane fusion during exocytosis."
+},
+{
+"t": "MCQ",
+"q": "Which organelle is considered the origin of transport vesicles that eventually travel to the Golgi apparatus?",
+"o": [
+"Endoplasmic Reticulum (ER)",
+"Nucleolus",
+"Lysosome",
+"Mitochondrion"
+],
+"a": 0,
+"e": "Proteins and lipids synthesized in the ER are packaged into transport vesicles that bud off the ER and travel to the Golgi apparatus."
+}
+]
