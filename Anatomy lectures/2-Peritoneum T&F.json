@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The peritoneum is a thick fibrous membrane that lines the abdominal and pelvic cavities.",
+    "a": false,
+    "e": "False. The peritoneum is a thin serous membrane."
+  },
+  {
+    "t": "TF",
+    "q": "In males, the peritoneal cavity is a completely closed sac.",
+    "a": true,
+    "e": "True. In the male, the peritoneal cavity is a closed sac, whereas in females it communicates with the exterior."
+  },
+  {
+    "t": "TF",
+    "q": "In females, the peritoneal cavity communicates with the exterior through the uterine tubes, uterus, and vagina.",
+    "a": true,
+    "e": "True. This communication allows a pathway to the exterior in females."
+  },
+  {
+    "t": "TF",
+    "q": "The visceral peritoneum lines the walls of the abdominal and pelvic cavities.",
+    "a": false,
+    "e": "False. The visceral peritoneum covers the organs, while the parietal peritoneum lines the cavity walls."
+  },
+  {
+    "t": "TF",
+    "q": "One of the functions of the peritoneum is to secrete a lubricating serous fluid.",
+    "a": true,
+    "e": "True. It secretes serous fluid that continuously moistens the associated organs."
+  },
+  {
+    "t": "TF",
+    "q": "The spleen and ovaries are examples of retroperitoneal viscera.",
+    "a": false,
+    "e": "False. The spleen and ovaries are intraperitoneal viscera, completely surrounded by peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "The liver is considered an interperitoneal organ because most parts of it are surrounded by peritoneum.",
+    "a": true,
+    "e": "True. Most of the liver is surrounded by peritoneum except for the bare area."
+  },
+  {
+    "t": "TF",
+    "q": "The kidneys and ureters are retroperitoneal organs.",
+    "a": true,
+    "e": "True. They lie on the posterior abdominal wall and are covered by peritoneum on their anterior surfaces only."
+  },
+  {
+    "t": "TF",
+    "q": "An omentum is a single-layered fold of peritoneum that extends from the stomach to adjacent organs.",
+    "a": false,
+    "e": "False. An omentum is a two-layered fold of peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "The lesser omentum extends from the porta hepatis to the lesser curvature of the stomach and the superior part of the duodenum.",
+    "a": true,
+    "e": "True. This two-layered fold connects the liver to the stomach and duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The hepatoduodenal ligament contains the common bile duct, proper hepatic artery, and hepatic portal vein.",
+    "a": true,
+    "e": "True. These three important structures are contained within the hepatoduodenal ligament."
+  },
+  {
+    "t": "TF",
+    "q": "The anterior boundary of the omental foramen is formed by the inferior vena cava.",
+    "a": false,
+    "e": "False. The anterior boundary is the hepatoduodenal ligament. The inferior vena cava forms the posterior boundary."
+  },
+  {
+    "t": "TF",
+    "q": "The superior boundary of the epiploic foramen is the caudate lobe of the liver.",
+    "a": true,
+    "e": "True. The caudate lobe forms the superior margin of the entrance to the lesser sac."
+  },
+  {
+    "t": "TF",
+    "q": "The greater omentum is a four-layered fold of peritoneum.",
+    "a": true,
+    "e": "True. It consists of four layers that descend from the greater curvature of the stomach and fold back up."
+  },
+  {
+    "t": "TF",
+    "q": "The greater omentum turns upward and attaches directly to the ascending colon.",
+    "a": false,
+    "e": "False. After hanging down like an apron, it turns upward and attaches to the transverse colon."
+  },
+  {
+    "t": "TF",
+    "q": "The omental bursa is another name for the greater sac.",
+    "a": false,
+    "e": "False. The omental bursa is another name for the lesser sac."
+  },
+  {
+    "t": "TF",
+    "q": "The anterior wall of the omental bursa is formed partly by the lesser omentum and the anterior two layers of the greater omentum.",
+    "a": true,
+    "e": "True. These structures, along with the peritoneum of the posterior stomach wall, form the anterior boundary."
+  },
+  {
+    "t": "TF",
+    "q": "The lesser sac communicates with the greater sac through the intersigmoid recess.",
+    "a": false,
+    "e": "False. They communicate through the omental foramen (epiploic foramen)."
+  },
+  {
+    "t": "TF",
+    "q": "Mesenteries are two-layered folds of peritoneum that attach parts of the intestines to the posterior abdominal wall.",
+    "a": true,
+    "e": "True. This is the anatomical definition and function of a mesentery."
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the small intestine has a radix (base) that is approximately 15 cm long.",
+    "a": true,
+    "e": "True. The base of the mesentery is 15 cm long, while its intestinal border is 7 meters long."
+  },
+  {
+    "t": "TF",
+    "q": "The radix of the mesentery is directed obliquely from the right side of L2 to the left sacroiliac joint.",
+    "a": false,
+    "e": "False. It is directed from the left side of L2 to in front of the right sacroiliac joint."
+  },
+  {
+    "t": "TF",
+    "q": "The mesoappendix extends from the terminal part of the ileum to the appendix.",
+    "a": true,
+    "e": "True. It is a triangular mesentery connecting these two structures."
+  },
+  {
+    "t": "TF",
+    "q": "The appendicular artery runs outside the mesoappendix.",
+    "a": false,
+    "e": "False. The appendicular artery runs in the free margin of the mesoappendix."
+  },
+  {
+    "t": "TF",
+    "q": "The sigmoid mesocolon is an inverted V-shaped structure.",
+    "a": true,
+    "e": "True. Its apex is located in front of the left ureter and the division of the common iliac artery."
+  },
+  {
+    "t": "TF",
+    "q": "The free border of the falciform ligament contains the ligamentum teres, which is the obliterated umbilical vein.",
+    "a": true,
+    "e": "True. The ligamentum teres hepatis is located in the free border of the falciform ligament."
+  },
+  {
+    "t": "TF",
+    "q": "The bare area of the liver is completely covered by peritoneum.",
+    "a": false,
+    "e": "False. The bare area is devoid of peritoneum and lies in contact with the diaphragm."
+  },
+  {
+    "t": "TF",
+    "q": "The gastrosplenic ligament connects the fundus of the stomach to the hilum of the spleen.",
+    "a": true,
+    "e": "True. It is a double layer of peritoneum between the stomach and the spleen."
+  },
+  {
+    "t": "TF",
+    "q": "The short gastric and left gastroepiploic vessels run within the splenorenal ligament.",
+    "a": false,
+    "e": "False. They run within the gastrosplenic ligament."
+  },
+  {
+    "t": "TF",
+    "q": "The tail of the pancreas lies within the splenorenal ligament.",
+    "a": true,
+    "e": "True. The splenorenal ligament contains the splenic vessels as well as the tail of the pancreas."
+  },
+  {
+    "t": "TF",
+    "q": "The intersigmoid recess is formed by the inverted V attachment of the sigmoid mesocolon.",
+    "a": true,
+    "e": "True. This recess is directly related to the attachment shape of the sigmoid mesocolon."
+  },
+  {
+    "t": "TF",
+    "q": "The appendix frequently lies in the subileal recess.",
+    "a": false,
+    "e": "False. The appendix frequently lies in the retrocecal recess."
+  },
+  {
+    "t": "TF",
+    "q": "The hepatorenal recess is the lowest part of the peritoneal cavity when the subject is in the supine position.",
+    "a": true,
+    "e": "True. Fluid will tend to collect in this space when a patient is lying flat."
+  },
+  {
+    "t": "TF",
+    "q": "In males, the peritoneum forms the rectouterine pouch.",
+    "a": false,
+    "e": "False. The rectouterine pouch is found in females. In males, it forms the rectovesical pouch."
+  },
+  {
+    "t": "TF",
+    "q": "The pouch of Douglas is another name for the vesicouterine pouch.",
+    "a": false,
+    "e": "False. The pouch of Douglas is the rectouterine pouch, located between the rectum and uterus."
+  },
+  {
+    "t": "TF",
+    "q": "The transverse colon and transverse mesocolon divide the greater sac into supracolic and infracolic compartments.",
+    "a": true,
+    "e": "True. These structures serve as a horizontal dividing line for the peritoneal cavity."
+  },
+  {
+    "t": "TF",
+    "q": "The falciform ligament divides the suprahepatic recess into right and left spaces.",
+    "a": true,
+    "e": "True. It separates the space between the diaphragm and liver into right and left sides."
+  },
+  {
+    "t": "TF",
+    "q": "The left infrahepatic recess is also known as the hepatorenal recess.",
+    "a": false,
+    "e": "False. The RIGHT infrahepatic recess is known as the hepatorenal recess."
+  },
+  {
+    "t": "TF",
+    "q": "The right paracolic sulcus communicates with the hepatorenal recess and the pelvic cavity.",
+    "a": true,
+    "e": "True. This provides a route for the spread of infection between the pelvis and upper abdomen."
+  },
+  {
+    "t": "TF",
+    "q": "The left paracolic sulcus freely communicates with the area directly above the spleen.",
+    "a": false,
+    "e": "False. It is separated from the area around the spleen by the phrenicocolic ligament."
+  },
+  {
+    "t": "TF",
+    "q": "The right mesenteric sinus is a triangular space lying between the root of the mesentery and the ascending colon.",
+    "a": true,
+    "e": "True. It is bounded by the root of the mesentery, ascending colon, and transverse colon/mesocolon."
+  },
+  {
+    "t": "TF",
+    "q": "The left mesenteric sinus is completely closed off from the pelvic cavity.",
+    "a": false,
+    "e": "False. The left mesenteric sinus widens below where it is continuous with the cavity of the pelvis."
+  },
+  {
+    "t": "TF",
+    "q": "The greater omentum is sometimes called the 'policeman of the abdomen' because it helps localize infections.",
+    "a": true,
+    "e": "True. It acts to seal off inflamed areas, preventing the spread of infection to the rest of the peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "The greater omentum is highly protective during the first two years of life.",
+    "a": false,
+    "e": "False. It is less protective during the first two years of life."
+  },
+  {
+    "t": "TF",
+    "q": "Ascites is the abnormal accumulation of fluid within the peritoneal cavity.",
+    "a": true,
+    "e": "True. This condition can be caused by liver cirrhosis, malignant diseases, or congestive heart failure."
+  },
+  {
+    "t": "TF",
+    "q": "A subphrenic abscess may cause pain that is referred to the lower back.",
+    "a": false,
+    "e": "False. Pain from a subphrenic abscess is typically referred over the shoulder due to diaphragmatic nerve connections."
+  },
+  {
+    "t": "TF",
+    "q": "Rebound tenderness in the lower right quadrant is a classic sign of appendicitis.",
+    "a": true,
+    "e": "True. It often presents with cutaneous hyperesthesia, tenderness, muscular spasm, and rigidity in that area."
+  },
+  {
+    "t": "TF",
+    "q": "During a peritoneal lavage, the stomach must be emptied by a nasogastric tube.",
+    "a": true,
+    "e": "True. The stomach is emptied to prevent injury or complications during the procedure."
+  },
+  {
+    "t": "TF",
+    "q": "Before making an incision for peritoneal lavage, it is not necessary to empty the urinary bladder.",
+    "a": false,
+    "e": "False. The bladder must be emptied by catheterization to avoid accidental perforation."
+  },
+  {
+    "t": "TF",
+    "q": "Infection in the intestine is combated by plasma cells formed in the lymph nodes of the greater omentum.",
+    "a": true,
+    "e": "True. This helps prevent the infection from spreading to the general peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "If the greater omentum acts as a hernial plug, its blood supply may be cut off, leading to necrosis.",
+    "a": true,
+    "e": "True. Strangulation of the omentum in a hernia can cut off blood flow and cause necrosis."
+  }
+]
