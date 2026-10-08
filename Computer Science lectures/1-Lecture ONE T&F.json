@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Networks only allow communication between devices within a single organization and cannot operate over the internet.",
+    "a": false,
+    "e": "False. Networks enable communication and data exchange between different devices, whether within an organization or over the internet."
+  },
+  {
+    "t": "TF",
+    "q": "A computer network can be either wired or wireless.",
+    "a": true,
+    "e": "True. Networks can be wired or wireless and vary in size from small local area networks (LANs) to global networks like the Internet."
+  },
+  {
+    "t": "TF",
+    "q": "Servers are powerful devices that provide services and resources to other users on the network.",
+    "a": true,
+    "e": "True. Servers are hardware components defined as powerful devices that provide services and resources to other users on the network."
+  },
+  {
+    "t": "TF",
+    "q": "Operating systems and protocols are examples of network hardware.",
+    "a": false,
+    "e": "False. Operating systems, network software, and protocols are classified as Software, not Hardware."
+  },
+  {
+    "t": "TF",
+    "q": "The Internet Protocol (IP) and Data Transfer Protocol (TCP) are common protocols that define how data is exchanged between devices.",
+    "a": true,
+    "e": "True. Protocols are rules and standards for data exchange, and the most common of these are IP and TCP."
+  },
+  {
+    "t": "TF",
+    "q": "A Local Area Network (LAN) typically covers large geographic areas such as entire cities or continents.",
+    "a": false,
+    "e": "False. A LAN is restricted to a limited geographic area, such as a home, office, or building. WANs cover cities or continents."
+  },
+  {
+    "t": "TF",
+    "q": "Establishing a LAN is generally less expensive than establishing a Wide Area Network (WAN).",
+    "a": true,
+    "e": "True. Establishing a LAN is less expensive than a wide area network, due to the equipment used and the distribution of the network."
+  },
+  {
+    "t": "TF",
+    "q": "A Wide Area Network (WAN) is often used to connect local area networks (LANs) in different geographic locations.",
+    "a": true,
+    "e": "True. WANs are used to connect LANs in different locations, enabling the exchange of data and information across long distances."
+  },
+  {
+    "t": "TF",
+    "q": "WAN infrastructure is typically simple and relies only on basic Wi-Fi routers.",
+    "a": false,
+    "e": "False. WANs typically rely on complex infrastructure that includes telecommunications lines, satellites, and fiber optics."
+  },
+  {
+    "t": "TF",
+    "q": "Modems in a WAN are used to convert digital signals into analog signals to enable communication over telephone or cable lines.",
+    "a": true,
+    "e": "True. Modems convert digital signals into analog signals, enabling communication over telephone or cable lines."
+  },
+  {
+    "t": "TF",
+    "q": "A Metropolitan Area Network (MAN) covers a geographic area larger than a WAN.",
+    "a": false,
+    "e": "False. A MAN covers a larger geographic area than a LAN but is smaller than a WAN."
+  },
+  {
+    "t": "TF",
+    "q": "MANs typically offer higher data transfer speeds than WANs.",
+    "a": true,
+    "e": "True. MANs offer higher data transfer speeds than WANs, making them ideal for applications requiring high bandwidth."
+  },
+  {
+    "t": "TF",
+    "q": "Educational institutions frequently use MANs to connect schools, colleges, and universities to educational resources.",
+    "a": true,
+    "e": "True. MANs play a critical role in connecting educational institutions, providing access to resources, online learning platforms, and collaborative tools."
+  },
+  {
+    "t": "TF",
+    "q": "A Personal Area Network (PAN) is designed to cover a radius of several kilometers.",
+    "a": false,
+    "e": "False. A PAN covers a very small area, typically within a few meters, to connect personal devices."
+  },
+  {
+    "t": "TF",
+    "q": "Bluetooth and Wi-Fi Direct are common communication technologies utilized within a PAN.",
+    "a": true,
+    "e": "True. PANs support protocols and technologies such as Bluetooth and Wi-Fi Direct to facilitate communication between devices."
+  },
+  {
+    "t": "TF",
+    "q": "A Storage Area Network (SAN) provides access to block-level data storage.",
+    "a": true,
+    "e": "True. A SAN is a specialized network used to provide access to block-level data storage."
+  },
+  {
+    "t": "TF",
+    "q": "SANs are considered slow and are rarely used in enterprise applications or data centers.",
+    "a": false,
+    "e": "False. SANs provide high data transfer speeds and are ideal for environments that require processing large amounts of data, such as data centers."
+  },
+  {
+    "t": "TF",
+    "q": "FC (Fibre Channel) and iSCSI are examples of protocols supported by SANs.",
+    "a": true,
+    "e": "True. SANs support multiple protocols such as FC (Fibre Channel), iSCSI, and FCoE."
+  },
+  {
+    "t": "TF",
+    "q": "One benefit of a SAN is that it helps manage storage efficiently, saving space by reducing the need for local storage on servers.",
+    "a": true,
+    "e": "True. SANs help manage storage efficiently, reducing the need for local storage on servers."
+  },
+  {
+    "t": "TF",
+    "q": "A router directs data traffic between different networks by determining the best path based on IP addresses.",
+    "a": true,
+    "e": "True. A router analyzes the IP address of incoming data and determines the best path to transport it to its destination."
+  },
+  {
+    "t": "TF",
+    "q": "Core routers are simple devices used mainly in homes to provide basic internet connectivity.",
+    "a": false,
+    "e": "False. Core Routers are used by internet service providers (ISPs) to route data traffic in large networks. Residential routers are used in homes."
+  },
+  {
+    "t": "TF",
+    "q": "A network switch routes data to the correct target device based on its MAC address.",
+    "a": true,
+    "e": "True. The switch identifies the target device based on its MAC address and directs the data to the appropriate port."
+  },
+  {
+    "t": "TF",
+    "q": "An unmanaged switch allows for advanced configuration, monitoring, and VLAN setup.",
+    "a": false,
+    "e": "False. An unmanaged switch is a simple device that requires no configuration. Managed switches allow for advanced configuration."
+  },
+  {
+    "t": "TF",
+    "q": "A network hub intelligently routes data only to the specific device that requested it.",
+    "a": false,
+    "e": "False. When data is received from one device, the hub sends that data to all connected devices, regardless of their destination."
+  },
+  {
+    "t": "TF",
+    "q": "An active hub contains electronic circuits that boost the signal and redirect data.",
+    "a": true,
+    "e": "True. An active hub contains electronic circuits that boost the signal and redirect data, and is the most commonly used type of hub."
+  },
+  {
+    "t": "TF",
+    "q": "Sending data to all devices via a hub can lead to network congestion and reduced performance.",
+    "a": true,
+    "e": "True. A hub sends data to all devices, which can lead to network congestion and reduce performance."
+  },
+  {
+    "t": "TF",
+    "q": "An Access Point is primarily used to decrease the physical range of a wired network.",
+    "a": false,
+    "e": "False. An access point is used to extend the range of a wireless network (Wi-Fi) and provide connectivity to wireless devices."
+  },
+  {
+    "t": "TF",
+    "q": "Managed access points are typically used in large or enterprise networks because they can be centrally controlled.",
+    "a": true,
+    "e": "True. A managed access point is centrally managed and often used in large or enterprise networks."
+  },
+  {
+    "t": "TF",
+    "q": "A modem converts digital signals from a computer into analog signals to be sent over telephone or cable lines.",
+    "a": true,
+    "e": "True. A modem is a device used to convert digital signals from a computer into analog signals that can be transmitted over telephone lines or cables, and vice versa."
+  },
+  {
+    "t": "TF",
+    "q": "An Analog Dial-up Modem is considered the fastest type of modern modem.",
+    "a": false,
+    "e": "False. An Analog Dial-up Modem uses traditional telephone lines to connect to the Internet and is considered the slowest type of modem."
+  },
+  {
+    "t": "TF",
+    "q": "Network security is only necessary for government organizations, not educational or commercial institutions.",
+    "a": false,
+    "e": "False. With the increasing reliance on networks for business, education, and government services, securing these networks becomes essential across all fields."
+  },
+  {
+    "t": "TF",
+    "q": "Securing network devices includes regularly updating operating systems and software to patch security vulnerabilities.",
+    "a": true,
+    "e": "True. Securing devices includes regularly updating operating systems and software to address security vulnerabilities."
+  },
+  {
+    "t": "TF",
+    "q": "Firewalls are used in network security to monitor and filter incoming and outgoing traffic.",
+    "a": true,
+    "e": "True. A firewall is used to monitor and filter incoming and outgoing traffic."
+  },
+  {
+    "t": "TF",
+    "q": "WPA3 is a protocol used for encrypting data in Storage Area Networks (SANs).",
+    "a": false,
+    "e": "False. WPA3 is a security protocol used to protect wireless networks (Wi-Fi), not specifically SAN data storage protocols."
+  },
+  {
+    "t": "TF",
+    "q": "HTTPS and SSL/TLS are protocols used to encrypt and secure data in transit.",
+    "a": true,
+    "e": "True. It is essential to use protocols such as HTTPS and SSL/TLS to secure data in transit."
+  },
+  {
+    "t": "TF",
+    "q": "Multi-Factor Authentication (MFA) systems are used to verify user identity and enhance network security.",
+    "a": true,
+    "e": "True. Multi-Factor Authentication (MFA) systems can be used to further enhance security by ensuring only authorized users can access the network."
+  },
+  {
+    "t": "TF",
+    "q": "Intrusion Detection Systems (IDS) are physical locks placed on server room doors.",
+    "a": false,
+    "e": "False. Intrusion Detection Systems (IDS) are used to monitor traffic and analyze security logs to identify any abnormal activity."
+  },
+  {
+    "t": "TF",
+    "q": "Awareness and training help employees recognize potential threats like phishing.",
+    "a": true,
+    "e": "True. Awareness and training are essential; educating employees helps them recognize threats such as phishing and reduces risks."
+  },
+  {
+    "t": "TF",
+    "q": "Periodic risk assessments and penetration tests help identify vulnerabilities before attackers exploit them.",
+    "a": true,
+    "e": "True. Periodic risk assessments and penetration tests help identify vulnerabilities and gaps before they can be exploited by attackers."
+  },
+  {
+    "t": "TF",
+    "q": "Malware can give attackers the ability to remotely control the infected device.",
+    "a": true,
+    "e": "True. Some malware gives attackers the ability to control the infected device remotely."
+  },
+  {
+    "t": "TF",
+    "q": "A Distributed Denial of Service (DDoS) attack attempts to silently steal data without affecting the server's performance.",
+    "a": false,
+    "e": "False. In a DDoS attack, attackers increase the number of requests received by a server, causing denial of service or slowed performance."
+  },
+  {
+    "t": "TF",
+    "q": "Phishing is an attack that uses fake emails or legitimate-looking websites to trick users into revealing sensitive data.",
+    "a": true,
+    "e": "True. Phishing aims to trick users into revealing their sensitive data by using fake emails or legitimate-looking websites."
+  },
+  {
+    "t": "TF",
+    "q": "All network threats originate from external attackers; internal employees never pose a security risk.",
+    "a": false,
+    "e": "False. Threats aren't limited to external attackers; they can also come from within the organization (e.g., unauthorized employees, accidental misuse)."
+  },
+  {
+    "t": "TF",
+    "q": "The first step in network troubleshooting is to reboot all devices.",
+    "a": false,
+    "e": "False. The first step in network troubleshooting is to 'Identify the Problem' before beginning any repairs or device reboots."
+  },
+  {
+    "t": "TF",
+    "q": "Rebooting network devices such as routers and switches can resolve many common connectivity problems.",
+    "a": true,
+    "e": "True. Rebooting devices such as routers, switches, and peripherals can resolve many problems."
+  },
+  {
+    "t": "TF",
+    "q": "The 'ping' command is used to trace the exact geographical path a data packet takes through the internet.",
+    "a": false,
+    "e": "False. The 'ping' command is used to verify accessibility between two devices. 'Traceroute' is used to determine the path data takes."
+  },
+  {
+    "t": "TF",
+    "q": "Traceroute helps identify points of failure in a network by determining the path data takes to reach its destination.",
+    "a": true,
+    "e": "True. Traceroute is used to determine the path data takes to reach its destination, helping identify points of failure."
+  },
+  {
+    "t": "TF",
+    "q": "Wireshark is a powerful packet analyzer that allows network administrators to see details of network traffic.",
+    "a": true,
+    "e": "True. Wireshark is a powerful packet analyzer that allows you to see details of network traffic."
+  },
+  {
+    "t": "TF",
+    "q": "SNMP (Simple Network Management Protocol) is primarily used for generating phishing emails.",
+    "a": false,
+    "e": "False. SNMP is used to collect information about devices on the network for monitoring purposes."
+  },
+  {
+    "t": "TF",
+    "q": "After a network problem has been resolved, it is important to document the problem, the steps followed, and the solutions provided.",
+    "a": true,
+    "e": "True. After the problem has been resolved, the process must be documented, including the problem description, steps followed, and solutions provided."
+  }
+]
