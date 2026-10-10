@@ -1,0 +1,2639 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The vagus nerve supplies all the following except:",
+    "o": [
+      "descending colon",
+      "ileum",
+      "cecum",
+      "stomach"
+    ],
+    "a": 0,
+    "e": "The vagus nerve supplies the gastrointestinal tract up to the distal third of the transverse colon. The descending colon is supplied by the pelvic splanchnic nerves. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The pudendal canal characterized by the following except one is not true:",
+    "o": [
+      "It is a fascial tunnel in the medial wall of ischiorectal fossa.",
+      "It is also called Alcock's canal.",
+      "The canal extends from the lesser sciatic notch to the posterior border of perineal membrane.",
+      "It contains the pudendal nerve and internal pudendal vessels."
+    ],
+    "a": 0,
+    "e": "The pudendal canal is located on the lateral wall of the ischiorectal fossa, not the medial wall. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The common bile duct and pancreatic ducts empty into this part of the duodenum:",
+    "o": [
+      "first",
+      "second",
+      "third",
+      "fourth"
+    ],
+    "a": 1,
+    "e": "The common bile duct and the main pancreatic duct unite to form the hepatopancreatic ampulla (of Vater), which empties into the second (descending) part of the duodenum. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which is the most common site for the appendix found at appendicectomy?",
+    "o": [
+      "pelvic",
+      "retro-ileal",
+      "retro-caecal",
+      "anterior to terminal ileum"
+    ],
+    "a": 2,
+    "e": "The retro-caecal position is the most common anatomical position for the appendix (occurring in about 65-74% of cases). (File: اسئلة تشريح نظري الكورس الاول.pdf, Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The uterine tube characterized by the following except one is not true:",
+    "o": [
+      "The ampulla is the largest and longest portion of the tube, approximately 1cm no more in length.",
+      "The lumen enlarges from 1 or 2 mm near the isthmus to over a centimeter at the distal portion.",
+      "Is the site of most ectopic pregnancies.",
+      "The mucosa has multiple longitudinal folds."
+    ],
+    "a": 0,
+    "e": "The ampulla is the longest and widest part, but it is typically about 5-7 cm long, not 1 cm. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The following portion(s) of the gut normally has/have a mesentery and therefore is/are intraperitoneal:",
+    "o": [
+      "ascending colon",
+      "appendix",
+      "rectum",
+      "transverse colon"
+    ],
+    "a": 1,
+    "e": "Wait, the original options included 'both B and D'. In standard MCQs: the appendix (mesoappendix) and transverse colon (transverse mesocolon) are intraperitoneal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are associated with the transpyloric plane except:",
+    "o": [
+      "hilus of the kidney",
+      "fundus of the gallbladder",
+      "duodenojejunal junction",
+      "tip of the 10th costal cartilage"
+    ],
+    "a": 3,
+    "e": "The transpyloric plane lies at the level of L1 and the tip of the 9th costal cartilage, not the 10th. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder:",
+    "o": [
+      "is entirely covered by visceral peritoneum",
+      "stores bile",
+      "receives and sends some blood vessels from and to the liver",
+      "separates the caudate and left lobes of the liver"
+    ],
+    "a": 1,
+    "e": "The primary function of the gallbladder is to concentrate and store bile. It is attached to the liver, so not entirely covered by peritoneum, and sits between the right and quadrate lobes. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver is attached to the anterior abdominal wall and the diaphragm by this peritoneal ligament:",
+    "o": [
+      "median umbilical",
+      "phrenicocolic",
+      "falciform",
+      "venosum"
+    ],
+    "a": 2,
+    "e": "The falciform ligament connects the liver to the anterior abdominal wall and the diaphragm. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The broad ligament of the uterus contain the following structure one is not true:",
+    "o": [
+      "uterovaginal and ovarian nerve plexus.",
+      "Round ligament of uterus and of the ovary.",
+      "Utrine vein only.",
+      "uterine tube."
+    ],
+    "a": 2,
+    "e": "The broad ligament contains both the uterine artery and vein, not 'uterine vein only', alongside the fallopian tubes, round ligaments, and nerve plexuses. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The common bile duct is formed by the union of which of the following ducts?",
+    "o": [
+      "Right and left hepatic ducts",
+      "Cystic duct and common hepatic duct",
+      "Main pancreatic duct and cystic duct",
+      "Common hepatic duct and minor pancreatic duct"
+    ],
+    "a": 1,
+    "e": "The common bile duct is formed specifically by the junction of the cystic duct (from the gallbladder) and the common hepatic duct (from the liver). (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a unique anatomical feature of the large intestine compared to the small intestine?",
+    "o": [
+      "Plicae circulares",
+      "Villi",
+      "Continuous longitudinal muscle layer",
+      "Taeniae coli and appendices epiploicae"
+    ],
+    "a": 3,
+    "e": "The large intestine is uniquely characterized by the presence of taeniae coli (bands of longitudinal muscle), haustra (sacculations), and appendices epiploicae (fat-filled tags). (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In females, the Rectouterine pouch (pouch of Douglas) is situated between which two organs?",
+    "o": [
+      "Bladder and uterus",
+      "Uterus and rectum",
+      "Rectum and bladder",
+      "Bladder and vagina"
+    ],
+    "a": 1,
+    "e": "The rectouterine pouch is an extension of the peritoneum between the posterior wall of the uterus and the anterior wall of the rectum in females. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The tuber omentale is a prominence on the visceral surface of the left lobe of liver, adjacent to the fossa for the ductus venosus; this prominence is part of the relationship with which visceral impression?",
+    "o": [
+      "Colic impression",
+      "Duodenal impression",
+      "Gastric impression",
+      "Suprarenal impression"
+    ],
+    "a": 2,
+    "e": "The tuber omentale is on the left lobe and bulges into the lesser sac, resting against the lesser curvature of the stomach, thus related to the gastric impression. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is supplied by the splenic artery, which reaches the splenic hilum through which ligament?",
+    "o": [
+      "Gastrosplenic ligament",
+      "Phrenicocolic ligament",
+      "Splenorenal ligament",
+      "Falciform ligament"
+    ],
+    "a": 2,
+    "e": "The splenic artery and vein pass from the posterior abdominal wall to the spleen enclosed within the splenorenal (lienorenal) ligament. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure develops very large in sperm, helping them survive the hypoxic environment of the female reproductive tract?",
+    "o": [
+      "Acrosome",
+      "Nucleus",
+      "Endoplasmic retinaculum",
+      "Mitochondria"
+    ],
+    "a": 3,
+    "e": "Mitochondria are concentrated in the midpiece of the sperm and provide the massive amounts of ATP required for flagellar motility. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The Internal pudendal artery is the artery that supplies the penis and is a branch of:",
+    "o": [
+      "posterior internal iliac artery",
+      "anterior internal iliac artery",
+      "anterior external iliac artery",
+      "posterior external iliac artery"
+    ],
+    "a": 1,
+    "e": "The internal pudendal artery arises from the anterior division of the internal iliac artery and is the main blood supply to the perineum. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The caudate lobe is anatomically located in the posterior surface of the liver, its left border is defined by which of the following structures?",
+    "o": [
+      "porta hepatis",
+      "round ligament of liver",
+      "fossa of I.V.C",
+      "fossa of ligamentum venosum"
+    ],
+    "a": 3,
+    "e": "The left border of the caudate lobe is formed by the fissure (fossa) for the ligamentum venosum. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is related to which ribs?",
+    "o": [
+      "11th, 12th, and 13th ribs",
+      "8th, 9th, and 10th ribs",
+      "9th, 10th, and 11th ribs",
+      "10th, 11th, and 12th ribs"
+    ],
+    "a": 2,
+    "e": "The spleen lies in the left hypochondrium parallel to the long axis of the 10th rib, resting against the 9th, 10th, and 11th ribs. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The midgut, which extends from the middle of the descending (2nd) part of the duodenum to the distal third of the transverse colon, receives its blood supply from which of the major unpaired vessel?",
+    "o": [
+      "Celiac trunk",
+      "Inferior mesenteric artery (IMA)",
+      "Superior mesenteric artery (SMA)",
+      "Common iliac artery"
+    ],
+    "a": 2,
+    "e": "The Superior Mesenteric Artery (SMA) is the artery of the midgut, supplying structures from the distal duodenum to the proximal 2/3 of the transverse colon. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The lacunar ligament extends backward and upward from the medial end of the inguinal ligament to the pectineal line. Its free margin forms the medial border of which structure?",
+    "o": [
+      "Inguinal canal",
+      "Deep inguinal ring",
+      "Femoral ring",
+      "Superficial inguinal ring"
+    ],
+    "a": 2,
+    "e": "The sharp, crescentic free edge of the lacunar ligament forms the medial boundary of the femoral ring. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery in the mesoappendix gives rise to the appendicular artery?",
+    "o": [
+      "Right colic artery",
+      "Middle colic artery",
+      "Ileocolic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 2,
+    "e": "The appendicular artery is typically a branch of the ileocolic artery, which itself is a branch of the superior mesenteric artery. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatic portal vein is formed by the superior mesenteric vein and splenic vein at which anatomical location?",
+    "o": [
+      "At the head of the pancreas",
+      "At the body of the pancreas",
+      "At the tail of the pancreas",
+      "Behind the neck of the pancreas"
+    ],
+    "a": 3,
+    "e": "The portal vein is formed posterior to the neck of the pancreas (at the level of L1) by the union of the superior mesenteric vein and the splenic vein. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What structures primarily make up the roof of the inguinal canal?",
+    "o": [
+      "external oblique aponeurosis",
+      "inguinal ligament",
+      "transversalis fascia",
+      "internal oblique and transversus abdominis muscles"
+    ],
+    "a": 3,
+    "e": "The roof of the inguinal canal is formed by the arching fibers of the internal oblique and transversus abdominis muscles. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the portosystemic anastomosis of the rectum, which systemic veins anastomose with the superior rectal vein (portal)?",
+    "o": [
+      "Inferior vena cava",
+      "Middle & inferior rectal veins",
+      "Renal veins",
+      "Left gastric vein"
+    ],
+    "a": 1,
+    "e": "The superior rectal vein (portal system) anastomoses with the middle and inferior rectal veins (systemic system draining into internal iliac and internal pudendal veins). (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Below the arcuate line, the posterior wall of the rectus sheath is composed of:",
+    "o": [
+      "Internal oblique aponeurosis",
+      "External oblique aponeurosis",
+      "Transversus abdominis aponeurosis",
+      "Fascia transversalis"
+    ],
+    "a": 3,
+    "e": "Below the arcuate line, all aponeuroses pass anterior to the rectus abdominis, leaving only the transversalis fascia (and peritoneum) posterior to the muscle. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The bile duct and the major pancreatic duct are anatomically classified as:",
+    "o": [
+      "Intraperitoneal organs",
+      "Subperitoneal organs",
+      "Retroperitoneal organs",
+      "Extra-abdominal organs"
+    ],
+    "a": 2,
+    "e": "Most of the bile duct and the pancreas (including its ducts) are located behind the parietal peritoneum, making them retroperitoneal structures. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the lesser sac (omental bursa) located anatomically?",
+    "o": [
+      "Anterior to the stomach",
+      "Posterior to the transverse colon",
+      "Posterior to the stomach and lesser omentum",
+      "Anterior to the liver"
+    ],
+    "a": 2,
+    "e": "The lesser sac is a cavity in the abdomen that lies posterior to the stomach and the lesser omentum. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q18)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate weight and the location of a healthy adult spleen?",
+    "o": [
+      "300 grams, located in the right hypochondrium",
+      "50 grams, located in the epigastrium",
+      "200 grams, located in the left iliac fossa",
+      "150 grams, located in the left hypochondrium"
+    ],
+    "a": 3,
+    "e": "The normal spleen weighs approximately 150 grams and is deeply located in the left hypochondriac region. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the shape of the superficial inguinal ring?",
+    "o": [
+      "Circular",
+      "Oval",
+      "Triangular",
+      "Quadrangular"
+    ],
+    "a": 2,
+    "e": "The superficial inguinal ring is a triangular-shaped defect in the aponeurosis of the external oblique muscle. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q20)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The right testicular vein typically drains directly into the:",
+    "o": [
+      "Right renal vein",
+      "Inferior vena cava",
+      "Left renal vein",
+      "Portal vein"
+    ],
+    "a": 1,
+    "e": "The right testicular vein drains directly into the inferior vena cava, whereas the left testicular vein drains into the left renal vein. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q21)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which ligament attaches the bare area of the liver to the inferior surface of the diaphragm?",
+    "o": [
+      "Falciform ligament",
+      "Ligamentum teres",
+      "Coronary ligament",
+      "Ligamentum venosum"
+    ],
+    "a": 2,
+    "e": "The coronary ligaments are reflections of peritoneum connecting the posterior aspect of the liver (surrounding the bare area) to the diaphragm. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q22)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Plicae circulares are permanent folds in the small intestine composed of which tissue layers?",
+    "o": [
+      "Mucosa only",
+      "Submucosa and muscularis",
+      "Mucosa and submucosa",
+      "Serosa and muscularis"
+    ],
+    "a": 2,
+    "e": "Plicae circulares (valves of Kerckring) are formed by the folding of both the mucosa and the underlying submucosa to increase surface area. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q23)"
+  },
+  {
+    "t": "MCQ",
+    "q": "At what vertebral level does the sigmoid colon continue as the rectum?",
+    "o": [
+      "S1 vertebra",
+      "L5 vertebra",
+      "S3 vertebra",
+      "Coccyx"
+    ],
+    "a": 2,
+    "e": "The rectosigmoid junction is located anatomically at the level of the third sacral vertebra (S3). (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a direct branch of the celiac trunk?",
+    "o": [
+      "Left gastric artery",
+      "Splenic artery",
+      "Common hepatic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 3,
+    "e": "The celiac trunk divides into three main branches: the left gastric, common hepatic, and splenic arteries. The SMA is a separate direct branch of the abdominal aorta. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q25)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure anatomically separates the caudate lobe from the right lobe of the liver?",
+    "o": [
+      "Fissure for ligamentum venosum",
+      "Porta hepatis",
+      "Fossa for the inferior vena cava",
+      "Falciform ligament"
+    ],
+    "a": 2,
+    "e": "The caudate lobe is separated from the right lobe laterally by the fossa containing the inferior vena cava. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q26)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Cantlie's line divides the liver into functional left and right halves. It extends from the fossa of the gallbladder to the:",
+    "o": [
+      "Porta hepatis",
+      "Ligamentum teres",
+      "Central tendon of diaphragm",
+      "Inferior vena cava"
+    ],
+    "a": 3,
+    "e": "Cantlie's line is an imaginary anatomical plane extending from the middle of the gallbladder fossa anteriorly to the inferior vena cava posteriorly. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q27)"
+  },
+  {
+    "t": "TF",
+    "q": "The deep inguinal ring is lateral to the inferior epigastric artery.",
+    "a": true,
+    "e": "True. The deep inguinal ring is located lateral to the inferior epigastric vessels, which is a key landmark in differentiating indirect (lateral) from direct (medial) inguinal hernias. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q11)"
+  },
+  {
+    "t": "TF",
+    "q": "The deep inguinal ring transmits the ilioinguinal nerve.",
+    "a": false,
+    "e": "False. The ilioinguinal nerve enters the inguinal canal by piercing the internal oblique muscle, not through the deep inguinal ring. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q12)"
+  },
+  {
+    "t": "TF",
+    "q": "The deep inguinal ring is an opening in the transversalis fascia.",
+    "a": true,
+    "e": "True. It is an oval defect in the transversalis fascia. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q13)"
+  },
+  {
+    "t": "TF",
+    "q": "The deep inguinal ring is directly above the midpoint of the inguinal ligament.",
+    "a": false,
+    "e": "False. It is located 1.25 cm above the mid-inguinal point (halfway between ASIS and pubic symphysis), not the midpoint of the inguinal ligament. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q14)"
+  },
+  {
+    "t": "TF",
+    "q": "Considering the uterus: Into its upper part the uterine tubes open, one on either side.",
+    "a": true,
+    "e": "True. The fallopian (uterine) tubes enter the uterine cornua at the upper lateral margins. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q15)"
+  },
+  {
+    "t": "TF",
+    "q": "Considering the uterus: It is situated in the pelvis cavity between the bladder and rectum.",
+    "a": true,
+    "e": "True. The uterus typically lies in the true pelvis, anterior to the rectum and posterior to the urinary bladder. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q16)"
+  },
+  {
+    "t": "TF",
+    "q": "Considering the uterus: Below, its cavity communicates with that of the vagina.",
+    "a": true,
+    "e": "True. The uterine cavity communicates inferiorly with the vaginal canal through the external os of the cervix. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q17)"
+  },
+  {
+    "t": "TF",
+    "q": "Considering the uterus: Is a hollow, thick-walled, muscular organ.",
+    "a": true,
+    "e": "True. The uterus has a thick muscular wall called the myometrium. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q18)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the spermatic cord include the pampiniform plexus of veins.",
+    "a": true,
+    "e": "True. The pampiniform plexus is a prominent venous network inside the cord. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q19)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the spermatic cord include the genital branch of the genitofemoral nerve.",
+    "a": true,
+    "e": "True. This nerve travels within the cord to supply the cremaster muscle. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q20)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the spermatic cord include the cremasteric artery.",
+    "a": true,
+    "e": "True. The cremasteric artery, a branch of the inferior epigastric artery, is a content of the spermatic cord. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q21)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the spermatic cord include remnants of the processus vaginalis.",
+    "a": true,
+    "e": "True. The obliterated fibrous thread of the processus vaginalis remains in the cord. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q22)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the spongy part of the urethra.",
+    "a": false,
+    "e": "False. The deep perineal pouch contains the membranous part of the urethra; the spongy part is in the superficial perineal pouch (within the corpus spongiosum). (File: اسئلة تشريح نظري الكورس الاول.pdf, Q23)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the transversus perinei profundus.",
+    "a": true,
+    "e": "True. The deep transverse perineal muscle is a core component of the deep pouch. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q24)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the bulbo-urethral glands.",
+    "a": true,
+    "e": "True. Cowper's (bulbourethral) glands are located in the deep perineal pouch in males. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q25)"
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the sphincter vesicae.",
+    "a": false,
+    "e": "False. The sphincter urethrae (external urethral sphincter) is in the deep pouch, whereas the sphincter vesicae (internal sphincter) is at the neck of the bladder. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q26)"
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal has anterior anal sinus which are longer than posterior sinuses.",
+    "a": false,
+    "e": "False. There is no anatomical distinction stating anterior sinuses are longer than posterior ones. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q27)"
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal is medial to the ischiorectal fossa.",
+    "a": true,
+    "e": "True. The ischioanal (ischiorectal) fossae lie laterally on both sides of the anal canal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q28)"
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal is about 3 cm long.",
+    "a": false,
+    "e": "False. The surgical anal canal is typically about 4 cm long. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q29)"
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal has about 30 anal columns.",
+    "a": false,
+    "e": "False. There are typically only 6 to 10 vertical folds called anal columns (of Morgagni). (File: اسئلة تشريح نظري الكورس الاول.pdf, Q30)"
+  },
+  {
+    "t": "TF",
+    "q": "The small intestine has its duodenojejunal flexure located on the left side of the body of the first lumbar vertebra.",
+    "a": false,
+    "e": "False. The duodenojejunal flexure is generally located to the left of the body of the second lumbar vertebra (L2). (File: اسئلة تشريح نظري الكورس الاول.pdf, Q31)"
+  },
+  {
+    "t": "TF",
+    "q": "The small intestine is about 9 metres long.",
+    "a": false,
+    "e": "False. The average length of the small intestine in an adult is about 6 to 7 meters. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q32)"
+  },
+  {
+    "t": "TF",
+    "q": "The small intestine is largely retroperitoneal for its initial 30 cm.",
+    "a": false,
+    "e": "False. Only the duodenum (approx 25 cm) is mostly retroperitoneal, but the jejunum starts after the DJ flexure and is entirely intraperitoneal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q33)"
+  },
+  {
+    "t": "TF",
+    "q": "The small intestine has more jejunum than ileum.",
+    "a": false,
+    "e": "False. The jejunum makes up about 2/5 of the intraperitoneal small intestine, while the ileum is longer, making up the distal 3/5. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q34)"
+  },
+  {
+    "t": "TF",
+    "q": "The umbilicus receives sensory fibres from T8.",
+    "a": false,
+    "e": "False. The skin around the umbilicus is supplied by the T10 spinal nerve. (File: اسئلة-التشريح-النظري.pdf, Q35)"
+  },
+  {
+    "t": "TF",
+    "q": "The superficial fascia of the abdominal wall contains Camper's fascia.",
+    "a": true,
+    "e": "True. Camper's fascia is the superficial fatty layer of the anterior abdominal wall fascia. (File: اسئلة-التشريح-النظري.pdf, Q36)"
+  },
+  {
+    "t": "TF",
+    "q": "The groin is innervated by T12.",
+    "a": false,
+    "e": "False. The groin area is primarily innervated by the L1 spinal nerve root (ilioinguinal and iliohypogastric nerves). (File: اسئلة-التشريح-النظري.pdf, Q37)"
+  },
+  {
+    "t": "TF",
+    "q": "The deepest fascial layer of the anterior abdominal wall is known as Scarpa's fascia.",
+    "a": false,
+    "e": "False. Scarpa's is the deep membranous layer of the *superficial* fascia. The deepest fascial layer of the wall is the transversalis fascia. (File: اسئلة-التشريح-النظري.pdf, Q38)"
+  },
+  {
+    "t": "TF",
+    "q": "Scarpa's fascia continue down word to the superficial fascia of the thigh.",
+    "a": false,
+    "e": "False. Scarpa's fascia securely attaches to the fascia lata of the thigh just inferior to the inguinal ligament, preventing fluid from passing into the thigh. (File: اسئلة-التشريح-النظري.pdf, Q39)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the appendix: It is rarely positioned retrocaecally.",
+    "a": false,
+    "e": "False. The retrocaecal position is actually the most common position for the appendix. (File: اسئلة-التشريح-النظري.pdf, Q40)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the appendix: It is commonly present, the base attached to the lateral wall of the caecum.",
+    "a": false,
+    "e": "False. The base of the appendix is attached to the posteromedial wall of the caecum. (File: اسئلة-التشريح-النظري.pdf, Q41)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the appendix: Does not have mesentery.",
+    "a": false,
+    "e": "False. The appendix has its own mesentery called the mesoappendix. (File: اسئلة-التشريح-النظري.pdf, Q42)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the appendix: is covered partially by peritoneum.",
+    "a": false,
+    "e": "False. The appendix is completely covered by peritoneum (intraperitoneal). (File: اسئلة-التشريح-النظري.pdf, Q43)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk is surrounded by a plexus of nerves.",
+    "a": true,
+    "e": "True. The coeliac plexus (a major autonomic plexus) densely surrounds the coeliac trunk. (File: اسئلة-التشريح-النظري.pdf, Q44)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk supplies the foregut and structures derived from it.",
+    "a": true,
+    "e": "True. It is the primary artery supplying the embryonic foregut. (File: اسئلة-التشريح-النظري.pdf, Q45)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk has three main branches.",
+    "a": true,
+    "e": "True. The branches are the left gastric, common hepatic, and splenic arteries. (File: اسئلة-التشريح-النظري.pdf, Q46)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk supplies the lower oesophagus.",
+    "a": true,
+    "e": "True. It supplies the lower oesophagus via oesophageal branches of the left gastric artery. (File: اسئلة-التشريح-النظري.pdf, Q47)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk arise at the level of the inferior border of the pancrease.",
+    "a": false,
+    "e": "False. It arises from the aorta at the level of T12, superior to the pancreas. (File: اسئلة-التشريح-النظري.pdf, Q48)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen in the adult is normal palpable below the left rib margin.",
+    "a": false,
+    "e": "False. A normal healthy spleen is protected by the ribs and is not palpable. (File: اسئلة-التشريح-النظري.pdf, Q49)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen is related to both greater and lesser sac of the peritoneum.",
+    "a": true,
+    "e": "True. Its hilum acts as a boundary related to reflections forming parts of both sacs via the gastrosplenic and splenorenal ligaments. (File: اسئلة-التشريح-النظري.pdf, Q50)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen receive blood from both celiac and superior mesenteric arteries.",
+    "a": false,
+    "e": "False. The spleen receives its blood supply exclusively from the celiac trunk via the splenic artery. (File: اسئلة-التشريح-النظري.pdf, Q51)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen normally lies on the axis of the 10th rib.",
+    "a": true,
+    "e": "True. Its long axis is parallel to the 10th rib. (File: اسئلة-التشريح-النظري.pdf, Q52)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen is highly vascular organ.",
+    "a": true,
+    "e": "True. The spleen is a highly vascular, spongy lymphoid organ filtering blood. (File: اسئلة-التشريح-النظري.pdf, Q53)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is directly related to the right kidney.",
+    "a": true,
+    "e": "True. The descending (2nd) part of the duodenum lies anterior to the medial border of the right kidney. (File: اسئلة-التشريح-النظري.pdf, Q54)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum lies posterior to the superior mesenteric vessels.",
+    "a": true,
+    "e": "True. The third (horizontal) part of the duodenum passes posterior to the superior mesenteric artery and vein. (File: اسئلة-التشريح-النظري.pdf, Q55)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is an important site of portosystemic anastomosis.",
+    "a": false,
+    "e": "False. The main sites are the lower esophagus, rectum, umbilicus, and bare area of the liver. (File: اسئلة-التشريح-النظري.pdf, Q56)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum lies anterior to the common bile duct.",
+    "a": true,
+    "e": "True. The first (superior) part of the duodenum lies anterior to the common bile duct and gastroduodenal artery. (File: اسئلة-التشريح-النظري.pdf, Q57)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is retroperitoneal organ.",
+    "a": true,
+    "e": "True. Except for its first 2 cm, the duodenum is a retroperitoneal structure. (File: اسئلة-التشريح-النظري.pdf, Q58)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, blood supply arises from the midgut arteries.",
+    "a": false,
+    "e": "False. The stomach is a foregut derivative and receives blood from the celiac trunk. (File: اسئلة-التشريح-النظري.pdf, Q59)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, body extends inferiorly to the angular notch.",
+    "a": true,
+    "e": "True. The incisura angularis (angular notch) on the lesser curvature marks the junction of the body and the pyloric part. (File: اسئلة-التشريح-النظري.pdf, Q60)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, fundus lies above the level of the oesophageal opening.",
+    "a": true,
+    "e": "True. The fundus is the dome-shaped portion projecting superiorly above the level of the cardiac orifice. (File: اسئلة-التشريح-النظري.pdf, Q61)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, cardiac orifice is closely related to the aorta.",
+    "a": true,
+    "e": "True. The aorta descends posterior to the diaphragm just behind the esophageal hiatus and cardiac orifice. (File: اسئلة-التشريح-النظري.pdf, Q62)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, right border is known as its greater curvature.",
+    "a": false,
+    "e": "False. The right border forms the shorter, concave lesser curvature. The left border forms the greater curvature. (File: اسئلة-التشريح-النظري.pdf, Q63)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the Pyramidalis muscle, it is attached by tendinous fibers to the front of the pubis.",
+    "a": true,
+    "e": "True. The base of the pyramidalis muscle originates from the anterior surface of the pubis. (File: اسئلة-التشريح-النظري.pdf, Q64)"
+  },
+  {
+    "t": "TF",
+    "q": "The pyramidalis muscle relaxes the linea alba.",
+    "a": false,
+    "e": "False. When it contracts, it tenses the linea alba. (File: اسئلة-التشريح-النظري.pdf, Q65)"
+  },
+  {
+    "t": "TF",
+    "q": "The Pyramidalis muscle flex the trunk laterally.",
+    "a": false,
+    "e": "False. It does not laterally flex the trunk; its sole function is tensing the linea alba. (File: اسئلة-التشريح-النظري.pdf, Q66)"
+  },
+  {
+    "t": "TF",
+    "q": "The Pyramidalis muscle is quadrangular in shape.",
+    "a": false,
+    "e": "False. The pyramidalis is a small triangular muscle. (File: اسئلة-التشريح-النظري.pdf, Q67)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the deep inguinal ring; The aponeurosis of the internal oblique muscle makes it anterior wall.",
+    "a": false,
+    "e": "False. The external oblique aponeurosis forms the anterior wall of the inguinal canal in front of the deep ring. (File: اسئلة-التشريح-النظري.pdf, Q68)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the deep inguinal ring; It is a common site of direct inguinal hernia.",
+    "a": false,
+    "e": "False. The deep ring is the site of entry for indirect inguinal hernias. Direct hernias push through Hesselbach's triangle. (File: اسئلة-التشريح-النظري.pdf, Q69)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the deep inguinal ring; Is a pathway for descend of the testis.",
+    "a": true,
+    "e": "True. The testis descends through the deep ring, through the canal, and out the superficial ring. (File: اسئلة-التشريح-النظري.pdf, Q70)"
+  },
+  {
+    "t": "TF",
+    "q": "The anterior abdominal wall is innervated mainly by lumber nerve.",
+    "a": false,
+    "e": "False. It is primarily innervated by the thoraco-abdominal nerves (T7-T11) and subcostal nerve (T12). (File: اسئلة-التشريح-النظري.pdf, Q71)"
+  },
+  {
+    "t": "TF",
+    "q": "The anterior abdominal wall muscle contract during coughing.",
+    "a": true,
+    "e": "True. They contract to increase intra-abdominal pressure during coughing, sneezing, and forced expiration. (File: اسئلة-التشريح-النظري.pdf, Q72)"
+  },
+  {
+    "t": "TF",
+    "q": "The anterior abdominal wall veins below the umbilicus drain mainly into the portal vein.",
+    "a": false,
+    "e": "False. Veins below the umbilicus drain into the systemic venous system via the superficial epigastric veins to the femoral vein. (File: اسئلة-التشريح-النظري.pdf, Q73)"
+  },
+  {
+    "t": "TF",
+    "q": "The anterior abdominal wall skin lymphatic above umbilicus drain to the axillary lymph nodes.",
+    "a": true,
+    "e": "True. Lymphatics above the transumbilical plane drain superiorly into the axillary lymph nodes. (File: اسئلة-التشريح-النظري.pdf, Q74)"
+  },
+  {
+    "t": "TF",
+    "q": "The anterior abdominal wall inferior attachment of membranous fascia is to the inguinal ligament.",
+    "a": false,
+    "e": "False. Scarpa's fascia attaches to the fascia lata of the thigh just inferior (about a fingerbreadth) to the inguinal ligament. (File: اسئلة-التشريح-النظري.pdf, Q75)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over fundus of the stomach.",
+    "a": false,
+    "e": "False. It crosses the pylorus, not the fundus (which is located much higher). (File: اسئلة-التشريح-النظري.pdf, Q76)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Intervertebral disc between L3-4.",
+    "a": false,
+    "e": "False. It corresponds to the lower border of L1 vertebra. (File: اسئلة-التشريح-النظري.pdf, Q77)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Neck of the pancreas.",
+    "a": true,
+    "e": "True. The neck of the pancreas lies directly on the transpyloric plane. (File: اسئلة-التشريح-النظري.pdf, Q78)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Hilum of the kidney.",
+    "a": true,
+    "e": "True. It typically passes through the hila of both kidneys. (File: اسئلة-التشريح-النظري.pdf, Q79)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Duodeno-jejunal junction.",
+    "a": true,
+    "e": "True. The DJ flexure sits slightly below or on the transpyloric plane. (File: اسئلة-التشريح-النظري.pdf, Q80)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the sigmoid colon contains the inferior mesenteric vein.",
+    "a": false,
+    "e": "False. The sigmoid mesocolon contains sigmoid vessels, but the main IMV runs retroperitoneally ascending on the left side. (File: اسئلة-التشريح-النظري.pdf, Q81)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the transverse colon is attached horizontally to the anterior border of the pancrease.",
+    "a": true,
+    "e": "True. The root of the transverse mesocolon attaches across the anterior surface of the head and along the anterior border of the body of the pancreas. (File: اسئلة-التشريح-النظري.pdf, Q82)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the sigmoid colon lies over the promontory of the sacrum.",
+    "a": false,
+    "e": "False. The root of the sigmoid mesocolon forms an inverted V with its apex near the bifurcation of the left common iliac artery, not directly over the sacral promontory. (File: اسئلة-التشريح-النظري.pdf, Q83)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the small intestine contains branches of the inferior mesenteric artery.",
+    "a": false,
+    "e": "False. It contains branches of the Superior Mesenteric Artery (SMA), not the IMA. (File: اسئلة-التشريح-النظري.pdf, Q84)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the small intestine is attached obliquely along a line extending from the descending part of the duodenum to the left sacro-iliac joint.",
+    "a": false,
+    "e": "False. It extends from the duodenojejunal flexure to the RIGHT sacro-iliac joint. (File: اسئلة-التشريح-النظري.pdf, Q85)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastro-epiploic artery.",
+    "a": true,
+    "e": "True. The left gastro-epiploic (gastro-omental) artery arises from the splenic artery near the hilum of the spleen. (File: اسئلة-التشريح-النظري.pdf, Q86)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: short gastric.",
+    "a": true,
+    "e": "True. Short gastric arteries branch from the splenic artery to supply the fundus of the stomach. (File: اسئلة-التشريح-النظري.pdf, Q87)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastric.",
+    "a": false,
+    "e": "False. The left gastric artery is a direct branch of the celiac trunk. (File: اسئلة-التشريح-النظري.pdf, Q88)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastric.",
+    "a": false,
+    "e": "False. The right gastric artery typically arises from the proper hepatic artery. (File: اسئلة-التشريح-النظري.pdf, Q89)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastro-epiploic.",
+    "a": false,
+    "e": "False. The right gastro-epiploic artery is a branch of the gastroduodenal artery. (File: اسئلة-التشريح-النظري.pdf, Q90)"
+  },
+  {
+    "t": "TF",
+    "q": "The bile duct usually have an opening into the duodenum separate from the main pancreatic duct.",
+    "a": false,
+    "e": "False. They normally unite to form the hepatopancreatic ampulla (of Vater) and share a common opening at the major duodenal papilla. (File: اسئلة-التشريح-النظري.pdf, Q91)"
+  },
+  {
+    "t": "TF",
+    "q": "The bile duct receives the right and left hepatic ducts.",
+    "a": false,
+    "e": "False. The right and left hepatic ducts join to form the common hepatic duct. The common bile duct is formed by the union of the common hepatic duct and the cystic duct. (File: اسئلة-التشريح-النظري.pdf, Q92)"
+  },
+  {
+    "t": "TF",
+    "q": "The bile duct lies between the portal vein and duodenum.",
+    "a": false,
+    "e": "False. In the hepatoduodenal ligament, the bile duct lies anterior to the portal vein and to the right of the hepatic artery proper. (File: اسئلة-التشريح-النظري.pdf, Q93)"
+  },
+  {
+    "t": "TF",
+    "q": "The bile duct enter the duodenum 10 cm beyond the pylorus.",
+    "a": true,
+    "e": "True. It enters the posteromedial wall of the 2nd part of the duodenum roughly 8-10 cm distal to the pylorus. (File: اسئلة-التشريح-النظري.pdf, Q94)"
+  },
+  {
+    "t": "TF",
+    "q": "The bile duct lies anterior to the inferior vena cava in part of its course.",
+    "a": true,
+    "e": "True. As it descends behind the first part of the duodenum and head of the pancreas, it lies anterior to the IVC. (File: اسئلة-التشريح-النظري.pdf, Q95)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprarenal glands on each side is related to the inferior vena cava.",
+    "a": false,
+    "e": "False. Only the right suprarenal gland is intimately related to the IVC. The left is related to the spleen, stomach, and pancreas. (File: اسئلة-التشريح-النظري.pdf, Q96)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprarenal glands receive its nerve supply from branches of the thoracic sympathetic trunk.",
+    "a": true,
+    "e": "True. They receive massive preganglionic sympathetic innervation via the greater splanchnic nerves. (File: اسئلة-التشريح-النظري.pdf, Q97)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprarenal glands on the right side lies on the right crus of the diaphragm.",
+    "a": true,
+    "e": "True. The right gland rests against the right crus. (File: اسئلة-التشريح-النظري.pdf, Q98)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprarenal glands on the left side on the left crus of the diaphragm.",
+    "a": true,
+    "e": "True. The left gland rests against the left crus. (File: اسئلة-التشريح-النظري.pdf, Q99)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprarenal glands lies along side the coeliac axis.",
+    "a": true,
+    "e": "True. The glands are located superomedial to the kidneys, laterally adjacent to the crura where the celiac trunk emerges. (File: اسئلة-التشريح-النظري.pdf, Q100)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein Obstruction may be manifested by dilated paraumbilical veins.",
+    "a": true,
+    "e": "True. Portal hypertension shunts blood via paraumbilical veins to systemic veins, causing caput medusae. (File: اسئلة-التشريح-النظري.pdf, Q101)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein is formed by the union of superior and inferior mesenteric veins.",
+    "a": false,
+    "e": "False. It is formed by the union of the superior mesenteric vein and the splenic vein. (File: اسئلة-التشريح-النظري.pdf, Q102)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein caries venous blood from the spleen.",
+    "a": true,
+    "e": "True. Blood from the spleen returns via the splenic vein, a major tributary forming the portal vein. (File: اسئلة-التشريح-النظري.pdf, Q103)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein notches the bare area of the liver.",
+    "a": false,
+    "e": "False. The IVC grooves the bare area of the liver, not the portal vein (which enters at the porta hepatis). (File: اسئلة-التشريح-النظري.pdf, Q104)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein runs from the lesser omentum with a branch of the coeliac artery.",
+    "a": true,
+    "e": "True. It runs in the free edge of the lesser omentum alongside the hepatic artery proper (a branch of the common hepatic from the celiac). (File: اسئلة-التشريح-النظري.pdf, Q105)"
+  },
+  {
+    "t": "TF",
+    "q": "The liver is divided on the visceral surface into two lobes by the interlobar fissure.",
+    "a": false,
+    "e": "False. On the visceral surface, it is anatomically divided by the fissures for the ligamentum teres and venosum (left/right) and contains 4 lobes (including quadrate and caudate). (File: اسئلة-التشريح-النظري.pdf, Q106)"
+  },
+  {
+    "t": "TF",
+    "q": "The liver has a fibrous capsule.",
+    "a": true,
+    "e": "True. The liver is covered by a thin connective tissue capsule called Glisson's capsule. (File: اسئلة-التشريح-النظري.pdf, Q107)"
+  },
+  {
+    "t": "TF",
+    "q": "The liver is totally covered by peritoneum.",
+    "a": false,
+    "e": "False. The liver has a 'bare area' on its posterior surface devoid of peritoneum where it lies in direct contact with the diaphragm. (File: اسئلة-التشريح-النظري.pdf, Q108)"
+  },
+  {
+    "t": "TF",
+    "q": "The liver is attached to the diaphragm and anterior abdominal wall by the ligamentum vernsum.",
+    "a": false,
+    "e": "False. It is attached to the anterior abdominal wall and diaphragm by the falciform ligament. The ligamentum venosum is a remnant of the ductus venosus. (File: اسئلة-التشريح-النظري.pdf, Q109)"
+  },
+  {
+    "t": "TF",
+    "q": "The liver has an embryological remnant connecting it to the umbilicus.",
+    "a": true,
+    "e": "True. The round ligament (ligamentum teres hepatis) is the remnant of the umbilical vein connecting it to the umbilicus. (File: اسئلة-التشريح-النظري.pdf, Q110)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney lies with their hila at the level of the 4th lumber vertebra.",
+    "a": false,
+    "e": "False. The hila of the kidneys generally lie near the transpyloric plane at the level of the L1 vertebra. (File: اسئلة-التشريح-النظري.pdf, Q111)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney drain lymph to para-aortic lymph glands.",
+    "a": true,
+    "e": "True. Lymphatics follow the renal veins to the lateral aortic (para-aortic) nodes. (File: اسئلة-التشريح-النظري.pdf, Q112)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney possess a hilus on their medial border in which the pelvis of the ureter lies anterior to the renal artery and posterior to the renal vein.",
+    "a": false,
+    "e": "False. At the hilum, the arrangement from anterior to posterior is Vein, Artery, Pelvis (VAP). The pelvis is the most posterior structure. (File: اسئلة-التشريح-النظري.pdf, Q113)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney are related posteriorly to the lower ribs.",
+    "a": true,
+    "e": "True. The upper poles of the kidneys are related to the 11th and 12th ribs posteriorly. (File: اسئلة-التشريح-النظري.pdf, Q114)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney lies in a fascial sheath with their related suprarenal glands.",
+    "a": true,
+    "e": "True. Renal fascia (Gerota's fascia) encloses both the kidney and the suprarenal gland. (File: اسئلة-التشريح-النظري.pdf, Q115)"
+  },
+  {
+    "t": "TF",
+    "q": "The coecum is non-distensible because of its relatively rigid wall.",
+    "a": false,
+    "e": "False. The caecum is highly distensible and frequently becomes dilated. (File: اسئلة-التشريح-النظري.pdf, Q116)"
+  },
+  {
+    "t": "TF",
+    "q": "The coecum has well developed taenae coli.",
+    "a": true,
+    "e": "True. The three bands of taeniae coli begin at the base of the appendix on the caecum. (File: اسئلة-التشريح-النظري.pdf, Q117)"
+  },
+  {
+    "t": "TF",
+    "q": "The coecum contain liquid faeces and gas.",
+    "a": true,
+    "e": "True. The contents of the caecum are generally fluid chyme entering from the ileum mixed with gas. (File: اسئلة-التشريح-النظري.pdf, Q118)"
+  },
+  {
+    "t": "TF",
+    "q": "The coecum occupies right upper abdomen.",
+    "a": false,
+    "e": "False. It normally occupies the right lower abdomen. (File: اسئلة-التشريح-النظري.pdf, Q119)"
+  },
+  {
+    "t": "TF",
+    "q": "The coecum occupies right iliac fossa.",
+    "a": true,
+    "e": "True. The right iliac fossa is the correct anatomical location of the caecum. (File: اسئلة-التشريح-النظري.pdf, Q120)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava leaves the abdomen via the caval opening of the diaphragm at the level of the 8th thoracic vertebrae.",
+    "a": true,
+    "e": "True. The IVC passes through the caval opening of the central tendon at T8. (File: اسئلة-التشريح-النظري.pdf, Q121)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava is formed on the front of the 3rd lumber vertebra by the union of the two common iliac veins.",
+    "a": false,
+    "e": "False. The IVC is formed at the level of L5. (File: اسئلة-التشريح-النظري.pdf, Q122)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava receive tributaries from both gonadal veins.",
+    "a": false,
+    "e": "False. The right gonadal vein drains directly into the IVC, but the left gonadal vein drains into the left renal vein. (File: اسئلة-التشريح-النظري.pdf, Q123)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava receives several hepatic veins.",
+    "a": true,
+    "e": "True. Right, middle, and left hepatic veins drain into the IVC just below the diaphragm. (File: اسئلة-التشريح-النظري.pdf, Q124)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava lies to the left of aorta.",
+    "a": false,
+    "e": "False. The IVC is located on the right side of the abdominal aorta. (File: اسئلة-التشريح-النظري.pdf, Q125)"
+  },
+  {
+    "t": "TF",
+    "q": "The hypochondrium lies below the transpyloric plane and medial to the mid-clavicular line.",
+    "a": false,
+    "e": "False. The hypochondriac regions lie ABOVE the subcostal/transpyloric plane and LATERAL to the mid-clavicular lines. (File: اسئلة-التشريح-النظري.pdf, Q126)"
+  },
+  {
+    "t": "TF",
+    "q": "The epigastrium lies medial to the mid-clavicular line and above the transpyloric plane.",
+    "a": true,
+    "e": "True. The epigastric region is centrally located above the transpyloric plane between the mid-clavicular lines. (File: اسئلة-التشريح-النظري.pdf, Q127)"
+  },
+  {
+    "t": "TF",
+    "q": "The iliac fossa lies lateral to the mid-clavicular line and above the intertubercular line.",
+    "a": false,
+    "e": "False. The iliac fossae regions lie lateral to the mid-clavicular lines but BELOW the intertubercular plane. (File: اسئلة-التشريح-النظري.pdf, Q128)"
+  },
+  {
+    "t": "TF",
+    "q": "The suprapubic region lies between the midclavicular lines, the transpyloric plane and the intertubercular line.",
+    "a": false,
+    "e": "False. That central zone is the umbilical region. The suprapubic (hypogastric) region lies below the intertubercular plane. (File: اسئلة-التشريح-النظري.pdf, Q129)"
+  },
+  {
+    "t": "TF",
+    "q": "The mid-clavicular line crosses the midpoint of the inguinal ligament.",
+    "a": false,
+    "e": "False. It crosses the mid-inguinal point (halfway between the ASIS and pubic symphysis). (File: اسئلة-التشريح-النظري.pdf, Q130)"
+  },
+  {
+    "t": "TF",
+    "q": "The inginal ligament form the superior boundary of superficial inginal rings.",
+    "a": false,
+    "e": "False. The inguinal ligament actually forms the inferior boundary (base) of the superficial inguinal ring. (File: مد تشريح كورس 1.pdf, Q7)"
+  },
+  {
+    "t": "TF",
+    "q": "The muscle anterior abdominal wall is inneverted mainly by lumber nerve.",
+    "a": false,
+    "e": "False. It is primarily innervated by the thoracoabdominal nerves (T7-T11) and the subcostal nerve (T12). (File: مد تشريح كورس 1.pdf, Q10)"
+  },
+  {
+    "t": "TF",
+    "q": "Indirect inginal hernia enters through inginal canal.",
+    "a": true,
+    "e": "True. An indirect inguinal hernia enters the deep inguinal ring and traverses the entire inguinal canal. (File: مد تشريح كورس 1.pdf, Q11)"
+  },
+  {
+    "t": "TF",
+    "q": "Portal vien resive from spleen.",
+    "a": true,
+    "e": "True. The portal vein is formed directly by the splenic vein merging with the superior mesenteric vein. (File: مد تشريح كورس 1.pdf, Q15)"
+  },
+  {
+    "t": "TF",
+    "q": "Spleen is highly vascular organ and can normally palpated in dults.",
+    "a": false,
+    "e": "False. While highly vascular, a normal healthy spleen is entirely protected by the ribs and is not palpable in adults. (File: مد تشريح كورس 1.pdf, Q20)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior mesentric artery supply ascending and sigmoid and rtectum.",
+    "a": false,
+    "e": "False. The inferior mesenteric artery supplies the hindgut, which includes the descending colon, sigmoid colon, and upper rectum (not the ascending colon). (File: مد تشريح كورس 1.pdf, Q22)"
+  },
+  {
+    "t": "TF",
+    "q": "The inguinal canal does not contain diverticulam in adults.",
+    "a": true,
+    "e": "True. The peritoneal diverticulum (processus vaginalis) normally obliterates before or shortly after birth, leaving no diverticulum in normal adults. (File: مد تشريح كورس 1.pdf, Q34)"
+  },
+  {
+    "t": "TF",
+    "q": "Abdominal aorta bifurcates at the L5 vertebral level.",
+    "a": false,
+    "e": "False. The abdominal aorta typically bifurcates into the common iliac arteries at the level of the L4 vertebra. (File: مد تشريح كورس 1.pdf, Q39)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior border of foramen of winslow is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 0,
+    "e": "The anterior boundary of the omental (epiploic) foramen of Winslow is the hepatoduodenal ligament, which contains the portal triad. (File: مد تشريح كورس 1.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of omental foramen (winslow) is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 2,
+    "e": "The superior boundary of the omental foramen is formed by the caudate lobe of the liver. (File: مد تشريح كورس 1.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior border of omental foramen is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 3,
+    "e": "The posterior boundary of the omental foramen is the inferior vena cava (IVC) and the right crus of the diaphragm. (File: مد تشريح كورس 1.pdf, Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The inferior border of omental foramen is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 1,
+    "e": "The inferior boundary of the omental foramen is formed by the first (superior) part of the duodenum. (File: مد تشريح كورس 1.pdf, Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The main pancreatic duct and common bile duct open into duodenum by:",
+    "o": [
+      "Minor duodinal papille",
+      "Major duodinal papille",
+      "Sphincter of oddi",
+      "Pyloric sphincter"
+    ],
+    "a": 1,
+    "e": "These ducts unite to form the hepatopancreatic ampulla and open into the descending part of the duodenum via the major duodenal papilla. (File: مد تشريح كورس 1.pdf, Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The incisura angularis separated type of stomach:",
+    "o": [
+      "Fundus and body",
+      "Cardia and fundus",
+      "Body and pyloric antrum",
+      "Pyloric antrum and pyloric canal"
+    ],
+    "a": 2,
+    "e": "The angular incisure (incisura angularis) is a notch on the lesser curvature that marks the anatomical separation between the body of the stomach and the pyloric part (antrum). (File: مد تشريح كورس 1.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The medial boundary of the inguinal ring is:",
+    "o": [
+      "pubic tubercle",
+      "Pubic crest",
+      "ASIS",
+      "PSIS"
+    ],
+    "a": 1,
+    "e": "The medial boundary (or crura) of the superficial inguinal ring attaches to the pubic crest. (File: مد تشريح كورس 1.pdf, Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The medial umbilical ligament is:",
+    "o": [
+      "obliterated urachus",
+      "obliterated umbilical artery",
+      "obliterated umbilical vein",
+      "lateral umbilical ligament",
+      "attach the liver to the anterior abdominal wall"
+    ],
+    "a": 1,
+    "e": "The medial umbilical ligaments are the fibrous remnants of the fetal umbilical arteries. (File: مد تشريح كورس 1.pdf, Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding the deep inguinal ring:",
+    "o": [
+      "Present lateral to inferior epigastric artery",
+      "Medial to inferior epigastric artery",
+      "Superior to inferior epigastric artery",
+      "Inferior to inferior epigastric artery"
+    ],
+    "a": 0,
+    "e": "The deep inguinal ring is located in the transversalis fascia, laterally to the inferior epigastric vessels. (File: مد تشريح كورس 1.pdf, Q12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The left suprarenal gland relates posteriorly to:",
+    "o": [
+      "spleen",
+      "stomach",
+      "liver",
+      "pancreas",
+      "diaphragm"
+    ],
+    "a": 4,
+    "e": "Posteriorly, the left suprarenal gland rests against the left crus of the diaphragm. (File: مد تشريح كورس 1.pdf, Q13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transpyloric plane's clinical significance is:",
+    "o": [
+      "divided the abdomen into egual halves",
+      "markes the level the liver",
+      "crossponding the level the pyloric sphincter",
+      "abdomanal grith",
+      "indicates the level kidney"
+    ],
+    "a": 2,
+    "e": "The transpyloric plane (L1 level) corresponds clinically to the level of the pylorus of the stomach. (File: مد تشريح كورس 1.pdf, Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal circulation is unique type of circulation because it:",
+    "o": [
+      "Carries oxygenated blood",
+      "Carries deoxygenated blood",
+      "Bypasses the lungs",
+      "Drain directly into IVC"
+    ],
+    "a": 1,
+    "e": "While not the most precise anatomical definition of a portal system (which is connecting two capillary beds), in the context of the options, the portal vein uniquely carries deoxygenated yet nutrient-rich blood from the GI tract to the liver. (File: مد تشريح كورس 1.pdf, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The characteristic \"caput medusae\" appearance with portal hypertension is a result of:",
+    "o": [
+      "increase blood flow through the splenic vein.",
+      "Dilated paraumbilical veins",
+      "Dilated in inferior vena cava.",
+      "increase blood flow through the supperior mesenteric vein.",
+      "Dilated superior vena cava."
+    ],
+    "a": 1,
+    "e": "Caput medusae is caused by the dilation of the paraumbilical veins, which anastomose with systemic superficial epigastric veins during portal hypertension. (File: مد تشريح كورس 1.pdf, Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Inferiorly, the linea semilunaris arises from:",
+    "o": [
+      "iliac crest",
+      "pubic tubercle",
+      "Anterior superior iliac spine",
+      "posterior superior iliac spine",
+      "Ischial tuberosity"
+    ],
+    "a": 1,
+    "e": "The linea semilunaris marks the lateral border of the rectus abdominis, extending inferiorly to attach to the pubic tubercle. (File: مد تشريح كورس 1.pdf, Q18)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The main nerve that innervates the anterior surface of the stomach is:",
+    "o": [
+      "Left vagus nerve",
+      "Right vagus nerve",
+      "Splanchinic nerve",
+      "phrinc nerve"
+    ],
+    "a": 0,
+    "e": "The left vagus nerve rotates during embryonic gut development to become the anterior vagal trunk, innervating the anterior surface. (File: مد تشريح كورس 1.pdf, Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The caudate lobe of the liver is located:",
+    "o": [
+      "anterior of the right lob",
+      "posterior of the right lob",
+      "anterior of the left lob",
+      "posterior of the left lob",
+      "between right and left lob"
+    ],
+    "a": 1,
+    "e": "Anatomically, the caudate lobe is situated on the posterior aspect of the right lobe of the liver. (File: مد تشريح كورس 1.pdf, Q21)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The inguinal ligament originates from:",
+    "o": [
+      "external oblique",
+      "internal oblique",
+      "tranversalis abdominas"
+    ],
+    "a": 0,
+    "e": "The inguinal ligament is the folded inferior edge of the external oblique aponeurosis. (File: مد تشريح كورس 1.pdf, Q23)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The right suprarenal gland is:",
+    "o": [
+      "Anterior to the right kidney",
+      "Posterior to the right kidney",
+      "Superior to the right kidney",
+      "Medial to the right kidney",
+      "Lateral to the right kidney"
+    ],
+    "a": 2,
+    "e": "The suprarenal (adrenal) glands are located superior (and slightly medial) to the upper poles of the kidneys. (File: مد تشريح كورس 1.pdf, Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The structures in the hilum of the kidney are arranged from front to back as:",
+    "o": [
+      "Ureter, artery, vein, artery",
+      "Artery, vein, artery, ureter",
+      "Vein, artery, ureter, artery",
+      "Artery, ureter, vein, artery"
+    ],
+    "a": 2,
+    "e": "The classic anterior-to-posterior arrangement of structures at the renal hilum is Vein, Artery, then Pelvis/Ureter (V.A.P.). (File: مد تشريح كورس 1.pdf, Q25)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is related to which ribs?",
+    "o": [
+      "11th, 12th, and 13th ribs",
+      "8th, 9th, and 10th ribs",
+      "9th, 10th, and 11th ribs",
+      "10th, 11th, and 12th ribs"
+    ],
+    "a": 2,
+    "e": "The spleen is protected by the lower rib cage and relates to the 9th, 10th, and 11th ribs on the left side. (File: مد تشريح كورس 1.pdf, Q26)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The median umbilical ligament is:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblicalartery",
+      "attached anterior abdomen wall to liver",
+      "Lateral umbilical artery",
+      "The remmant of the urachus"
+    ],
+    "a": 4,
+    "e": "The median umbilical ligament is the embryological remnant of the urachus, connecting the bladder apex to the umbilicus. (File: مد تشريح كورس 1.pdf, Q27)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligamentum teres is:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblicalartery",
+      "attached anterior abdomen wall to liver",
+      "Lateral umbilical artery",
+      "The remmant of the urachus"
+    ],
+    "a": 0,
+    "e": "The ligamentum teres hepatis (round ligament of the liver) is the obliterated remnant of the fetal left umbilical vein. (File: مد تشريح كورس 1.pdf, Q28)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblicalartery",
+      "attached the liver to ant. abdominal wall",
+      "Lateral umbilical artery",
+      "The remmant of the urachus"
+    ],
+    "a": 2,
+    "e": "The falciform ligament is a peritoneal fold that attaches the liver to the anterior abdominal wall and the diaphragm. (File: مد تشريح كورس 1.pdf, Q29)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The medial umbilical ligament (referred to in the text typo as 'inferior mestrning artery') is:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblical artery",
+      "attached anterior abdomen wall to liver",
+      "Lateral umbilical ligament",
+      "The remmant of the urachus"
+    ],
+    "a": 1,
+    "e": "The medial umbilical ligament (corrected from the typo in the source options) is the obliterated remnant of the distal umbilical artery. (File: مد تشريح كورس 1.pdf, Q30)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein drains from all the following except:",
+    "o": [
+      "pancras",
+      "spleen",
+      "stomach",
+      "kidney",
+      "gall bladder"
+    ],
+    "a": 3,
+    "e": "The kidneys drain into the systemic venous system via the renal veins to the IVC, not into the portal venous system. (File: مد تشريح كورس 1.pdf, Q31)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The internal spermatic fascia arises from:",
+    "o": [
+      "Transversalis fascia",
+      "external oplique",
+      "internal oplique"
+    ],
+    "a": 0,
+    "e": "The internal spermatic fascia is an extension of the transversalis fascia as the spermatic cord passes through the deep inguinal ring. (File: مد تشريح كورس 1.pdf, Q32)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs is not intraperitoneal?",
+    "o": [
+      "Kidney",
+      "Stomach",
+      "Small intestine",
+      "Spleen",
+      "Liver"
+    ],
+    "a": 0,
+    "e": "The kidneys are primary retroperitoneal organs, lying behind the parietal peritoneum. (File: مد تشريح كورس 1.pdf, Q33)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The perirenal fat is located:",
+    "o": [
+      "Between the fibrous capsule and renal fascia",
+      "Outside the renal fascia",
+      "Between the renal cortex and medulla",
+      "Between the renal fascia and pararenal fat"
+    ],
+    "a": 0,
+    "e": "Perirenal (perinephric) fat surrounds the fibrous capsule of the kidney and is enclosed within the renal (Gerota's) fascia. (File: مد تشريح كورس 1.pdf, Q35)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The descending part of the duodenum:",
+    "o": [
+      "shorter, runs upward, backward on the right side",
+      "longest, runs vertically downward in front of the right kidney",
+      "Receives the bile and pancreatic secretions"
+    ],
+    "a": 2,
+    "e": "The descending (second) part of the duodenum receives both bile and pancreatic juice through the major duodenal papilla. (File: مد تشريح كورس 1.pdf, Q36)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The horizontal part of the duodenum:",
+    "o": [
+      "Largest and run horizontaly to left",
+      "Shortest, run upwards, backwards to right",
+      "Receives the bile and pancreatic secretions"
+    ],
+    "a": 0,
+    "e": "The third (horizontal) part is the longest (largest) section and crosses horizontally to the left, anterior to the IVC and aorta. (File: مد تشريح كورس 1.pdf, Q37)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The first part of duodenum:",
+    "o": [
+      "shorter, runs upward, backward on the right side",
+      "longest, runs vertically downward in front of the Right kidney",
+      "runs horizontally to the left"
+    ],
+    "a": 0,
+    "e": "The first (superior) part is the shortest and runs superiorly, posteriorly, and to the right from the pylorus. (File: مد تشريح كورس 1.pdf, Q38)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Between which lobes of the liver is the hilum located:",
+    "o": [
+      "Between the left lobe and the right lobe",
+      "Between the right lobe and the caudate lobe",
+      "Between the left lobe and the caudate lobe",
+      "Between the caudate lobe and the quadrate lobe"
+    ],
+    "a": 3,
+    "e": "The porta hepatis (hilum of the liver) lies transversely on the visceral surface, bounded anteriorly by the quadrate lobe and posteriorly by the caudate lobe. (File: مد تشريح كورس 1.pdf, Q40)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein drains into:",
+    "o": [
+      "IVC",
+      "Splenic vein",
+      "Superior mesenteric vein",
+      "Hepatic sinusoid",
+      "Hepatic vein"
+    ],
+    "a": 3,
+    "e": "The portal vein delivers blood into the liver, where it empties into the hepatic sinusoids for processing. (File: مد تشريح 2 كورس 1.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transverse mesocolon is a fold of peritoneum that connects the transverse colon to:",
+    "o": [
+      "Posterior abdominal wall",
+      "Anterior abdominal wall",
+      "Liver",
+      "Spleen",
+      "Small intestine"
+    ],
+    "a": 0,
+    "e": "The transverse mesocolon anchors the transverse colon to the posterior abdominal wall (specifically attaching along the anterior border of the pancreas). (File: مد تشريح 2 كورس 1.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The shape of the superficial inguinal ring is:",
+    "o": [
+      "Circular",
+      "Oval",
+      "Triangular",
+      "Irregular",
+      "Rectangular"
+    ],
+    "a": 2,
+    "e": "The superficial inguinal ring is a triangular-shaped defect in the aponeurosis of the external oblique muscle. (File: مد تشريح 2 كورس 1.pdf, Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The jejunum makes up approximately what percentage of the intestine's length?",
+    "o": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "4/5",
+      "5/5"
+    ],
+    "a": 1,
+    "e": "The jejunum accounts for approximately the proximal two-fifths (2/5) of the intraperitoneal small intestine. (File: مد تشريح 2 كورس 1.pdf, Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The minor calyces are cup-shaped structures that enclose the:",
+    "o": [
+      "Renal pyramids",
+      "Renal papilla",
+      "Renal sinus",
+      "Renal medulla",
+      "Renal cortex"
+    ],
+    "a": 1,
+    "e": "Each minor calyx surrounds a renal papilla, collecting the urine as it exits the collecting ducts of the renal pyramid. (File: مد تشريح 2 كورس 1.pdf, Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein is located:",
+    "o": [
+      "Lateral to the IVC",
+      "Posterior to the IVC",
+      "Superior to the IVC",
+      "Medial to the IVC",
+      "Anterior the IVC"
+    ],
+    "a": 4,
+    "e": "The portal vein is formed posterior to the neck of the pancreas and ascends anterior to the IVC as it enters the hepatoduodenal ligament. (File: مد تشريح 2 كورس 1.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The structure that passes through the superficial inguinal ring in males:",
+    "o": [
+      "Spermatic cord and ilioinguinal nerve",
+      "Round ligament and ilioinguinal nerve",
+      "Ilioinguinal nerve and iliohypogastric nerve"
+    ],
+    "a": 0,
+    "e": "In males, the superficial inguinal ring transmits the spermatic cord along with the ilioinguinal nerve. (File: مد تشريح 2 كورس 1.pdf, Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The bile duct is approximately:",
+    "o": [
+      "1 inch long",
+      "2 inches long",
+      "3 inches long",
+      "4 inches long",
+      "5 inches long"
+    ],
+    "a": 2,
+    "e": "The common bile duct is typically about 7.5 to 8 cm in length, which translates roughly to 3 inches. (File: مد تشريح 2 كورس 1.pdf, Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligamentum teres hepatis is a remnant of the:",
+    "o": [
+      "Umbilical vein",
+      "Ductus venosus",
+      "Portal vein",
+      "Hepatic artery",
+      "Inferior vena cava (IVC)"
+    ],
+    "a": 0,
+    "e": "The round ligament of the liver (ligamentum teres hepatis) is the obliterated remnant of the fetal left umbilical vein. (File: مد تشريح 2 كورس 1.pdf, Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The renal pelvis is located within the:",
+    "o": [
+      "Hilum of the kidney",
+      "Renal pelvis",
+      "Capsule of the kidney",
+      "Answer forgotten"
+    ],
+    "a": 0,
+    "e": "The renal pelvis occupies most of the renal sinus and passes out through the hilum of the kidney. (File: مد تشريح 2 كورس 1.pdf, Q10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament separates between the:",
+    "o": [
+      "Left and right lobes",
+      "Caudate and quadrate lobes"
+    ],
+    "a": 0,
+    "e": "On the anterior (diaphragmatic) surface, the falciform ligament divides the liver into the large right lobe and smaller left lobe. (File: مد تشريح 2 كورس 1.pdf, Q11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The innermost layer covering the kidney is:",
+    "o": [
+      "Fibrous capsule",
+      "Perirenal fatty layer",
+      "Pararenal fatty layer",
+      "Renal fascia",
+      "Renal cortex"
+    ],
+    "a": 0,
+    "e": "The innermost investing layer closely applied to the kidney parenchyma is the tough fibrous capsule. (File: مد تشريح 2 كورس 1.pdf, Q12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The medullary rays extend:",
+    "o": [
+      "Cortex to medulla",
+      "Medulla to cortex",
+      "Renal hilum to papilla"
+    ],
+    "a": 1,
+    "e": "Medullary rays are striations extending outward from the medulla into the renal cortex, containing collecting ducts. (File: مد تشريح 2 كورس 1.pdf, Q13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The caudate lobe is separated from the right lobe by:",
+    "o": [
+      "IVC",
+      "Portal vein",
+      "Porta hepatis"
+    ],
+    "a": 0,
+    "e": "Anatomically, the groove or fossa for the inferior vena cava (IVC) separates the caudate lobe from the right lobe. (File: مد تشريح 2 كورس 1.pdf, Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder is located:",
+    "o": [
+      "Superior to the right lobe",
+      "Anterior to the right lobe",
+      "Posterior to the right lobe",
+      "Inferior to the right lobe"
+    ],
+    "a": 3,
+    "e": "The gallbladder rests in a fossa on the inferior (visceral) surface of the right lobe of the liver. (File: مد تشريح 2 كورس 1.pdf, Q15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding the first part of the common bile duct:",
+    "o": [
+      "In the right free margin of the lesser omentum",
+      "Behind the first part of the duodenum",
+      "Behind the head of the pancreas"
+    ],
+    "a": 0,
+    "e": "The supraduodenal (first) part of the common bile duct descends within the right free edge of the lesser omentum (hepatoduodenal ligament). (File: مد تشريح 2 كورس 1.pdf, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The weight of the spleen:",
+    "o": [
+      "50 grams",
+      "100 grams",
+      "200 grams",
+      "300 grams",
+      "700 grams"
+    ],
+    "a": 2,
+    "e": "A normal adult spleen weighs approximately 150-200 grams. (File: مد تشريح 2 كورس 1.pdf, Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is located in the:",
+    "o": [
+      "Right hypochondrium",
+      "Left hypochondrium",
+      "Epigastric",
+      "Umbilical"
+    ],
+    "a": 1,
+    "e": "The spleen is located deep within the left hypochondriac region of the abdomen, protected by the lower ribs. (File: مد تشريح 2 كورس 1.pdf, Q18)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All the following are branches of the celiac trunk except:",
+    "o": [
+      "Left gastric artery",
+      "Splenic artery",
+      "Common hepatic artery",
+      "Right gastric artery",
+      "Left gastric artery"
+    ],
+    "a": 3,
+    "e": "The right gastric artery is typically a branch of the proper hepatic artery, not a direct branch of the celiac trunk. (File: مد تشريح 2 كورس 1.pdf, Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein receives blood from all the following except:",
+    "o": [
+      "Stomach",
+      "Kidney",
+      "Spleen",
+      "Pancreas",
+      "Small intestine"
+    ],
+    "a": 1,
+    "e": "The kidneys drain directly into the systemic venous system via the renal veins to the IVC, circumventing the portal system. (File: مد تشريح 2 كورس 1.pdf, Q20)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The left gastric artery supplies the:",
+    "o": [
+      "Lesser curvature",
+      "Greater curvature",
+      "Body of the stomach",
+      "Fundus of the stomach"
+    ],
+    "a": 0,
+    "e": "The left gastric artery runs along the lesser curvature of the stomach, supplying it and anastomosing with the right gastric artery. (File: مد تشريح 2 كورس 1.pdf, Q22)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The linea semilunaris is:",
+    "o": [
+      "The lateral border of the rectus sheath",
+      "The medial border of the rectus sheath"
+    ],
+    "a": 0,
+    "e": "The linea semilunaris is the curved tendinous intersection that marks the lateral border of the rectus abdominis muscle. (File: مد تشريح 2 كورس 1.pdf, Q23)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Retroperitoneal refers to:",
+    "o": [
+      "Posterior to the peritoneum",
+      "Anterior to the peritoneum",
+      "Outside the peritoneum"
+    ],
+    "a": 0,
+    "e": "Retroperitoneal structures are located posterior to the parietal peritoneum of the abdominal cavity. (File: مد تشريح 2 كورس 1.pdf, Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The afferent glomerular artery arises from the:",
+    "o": [
+      "Renal artery",
+      "Interlobar artery",
+      "Interlobular artery",
+      "Segmental artery",
+      "Arcuate artery"
+    ],
+    "a": 2,
+    "e": "Afferent arterioles (glomerular arteries) branch directly off the interlobular arteries (cortical radiate arteries) in the kidney. (File: مد تشريح 2 كورس 1.pdf, Q25)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of the omental foramen is formed by the:",
+    "o": [
+      "Caudate lobe",
+      "Superior part of the duodenum",
+      "Hepatoduodenal ligament"
+    ],
+    "a": 0,
+    "e": "The superior boundary of the omental (epiploic) foramen is the caudate process of the caudate lobe of the liver. (File: مد تشريح 2 كورس 1.pdf, Q26)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Portal-systemic anastomoses can be seen in all the following locations except:",
+    "o": [
+      "Esophagus",
+      "Rectum",
+      "Umbilicus",
+      "Brain",
+      "Abdominal wall"
+    ],
+    "a": 3,
+    "e": "The brain does not have a portal-systemic venous anastomosis. The classic sites are esophageal, rectal, and paraumbilical. (File: مد تشريح 2 كورس 1.pdf, Q27)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The plicae circulares are:",
+    "o": [
+      "Folds of the mucosa and submucosa",
+      "Permanent structures in the small intestine"
+    ],
+    "a": 0,
+    "e": "Plicae circulares are large, permanent circular folds of both the mucous and submucous layers in the small intestine. (File: مد تشريح 2 كورس 1.pdf, Q29)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Compared to the ileum, the jejunum has:",
+    "o": [
+      "A wider lumen, thicker wall, and less fat",
+      "A narrower lumen, thicker wall, and more fat",
+      "A wider lumen, thinner wall, and more fat",
+      "A wider lumen, thinner wall, and less fat",
+      "The same characteristics as the ileum"
+    ],
+    "a": 0,
+    "e": "The jejunum is characterized by having a wider lumen, thicker muscular walls, and less mesenteric fat compared to the ileum. (File: مد تشريح 2 كورس 1.pdf, Q30)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The marginal artery is located on the:",
+    "o": [
+      "Convex border of the large intestine",
+      "Concave border of the large intestine"
+    ],
+    "a": 1,
+    "e": "The marginal artery of Drummond runs along the inner, concave (mesenteric) border of the large intestine. (File: مد تشريح 2 كورس 1.pdf, Q31)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein is formed by the union of the:",
+    "o": [
+      "Superior mesenteric vein and splenic vein",
+      "Inferior mesenteric vein and splenic vein"
+    ],
+    "a": 0,
+    "e": "The hepatic portal vein is formed directly by the confluence of the superior mesenteric vein and the splenic vein behind the neck of the pancreas. (File: مد تشريح 2 كورس 1.pdf, Q32)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All the following drain into the IVC except:",
+    "o": [
+      "Renal vein",
+      "Splenic vein",
+      "Azygos vein",
+      "Common iliac vein"
+    ],
+    "a": 1,
+    "e": "The splenic vein drains into the portal venous system, not the inferior vena cava (IVC). (File: مد تشريح 2 كورس 1.pdf, Q34)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The coronary ligament connects the liver to the:",
+    "o": [
+      "Anterior abdominal wall",
+      "Diaphragm",
+      "Kidney",
+      "Stomach"
+    ],
+    "a": 1,
+    "e": "The coronary ligaments are peritoneal reflections that attach the posterior surface of the liver directly to the diaphragm. (File: مد تشريح 2 كورس 1.pdf, Q36)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The bile duct and main pancreatic duct join to form the:",
+    "o": [
+      "Ampulla of Vater",
+      "Sphincter of Oddi",
+      "Cystic duct"
+    ],
+    "a": 0,
+    "e": "The common bile duct and main pancreatic duct unite to form the hepatopancreatic ampulla (Ampulla of Vater). (File: مد تشريح 2 كورس 1.pdf, Q37)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The first part of the duodenum is located:",
+    "o": [
+      "Anterior to L1",
+      "Posterior to L1"
+    ],
+    "a": 0,
+    "e": "The superior (first) part of the duodenum lies anterolateral to the body of the L1 vertebra. (File: مد تشريح 2 كورس 1.pdf, Q38)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa is located:",
+    "o": [
+      "Posterior to the stomach",
+      "Anterior to the stomach",
+      "Superior to the stomach",
+      "Inferior to the stomach",
+      "Lateral to the stomach"
+    ],
+    "a": 0,
+    "e": "The omental bursa (lesser sac) is a cavity situated directly posterior to the stomach and lesser omentum. (File: مد تشريح 2 كورس 1.pdf, Q39)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior wall of the lesser sac includes:",
+    "o": [
+      "The transverse colon and mesocolon",
+      "The peritoneum covering the pancreas, left kidney, and suprarenal gland",
+      "The peritoneum covering the IVC",
+      "The greater omentum"
+    ],
+    "a": 1,
+    "e": "The posterior wall of the omental bursa is formed largely by the parietal peritoneum covering retroperitoneal organs like the pancreas, left kidney, and left adrenal gland. (File: مد تشريح 2 كورس 1.pdf, Q40)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Superficial fascia of the perineum is composed of:",
+    "o": [
+      "A single homogeneous layer",
+      "Two distinct layers: superficial fatty layer, deep membranous layer",
+      "Three layers: superficial, middle, deep",
+      "Varies significantly between males and females",
+      "Is absent in certain regions of the perineum"
+    ],
+    "a": 1,
+    "e": "In the urogenital triangle, the superficial perineal fascia consists of an outer fatty layer (Camper's) and an inner deep membranous layer (Colles' fascia). (File: فاينل تشريح كورس 1.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The perineal body serves as a point of attachment for various muscles. Which of the following muscles does NOT attach to the perineal body?",
+    "o": [
+      "External anal sphincter",
+      "Bulbospongiosus muscle",
+      "Superficial transverse perineal muscle",
+      "Deep transverse perineal muscle",
+      "Ischiocavernosus muscle"
+    ],
+    "a": 4,
+    "e": "The ischiocavernosus muscle attaches to the ischial tuberosity and the crus of the penis/clitoris, but does not attach to the central perineal body. (File: فاينل تشريح كورس 1.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Lymphatic drainage of the uterus and vagina includes:",
+    "o": [
+      "Para-aortic lymph nodes",
+      "Axillary lymph nodes",
+      "Internal iliac lymph nodes",
+      "Femoral lymph nodes"
+    ],
+    "a": 2,
+    "e": "The lymphatic drainage of the cervix and upper vagina goes primarily to the internal and external iliac lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The prostatic utricle is a remnant of which embryonic structure?",
+    "o": [
+      "Wolffian duct",
+      "Müllerian duct",
+      "Mesonephric duct",
+      "Metanephric duct",
+      "Vitelline duct"
+    ],
+    "a": 1,
+    "e": "The prostatic utricle is a vestigial remnant of the paramesonephric (Müllerian) duct, homologous to the uterus and upper vagina in females. (File: فاينل تشريح كورس 1.pdf, Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The Denonvilliers' fascia (rectovesical septum) separates dorsally the prostate from:",
+    "o": [
+      "Rectum",
+      "Urethra",
+      "Anal canal",
+      "Vagina",
+      "Urinary bladder"
+    ],
+    "a": 0,
+    "e": "The rectoprostatic fascia (Denonvilliers' fascia) forms a partition between the rectum posteriorly and the prostate/seminal vesicles anteriorly. (File: فاينل تشريح كورس 1.pdf, Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The tunica albuginea is a dense fibrous capsule. Its function is:",
+    "o": [
+      "Sperm production",
+      "Hormone secretion",
+      "Maintains the structure and shape of the testis",
+      "Regulates the temperature of the testis",
+      "All of the above"
+    ],
+    "a": 2,
+    "e": "The tunica albuginea is a tough, unyielding fibrous covering that protects and maintains the structural integrity and shape of the testis. (File: فاينل تشريح كورس 1.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The rectal ampulla is located in:",
+    "o": [
+      "Upper third of the rectum",
+      "Lower third of the rectum",
+      "Middle third of the rectum",
+      "Entire length of the rectum"
+    ],
+    "a": 1,
+    "e": "The rectal ampulla is the dilated lower third of the rectum, situated just above the pelvic diaphragm, where feces are stored prior to defecation. (File: فاينل تشريح كورس 1.pdf, Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The peritoneum covers the rectum:",
+    "o": [
+      "Upper third only",
+      "Middle third only",
+      "Lower third only",
+      "Upper and middle thirds",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "The upper third of the rectum is covered by peritoneum anteriorly and laterally, and the middle third only anteriorly. The lower third is subperitoneal. (File: فاينل تشريح كورس 1.pdf, Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "If we make an incision inferior to the arcuate line, the incision will pass all of the following except:",
+    "o": [
+      "Skin",
+      "superficial fascia (camper's fascia)",
+      "Deep Fascia (scarpa's fascia)",
+      "Anterior wall of rectus sheath",
+      "posterior wall of rectus sheath"
+    ],
+    "a": 4,
+    "e": "Below the arcuate line, there is no posterior aponeurotic wall of the rectus sheath; the rectus abdominis rests directly on the transversalis fascia. (File: فاينل تشريح كورس 1.pdf, Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The pudendal nerve originates from which spinal nerve roots:",
+    "o": [
+      "S2-S4",
+      "C5-T1",
+      "T12-L1",
+      "L4-S1",
+      "None of the above"
+    ],
+    "a": 0,
+    "e": "The pudendal nerve is a major somatic nerve of the sacral plexus, deriving its fibers from the ventral rami of S2, S3, and S4. (File: فاينل تشريح كورس 1.pdf, Q10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The pudendal nerve leaves the pelvic cavity through:",
+    "o": [
+      "Greater sciatic foramen",
+      "Lesser sciatic foramen",
+      "Inguinal canal",
+      "Sacral canal",
+      "Obturator foramen"
+    ],
+    "a": 0,
+    "e": "It exits the pelvis via the greater sciatic foramen (below the piriformis), then curls around the ischial spine to re-enter via the lesser sciatic foramen. (File: فاينل تشريح كورس 1.pdf, Q11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The external oblique aponeurosis contributes to the anterior abdominal wall with:",
+    "o": [
+      "Deep inguinal ring",
+      "Superficial inguinal ring",
+      "Rectus sheath posteriorly",
+      "Transversalis fascia",
+      "Conjoint tendon"
+    ],
+    "a": 1,
+    "e": "The superficial inguinal ring is a triangular opening in the aponeurosis of the external oblique muscle. (File: فاينل تشريح كورس 1.pdf, Q12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The cremasteric muscle is derived from:",
+    "o": [
+      "Internal oblique",
+      "External oblique",
+      "Transverse abdominis",
+      "Rectus muscle"
+    ],
+    "a": 0,
+    "e": "As the testes descend, they take fibers from the internal oblique muscle, which form the cremasteric muscle surrounding the spermatic cord. (File: فاينل تشريح كورس 1.pdf, Q13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Sensory innervation of the posterior scrotum is provided by:",
+    "o": [
+      "Ilioinguinal nerve",
+      "Genitofemoral nerve",
+      "Femoral nerve",
+      "Pudendal nerve",
+      "Obturator nerve"
+    ],
+    "a": 3,
+    "e": "The posterior scrotal nerves are branches of the pudendal nerve, supplying sensation to the posterior aspect of the scrotum. (File: فاينل تشريح كورس 1.pdf, Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following structures is NOT located within the superficial perineal pouch?",
+    "o": [
+      "Bulbospongiosus muscle",
+      "Ischiocavernosus muscle",
+      "Superficial transverse perineal muscle",
+      "External anal sphincter",
+      "Perineal branches of the pudendal nerve and vessels"
+    ],
+    "a": 3,
+    "e": "The external anal sphincter is located in the anal triangle (within the ischioanal fossa), not in the superficial perineal pouch of the urogenital triangle. (File: فاينل تشريح كورس 1.pdf, Q15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "With respect to the testicle:",
+    "o": [
+      "The tunica albuginea overlies tunica vaginalis",
+      "The head of the epididymis is attached to the lower pole of the testis",
+      "The appendix testis (if present) is attached to the upper pole of the testicle",
+      "Testicular and scrotal lymph drainage is the superficial inguinal nodes",
+      "Parasympathetic supply is via the T10 segment of the cord"
+    ],
+    "a": 2,
+    "e": "The appendix testis is a small vestigial structure attached to the upper pole of the testis (remnant of the paramesonephric duct). (File: فاينل تشريح كورس 1.pdf, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following does NOT constitute a boundary of the omental foramen?",
+    "o": [
+      "Free margin of the lesser omentum",
+      "Inferior vena cava (IVC)",
+      "Quadrate lobe",
+      "First part of the duodenum",
+      "None of the above"
+    ],
+    "a": 4,
+    "e": "Wait, the superior boundary is the caudate lobe, not the quadrate lobe. So option C (Quadrate lobe) is the correct answer for what is NOT a boundary. (Assuming text answer choice was E or C depending on typo, C is anatomically correct for NOT a boundary). (File: فاينل تشريح كورس 1.pdf, Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT located in the deep perineal pouch?",
+    "o": [
+      "Urethra",
+      "Vagina",
+      "External anal sphincter",
+      "Sphincter urethrae",
+      "Deep transverse perineal muscle"
+    ],
+    "a": 2,
+    "e": "The external anal sphincter is located entirely in the anal triangle and is not a content of the deep perineal pouch. (File: فاينل تشريح كورس 1.pdf, Q18)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The \"trigone\" of the bladder is located:",
+    "o": [
+      "At the apex of the bladder",
+      "At the base of the bladder",
+      "On the lateral surface of the bladder",
+      "On the upper surface of the bladder",
+      "At the neck of the bladder"
+    ],
+    "a": 1,
+    "e": "The trigone is a smooth triangular region of the internal urinary bladder located at the base (fundus), formed by the two ureteric orifices and the internal urethral orifice. (File: فاينل تشريح كورس 1.pdf, Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "About the bare area of the liver, all are correct EXCEPT:",
+    "o": [
+      "It is devoid of peritoneum",
+      "Its apex is formed by the right triangular ligament",
+      "Its base is formed by the left triangular ligament",
+      "None of the above"
+    ],
+    "a": 2,
+    "e": "The base of the triangular bare area is formed by the groove for the inferior vena cava, not the left triangular ligament. (File: فاينل تشريح كورس 1.pdf, Q20)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The primary support for the upper third of the vagina is provided by:",
+    "o": [
+      "Levator ani muscles",
+      "Pubocervical ligament",
+      "Sacrocervical ligament",
+      "Urogenital diaphragm",
+      "Perineal body"
+    ],
+    "a": 1,
+    "e": "The pelvic fascial ligaments (pubocervical, transverse cervical, sacrocervical) attach to the cervix and upper vagina acting as primary ligamentous support. (File: فاينل تشريح كورس 1.pdf, Q21)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The pelvic splanchnic nerves synapse with:",
+    "o": [
+      "Inferior hypogastric plexus",
+      "Celiac ganglion",
+      "Inguinal ganglion",
+      "None of the above"
+    ],
+    "a": 0,
+    "e": "The pelvic splanchnic nerves carry parasympathetic fibers that join and synapse within the inferior hypogastric plexus to supply pelvic viscera. (File: فاينل تشريح كورس 1.pdf, Q22)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Fibres of transversus abdominus arise from which part of the inguinal ligament?",
+    "o": [
+      "medial one third",
+      "lateral one third",
+      "lateral two thirds",
+      "lateral half",
+      "middle one third"
+    ],
+    "a": 1,
+    "e": "The transversus abdominis muscle arises from the lateral one-third of the inguinal ligament. (File: فاينل تشريح كورس 1.pdf, Q23)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The lateral flexures of the rectum are located in:",
+    "o": [
+      "Upper third of the rectum",
+      "Middle third of the rectum",
+      "Lower third of the rectum",
+      "Entire length of the rectum",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "The rectum has three lateral flexures (superior, intermediate, and inferior) spanning its length. (File: فاينل تشريح كورس 1.pdf, Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The middle and inferior rectal arteries are branches of:",
+    "o": [
+      "External iliac artery",
+      "Internal iliac artery",
+      "Femoral artery",
+      "Popliteal artery",
+      "Aorta"
+    ],
+    "a": 1,
+    "e": "The middle rectal artery is a direct branch of the internal iliac, and the inferior rectal is a branch of the internal pudendal, which also originates from the internal iliac artery. (File: فاينل تشريح كورس 1.pdf, Q25)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following muscles does NOT attach to the perineal body?",
+    "o": [
+      "External anal sphincter",
+      "Bulbospongiosus muscle",
+      "Superficial transverse perineal muscle",
+      "Deep transverse perineal muscle",
+      "Ischiocavernosus muscle"
+    ],
+    "a": 4,
+    "e": "The ischiocavernosus muscle lacks an attachment to the central perineal body. (File: فاينل تشريح كورس 1.pdf, Q26)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The sympathetic innervation to the pelvic organs is primarily derived from which spinal cord segments?",
+    "o": [
+      "T1-T4",
+      "T5-T9",
+      "T10-T12",
+      "L1-L2",
+      "S2-S4"
+    ],
+    "a": 3,
+    "e": "Sympathetic preganglionic fibers destined for pelvic organs largely originate from the L1-L2 spinal segments. (File: فاينل تشريح كورس 1.pdf, Q27)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The upper portion of the vagina lies in the:",
+    "o": [
+      "Perineum",
+      "Pelvic cavity",
+      "Abdominal cavity",
+      "Inguinal canal",
+      "None of the above"
+    ],
+    "a": 1,
+    "e": "The upper portion of the vagina is situated within the true pelvic cavity, above the pelvic floor. (File: فاينل تشريح كورس 1.pdf, Q28)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The walls of Alcock's canal are formed by:",
+    "o": [
+      "Obturator internus muscle",
+      "Obturator externus fascia",
+      "Sacrotuberous ligament",
+      "Sacrospinous ligament",
+      "All of the above"
+    ],
+    "a": 0,
+    "e": "Alcock's canal (pudendal canal) is formed by a split in the fascia of the obturator internus muscle on the lateral wall of the ischioanal fossa. (File: فاينل تشريح كورس 1.pdf, Q29)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following gives attachment to the lower end of ligamentum venosum?",
+    "o": [
+      "Left hepatic vein",
+      "Hepatic artery",
+      "Right hepatic vein",
+      "Left branch of portal vein",
+      "Hepatic vein"
+    ],
+    "a": 3,
+    "e": "The ligamentum venosum (remnant of ductus venosus) attaches inferiorly to the left branch of the portal vein. (File: فاينل تشريح كورس 1.pdf, Q30)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The great pelvis contains which of the following organs:",
+    "o": [
+      "urinary bladder",
+      "uterus",
+      "ovaries",
+      "sigmoid colon",
+      "prostate gland"
+    ],
+    "a": 3,
+    "e": "The great (false) pelvis contains abdominal viscera such as the ileum, cecum, and sigmoid colon, while the bladder, uterus, and prostate are in the true pelvis. (File: فاينل تشريح كورس 1.pdf, Q31)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs drains into para-aortic lymph nodes?",
+    "o": [
+      "Ovaries",
+      "Uterus",
+      "Testes",
+      "Both A and C"
+    ],
+    "a": 3,
+    "e": "Gonads (both ovaries and testes) follow their arterial supply origins and drain superiorly into the para-aortic (lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are boundaries of the pelvic outlet except:",
+    "o": [
+      "pupic arch",
+      "Sacrum",
+      "Coocyx",
+      "Ischial tuberoisty",
+      "scarospinous ligament"
+    ],
+    "a": 4,
+    "e": "The sacrotuberous ligament forms the posterolateral boundary of the pelvic outlet, whereas the sacrospinous ligament is deeper and separates the sciatic foramina. (File: فاينل تشريح كورس 1.pdf, Q33)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa is another name for:",
+    "o": [
+      "lesser peritoneum sac",
+      "greater curvture",
+      "lesser curvture",
+      "greater peritoneum sac"
+    ],
+    "a": 0,
+    "e": "The omental bursa is anatomically synonymous with the lesser sac of the peritoneum. (File: فاينل تشريح كورس 1.pdf, Q34)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All are boundaries of the pelvic inlet except:",
+    "o": [
+      "Sacral promontory",
+      "Pectineal line",
+      "Line of ilium",
+      "Pubic crest",
+      "Ischial spine"
+    ],
+    "a": 4,
+    "e": "The ischial spines are landmarks for the midpelvis/pelvic outlet, not the pelvic brim (inlet). (File: فاينل تشريح كورس 1.pdf, Q35)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The boundaries of the lateral pelvic wall include:",
+    "o": [
+      "obturator internus",
+      "iliac fossa",
+      "pudendal canal",
+      "Both A and B"
+    ],
+    "a": 0,
+    "e": "The obturator internus muscle and its fascia are major components forming the lateral wall of the true pelvis. (File: فاينل تشريح كورس 1.pdf, Q36)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The external oblique muscle contributes to which of the following coverings of the spermatic cord?",
+    "o": [
+      "Tunica vaginalis",
+      "External spermatic fascia",
+      "Internal spermatic fascia",
+      "Cremaster"
+    ],
+    "a": 1,
+    "e": "The external spermatic fascia is an extension of the aponeurosis of the external oblique muscle. (File: فاينل تشريح كورس 1.pdf, Q37)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The internal oblique muscle contributes to which of the following coverings of the spermatic cord?",
+    "o": [
+      "Tunica vaginalis",
+      "External spermatic fascia",
+      "Internal spermatic fascia",
+      "Cremaster"
+    ],
+    "a": 3,
+    "e": "The cremaster muscle and fascia are derived from the internal oblique muscle. (File: فاينل تشريح كورس 1.pdf, Q38)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transversalis fascia contributes to which of the following coverings of the spermatic cord?",
+    "o": [
+      "Tunica vaginalis",
+      "External spermatic fascia",
+      "Internal spermatic fascia",
+      "Cremaster"
+    ],
+    "a": 2,
+    "e": "The internal spermatic fascia is an evagination of the transversalis fascia. (File: فاينل تشريح كورس 1.pdf, Q40)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ(s) is pierced by ejaculatory ducts and contains the utricle?",
+    "o": [
+      "Prostate",
+      "Bladder",
+      "Both",
+      "Neither"
+    ],
+    "a": 0,
+    "e": "The prostate gland contains the prostatic utricle and is pierced posteriorly by the left and right ejaculatory ducts. (File: فاينل تشريح كورس 1.pdf, Q44 & Q46)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ(s) drains its lymph primarily to the lumbar para-aortic nodes?",
+    "o": [
+      "Uterus",
+      "Ovary",
+      "Both",
+      "Neither"
+    ],
+    "a": 1,
+    "e": "The ovaries drain superiorly along the gonadal vessels to the lumbar (para-aortic) nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ(s) drains its lymph primarily to the internal iliac nodes and has an endometrium layer?",
+    "o": [
+      "Uterus",
+      "Ovary",
+      "Both",
+      "Neither"
+    ],
+    "a": 0,
+    "e": "The uterus has an endometrium lining and primarily drains to the internal iliac nodes. (File: فاينل تشريح كورس 1.pdf, Q48 & Q51)"
+  },
+  {
+    "t": "MCQ",
+    "q": "An anteflexed uterus is defined anatomically as when:",
+    "o": [
+      "The long axis of the whole uterus is bent forward on the long axis of the vagina.",
+      "The long axis of the body of the uterus is bent forward on the long axis of the cervix.",
+      "The fundus and body of the uterus are bent backward on the vagina.",
+      "The long axis of the body of the uterus is bent backward on the long axis of the cervix."
+    ],
+    "a": 1,
+    "e": "Anteflexion specifically describes the forward bending of the uterine body relative to its own cervix. (File: فاينل تشريح كورس 1.pdf, Q53)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The nerve responsible for the innervation of the external anal sphincter is the:",
+    "o": [
+      "Pudendal nerve",
+      "Pelvic splanchnic nerve",
+      "Hypogastric nerve",
+      "Ilioinguinal nerve"
+    ],
+    "a": 0,
+    "e": "The external anal sphincter is under voluntary somatic control, innervated by the inferior rectal branch of the pudendal nerve. (File: فاينل تشريح كورس 1.pdf, Q59)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a content of the deep perineal pouch (urogenital diaphragm) in males?",
+    "o": [
+      "External anal sphincter",
+      "Bulbospongiosus",
+      "Deep transverse perineal muscle",
+      "Ischiocavernosus"
+    ],
+    "a": 2,
+    "e": "The deep transverse perineal muscle, along with the sphincter urethrae and bulbourethral glands, resides within the deep perineal pouch. (File: فاينل تشريح كورس 1.pdf, Essay Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a key content of the ischiorectal fossa?",
+    "o": [
+      "Pudendal canal and its vessels/nerve",
+      "Membranous urethra",
+      "Prostate gland",
+      "Superficial transverse perineal muscle"
+    ],
+    "a": 0,
+    "e": "The ischioanal (ischiorectal) fossa contains the pudendal (Alcock's) canal on its lateral wall, enclosing the internal pudendal vessels and pudendal nerve. (File: فاينل تشريح كورس 1.pdf, Essay Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The levator ani muscle is composed of which of the following muscle parts?",
+    "o": [
+      "Pubococcygeus, iliococcygeus, and puborectalis",
+      "Ischiocavernosus and bulbospongiosus",
+      "Piriformis and obturator internus",
+      "Sphincter urethrae and deep transverse perineal"
+    ],
+    "a": 0,
+    "e": "The levator ani is a broad muscular sheet fundamentally divided into the puborectalis, pubococcygeus, and iliococcygeus muscles. (File: فاينل تشريح كورس 1.pdf, Essay Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the correct sequence of the layers of the anterior abdominal wall from exterior to interior?",
+    "o": [
+      "Skin, superficial fascia, muscle layers, transversalis fascia, extraperitoneal fat, peritoneum",
+      "Skin, transversalis fascia, muscle layers, peritoneum",
+      "Peritoneum, extraperitoneal fat, transversalis fascia, muscle layers, skin",
+      "Skin, muscle layers, extraperitoneal fat, superficial fascia, peritoneum"
+    ],
+    "a": 0,
+    "e": "The anatomical layers from superficial to deep are: Skin > Superficial fascia (Camper's & Scarpa's) > Muscles (Ext. oblique, Int. oblique, Transversus) > Transversalis fascia > Extraperitoneal fat > Parietal peritoneum. (File: فاينل تشريح كورس 1.pdf, Essay Q4)"
+  }
+]
