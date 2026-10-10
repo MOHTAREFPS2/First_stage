@@ -1,0 +1,302 @@
+[
+{
+"t": "TF",
+"q": "Vitamins are classified into two groups solely based on their molecular weight.",
+"a": false,
+"e": "False. Vitamins are classified into two groups on the basis of their solubilities: fat soluble and water soluble."
+},
+{
+"t": "TF",
+"q": "Steatorrhoea is more likely to cause clinical evidence of a deficiency of fat-soluble vitamins than most water-soluble vitamins.",
+"a": true,
+"e": "True. Steatorrhoea (fat malabsorption) is associated with a deficiency of fat-soluble vitamins with relatively little clinical evidence of lack of most water-soluble vitamins."
+},
+{
+"t": "TF",
+"q": "Vitamin C is considered one of the principal fat-soluble vitamins.",
+"a": false,
+"e": "False. The main fat-soluble vitamins are A, D, E, and K. Vitamin C is a water-soluble vitamin."
+},
+{
+"t": "TF",
+"q": "Retinol is the form of vitamin A that is present in the diet.",
+"a": true,
+"e": "True. Vitamin A is present in the diet as retinol and can also be derived from dietary beta-carotene."
+},
+{
+"t": "TF",
+"q": "Dietary beta-carotene is hydrolysed in the liver to form retinol.",
+"a": false,
+"e": "False. Dietary beta-carotene is hydrolysed in the intestine to form retinol."
+},
+{
+"t": "TF",
+"q": "Vitamin A is transported in the blood bound exclusively to pre-albumin.",
+"a": false,
+"e": "False. After absorption and esterification, vitamin A is transported in the blood bound to both retinol-binding protein (RBP) and pre-albumin."
+},
+{
+"t": "TF",
+"q": "The active form of vitamin A necessary for rod vision is 11-cis-retinal.",
+"a": true,
+"e": "True. 11-cis-retinal is the active form necessary for rod vision, and its deficiency can cause night blindness."
+},
+{
+"t": "TF",
+"q": "Vitamin A deficiency can lead to keratinisation of the cornea and ultimately blindness.",
+"a": true,
+"e": "True. Severe vitamin A deficiency leads to keratinisation of the cornea, corneal ulceration, and ultimately, blindness."
+},
+{
+"t": "TF",
+"q": "A systemic inflammatory response can cause an artificial increase in measured plasma retinol concentrations.",
+"a": false,
+"e": "False. A systemic inflammatory response causes low RBP levels, which can cause up to a 50% reduction in measured retinol concentration."
+},
+{
+"t": "TF",
+"q": "Normal plasma vitamin A levels do not necessarily reflect adequate hepatic body stores.",
+"a": true,
+"e": "True. Plasma vitamin A levels do not start to fall until hepatic stores are significantly depleted."
+},
+{
+"t": "TF",
+"q": "The most active form of vitamin D is 25-hydroxycholecalciferol.",
+"a": false,
+"e": "False. The most active form of vitamin D is 1,25-dihydroxycholecalciferol (1,25-DHCC)."
+},
+{
+"t": "TF",
+"q": "Vitamin D deficiency often leads to secondary hyperparathyroidism.",
+"a": true,
+"e": "True. Defective absorption of calcium leads to low plasma calcium, which increases PTH secretion in response."
+},
+{
+"t": "TF",
+"q": "Urinary calcium excretion is typically very high in individuals with vitamin D deficiency.",
+"a": false,
+"e": "False. Urinary calcium excretion is nearly always low or very low in vitamin D deficiency."
+},
+{
+"t": "TF",
+"q": "Biliary obstruction is a potential cause of vitamin D malabsorption.",
+"a": true,
+"e": "True. Malabsorption of vitamin D may occur as a result of fat malabsorption due to conditions like biliary obstruction."
+},
+{
+"t": "TF",
+"q": "Destruction of the renal parenchyma in renal disease leads to a loss of 25-hydroxylase activity.",
+"a": false,
+"e": "False. Renal disease leads to the loss of 1a-hydroxylase activity, which is required to form 1,25-DHCC."
+},
+{
+"t": "TF",
+"q": "Serum phosphate is likely to be high in renal failure despite causing defective vitamin D metabolism.",
+"a": true,
+"e": "True. While typical vitamin D deficiency causes low serum phosphate, renal disease is an exception where serum phosphate is likely to be high."
+},
+{
+"t": "TF",
+"q": "Vitamin D-resistant rickets, type II is caused by end-organ unresponsiveness to 1,25-DHCC.",
+"a": true,
+"e": "True. Type II is characterized by an end-organ unresponsiveness to 1,25-DHCC at the receptor level."
+},
+{
+"t": "TF",
+"q": "The active form of Vitamin E in humans is gamma-tocopherol.",
+"a": false,
+"e": "False. The active form of vitamin E in humans is alpha-tocopherol."
+},
+{
+"t": "TF",
+"q": "Vitamin E protects against free radical damage to polyunsaturated fatty acids in cell membranes.",
+"a": true,
+"e": "True. Forms of vitamin E have anti-oxidant properties that protect against oxidant damage to cell membranes."
+},
+{
+"t": "TF",
+"q": "Measurement of vitamin E status is best expressed as a ratio of alpha-tocopherol to triglycerides.",
+"a": false,
+"e": "False. Measurement is best expressed as a ratio of alpha-tocopherol to cholesterol, since it is bound to lipoproteins."
+},
+{
+"t": "TF",
+"q": "Vitamin K1 (phylloquinone) is exclusively synthesized by colonic bacteria.",
+"a": false,
+"e": "False. Vitamin K1 (phylloquinone) is found in the diet (liver and leafy vegetables), whereas K2 (menaquinone) is synthesized by colonic bacteria."
+},
+{
+"t": "TF",
+"q": "Vitamin K is required for the gamma-carboxylation of glutamate side chains in certain proteins.",
+"a": true,
+"e": "True. Vitamin K is necessary for the post-translational modification of glutamate side chains by gamma-carboxylation."
+},
+{
+"t": "TF",
+"q": "Osteocalcin is a bone matrix protein that depends on vitamin K for its modification.",
+"a": true,
+"e": "True. Osteocalcin is a bone matrix protein that contains gamma-carboxyglutamate, requiring vitamin K."
+},
+{
+"t": "TF",
+"q": "Warfarin acts by enhancing the metabolism and overall action of vitamin K.",
+"a": false,
+"e": "False. Oral anti-coagulants such as warfarin act by antagonizing the metabolism of vitamin K."
+},
+{
+"t": "TF",
+"q": "Plasma phylloquinone levels fall during a systemic inflammatory response.",
+"a": true,
+"e": "True. Plasma phylloquinone falls in the inflammatory response, which is why the phylloquinone:triglyceride ratio is a more reliable indicator."
+},
+{
+"t": "TF",
+"q": "All water-soluble vitamins are passively diffused through the intestinal mucosal wall.",
+"a": false,
+"e": "False. Thiamine, folate, vitamin B12, and ascorbate are actively absorbed, while the rest diffuse passively."
+},
+{
+"t": "TF",
+"q": "The main circulating form of thiamine is found almost entirely within the blood plasma.",
+"a": false,
+"e": "False. The main circulating form is thiamine diphosphate (TDP), found almost entirely within the red blood cells."
+},
+{
+"t": "TF",
+"q": "Thiamin pyrophosphate (TPP) is an important co-enzyme for oxidative decarboxylation reactions in carbohydrate metabolism.",
+"a": true,
+"e": "True. TPP is necessary for oxidative decarboxylation reactions, such as the conversion of pyruvate to acetyl-CoA."
+},
+{
+"t": "TF",
+"q": "Wernicke's encephalopathy is caused by a severe and acute deficiency of riboflavin (vitamin B2).",
+"a": false,
+"e": "False. Wernicke's encephalopathy is caused by a severe and acute deficiency of thiamine (vitamin B1)."
+},
+{
+"t": "TF",
+"q": "Red blood cell TDP concentration is considered a good indicator of tissue thiamin stores.",
+"a": true,
+"e": "True. Assessment of thiamin status is properly done by measurement of TDP in either whole blood or packed red cells."
+},
+{
+"t": "TF",
+"q": "The predominant circulating form of vitamin B2 is flavin adenine dinucleotide (FAD) within red blood cells.",
+"a": true,
+"e": "True. While it circulates in various forms, the predominant form is red cell FAD."
+},
+{
+"t": "TF",
+"q": "The nucleotides of riboflavin serve as prosthetic groups for enzymes involved in electron transport.",
+"a": true,
+"e": "True. Riboflavin nucleotides are prosthetic groups for many enzymes involved in electron transport and normal oxidative metabolism."
+},
+{
+"t": "TF",
+"q": "Vitamin B2 status assessment via red cell FAD is heavily affected by the systemic inflammatory response.",
+"a": false,
+"e": "False. Vitamin B2 status measured by red cell FAD concentration is unaffected by the systemic inflammatory response."
+},
+{
+"t": "TF",
+"q": "A substantial part of the body's requirement for niacin can be met by the metabolism of tryptophan.",
+"a": true,
+"e": "True. While some comes from the diet, a substantial part normally comes from the metabolism of the amino acid tryptophan."
+},
+{
+"t": "TF",
+"q": "Severe niacin deficiency leads to a condition known as pellagra.",
+"a": true,
+"e": "True. Severe deficiency leads to pellagra, characterized by dermatitis, diarrhoea, and mental changes including dementia."
+},
+{
+"t": "TF",
+"q": "Carcinoid syndrome leads to a niacin overdose due to abnormal tryptophan metabolism.",
+"a": false,
+"e": "False. Carcinoid syndrome can cause a deficiency of niacin because large amounts of tryptophan are metabolized along abnormal pathways."
+},
+{
+"t": "TF",
+"q": "Pyridoxal phosphate (active vitamin B6) is a cofactor primarily for enzymes that catalyze reactions of amino acids.",
+"a": true,
+"e": "True. Pyridoxal phosphate is a cofactor for over 60 enzymes that catalyze reactions of amino acids."
+},
+{
+"t": "TF",
+"q": "Isoniazid treatment can precipitate an acute deficiency of vitamin B6 by binding to pyridoxal-5-phosphate.",
+"a": true,
+"e": "True. Isoniazid binds to pyridoxal-5-phosphate, reducing its availability and interfering with vitamin B6 metabolism."
+},
+{
+"t": "TF",
+"q": "Taking very high pharmacological doses of pyridoxine is safe and causes no known side effects.",
+"a": false,
+"e": "False. In very high doses, pyridoxine may itself cause a severe peripheral sensory neuropathy."
+},
+{
+"t": "TF",
+"q": "Body stores of folate are substantial and typically sufficient to last for 2-4 years.",
+"a": false,
+"e": "False. Folate stores are only sufficient to last up to about 4 months. It is vitamin B12 stores that can last for 2-4 years."
+},
+{
+"t": "TF",
+"q": "Tetrahydrofolic acid functions as a co-enzyme in the transport of one-carbon units.",
+"a": true,
+"e": "True. Tetrahydrofolic acid (active folate) is essential for the transport of one-carbon units and nucleic acid synthesis."
+},
+{
+"t": "TF",
+"q": "Folic acid supplementation during pregnancy drastically increases the risk of fetal neural tube defects.",
+"a": false,
+"e": "False. Folic acid supplementation actually reduces the occurrence of fetal neural tube defects by about 70%."
+},
+{
+"t": "TF",
+"q": "Vitamin B12 deficiency leads to an increase in homocysteine levels and a decrease in methionine levels.",
+"a": true,
+"e": "True. Vitamin B12 is a co-factor for methionine synthase; without it, homocysteine cannot be converted to methionine."
+},
+{
+"t": "TF",
+"q": "Pernicious anaemia is caused by an autoimmune-mediated overproduction of intrinsic factor.",
+"a": false,
+"e": "False. Pernicious anaemia is caused by an autoimmune disease that causes the loss (not overproduction) of intrinsic factor."
+},
+{
+"t": "TF",
+"q": "In combined folate and B12 deficiency, replacing folate without replacing B12 can precipitate subacute combined degeneration of the spinal cord.",
+"a": true,
+"e": "True. High folate levels may correct megaloblastic anaemia but fail to correct neurological problems, potentially precipitating spinal cord degeneration."
+},
+{
+"t": "TF",
+"q": "Avidin, a protein found in raw egg white, can prevent the absorption of biotin.",
+"a": true,
+"e": "True. Avidin combines with biotin and prevents its absorption, which can lead to biotin deficiency if large amounts of raw egg white are consumed."
+},
+{
+"t": "TF",
+"q": "Pantothenate is an essential component of coenzyme A.",
+"a": true,
+"e": "True. Pantothenate is a component of coenzyme A, which is essential for fat and carbohydrate metabolism."
+},
+{
+"t": "TF",
+"q": "Ascorbic acid acts as an anti-oxidant by maintaining iron in its oxidized (ferric) form.",
+"a": false,
+"e": "False. Ascorbic acid is an anti-oxidant that maintains iron in the reduced (ferrous) form."
+},
+{
+"t": "TF",
+"q": "Vitamin C is essential for the activity of lysine and prolyl oxidase, which are needed to cross-link collagen.",
+"a": true,
+"e": "True. Vitamin C is required for the activity of these enzymes to successfully cross-link collagen."
+},
+{
+"t": "TF",
+"q": "Because vitamin C levels are affected by the inflammatory response, it is recommended to simultaneously measure CRP.",
+"a": true,
+"e": "True. Measuring CRP alongside vitamin C helps determine if an inflammatory response is artificially altering the plasma vitamin C levels."
+}
+]

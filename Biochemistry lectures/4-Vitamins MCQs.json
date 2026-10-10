@@ -1,0 +1,602 @@
+[
+{
+"t": "MCQ",
+"q": "Vitamins are classified into two primary groups based on their:",
+"o": [
+"Molecular weight",
+"Solubilities",
+"Storage capacity",
+"Synthetic pathways"
+],
+"a": 1,
+"e": "Vitamins are classified into fat-soluble and water-soluble groups on the basis of their solubilities."
+},
+{
+"t": "MCQ",
+"q": "Which condition is particularly associated with a deficiency of fat-soluble vitamins?",
+"o": [
+"Pernicious anaemia",
+"Steatorrhoea",
+"Carcinoid syndrome",
+"Wernicke's encephalopathy"
+],
+"a": 1,
+"e": "Steatorrhoea (fat malabsorption) is associated with a deficiency of fat-soluble vitamins, while having relatively little effect on most water-soluble vitamins."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is NOT one of the principal fat-soluble vitamins?",
+"o": [
+"Retinol",
+"Calciferol",
+"a-Tocopherol",
+"Ascorbic acid"
+],
+"a": 3,
+"e": "Ascorbic acid (Vitamin C) is a water-soluble vitamin. The main fat-soluble vitamins are A, D, E, and K."
+},
+{
+"t": "MCQ",
+"q": "In the blood, vitamin A ester is transported bound to pre-albumin and which other protein?",
+"o": [
+"Retinol-binding protein (RBP)",
+"Albumin",
+"Globulin",
+"Transferrin"
+],
+"a": 0,
+"e": "After absorption, vitamin A is transported in the blood bound to retinol-binding protein (RBP) and pre-albumin."
+},
+{
+"t": "MCQ",
+"q": "Which active form of vitamin A is strictly necessary for rod vision?",
+"o": [
+"Retinoic acid",
+"11-cis-retinal",
+"all-trans-retinol",
+"beta-carotene"
+],
+"a": 1,
+"e": "The active form 11-cis-retinal is necessary for rod vision, and its deficiency causes night blindness."
+},
+{
+"t": "MCQ",
+"q": "Retinoic acid, a form of vitamin A, is responsible for which of the following functions?",
+"o": [
+"Inducing differentiation of epithelial cells",
+"Protecting polyunsaturated fatty acids",
+"y-carboxylation of clotting factors",
+"Oxidative decarboxylation reactions"
+],
+"a": 0,
+"e": "Retinoic acid induces the differentiation of epithelial cells."
+},
+{
+"t": "MCQ",
+"q": "What is the effect of a systemic inflammatory response on measured plasma retinol concentrations?",
+"o": [
+"It increases retinol concentrations",
+"It has no effect on retinol concentrations",
+"It can cause up to a 50% reduction in measured concentrations",
+"It entirely depletes hepatic stores of vitamin A"
+],
+"a": 2,
+"e": "A systemic inflammatory response causes low RBP levels, which can lead to up to a 50% reduction in measured retinol concentration even without nutritional deficiency."
+},
+{
+"t": "MCQ",
+"q": "Why might normal plasma vitamin A levels fail to reflect adequate body stores?",
+"o": [
+"Because the vitamin is heavily excreted in urine",
+"Because levels do not start to fall until hepatic stores are significantly depleted",
+"Because it is synthesized endogenously during inflammation",
+"Because plasma levels only reflect dietary intake from the past 24 hours"
+],
+"a": 1,
+"e": "Plasma vitamin A levels do not start to fall until hepatic stores are significantly depleted, so normal levels do not guarantee adequate stores."
+},
+{
+"t": "MCQ",
+"q": "What is the most active form of vitamin D in the body?",
+"o": [
+"Cholecalciferol",
+"25-hydroxycholecalciferol",
+"1,25-dihydroxycholecalciferol",
+"24,25-dihydroxycholecalciferol"
+],
+"a": 2,
+"e": "1,25-dihydroxycholecalciferol (1,25-DHCC) is the most active form of vitamin D."
+},
+{
+"t": "MCQ",
+"q": "Vitamin D deficiency leads to defective calcium absorption, which in turn classically causes:",
+"o": [
+"Primary hyperparathyroidism",
+"Secondary hyperparathyroidism",
+"Hypercalcemia",
+"Hypophosphatemia due to renal failure"
+],
+"a": 1,
+"e": "Defective absorption of calcium leads to low plasma calcium, which stimulates increased PTH secretion, resulting in secondary hyperparathyroidism."
+},
+{
+"t": "MCQ",
+"q": "Which enzyme's activity is lost in renal disease, leading to a failure to form the active form of vitamin D?",
+"o": [
+"25-hydroxylase",
+"1a-hydroxylase",
+"24-hydroxylase",
+"Prolyl oxidase"
+],
+"a": 1,
+"e": "Destruction of the renal parenchyma in renal disease leads to the loss of 1a-hydroxylase activity, preventing the formation of 1,25-DHCC."
+},
+{
+"t": "MCQ",
+"q": "Vitamin D-resistant rickets, type II is characterized by:",
+"o": [
+"End-organ unresponsiveness to 1,25-DHCC",
+"Specific deficiency of 1a-hydroxylase",
+"Malabsorption of vitamin D due to coeliac disease",
+"Inadequate exposure to sunlight"
+],
+"a": 0,
+"e": "In vitamin D-resistant rickets type II, there is end-organ unresponsiveness to 1,25-DHCC at the receptor level."
+},
+{
+"t": "MCQ",
+"q": "Which of the following best describes the primary biological function of vitamin E?",
+"o": [
+"Co-enzyme in carbohydrate metabolism",
+"Anti-oxidant protecting polyunsaturated fatty acids in cell membranes",
+"Necessary for the post-translational modification of clotting factors",
+"Induces differentiation of epithelial cells"
+],
+"a": 1,
+"e": "Vitamin E forms have anti-oxidant properties and protect against free radical damage to polyunsaturated fatty acids in cell membranes."
+},
+{
+"t": "MCQ",
+"q": "Vitamin E deficiency in children can lead to altered red cell membrane stability, causing:",
+"o": [
+"Megaloblastic anaemia",
+"Pernicious anaemia",
+"Haemolytic anaemia",
+"Iron deficiency anaemia"
+],
+"a": 2,
+"e": "Altered red cell membrane stability due to vitamin E deficiency can lead to haemolytic anaemia in children."
+},
+{
+"t": "MCQ",
+"q": "How is vitamin E measurement best expressed to accurately reflect a patient's true status?",
+"o": [
+"As a ratio of a-tocopherol to cholesterol",
+"As total plasma a-tocopherol",
+"As urinary tocopherol metabolites",
+"As a ratio of a-tocopherol to triglycerides"
+],
+"a": 0,
+"e": "Because a-tocopherol is bound to lipoproteins and influenced by cholesterol levels, measurement is best expressed as a ratio of a-tocopherol to cholesterol."
+},
+{
+"t": "MCQ",
+"q": "Vitamin K1 (phylloquinone) is found in the diet, whereas vitamin K2 (menaquinone) is derived from:",
+"o": [
+"Synthesis in the liver",
+"Colonic bacteria",
+"Action of UV light on the skin",
+"Hydrolysis of beta-carotene"
+],
+"a": 1,
+"e": "Vitamin K2 (menaquinone) is synthesized by colonic bacteria."
+},
+{
+"t": "MCQ",
+"q": "Vitamin K is strictly necessary for the y-carboxylation of which amino acid residue in certain proteins?",
+"o": [
+"Glutamate",
+"Aspartate",
+"Lysine",
+"Proline"
+],
+"a": 0,
+"e": "Vitamin K is necessary for the post-translational modification of glutamate side chains by y-carboxylation."
+},
+{
+"t": "MCQ",
+"q": "Which bone matrix protein is directly dependent on vitamin K for y-carboxylation?",
+"o": [
+"Osteopontin",
+"Osteocalcin",
+"Collagen",
+"Keratin"
+],
+"a": 1,
+"e": "Proteins containing y-carboxyglutamate include certain clotting factors and the bone matrix protein, osteocalcin."
+},
+{
+"t": "MCQ",
+"q": "Which commonly used oral anti-coagulant acts by antagonizing the metabolism of vitamin K?",
+"o": [
+"Heparin",
+"Aspirin",
+"Warfarin",
+"Clopidogrel"
+],
+"a": 2,
+"e": "Oral anti-coagulants such as warfarin act by antagonising the metabolism of vitamin K."
+},
+{
+"t": "MCQ",
+"q": "Because most circulating phylloquinone is bound to VLDL, plasma vitamin K results are best expressed as a ratio of phylloquinone to:",
+"o": [
+"Cholesterol",
+"Phospholipids",
+"Triglyceride",
+"Albumin"
+],
+"a": 2,
+"e": "Most circulating phylloquinone is bound to VLDL, so the result is best expressed as a plasma phylloquinone:triglyceride ratio."
+},
+{
+"t": "MCQ",
+"q": "Which of the following water-soluble vitamins is NOT actively absorbed from the intestinal tract?",
+"o": [
+"Thiamine",
+"Folate",
+"Vitamin B12",
+"Pyridoxine (B6)"
+],
+"a": 3,
+"e": "Thiamine, folate, vitamin B12, and ascorbate are actively absorbed, while the rest (including B6) diffuse passively."
+},
+{
+"t": "MCQ",
+"q": "What is the active form of thiamine (vitamin B1) that functions as a co-enzyme in carbohydrate metabolism?",
+"o": [
+"Thiamine monophosphate",
+"Thiamine diphosphate",
+"Thiamin pyrophosphate (TPP)",
+"Thiamine triphosphate"
+],
+"a": 2,
+"e": "Thiamine is phosphorylated to its active form, thiamin pyrophosphate (TPP), in the liver."
+},
+{
+"t": "MCQ",
+"q": "Severe and acute deficiency of thiamine (vitamin B1) can directly lead to which encephalopathy?",
+"o": [
+"Hepatic encephalopathy",
+"Wernicke's encephalopathy",
+"Hashimoto's encephalopathy",
+"Spongiform encephalopathy"
+],
+"a": 1,
+"e": "Severe and acute deficiency of thiamine leads to Wernicke's encephalopathy, characterized by memory loss and nystagmus."
+},
+{
+"t": "MCQ",
+"q": "Thiamine status is best assessed by measuring the concentration of thiamine diphosphate (TDP) in:",
+"o": [
+"Plasma",
+"Urine",
+"Red blood cells",
+"Cerebrospinal fluid"
+],
+"a": 2,
+"e": "Assessment of thiamin status is by measurement of TDP in either whole blood or packed red cells."
+},
+{
+"t": "MCQ",
+"q": "The nucleotides of riboflavin (FMN and FAD) serve as prosthetic groups essential for:",
+"o": [
+"Oxidative metabolism and electron transport",
+"1-carbon transport",
+"Amino acid transamination",
+"y-carboxylation of proteins"
+],
+"a": 0,
+"e": "The nucleotides of riboflavin are prosthetic groups of many enzymes involved in electron transport and normal oxidative metabolism."
+},
+{
+"t": "MCQ",
+"q": "Riboflavin (Vitamin B2) status is unaffected by the systemic inflammatory response and is best assessed by measuring:",
+"o": [
+"Plasma riboflavin",
+"Urinary riboflavin",
+"Red cell FAD concentration",
+"Red cell FMN concentration"
+],
+"a": 2,
+"e": "Vitamin B2 status is best assessed by measurement of red cell FAD concentration, which is unaffected by the systemic inflammatory response."
+},
+{
+"t": "MCQ",
+"q": "A substantial part of the body's requirement for niacin (vitamin B3) is normally met by the metabolism of which amino acid?",
+"o": [
+"Tyrosine",
+"Tryptophan",
+"Phenylalanine",
+"Histidine"
+],
+"a": 1,
+"e": "While some niacin comes from the diet, a substantial part normally comes from the metabolism of tryptophan."
+},
+{
+"t": "MCQ",
+"q": "Severe deficiency of niacin leads to pellagra, which is classically characterized by:",
+"o": [
+"Dermatitis, diarrhoea, and dementia",
+"Polyneuropathy, cardiac failure, and edema",
+"Haemolytic anaemia, muscle weakness, and ataxia",
+"Corneal ulceration, blindness, and infections"
+],
+"a": 0,
+"e": "Severe niacin deficiency leads to pellagra, which is characterized by dermatitis, diarrhoea, and mental changes including dementia."
+},
+{
+"t": "MCQ",
+"q": "Which of the following conditions can precipitate a deficiency of niacin by abnormally metabolizing tryptophan?",
+"o": [
+"Coeliac disease",
+"Carcinoid syndrome",
+"Pernicious anaemia",
+"Biliary obstruction"
+],
+"a": 1,
+"e": "Niacin deficiency can be caused by conditions where large amounts of tryptophan are metabolised along abnormal pathways, such as in carcinoid syndrome."
+},
+{
+"t": "MCQ",
+"q": "Pyridoxal phosphate, the active form of vitamin B6, is a cofactor for over 60 enzymes primarily involved in the metabolism of:",
+"o": [
+"Fatty acids",
+"Carbohydrates",
+"Amino acids",
+"Nucleic acids"
+],
+"a": 2,
+"e": "Pyridoxal phosphate is a cofactor for over 60 enzymes that catalyse reactions of amino acids."
+},
+{
+"t": "MCQ",
+"q": "Which drug is known to interfere with vitamin B6 metabolism by binding to pyridoxal-5-phosphate?",
+"o": [
+"Warfarin",
+"Isoniazid",
+"Aspirin",
+"Penicillin"
+],
+"a": 1,
+"e": "Isoniazid binds to pyridoxal-5-phosphate reducing its availability, and thus interferes with vitamin B6 metabolism."
+},
+{
+"t": "MCQ",
+"q": "Very high pharmacological doses of pyridoxine (vitamin B6) can cause which adverse effect?",
+"o": [
+"Hepatic necrosis",
+"Severe peripheral sensory neuropathy",
+"Megaloblastic anaemia",
+"Renal failure"
+],
+"a": 1,
+"e": "In very high doses, pyridoxine may itself cause a severe peripheral sensory neuropathy."
+},
+{
+"t": "MCQ",
+"q": "How long can body stores of vitamin B12 last, compared to the roughly 4-month supply of folate?",
+"o": [
+"1-2 weeks",
+"1-2 months",
+"2-4 years",
+"10-20 years"
+],
+"a": 2,
+"e": "Folate stores are sufficient to last up to about 4 months, while vitamin B12 stores can last for 2-4 years."
+},
+{
+"t": "MCQ",
+"q": "The active form of folate, tetrahydrofolic acid, functions as a co-enzyme essentially required for:",
+"o": [
+"Electron transport",
+"1-carbon transport and nucleic acid synthesis",
+"Oxidative decarboxylation of pyruvate",
+"Cross-linking of collagen"
+],
+"a": 1,
+"e": "Tetrahydrofolic acid functions as a co-enzyme in the transport of one-carbon units and is essential for nucleic acid synthesis."
+},
+{
+"t": "MCQ",
+"q": "Folate supplementation during pregnancy is strongly associated with the prevention of which birth defect?",
+"o": [
+"Congenital heart defects",
+"Neural tube defects",
+"Cleft palate",
+"Limb hypoplasia"
+],
+"a": 1,
+"e": "Folic acid supplementation reduces the occurrence of foetal neural tube defects (like spina bifida and anencephaly) by about 70%."
+},
+{
+"t": "MCQ",
+"q": "Vitamin B12 serves as a co-factor for L-methylmalonyl CoA mutase and which other key enzyme?",
+"o": [
+"Methionine synthase",
+"Thymidylate synthase",
+"Glycogen phosphorylase",
+"Cytochrome c reductase"
+],
+"a": 0,
+"e": "Vitamin B12 serves as a co-factor for the enzymes methionine synthase and L-methylmalonyl CoA mutase."
+},
+{
+"t": "MCQ",
+"q": "In vitamin B12 deficiency, levels of homocysteine increase while levels of which amino acid fall?",
+"o": [
+"Cysteine",
+"Methionine",
+"Glutamate",
+"Tryptophan"
+],
+"a": 1,
+"e": "Methionine synthase converts homocysteine to methionine; thus, in B12 deficiency, homocysteine levels increase and methionine levels fall."
+},
+{
+"t": "MCQ",
+"q": "Pernicious anaemia causes vitamin B12 deficiency primarily due to an autoimmune-mediated loss of:",
+"o": [
+"Parietal cells producing hydrochloric acid",
+"Intrinsic factor necessary for absorption",
+"Transcobalamin II transport protein",
+"Gastric chief cells"
+],
+"a": 1,
+"e": "In pernicious anaemia, autoimmune disease causes the loss of intrinsic factor that is required for the absorption of vitamin B12."
+},
+{
+"t": "MCQ",
+"q": "In a patient with combined folate and vitamin B12 deficiency, replacement of folate without B12 can precipitate:",
+"o": [
+"Fatal arrhythmias",
+"Subacute combined degeneration of the spinal cord",
+"Acute renal failure",
+"Wernicke's encephalopathy"
+],
+"a": 1,
+"e": "In combined deficiency, replacement of folate without B12 can precipitate subacute combined degeneration of the spinal cord."
+},
+{
+"t": "MCQ",
+"q": "The Schilling test, though rarely performed now, was historically used to assess:",
+"o": [
+"Vitamin B12 absorption before and after intrinsic factor administration",
+"Red cell FAD concentration",
+"Folate transport across the blood-brain barrier",
+"Renal excretion of methylmalonic acid"
+],
+"a": 0,
+"e": "The Schilling test was used to assess vitamin B12 absorption before and after the administration of intrinsic factor."
+},
+{
+"t": "MCQ",
+"q": "Large amounts of raw egg white in the diet can cause a deficiency of which vitamin due to the binding protein avidin?",
+"o": [
+"Pantothenate",
+"Biotin",
+"Riboflavin",
+"Pyridoxine"
+],
+"a": 1,
+"e": "The protein avidin, present in raw egg white, combines with biotin and prevents its absorption."
+},
+{
+"t": "MCQ",
+"q": "Pantothenate is an essential component of which critical molecule involved in fat and carbohydrate metabolism?",
+"o": [
+"Coenzyme A",
+"NAD+",
+"FAD",
+"Thiamin pyrophosphate"
+],
+"a": 0,
+"e": "Pantothenate is a component of coenzyme A, which is essential for fat and carbohydrate metabolism."
+},
+{
+"t": "MCQ",
+"q": "Ascorbic acid (vitamin C) acts as an anti-oxidant and importantly maintains which essential metal in its reduced form?",
+"o": [
+"Copper",
+"Zinc",
+"Iron",
+"Magnesium"
+],
+"a": 2,
+"e": "Ascorbic acid is an anti-oxidant which maintains iron in the reduced (ferrous) form."
+},
+{
+"t": "MCQ",
+"q": "Vitamin C is essential for the activity of lysine and prolyl oxidase, enzymes that are required to:",
+"o": [
+"Decarboxylate pyruvate",
+"Cross-link collagen",
+"Synthesize nucleic acids",
+"y-carboxylate clotting factors"
+],
+"a": 1,
+"e": "Vitamin C is essential to the activity of lysine and prolyl oxidase which cross-link collagen."
+},
+{
+"t": "MCQ",
+"q": "Which of the following is a classic clinical manifestation of scurvy (vitamin C deficiency)?",
+"o": [
+"Night blindness",
+"Peripheral neuropathy",
+"Perifollicular haemorrhages and swollen gums",
+"Dermatitis, diarrhoea, and dementia"
+],
+"a": 2,
+"e": "Scurvy is characterized by perifollicular haemorrhages, swollen gums with loosened teeth, bruising, and anaemia."
+},
+{
+"t": "MCQ",
+"q": "Because plasma vitamin C levels are affected by the systemic inflammatory response, it is recommended to simultaneously measure:",
+"o": [
+"Erythrocyte sedimentation rate (ESR)",
+"C-reactive protein (CRP)",
+"Procalcitonin",
+"White blood cell count"
+],
+"a": 1,
+"e": "Since Vitamin C is affected by inflammation, it is useful to check simultaneously for an inflammatory response by measuring CRP."
+},
+{
+"t": "MCQ",
+"q": "Which of the following vitamins can be synthesized in significant amounts by human intestinal bacteria?",
+"o": [
+"Vitamin C and Vitamin B1",
+"Vitamin A and Vitamin D",
+"Vitamin K and Biotin",
+"Vitamin E and Folate"
+],
+"a": 2,
+"e": "Both Vitamin K2 (menaquinone) and Biotin are synthesized by colonic/intestinal bacteria."
+},
+{
+"t": "MCQ",
+"q": "Which enzyme converts Pre-vitamin D3 into Vitamin D3 (Cholecalciferol) in the dermis?",
+"o": [
+"1a-hydroxylase",
+"25-hydroxylase",
+"No enzyme; it rearranges spontaneously",
+"24-hydroxylase"
+],
+"a": 2,
+"e": "Pre-vitamin D3 rearranges spontaneously (without an enzyme) to give vitamin D3 in the skin."
+},
+{
+"t": "MCQ",
+"q": "Which of the following biochemical findings is characteristic of vitamin D deficiency but is typically NOT present in renal disease?",
+"o": [
+"Low serum calcium",
+"High parathyroid hormone (PTH)",
+"Low serum phosphate",
+"Increased alkaline phosphatase (ALP)"
+],
+"a": 2,
+"e": "Serum phosphate is often low in typical vitamin D deficiency, but renal disease is an exception where serum phosphate is likely to be high."
+},
+{
+"t": "MCQ",
+"q": "Which vitamin deficiency is primarily diagnosed by its clinical response to a therapeutic trial due to the lack of sensitive and specific metabolic markers?",
+"o": [
+"Vitamin B12",
+"Niacin (Vitamin B3)",
+"Vitamin A",
+"Vitamin K"
+],
+"a": 1,
+"e": "Niacin status is usually assessed by the clinical response to a therapeutic trial because measuring urinary metabolites or plasma tryptophan lacks sensitivity and specificity."
+}
+]
