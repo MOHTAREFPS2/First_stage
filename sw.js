@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mcq-cache-v3'; // كاش واحد فقط لكل شيء
+const CACHE_NAME = 'mcq-cache-v4'; // تحديث رقم الكاش لمسح النسخة القديمة العالقة
 
 const STATIC_ASSETS = [
     '/',
@@ -16,7 +16,7 @@ self.addEventListener('install', event => {
     );
 });
 
-// 2. التفعيل: تنظيف أي كاش قديم (سيمسح v1 و v2 المنفصلين)
+// 2. التفعيل: تنظيف أي كاش قديم فوراً
 self.addEventListener('activate', event => {
     event.waitUntil(
         caches.keys().then(keys => {
@@ -31,7 +31,7 @@ self.addEventListener('activate', event => {
     );
 });
 
-// 3. جلب البيانات: الشبكة أولاً، وتحديث نفس الكاش دائماً
+// 3. جلب البيانات: الشبكة أولاً مع تحديث متزامن لملف الصفحة الرئيسية للأوفلاين
 self.addEventListener('fetch', event => {
     if (!event.request.url.startsWith(self.location.origin)) {
         return;
@@ -42,23 +42,32 @@ self.addEventListener('fetch', event => {
             .then(networkResponse => {
                 if (networkResponse && networkResponse.ok) {
                     const responseToCache = networkResponse.clone();
-                    // التحديث يتم على نفس الكاش، مما يلغي وجود نسختين متضاربتين
                     caches.open(CACHE_NAME).then(cache => {
-                        cache.put(event.request.url, responseToCache);
+                        cache.put(event.request, responseToCache);
+
+                        // إذا كان الطلب تصفح صفحة، نحدث '/' و '/index.html' معاً لضمان عمل الأوفلاين بأحدث كود دائماً
+                        if (event.request.mode === 'navigate') {
+                            cache.put('/', networkResponse.clone());
+                            cache.put('/index.html', networkResponse.clone());
+                        }
                     });
                 }
                 return networkResponse;
             })
-            .catch(() => {
-                // في وضع الأوفلاين، سيبحث في الكاش الموحد
-                return caches.match(event.request).then(cachedResponse => {
-                    if (cachedResponse) {
-                        return cachedResponse;
-                    }
-                    if (event.request.mode === 'navigate') {
-                        return caches.match('/index.html');
-                    }
-                });
+            .catch(async () => {
+                // في وضع الأوفلاين: البحث في الكاش أولاً
+                const cachedResponse = await caches.match(event.request);
+                if (cachedResponse) {
+                    return cachedResponse;
+                }
+
+                // إذا كان انتقالاً بين الصفحات (مثل وجود ?subject=...) نرجع أحدث نسخة من index.html
+                if (event.request.mode === 'navigate') {
+                    return (await caches.match('/index.html')) || (await caches.match('/'));
+                }
+
+                // محاولة أخيرة بتجاهل معاملات البحث إن وجدت
+                return caches.match(event.request, { ignoreSearch: true });
             })
     );
 });

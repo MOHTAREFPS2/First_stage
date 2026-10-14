@@ -755,7 +755,6 @@
 
             <label style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--text-title);">اختر المحاضرات:</label>
             <div id="random-lectures-container" style="display: grid; gap: 10px; margin-bottom: 20px; max-height: 200px; overflow-y: auto; padding: 10px; border: 1px solid var(--border-light); border-radius: var(--radius-md);">
-                <!-- يتم تعبئة المحاضرات هنا -->
             </div>
 
             <label style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--text-title);">عدد الأسئلة الكلي:</label>
@@ -767,14 +766,11 @@
 </div>
 
 <script>
+const CACHE_NAME = 'mcq-cache-v4';
 let deferredPrompt;
 const installBtn = document.getElementById('install-btn');
 
-// اكتشاف نظام الآيفون
-// اكتشاف دقيق للآيفون والآيباد (يعالج مشكلة iPadOS الذي يظهر كجهاز ماك)
 const isIOS = (/iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
-// اكتشاف ما إذا كان الموقع يعمل كتطبيق مثبت (في وضع الشاشة الكاملة)
 const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
 
 if ('serviceWorker' in navigator) {
@@ -783,13 +779,10 @@ if ('serviceWorker' in navigator) {
     });
 }
 
-// إذا كان التطبيق مثبتاً بالفعل، يتم إخفاء الزر نهائياً
 if (isStandalone) {
     if (installBtn) installBtn.style.display = 'none';
 } else {
-    // إذا لم يكن مثبتاً
     if (isIOS) {
-        // في الآيفون: إظهار الزر وفتح رابط تيليجرام عند الضغط
         if (installBtn) {
             installBtn.style.display = 'flex';
             installBtn.addEventListener('click', () => {
@@ -797,7 +790,6 @@ if (isStandalone) {
             });
         }
     } else {
-        // في الأندرويد: إظهار نافذة التثبيت الرسمية للنظام
         window.addEventListener('beforeinstallprompt', (e) => {
             e.preventDefault();
             deferredPrompt = e;
@@ -820,7 +812,7 @@ if (isStandalone) {
 }
 
 // --- DATA START ---
-const siteData = {"Biochemistry labs": ["1-Collection and handling MCQs", "1-Collection and handling T&F", "2-Triglycerides test MCQs", "2-Triglycerides test T&F", "3-Total Cholesterol Test MCQs", "3-Total Cholesterol Test T&F"], "جرائم البعث": [], "Histology labs": ["1-Histo Lab MCQs", "1-Histo Lab T&F", "2-Epithial system MCQs", "2-Epithial system T&F"], "Histology lectures": ["1-intro Histology MCQs", "1-intro Histology T&F", "2-Cell MCQs", "2-Cell T&F"], "Physiology lectures": ["Cell physiology MCQs", "Cell physiology T&F", "Introductionand Homeostasis MCQs", "Part1 Mechanics & Circulation MCQs", "Part1 Mechanics & Circulation T&F", "blood physiology MCQs", "blood physiology T&F"], "عربي": [], "Embryology lectures": ["1-Gametogenesis"], "Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F", "2- Lipid Metabolism MCQs", "2- Lipid Metabolism T&F", "3-Lipid metabolism MCQs", "3-Lipid metabolism T&F", "4-Vitamins MCQs", "4-Vitamins T&F"], "Anatomy lectures": ["0-أسئلة سنين السابقة", "1-anterior abdominal wall and inguinal canal MCQs", "1-anterior abdominal wall and inguinal canal T&F", "2-Peritoneum MCQs", "2-Peritoneum T&F"], "Physiology labs": ["1-RBC_Cunt MCQs", "1-RBC_Cunt T&F", "2-Total WBC count MCQs", "2-Total WBC count T&F"], "Computer Science lectures": ["1-Lecture ONE MCQs", "1-Lecture ONE T&F", "2-Lectuer TWO MCQs", "2-Lectuer TWO T&F"]}; // END_DATA
+const siteData = {"Biochemistry labs": ["1-Collection and handling MCQs", "1-Collection and handling T&F", "2-Triglycerides test MCQs", "2-Triglycerides test T&F", "3-Total Cholesterol Test MCQs", "3-Total Cholesterol Test T&F"], "جرائم البعث": [], "Histology labs": ["1-Histo Lab MCQs", "1-Histo Lab T&F"], "Histology lectures": ["1-intro Histology MCQs", "1-intro Histology T&F"], "Physiology lectures": ["Cell physiology MCQs", "Cell physiology T&F", "Introductionand Homeostasis MCQs", "Part1 Mechanics & Circulation MCQs", "Part1 Mechanics & Circulation T&F", "blood physiology MCQs", "blood physiology T&F"], "عربي": [], "Embryology lectures": ["1-Gametogenesis"], "Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F", "2- Lipid Metabolism MCQs", "2- Lipid Metabolism T&F", "3-Lipid metabolism MCQs", "3-Lipid metabolism T&F", "4-Vitamins MCQs", "4-Vitamins T&F"], "Anatomy lectures": ["0-أسئلة سنين السابقة", "1-anterior abdominal wall and inguinal canal MCQs", "1-anterior abdominal wall and inguinal canal T&F", "2-Peritoneum MCQs", "2-Peritoneum T&F"], "Physiology labs": ["1-RBC_Cunt MCQs", "1-RBC_Cunt T&F", "2-Total WBC count MCQs", "2-Total WBC count T&F"], "Computer Science lectures": ["1-Lecture ONE MCQs", "1-Lecture ONE T&F"]}; // END_DATA
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -831,6 +823,65 @@ let userAnswers = [];
 let isMarked = [];
 let activeIndices = [];
 let currentPtr = 0;
+
+// دوال إدارة حفظ التقدم لكل محاضرة بشكل مستقل (يعمل Online و Offline)
+function getQuizStorageKey(subject, quiz) {
+    return `saved_quiz_${subject}__${quiz}`;
+}
+
+function getSavedQuizState(subject, quiz) {
+    try {
+        const key = getQuizStorageKey(subject, quiz);
+        const raw = localStorage.getItem(key);
+        if (raw) {
+            return JSON.parse(raw);
+        }
+        // دعم التوافق مع المفتاح القديم إن وجد
+        const legacyRaw = localStorage.getItem('saved_quiz_state');
+        if (legacyRaw) {
+            const legacyState = JSON.parse(legacyRaw);
+            if (legacyState && legacyState.subject === subject && legacyState.quiz === quiz) {
+                return legacyState;
+            }
+        }
+    } catch (e) {
+        console.error("Failed to read saved state", e);
+    }
+    return null;
+}
+
+function removeSavedQuizState(subject, quiz) {
+    try {
+        localStorage.removeItem(getQuizStorageKey(subject, quiz));
+        const legacyRaw = localStorage.getItem('saved_quiz_state');
+        if (legacyRaw) {
+            const legacyState = JSON.parse(legacyRaw);
+            if (legacyState && legacyState.subject === subject && legacyState.quiz === quiz) {
+                localStorage.removeItem('saved_quiz_state');
+            }
+        }
+    } catch (e) {}
+}
+
+function saveQuizProgress() {
+    if (!currentSubject || !currentQuiz || !questions || questions.length === 0) return;
+    const state = {
+        subject: currentSubject,
+        quiz: currentQuiz,
+        userAnswers,
+        isMarked,
+        currentPtr,
+        activeIndices,
+        questions
+    };
+    try {
+        const serialized = JSON.stringify(state);
+        localStorage.setItem(getQuizStorageKey(currentSubject, currentQuiz), serialized);
+        localStorage.setItem('saved_quiz_state', serialized);
+    } catch (e) {
+        console.error("Failed to save quiz state", e);
+    }
+}
 
 function getSubjectEmoji(name) {
     const lower = name.toLowerCase();
@@ -945,14 +996,40 @@ window.onload = function() {
     downloadAllFilesAutomatically(); 
 
     const urlParams = new URLSearchParams(window.location.search);
+    const screen = urlParams.get('screen');
     const subject = urlParams.get('subject');
     const quiz = urlParams.get('quiz');
 
     history.replaceState({ screen: 'home' }, '', window.location.pathname);
 
-    if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
+    if (screen === 'random-setup') {
+        openRandomSetup(true);
+    } else if (screen === 'random-quiz') {
+        const legacyRaw = localStorage.getItem('saved_quiz_state');
+        if (legacyRaw) {
+            try {
+                const state = JSON.parse(legacyRaw);
+                if (state && state.quiz === 'Random Exam') {
+                    history.pushState({ screen: 'random-quiz' }, '', '?screen=random-quiz');
+                    restoreQuizState(state);
+                    return;
+                }
+            } catch (e) {}
+        }
+        renderHomeScreen();
+    } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
         history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
         history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+        
+        const savedState = getSavedQuizState(subject, quiz);
+        if (savedState && savedState.questions && savedState.questions.length > 0) {
+            if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
+                restoreQuizState(savedState);
+                return;
+            } else {
+                removeSavedQuizState(subject, quiz);
+            }
+        }
         renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
         history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
@@ -972,7 +1049,7 @@ window.addEventListener('popstate', function(event) {
     if (screen === 'random-setup') {
         openRandomSetup(false);
     } else if (screen === 'random-quiz') {
-        if (questions.length > 0) {
+        if (questions.length > 0 && currentQuiz === 'Random Exam') {
             document.getElementById('home-screen').style.display = 'none';
             document.getElementById('subject-screen').style.display = 'none';
             document.getElementById('result-screen').style.display = 'none';
@@ -982,14 +1059,18 @@ window.addEventListener('popstate', function(event) {
             renderHomeScreen();
         }
     } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
-        renderQuizScreen(subject, quiz);
+        const savedState = getSavedQuizState(subject, quiz);
+        if (savedState && savedState.questions && savedState.questions.length > 0) {
+            restoreQuizState(savedState);
+        } else {
+            renderQuizScreen(subject, quiz);
+        }
     } else if (subject && siteData[subject]) {
         renderSubjectScreen(subject);
     } else {
         renderHomeScreen();
     }
 });
-
 
 function shareLink(subject, quiz = null) {
     let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
@@ -1049,13 +1130,11 @@ function openRandomSetup(pushHistory = true) {
     if (pushHistory) {
         history.pushState({ screen: 'random-setup' }, '', '?screen=random-setup');
     }
-    // التعديل هنا: إخفاء جميع الشاشات الأخرى لضمان عدم التداخل
     document.getElementById('home-screen').style.display = 'none';
     document.getElementById('subject-screen').style.display = 'none';
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'none';
     
-    // إظهار شاشة الإعداد العشوائي فقط
     document.getElementById('random-setup-screen').style.display = 'block';
     document.getElementById('main-title').innerText = "الاختبار العشوائي";
     
@@ -1087,7 +1166,7 @@ function loadLecturesForRandom() {
         div.style.gap = '8px';
         
         div.innerHTML = `
-            <input type="checkbox" id="lec-chk-${idx}" value="${lec}" checked>
+            <input type="checkbox" id="lec-chk-${idx}" value="${escapeHtml(lec)}" checked>
             <label for="lec-chk-${idx}" style="color: var(--text-body); cursor: pointer; user-select: none;">${escapeHtml(lec)}</label>
         `;
         container.appendChild(div);
@@ -1113,7 +1192,6 @@ async function startGeneratedRandomExam() {
     try {
         for (let i = 0; i < selectedLectures.length; i++) {
             const lec = selectedLectures[i];
-            // التعديل هنا: تشفير الرابط لكي يتجاهل مشكلة علامة &
             const response = await fetch(`${encodeURIComponent(subject)}/${encodeURIComponent(lec)}.json`);
             let lecQs = await response.json();
             
@@ -1148,7 +1226,6 @@ async function startGeneratedRandomExam() {
         currentSubject = subject;
         currentQuiz = "Random Exam";
 
-        // التعديل هنا: إضافة الاختبار العشوائي لسجل المتصفح
         history.pushState({ screen: 'random-quiz' }, '', '?screen=random-quiz');
 
         document.getElementById('random-setup-screen').style.display = 'none';
@@ -1236,30 +1313,45 @@ async function renderSubjectScreen(subject) {
         return;
     }
 
-    const dynamicCache = await caches.open('mcq-cache-v3');
+    let dynamicCache = null;
+    if ('caches' in window) {
+        try {
+            dynamicCache = await caches.open(CACHE_NAME);
+        } catch (e) {}
+    }
 
     for (const file of quizzes) {
         const item = document.createElement('div');
         item.className = 'list-item';
         
         const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
-        const cachedResponse = await dynamicCache.match(fileUrl);
-        const isDownloaded = cachedResponse && cachedResponse.ok;
+        let isDownloaded = false;
+        if (dynamicCache) {
+            try {
+                const cachedResponse = await dynamicCache.match(fileUrl);
+                isDownloaded = Boolean(cachedResponse && cachedResponse.ok);
+            } catch (e) {}
+        }
         
         const safeId = file.replace(/[^a-zA-Z0-9]/g, '');
         
         item.innerHTML = `
-            <button class="main-btn bidi-auto" onclick="loadQuiz('${subject}', '${file}')">
+            <button class="main-btn bidi-auto">
                 <div class="title-group">
                     <div class="subject-emoji">📝</div>
                     <div class="folder-text">${escapeHtml(file)}</div>
                 </div>
             </button>
-            <button class="share-btn" id="dl-btn-${safeId}" onclick="downloadSpecificFile('${subject}', '${file}')" style="color: ${isDownloaded ? 'var(--success-text)' : 'inherit'}">
+            <button class="share-btn dl-action-btn" id="dl-btn-${safeId}" style="color: ${isDownloaded ? 'var(--success-text)' : 'inherit'}">
                 ${isDownloaded ? '✅' : '⬇️'}
             </button>
-            <button class="share-btn" onclick="shareLink('${subject}', '${file}')">🔗 Share</button>
+            <button class="share-btn share-action-btn">🔗 Share</button>
         `;
+
+        item.querySelector('.main-btn').addEventListener('click', () => loadQuiz(subject, file));
+        item.querySelector('.dl-action-btn').addEventListener('click', () => downloadSpecificFile(subject, file));
+        item.querySelector('.share-action-btn').addEventListener('click', () => shareLink(subject, file));
+
         filesList.appendChild(item);
     }
 }
@@ -1267,7 +1359,7 @@ async function renderSubjectScreen(subject) {
 async function downloadSpecificFile(subject, file) {
     const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
     try {
-        const cache = await caches.open('mcq-cache-v3');
+        const cache = await caches.open(CACHE_NAME);
         const response = await fetch(fileUrl);
         if (response.ok) {
             await cache.put(fileUrl, response);
@@ -1283,28 +1375,10 @@ async function downloadSpecificFile(subject, file) {
     }
 }
 
-
-function saveQuizProgress() {
-    const state = {
-        subject: currentSubject,
-        quiz: currentQuiz,
-        userAnswers,
-        isMarked,
-        currentPtr,
-        activeIndices,
-        questions
-    };
-    localStorage.setItem('saved_quiz_state', JSON.stringify(state));
-}
-
 function openSubject(subject) {
-    // إضافة الرابط لسجل المتصفح (لكي يعمل زر الرجوع) بدون إعادة تحميل الصفحة
     history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
-    
-    // تشغيل واجهة المادة مباشرة
     renderSubjectScreen(subject);
 }
-    
 
 function shuffleOptions(q) {
     let options = q.o.map((opt, index) => ({ text: opt, isCorrect: index === q.a }));
@@ -1317,17 +1391,14 @@ function shuffleOptions(q) {
 }
 
 function loadQuiz(subject, quiz) {
-    const savedStateRaw = localStorage.getItem('saved_quiz_state');
-    if (savedStateRaw) {
-        const state = JSON.parse(savedStateRaw);
-        if (state.subject === subject && state.quiz === quiz) {
-            if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
-                restoreQuizState(state);
-                history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
-                return;
-            } else {
-                localStorage.removeItem('saved_quiz_state');
-            }
+    const savedState = getSavedQuizState(subject, quiz);
+    if (savedState && savedState.questions && savedState.questions.length > 0) {
+        if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
+            history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+            restoreQuizState(savedState);
+            return;
+        } else {
+            removeSavedQuizState(subject, quiz);
         }
     }
     history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
@@ -1353,12 +1424,27 @@ function restoreQuizState(state) {
 
     renderNav();
     renderQuestion();
+    saveQuizProgress();
 }
 
 async function renderQuizScreen(subject, quiz, revertOnError = false) {
     try {
-        // التعديل هنا: تشفير الرابط لمطابقة الموجود في الكاش وتفادي مشكلة &
-        const response = await fetch(`${encodeURIComponent(subject)}/${encodeURIComponent(quiz)}.json`);
+        const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(quiz)}.json`;
+        let response = null;
+
+        try {
+            response = await fetch(fileUrl);
+        } catch (fetchErr) {
+            if ('caches' in window) {
+                const cache = await caches.open(CACHE_NAME);
+                response = await cache.match(fileUrl);
+            }
+        }
+
+        if (!response || !response.ok) {
+            throw new Error("Quiz file not available");
+        }
+
         let rawQuestions = await response.json();
         
         rawQuestions.forEach(q => {
@@ -1400,11 +1486,16 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
         renderQuestion();
         saveQuizProgress();
     } catch (e) {
-        alert("Error loading quiz questions. Make sure the JSON file exists.");
+        // في حال انقطاع الإنترنت وتعذر الجلب، نفحص إن كان محفوظاً في localStorage كخط دفاع أخير
+        const backupState = getSavedQuizState(subject, quiz);
+        if (backupState && backupState.questions && backupState.questions.length > 0) {
+            restoreQuizState(backupState);
+            return;
+        }
+        alert("تعذر تحميل أسئلة الاختبار. تأكد من اتصالك بالإنترنت أو تحميل المحاضرة مسبقاً.");
         if (revertOnError) history.back();
     }
 }
-
 
 function renderNav() {
     const navContainer = document.getElementById('nav-container');
@@ -1432,27 +1523,26 @@ function renderNav() {
 }
 
 async function downloadAllFilesAutomatically() {
+    if (!('caches' in window)) return;
     try {
-        const cache = await caches.open('mcq-cache-v3'); // استخدام نفس الكاش الموحد
+        const cache = await caches.open(CACHE_NAME);
         for (const subject in siteData) {
             const quizzes = siteData[subject] || [];
             for (const file of quizzes) {
                 const fileUrl = `${encodeURIComponent(subject)}/${encodeURIComponent(file)}.json`;
-                
-                // التحقق مما إذا كان الملف موجوداً مسبقاً لتجنب إعادة التحميل واستهلاك الباقة
                 const cachedResponse = await cache.match(fileUrl);
                 if (!cachedResponse) {
-                    // إذا لم يكن موجوداً، قم بتحميله وحفظه
-                    const response = await fetch(fileUrl);
-                    if (response.ok) {
-                        await cache.put(fileUrl, response);
-                    }
+                    try {
+                        const response = await fetch(fileUrl);
+                        if (response && response.ok) {
+                            await cache.put(fileUrl, response);
+                        }
+                    } catch (innerErr) {}
                 }
             }
         }
-        console.log("تم التأكد من تحميل جميع الملفات للأوفلاين.");
     } catch (e) {
-        console.log("تعذر فحص جميع الملفات، ربما لا يوجد اتصال بالإنترنت حالياً.");
+        console.log("تعذر فحص جميع الملفات في الوضع الحالي.");
     }
 }
     
@@ -1539,7 +1629,7 @@ window.showResults = function() {
         if (!confirm(`You have ${missed.length} unanswered questions. Are you sure you want to submit?`)) return;
     }
 
-    localStorage.removeItem('saved_quiz_state');
+    removeSavedQuizState(currentSubject, currentQuiz);
 
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'block';
