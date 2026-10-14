@@ -1545,6 +1545,28 @@ async function downloadAllFilesAutomatically() {
         console.log("تعذر فحص جميع الملفات في الوضع الحالي.");
     }
 }
+(function disableBrowserTranslation() {
+    // 1. إضافة خصائص منع الترجمة للوسم الرئيسي
+    const htmlEl = document.documentElement;
+    htmlEl.setAttribute('translate', 'no');
+    htmlEl.classList.add('notranslate');
+
+    // 2. إضافة وسم meta الخاص بـ Google Translate إذا لم يكن موجوداً
+    if (!document.querySelector('meta[name="google"][content="notranslate"]')) {
+        const meta = document.createElement('meta');
+        meta.name = 'google';
+        meta.content = 'notranslate';
+        document.head.appendChild(meta);
+    }
+
+    // 3. تطبيق المنع على جسم الصفحة عند اكتمال التحميل
+    window.addEventListener('DOMContentLoaded', () => {
+        if (document.body) {
+            document.body.setAttribute('translate', 'no');
+            document.body.classList.add('notranslate');
+        }
+    });
+})();
     
 function renderQuestion() {
     const qContainer = document.getElementById('question-area');
