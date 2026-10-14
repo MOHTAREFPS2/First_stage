@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is defined as the structural and functional unit of any tissue?",
+    "o": [
+      "Organelle",
+      "Cell",
+      "Nucleus",
+      "Cytoskeleton"
+    ],
+    "a": 1,
+    "e": "The cell is defined as the structural and functional unit of any tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified as a non-membranous organelle that contains no enzymes?",
+    "o": [
+      "Peroxisome",
+      "Lysosome",
+      "Ribosome",
+      "Endosome"
+    ],
+    "a": 2,
+    "e": "Non-membranous organelles (which contain no enzymes) include ribosomes, centrioles, microtubules, and filaments."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following distinguishes prokaryotic cells (such as bacteria) from eukaryotic cells?",
+    "o": [
+      "Presence of mitochondria",
+      "Lack of a nuclear envelope",
+      "Absence of ribosomes",
+      "Presence of a Golgi apparatus"
+    ],
+    "a": 1,
+    "e": "Prokaryotic cells, such as bacteria, lack a nuclear envelope, whereas eukaryotic cells have a nucleus covered by a nuclear envelope separating DNA from the cytoplasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate thickness of the cell membrane, making it difficult to be seen by a light microscope?",
+    "o": [
+      "8-10 nm",
+      "15 nm",
+      "25 nm",
+      "50-60 nm"
+    ],
+    "a": 0,
+    "e": "The cell membrane is very thin (8-10 nm), making it difficult to be seen under a light microscope."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which stains can be used to visualize the cell membrane under a light microscope due to accumulation in the cell coat?",
+    "o": [
+      "H&E and Sudan III",
+      "Silver (Ag) or PAS stains",
+      "Janus green and Iron hematoxylin",
+      "Osmium and Giemsa"
+    ],
+    "a": 1,
+    "e": "The cell membrane may be seen under a light microscope when stained with silver (Ag) or PAS stains due to the accumulation of stain in the cell coat."
+  },
+  {
+    "t": "MCQ",
+    "q": "Under the electron microscope, the trilaminar appearance of the cell membrane is due to the deposition of osmium on which part of the phospholipid molecules?",
+    "o": [
+      "Hydrophobic tails",
+      "Cholesterol rings",
+      "Hydrophilic heads",
+      "Glycolipid chains"
+    ],
+    "a": 2,
+    "e": "The trilaminar appearance is due to the deposition of osmium on the hydrophilic (polar, charged) heads of the phospholipid molecules."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary role of cholesterol in the molecular structure of the cell membrane?",
+    "o": [
+      "Forming ion channels for passive transport",
+      "Supporting the cytoskeleton directly",
+      "Acting as cell surface receptors for immunity",
+      "Maintaining stability and rigidity by restricting phospholipid movement"
+    ],
+    "a": 3,
+    "e": "Cholesterol is present between phospholipid tails to maintain the stability and rigidity of the cell membrane by restricting the movement of phospholipid molecules and keeping them packed together."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a characteristic of peripheral (extrinsic) membrane proteins?",
+    "o": [
+      "They are deeply embedded in the lipid bilayer",
+      "They act as ion pumps for active transport",
+      "They are loosely attached, totally hydrophilic, and support the cytoskeleton",
+      "They span across the entire membrane from one side to the other"
+    ],
+    "a": 2,
+    "e": "Peripheral proteins are loosely attached, totally hydrophilic (lack a non-polar portion) on both surfaces of the cell membrane, and play a role in supporting the cytoskeleton."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a function of the cell coat (Glycocalyx)?",
+    "o": [
+      "Cell immunity, adhesion, and recognition",
+      "Sharing in the formation of the basement membrane",
+      "Cell protection",
+      "Aerobic respiration and ATP production"
+    ],
+    "a": 3,
+    "e": "The functions of the cell coat include acting as receptors (for cell immunity, cell adhesion, cell recognition), cell protection, and sharing in the formation of the basement membrane."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is glucose transported into the cell across the plasma membrane?",
+    "o": [
+      "Simple diffusion",
+      "Facilitated diffusion",
+      "Active transport using ATP",
+      "Pinocytosis"
+    ],
+    "a": 1,
+    "e": "Glucose transport is an example of facilitated diffusion, where substances move with the concentration gradient without energy consumption but require a carrier or channel."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the Na+/K+ pump (active transport), how are the ions moved across the cell membrane?",
+    "o": [
+      "Both Na+ and K+ are pumped outside the cell",
+      "Na+ is picked up into the cytoplasm and K+ is pumped outside",
+      "Na+ is pumped outside the cell whereas K+ is picked up into the cytoplasm",
+      "Both Na+ and K+ diffuse passively with their concentration gradients"
+    ],
+    "a": 2,
+    "e": "In the Na+/K+ pump, Na+ is pumped outside the cell whereas K+ is picked up into the cytoplasm against the concentration gradient using energy."
+  },
+  {
+    "t": "MCQ",
+    "q": "During receptor-mediated endocytosis, the cytoplasmic surface of the pit and resulting vesicle is coated by which protein?",
+    "o": [
+      "Actin",
+      "Tubulin",
+      "Clathrin",
+      "Desmin"
+    ],
+    "a": 2,
+    "e": "In receptor-mediated endocytosis, the cytoplasmic surface of the vesicle is coated by clathrin protein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an example of receptor-mediated endocytosis for transporting large molecules across the cell?",
+    "o": [
+      "Engulfing of bacteria by neutrophils",
+      "Uptake of extracellular fluid (ECF)",
+      "Transport of IgA",
+      "Simple diffusion of dissolved gases"
+    ],
+    "a": 2,
+    "e": "Functions of receptor-mediated endocytosis include nutritional uptake (iron), transport of large molecules across the cell (such as IgA), uptake of GH, and host defense."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the underlying cellular defect in Type II diabetes mellitus mentioned in the lecture?",
+    "o": [
+      "Immature smooth endoplasmic reticulum",
+      "Deficiency of lysosomal hydrolytic enzymes",
+      "Cell receptors become desensitized to insulin",
+      "Mitochondrial DNA mutation"
+    ],
+    "a": 2,
+    "e": "In type II diabetes mellitus, the cell receptors become desensitized to insulin."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate life span of mitochondria?",
+    "o": [
+      "2 days",
+      "10 days",
+      "30 days",
+      "120 days"
+    ],
+    "a": 1,
+    "e": "The life span of mitochondria is about 10 days."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do mitochondria preferentially accumulate in ion-transporting cells such as kidney tubules?",
+    "o": [
+      "Apical cytoplasm",
+      "Basal cytoplasm",
+      "Perinuclear region",
+      "Inside the nucleus"
+    ],
+    "a": 1,
+    "e": "Mitochondria accumulate at sites of high energy requirements: apical in ciliated cells, and basal in ion-transporting cells such as in kidney tubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do mitochondria appear under the light microscope when stained with Janus green and Iron Hematoxylin (HX), respectively?",
+    "o": [
+      "Purple and orange",
+      "Green and dark blue",
+      "Dark brown and pale unstained",
+      "Red and yellow"
+    ],
+    "a": 1,
+    "e": "By special stain, mitochondria appear dark blue with Iron HX and green with Janus green."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do mitochondria appear as acidophilic structures in routine H&E staining?",
+    "o": [
+      "Due to a high content of phosphate groups in RNA",
+      "Due to a large number of basic proteins",
+      "Due to accumulation of glycogen granules",
+      "Due to lipid bilayer phospholipids"
+    ],
+    "a": 1,
+    "e": "Mitochondria appear as acidophilic structures under the light microscope because they contain a large number of basic proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is found inside the mitochondrial matrix?",
+    "o": [
+      "Hydrolytic enzymes such as acid phosphatase",
+      "Enzymes of the citric acid cycle (Krebs), circular DNA, and Ca++ rich granules",
+      "Clathrin-coated vesicles and transfer vesicles",
+      "Microtubule triplets and dynein arms"
+    ],
+    "a": 1,
+    "e": "The mitochondrial matrix is composed of enzymes of the citric acid cycle (Krebs), oxidative fatty acid enzymes, a circular molecule of DNA, and electron-dense granules rich in Ca++ that act as catalysts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Mitochondrial deficiency primarily results in dysfunction of which systems?",
+    "o": [
+      "Hepatic and renal systems",
+      "Muscular and nervous systems",
+      "Immune and endocrine systems",
+      "Respiratory and digestive systems"
+    ],
+    "a": 1,
+    "e": "Clinically, mitochondrial deficiency results in muscular and nervous dysfunction."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does an abundance of Rough Endoplasmic Reticulum (rER) affect the staining of a cell under the light microscope?",
+    "o": [
+      "It causes localized basophilia",
+      "It causes diffuse acidophilia",
+      "It appears as a pale unstained area",
+      "It stains orange with Sudan III"
+    ],
+    "a": 0,
+    "e": "Under LM, rER causes localized basophilia when abundant (due to attached ribosomes), whereas abundant sER may cause acidophilia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a function of the Smooth Endoplasmic Reticulum (sER)?",
+    "o": [
+      "Synthesis of secretory proteins",
+      "Sulfation and glycosylation of proteins",
+      "Lipid synthesis, glycogen storage, detoxification, and Ca++ storage/pump",
+      "Degradation of old non-functional organelles"
+    ],
+    "a": 2,
+    "e": "The functions of sER include lipid synthesis, synthesis and storage of glycogen, detoxification, and Ca++ storage and pumping."
+  },
+  {
+    "t": "MCQ",
+    "q": "Neonatal jaundice occurs due to the immaturity of which cellular organelle, leading to the accumulation of bilirubin?",
+    "o": [
+      "Rough endoplasmic reticulum",
+      "Golgi apparatus",
+      "Smooth endoplasmic reticulum",
+      "Peroxisomes"
+    ],
+    "a": 2,
+    "e": "Neonatal jaundice occurs due to immature sER, which leads to the accumulation of bilirubin and other pigments."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the Golgi apparatus typically located in nerve cells?",
+    "o": [
+      "Supranuclear",
+      "Basal",
+      "Perinuclear",
+      "Peripheral under the cell membrane"
+    ],
+    "a": 2,
+    "e": "The Golgi apparatus is supranuclear in secretory cells (like serous acini of the pancreas) and perinuclear in nerve cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the 'negative Golgi image' seen under a light microscope?",
+    "o": [
+      "A dark brown network stained with silver",
+      "A pale unstained area near the nucleus in protein-forming cells with deep basophilic cytoplasm",
+      "An empty regular space left by dissolved lipids",
+      "A shrunk, darkly stained nucleus in dying cells"
+    ],
+    "a": 1,
+    "e": "In H&E stained protein-forming cells (like plasma cells and osteoblasts) with deep basophilic cytoplasm, the Golgi apparatus appears as a pale unstained area near the nucleus called the negative Golgi image."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organelle is responsible for the chemical modification of proteins by glycosylation and sulfation, as well as sorting and packaging them?",
+    "o": [
+      "Rough endoplasmic reticulum",
+      "Lysosome",
+      "Golgi apparatus",
+      "Ribosome"
+    ],
+    "a": 2,
+    "e": "The Golgi apparatus functions in the chemical modification of proteins (glycosylation and sulfation), concentration, storage, sorting, packaging, and discharge of secretory products."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following cells completely lacks lysosomes?",
+    "o": [
+      "Macrophages",
+      "Neutrophils",
+      "Red blood cells (RBCs)",
+      "Hepatocytes (liver cells)"
+    ],
+    "a": 2,
+    "e": "Lysosomes are present in all cells except red blood cells (RBCs)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How can lysosomes be specifically detected under the light microscope?",
+    "o": [
+      "Using routine H&E staining",
+      "By histochemical methods detecting acid phosphatase enzyme",
+      "By histochemical reaction for catalase enzyme",
+      "Using PAS stain to detect purple granules"
+    ],
+    "a": 1,
+    "e": "Lysosomes cannot be seen in H&E sections; they are visualized under LM by histochemical methods that detect enzymes inside them, such as acid phosphatase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organelle is responsible for the activation of prohormones into hormones (such as thyroid hormone) and postmortem autolysis?",
+    "o": [
+      "Peroxisome",
+      "Lysosome",
+      "Smooth endoplasmic reticulum",
+      "Golgi apparatus"
+    ],
+    "a": 1,
+    "e": "Functions of lysosomes include intracytoplasmic digestion, degradation of old organelles, postmortem autolysis, and activation of some hormones (such as thyroid) from prohormones."
+  },
+  {
+    "t": "MCQ",
+    "q": "Glycogen storage diseases result from a deficiency of enzymes in which organelle?",
+    "o": [
+      "Mitochondria",
+      "Peroxisomes",
+      "Lysosomes",
+      "Smooth endoplasmic reticulum"
+    ],
+    "a": 2,
+    "e": "Glycogen storage diseases (growth abnormalities) are caused by a deficiency of lysosomal enzymes, leading to the accumulation of undigested substances within cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzymes are characteristic of peroxisomes (microbodies)?",
+    "o": [
+      "Phospholipase and protease",
+      "Amino acid oxidase and catalase",
+      "Citric acid cycle (Krebs) enzymes",
+      "Acid phosphatase and sulfatase"
+    ],
+    "a": 1,
+    "e": "Peroxisomes (microbodies) are membranous organelles that contain oxidative enzymes such as amino acid oxidase and catalase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do abundant ribosomes cause cytoplasmic basophilia?",
+    "o": [
+      "Due to basic proteins in their subunits",
+      "Due to the phosphate group of RNA",
+      "Due to attached carbohydrate chains",
+      "Due to high calcium concentration"
+    ],
+    "a": 1,
+    "e": "When abundant, ribosomes cause cytoplasmic basophilia due to the phosphate group of RNA."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the diameter and protein subunit of microtubules?",
+    "o": [
+      "6 nm wide, made of actin",
+      "10 nm wide, made of keratin",
+      "15 nm wide, made of myosin",
+      "25 nm wide, made of tubulin"
+    ],
+    "a": 3,
+    "e": "Microtubules are the largest hollow tubes of the cytoskeleton, measuring about 25 nm wide, and are made of tubulin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cytoskeletal component has a diameter of about 6 nm and is found in the cell cortex and the core of microvilli?",
+    "o": [
+      "Microtubules",
+      "Microfilaments (actin)",
+      "Intermediate filaments",
+      "Thick filaments (myosin)"
+    ],
+    "a": 1,
+    "e": "Microfilaments (actin) are the thinnest fibers (about 6 nm wide) and form a network under the cell membrane (cell cortex), in the core of microvilli, and in muscles."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of intermediate filament is specifically found in striated muscle cells?",
+    "o": [
+      "Keratin",
+      "Vimentin",
+      "Desmin",
+      "Neurofilaments"
+    ],
+    "a": 2,
+    "e": "Desmin is the intermediate filament found in striated muscle cells (whereas keratin is in epithelial cells, and vimentin is in CT fibroblasts and vascular smooth muscle)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which filaments have a diameter of 15 nm and are an actin-binding protein in muscle, but are NOT considered part of the cytoskeleton?",
+    "o": [
+      "Thick filaments (myosin)",
+      "Glial filaments",
+      "Vimentin filaments",
+      "Nuclear lamina"
+    ],
+    "a": 0,
+    "e": "Thick filaments (myosin) are 15 nm wide, act as an actin-binding protein in muscle, and are not involved in the cytoskeleton."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many microtubules in total make up the wall of a single centriole cylinder?",
+    "o": [
+      "18 microtubules (9 doublets)",
+      "20 microtubules (9 doublets + 2 singlets)",
+      "27 microtubules (9 triplets)",
+      "54 microtubules (18 triplets)"
+    ],
+    "a": 2,
+    "e": "The wall of each centriole cylinder is formed of 9 bundles of microtubules, with each bundle formed of 3 microtubules (triplets), totaling 9 x 3 = 27 microtubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the arrangement of microtubules in the shaft (axoneme) of cilia and flagella?",
+    "o": [
+      "9 peripheral triplets with no central microtubules (27 MTs)",
+      "9 peripheral doublets and 2 central singlets (20 MTs)",
+      "9 peripheral singlets and 2 central doublets (13 MTs)",
+      "8 peripheral doublets and 4 central singlets (20 MTs)"
+    ],
+    "a": 1,
+    "e": "The shaft of cilia (and flagella) is formed of 9 peripheral doublets in addition to 2 singlets in the center, totaling 20 microtubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do glycogen granules appear under the light microscope when stained with PAS stain?",
+    "o": [
+      "Irregular unstained vacuoles",
+      "Orange globules",
+      "Purple granules",
+      "Dark blue filaments"
+    ],
+    "a": 2,
+    "e": "Glycogen granules are not stained in H&E (appearing as irregular vacuoles), but in PAS stain they appear as purple granules."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do fat (lipid) inclusions appear when stained with Sudan III stain?",
+    "o": [
+      "Empty regular spaces",
+      "Purple granules",
+      "Dark brown network",
+      "Orange"
+    ],
+    "a": 3,
+    "e": "In H&E, fat appears as empty regular spaces, whereas in Sudan III stain, fat appears orange."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an exogenous pigment taken into the body from outside?",
+    "o": [
+      "Hemosiderin",
+      "Lipofuscin",
+      "Carotene",
+      "Melanin"
+    ],
+    "a": 2,
+    "e": "Exogenous pigments taken from outside include carotene pigment, carbon and dust particles, tattoo marks, and minerals like lead."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which endogenous pigment is a waste product that accumulates with age in nerve cells, cardiac muscles, and the liver?",
+    "o": [
+      "Bilirubin",
+      "Lipofuscin",
+      "Myoglobin",
+      "Hemosiderin"
+    ],
+    "a": 1,
+    "e": "Lipofuscin is an endogenous pigment representing waste products that accumulate with age in nerve cells, cardiac muscles, and the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following endogenous pigments are specifically noted as iron-containing pigments?",
+    "o": [
+      "Melanin and lipofuscin",
+      "Bilirubin and carotene",
+      "Hemosiderin and hemoglobin",
+      "Myoglobin and melanin"
+    ],
+    "a": 2,
+    "e": "Hemosiderin and hemoglobin are specifically classified as iron-containing endogenous pigments."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following human cells or structures lack a nucleus?",
+    "o": [
+      "Liver cells and skeletal muscle cells",
+      "Red blood cells (RBCs) and platelets",
+      "Osteoblasts and plasma cells",
+      "Macrophages and neutrophils"
+    ],
+    "a": 1,
+    "e": "The nucleus is present in all cells except red blood cells (RBCs) and platelets."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the nuclear membrane appear as a basophilic line under the light microscope?",
+    "o": [
+      "Due to lipid bilayers in the perinuclear space",
+      "Due to chromatin on its inner side and ribosomes on its outer side",
+      "Due to high concentrations of basic histone proteins",
+      "Due to nuclear pores filled with acid phosphatase"
+    ],
+    "a": 1,
+    "e": "Under LM, the nuclear membrane appears as a basophilic line due to chromatin on its inner side and ribosomes on its outer side."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the basic structural unit of chromatin?",
+    "o": [
+      "Ribonucleoprotein",
+      "Nucleolus",
+      "Nucleosome",
+      "Centrosome"
+    ],
+    "a": 2,
+    "e": "The nucleosome is the basic structural unit of chromatin, formed of 4 types of histone proteins with a DNA molecule wrapped around them."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following correctly describes Euchromatin?",
+    "o": [
+      "Coiled filaments containing inactive genes, appearing as coarse basophilic granules",
+      "Extended filaments containing active genes, appearing electron-lucent under EM",
+      "Darkly stained chromatin that makes the nucleus appear dark under LM",
+      "Electron-dense granules under EM that do not direct protein synthesis"
+    ],
+    "a": 1,
+    "e": "Euchromatin consists of extended filaments containing active genes that direct protein synthesis; it is not seen under LM (giving a pale nucleus) and appears electron-lucent under EM."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of the nucleolus?",
+    "o": [
+      "Replication of mitochondrial DNA",
+      "Formation of ribosomal RNA (rRNA) and ribosomal subunits",
+      "Degradation of damaged nuclear proteins",
+      "Synthesis of steroid hormones and lipids"
+    ],
+    "a": 1,
+    "e": "The function of the nucleolus is the formation of ribosomal RNA (rRNA) and ribosomal subunits (rRNA + proteins), which pass through nuclear pores to the cytoplasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which nuclear change indicating cell death is characterized by the disintegration of the nucleus into tiny fragments?",
+    "o": [
+      "Pyknosis",
+      "Karyorrhexis",
+      "Karyolysis",
+      "Pinocytosis"
+    ],
+    "a": 1,
+    "e": "Karyorrhexis is the disintegration of the nucleus into tiny fragments (whereas pyknosis is shrinkage, and karyolysis is dissolution/disappearance of the nucleus)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is TRUE regarding apoptosis?",
+    "o": [
+      "It is accompanied by severe local inflammation",
+      "It only occurs after death (postmortem autolysis)",
+      "It is programmed single-cell death that protects against cancer and is not associated with inflammation",
+      "The nucleus swells and bursts without undergoing pyknosis or karyorrhexis"
+    ],
+    "a": 2,
+    "e": "Apoptosis is programmed single-cell death occurring in living tissues (e.g., embryo, thymus), is not associated with inflammation, and acts as a protective mechanism against cancer."
+  }
+]

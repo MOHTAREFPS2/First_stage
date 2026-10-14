@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The cell is defined as the structural and functional unit of any tissue.",
+    "a": true,
+    "e": "True. The cell is the basic structural and functional unit of any tissue."
+  },
+  {
+    "t": "TF",
+    "q": "The cytosol (cytoplasmic matrix) is a colloidal solution composed of soluble proteins, amino acids, enzymes, carbohydrates, minerals, ions, and water.",
+    "a": true,
+    "e": "True. All these components make up the colloidal solution of the cytosol."
+  },
+  {
+    "t": "TF",
+    "q": "Peroxisomes and lysosomes are classified as non-membranous organelles.",
+    "a": false,
+    "e": "False. Peroxisomes and lysosomes are membranous organelles; non-membranous organelles include ribosomes, centrioles, microtubules, and filaments."
+  },
+  {
+    "t": "TF",
+    "q": "Prokaryotic cells, such as bacteria, have a nuclear envelope separating DNA from the cytoplasm.",
+    "a": false,
+    "e": "False. Prokaryotic cells lack a nuclear envelope, whereas eukaryotic cells have a nucleus covered by a nuclear envelope."
+  },
+  {
+    "t": "TF",
+    "q": "The cell membrane is easily seen under a light microscope because it is very thick.",
+    "a": false,
+    "e": "False. The cell membrane is difficult to be seen under a light microscope because it is very thin (8-10 nm)."
+  },
+  {
+    "t": "TF",
+    "q": "Under the electron microscope, the trilaminar appearance of the cell membrane is due to the deposition of osmium on the hydrophilic heads of phospholipid molecules.",
+    "a": true,
+    "e": "True. Osmium deposits on the hydrophilic heads, creating two dark (electron-dense) lines separated by a light (electron-lucent) layer."
+  },
+  {
+    "t": "TF",
+    "q": "In the phospholipid bilayer of the cell membrane, the hydrophobic tails are polar and directed toward the aqueous solution.",
+    "a": false,
+    "e": "False. The hydrophobic tails are non-polar (non-charged) and directed inward away from the aqueous solution, while the hydrophilic heads are polar and directed toward the aqueous solution."
+  },
+  {
+    "t": "TF",
+    "q": "Cholesterol molecules are present between phospholipid tails on both sides of the cell membrane to maintain its stability and rigidity.",
+    "a": true,
+    "e": "True. Cholesterol restricts the movement of phospholipid molecules and keeps them packed together."
+  },
+  {
+    "t": "TF",
+    "q": "Peripheral (extrinsic) proteins are deeply embedded in the lipid bilayer and act as ion channels and pumps.",
+    "a": false,
+    "e": "False. Integral (intrinsic/transmembrane) proteins are embedded in the bilayer and act as channels and pumps, whereas peripheral proteins are loosely attached and support the cytoskeleton."
+  },
+  {
+    "t": "TF",
+    "q": "The cell coat (glycocalyx) is a fuzzy layer found only on the outer surface of the cell membrane and is PAS positive under the light microscope.",
+    "a": true,
+    "e": "True. The cell coat consists of glycolipids and glycoproteins on the outer surface, appearing PAS positive under LM and as a fuzzy layer under EM."
+  },
+  {
+    "t": "TF",
+    "q": "The cell coat (glycocalyx) plays an important role in cell immunity, cell adhesion, cell recognition, and shares in the formation of the basement membrane.",
+    "a": true,
+    "e": "True. These are the primary functions of the carbohydrate cell coat."
+  },
+  {
+    "t": "TF",
+    "q": "Facilitated diffusion, such as glucose transport, requires energy (ATP) to move substances against their concentration gradient.",
+    "a": false,
+    "e": "False. Facilitated diffusion is a form of passive transport that moves substances with the concentration gradient without energy consumption, using carriers or channels."
+  },
+  {
+    "t": "TF",
+    "q": "In the Na+/K+ active transport pump, sodium (Na+) is pumped outside the cell whereas potassium (K+) is picked up into the cytoplasm.",
+    "a": true,
+    "e": "True. This active transport process uses energy against the concentration gradient for depolarization and spread of nerve impulses."
+  },
+  {
+    "t": "TF",
+    "q": "Pinocytosis (cell drinking) is the process by which neutrophils and monocytes engulf solid particles like bacteria to form phagosomes.",
+    "a": false,
+    "e": "False. Engulfing solid particles like bacteria is phagocytosis (cell eating); pinocytosis is the engulfing of fluids (such as ECF) to form pinocytic vesicles."
+  },
+  {
+    "t": "TF",
+    "q": "In receptor-mediated endocytosis, the cytoplasmic surface of the vesicle is coated by clathrin protein.",
+    "a": true,
+    "e": "True. Hormones or substances bind to receptors in pits to form coated vesicles lined on the cytoplasmic side by clathrin."
+  },
+  {
+    "t": "TF",
+    "q": "In Type II diabetes mellitus, the cell receptors become desensitized to insulin.",
+    "a": true,
+    "e": "True. Desensitization of insulin receptors is the key clinical feature of Type II diabetes mellitus mentioned in the lecture."
+  },
+  {
+    "t": "TF",
+    "q": "Mitochondria have a life span of about 10 days and can divide by simple division because they possess their own DNA.",
+    "a": true,
+    "e": "True. Mitochondria have a circular molecule of DNA and divide by simple division, with a life span of about 10 days."
+  },
+  {
+    "t": "TF",
+    "q": "Mitochondria are abundant in lymphocytes and very few in liver and muscle cells.",
+    "a": false,
+    "e": "False. Mitochondria are more numerous in highly active cells like muscle and liver cells, and few in lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "In routine H&E staining, mitochondria appear as basophilic structures due to their high RNA content.",
+    "a": false,
+    "e": "False. Mitochondria appear as acidophilic structures due to their large number of basic proteins."
+  },
+  {
+    "t": "TF",
+    "q": "With special stains, mitochondria appear dark blue with Iron Hematoxylin (HX) and green with Janus green.",
+    "a": true,
+    "e": "True. Mitochondria can also be stained with silver stain and seen moving in living cells using a phase-contrast microscope."
+  },
+  {
+    "t": "TF",
+    "q": "The outer membrane of the mitochondrion projects into the matrix to form shelf-like folds called cristae.",
+    "a": false,
+    "e": "False. The outer membrane is smooth, while the inner membrane is rough, less permeable, and projects into the matrix to form cristae."
+  },
+  {
+    "t": "TF",
+    "q": "Mitochondrial deficiency clinically results in muscular and nervous dysfunction.",
+    "a": true,
+    "e": "True. Because muscle and nerve tissues have high energy needs, mitochondrial deficiency leads to muscular and nervous dysfunction."
+  },
+  {
+    "t": "TF",
+    "q": "Rough endoplasmic reticulum (rER) is abundant in protein-forming cells such as plasma cells, fibroblasts, and osteoblasts, causing localized cytoplasmic basophilia.",
+    "a": true,
+    "e": "True. The attached ribosomes on rER cause localized basophilia in protein-synthesizing cells."
+  },
+  {
+    "t": "TF",
+    "q": "Smooth endoplasmic reticulum (sER) consists of parallel flattened cisternae studded with ribosomes.",
+    "a": false,
+    "e": "False. Smooth ER consists of irregular branching and anastomosing tubules with no attached ribosomes."
+  },
+  {
+    "t": "TF",
+    "q": "Functions of the smooth endoplasmic reticulum (sER) include lipid synthesis, synthesis and storage of glycogen, detoxification, and calcium storage and pumping.",
+    "a": true,
+    "e": "True. These are the primary functions of the sER."
+  },
+  {
+    "t": "TF",
+    "q": "Neonatal jaundice occurs due to an immature Golgi apparatus, leading to the accumulation of bilirubin.",
+    "a": false,
+    "e": "False. Neonatal jaundice occurs due to an immature smooth endoplasmic reticulum (sER), which leads to the accumulation of bilirubin and other pigments."
+  },
+  {
+    "t": "TF",
+    "q": "The Golgi apparatus is located supranuclearly in secretory cells like pancreatic serous acini, and perinuclearly in nerve cells.",
+    "a": true,
+    "e": "True. Its site varies according to the cell type, being supranuclear in secretory acinar cells and perinuclear in nerve cells."
+  },
+  {
+    "t": "TF",
+    "q": "In H&E sections of plasma cells and osteoblasts, the Golgi apparatus appears as a pale unstained area near the nucleus called the negative Golgi image.",
+    "a": true,
+    "e": "True. Against the deep basophilic cytoplasm of protein-forming cells, the unstained Golgi area is seen as a negative Golgi image."
+  },
+  {
+    "t": "TF",
+    "q": "The Golgi apparatus is responsible for the chemical modification of proteins by glycosylation and sulfation, as well as sorting and packaging them.",
+    "a": true,
+    "e": "True. It modifies, concentrates, stores, sorts, packages, and discharges secretory products."
+  },
+  {
+    "t": "TF",
+    "q": "Lysosomes are present in all human cells, being most abundant in red blood cells (RBCs).",
+    "a": false,
+    "e": "False. Lysosomes are present in all cells except red blood cells (RBCs), and are abundant in phagocytic cells like macrophages and neutrophils."
+  },
+  {
+    "t": "TF",
+    "q": "Lysosomal hydrolytic enzymes are initially synthesized in the rough endoplasmic reticulum (rER) and then carried to the Golgi apparatus via transfer vesicles.",
+    "a": true,
+    "e": "True. They are synthesized in rER, transferred to the Golgi apparatus, and then delivered to endosomes to form lysosomes."
+  },
+  {
+    "t": "TF",
+    "q": "Under the light microscope, lysosomes are easily identified using routine H&E staining.",
+    "a": false,
+    "e": "False. Lysosomes cannot be seen in H&E sections; they are detected by histochemical methods that detect enzymes inside them, such as acid phosphatase."
+  },
+  {
+    "t": "TF",
+    "q": "Glycogen storage diseases result from a deficiency of lysosomal enzymes, leading to the accumulation of undigested substances within cells.",
+    "a": true,
+    "e": "True. Deficiency of lysosomal enzymes causes undigested substances to accumulate, interfering with normal cellular functions."
+  },
+  {
+    "t": "TF",
+    "q": "Peroxisomes (microbodies) are membranous organelles that contain oxidative enzymes such as amino acid oxidase and catalase.",
+    "a": true,
+    "e": "True. They can be detected under LM using a histochemical reaction for catalase enzyme."
+  },
+  {
+    "t": "TF",
+    "q": "Ribosomes are membranous organelles that cause cytoplasmic acidophilia when abundant.",
+    "a": false,
+    "e": "False. Ribosomes are non-membranous organelles formed of ribonucleoprotein, and when abundant they cause cytoplasmic basophilia due to the phosphate group of RNA."
+  },
+  {
+    "t": "TF",
+    "q": "Microtubules are the largest hollow tubes of the cytoskeleton, measuring about 25 nm wide and composed of tubulin.",
+    "a": true,
+    "e": "True. Microtubules are 25 nm wide, made of tubulin, and form structures like centrioles, cilia, and flagella."
+  },
+  {
+    "t": "TF",
+    "q": "Vimentin is the intermediate filament specific to epithelial cells, whereas keratin is found in connective tissue fibroblasts.",
+    "a": false,
+    "e": "False. Keratin is found in epithelial cells, whereas vimentin is found in connective tissue fibroblasts and vascular smooth muscle."
+  },
+  {
+    "t": "TF",
+    "q": "Thick filaments (myosin) are 15 nm wide and are NOT considered part of the cytoskeleton.",
+    "a": true,
+    "e": "True. Thick filaments (myosin) are 15 nm wide, act as an actin-binding protein in muscle, and are not involved in the cytoskeleton."
+  },
+  {
+    "t": "TF",
+    "q": "The wall of each centriole cylinder is formed of 9 triplets of microtubules, making a total of 27 microtubules.",
+    "a": true,
+    "e": "True. Each of the 9 bundles is formed of 3 microtubules (triplets), so 9 x 3 = 27 microtubules."
+  },
+  {
+    "t": "TF",
+    "q": "The shaft (axoneme) of a cilium is composed of 9 peripheral triplets of microtubules with no central microtubules.",
+    "a": false,
+    "e": "False. The shaft of a cilium is formed of 9 peripheral doublets in addition to 2 central singlets, totaling 20 microtubules (whereas the basal body has 27 MTs)."
+  },
+  {
+    "t": "TF",
+    "q": "Flagella have the exact same microtubule arrangement in their shaft as cilia (9 doublets and 2 singlets), but are longer and usually single.",
+    "a": true,
+    "e": "True. Flagella have the same 9+2 structure, are extremely longer than cilia, have a whip-like movement, and form the tail of sperm."
+  },
+  {
+    "t": "TF",
+    "q": "In routine H&E staining, glycogen granules appear as bright orange globules, while fat appears as purple granules.",
+    "a": false,
+    "e": "False. Glycogen appears as purple granules in PAS stain (and unstained irregular vacuoles in H&E), while fat appears orange in Sudan III stain (and empty regular spaces in H&E)."
+  },
+  {
+    "t": "TF",
+    "q": "Lipofuscin is an exogenous pigment taken into the cell from outside, whereas carotene is an endogenous pigment produced by the cell.",
+    "a": false,
+    "e": "False. Carotene is an exogenous pigment taken from outside, whereas lipofuscin is an endogenous waste pigment that accumulates with age in nerve cells, cardiac muscle, and the liver."
+  },
+  {
+    "t": "TF",
+    "q": "Hemoglobin and hemosiderin are endogenous iron-containing pigments.",
+    "a": true,
+    "e": "True. Both hemoglobin and hemosiderin are produced inside the body and contain iron."
+  },
+  {
+    "t": "TF",
+    "q": "The nucleus is present in all human cells without exception.",
+    "a": false,
+    "e": "False. The nucleus is not present in red blood cells (RBCs) and platelets."
+  },
+  {
+    "t": "TF",
+    "q": "The nucleosome is the basic structural unit of chromatin, consisting of 4 types of histone proteins with a DNA molecule wrapped around them.",
+    "a": true,
+    "e": "True. Chromatin is formed of nucleoproteins, and its basic structural unit is the nucleosome."
+  },
+  {
+    "t": "TF",
+    "q": "Euchromatin consists of coiled filaments containing inactive genes and appears as coarse basophilic granules under the light microscope.",
+    "a": false,
+    "e": "False. That describes heterochromatin; euchromatin consists of extended filaments containing active genes that direct protein synthesis and is electron-lucent (pale nucleus)."
+  },
+  {
+    "t": "TF",
+    "q": "The nucleolus is a membrane-bound structure responsible for lipid and steroid synthesis inside the nucleus.",
+    "a": false,
+    "e": "False. The nucleolus has a spongy appearance, is NOT limited by a membrane, and functions in the formation of ribosomal RNA (rRNA) and ribosomal subunits."
+  },
+  {
+    "t": "TF",
+    "q": "Pyknosis is the shrinkage of nuclear material into a darkly-stained mass, whereas karyorrhexis is the disintegration of the nucleus into tiny fragments.",
+    "a": true,
+    "e": "True. Nuclear changes indicating cell death proceed from pyknosis (shrinkage) to karyorrhexis (fragmentation) and finally karyolysis (dissolution)."
+  },
+  {
+    "t": "TF",
+    "q": "Apoptosis is programmed single-cell death that acts as a protective mechanism against cancer and is NOT associated with inflammation.",
+    "a": true,
+    "e": "True. Apoptosis regulates cell renewal, shapes embryonic organs, destroys self-reactive T lymphocytes in the thymus, protects against cancer, and occurs without inflammation."
+  }
+]
