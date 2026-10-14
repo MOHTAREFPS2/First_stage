@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "E-commerce involves buying and selling products and services online, providing consumers with easy access to a wide range of choices.",
+    "a": true,
+    "e": "True. This is the core definition of e-commerce provided in the lecture."
+  },
+  {
+    "t": "TF",
+    "q": "E-commerce is limited strictly to online retail shopping and does not include e-auctions or digital financial services.",
+    "a": false,
+    "e": "False. E-commerce encompasses a variety of activities, including online shopping, e-auctions, and digital financial services."
+  },
+  {
+    "t": "TF",
+    "q": "One of the significant advantages of e-commerce is saving time and effort, reducing costs, and expanding access to global markets.",
+    "a": true,
+    "e": "True. With the increasing use of the internet and technology, e-commerce offers these exact advantages."
+  },
+  {
+    "t": "TF",
+    "q": "E-commerce only benefits large corporations because it requires massive physical infrastructure investments.",
+    "a": false,
+    "e": "False. E-commerce attracts businesses from small to large because it allows them to reach a wider audience without requiring substantial infrastructure investments."
+  },
+  {
+    "t": "TF",
+    "q": "Modern technologies like artificial intelligence (AI) and data analytics play a crucial role in enhancing customer experience and increasing efficiency in e-commerce.",
+    "a": true,
+    "e": "True. AI and data analytics are key technologies enhancing customer experience and operational efficiency in e-commerce."
+  },
+  {
+    "t": "TF",
+    "q": "Online banking services allow customers to conduct their banking transactions easily and securely from anywhere, at any time.",
+    "a": true,
+    "e": "True. Online banking provides convenient and secure 24/7 access to financial transactions."
+  },
+  {
+    "t": "TF",
+    "q": "An Automated Teller Machine (ATM) requires the customer to visit a bank branch and interact with a human teller for every transaction.",
+    "a": false,
+    "e": "False. An ATM is an electronic device that allows customers to perform financial transactions without having to visit a bank branch or interact with branch staff."
+  },
+  {
+    "t": "TF",
+    "q": "Users can use ATMs to withdraw cash, check their balance, transfer funds, pay bills, and in some cases deposit money.",
+    "a": true,
+    "e": "True. These are the primary functions performed by Automated Teller Machines."
+  },
+  {
+    "t": "TF",
+    "q": "ATMs are typically available 24 hours a day in various locations such as banks, shops, and airports.",
+    "a": true,
+    "e": "True. ATMs provide 24/7 availability across diverse public and banking locations."
+  },
+  {
+    "t": "TF",
+    "q": "Standalone ATMs are located exclusively inside bank vaults and offer the most complex banking services.",
+    "a": false,
+    "e": "False. Standalone ATMs are typically found in public places (airports, malls, hotels) and offer basic services like cash withdrawals and balance inquiries."
+  },
+  {
+    "t": "TF",
+    "q": "Standalone ATMs are often affiliated with specific banks or independent ATM service providers.",
+    "a": true,
+    "e": "True. They are operated either by specific banks or independent ATM service providers."
+  },
+  {
+    "t": "TF",
+    "q": "In-Branch ATMs are located inside bank branches and offer a wider range of services, including depositing cash or checks and printing statements.",
+    "a": true,
+    "e": "True. In-Branch ATMs offer comprehensive services such as cash/check deposits, fund transfers, cash withdrawals, and statement printing."
+  },
+  {
+    "t": "TF",
+    "q": "In-Branch ATMs often offer more secure options and are directly connected to the bank's systems.",
+    "a": true,
+    "e": "True. Because they are inside bank branches, they are directly linked to the bank's systems and offer higher security."
+  },
+  {
+    "t": "TF",
+    "q": "Deposit ATMs only allow customers to deposit money and cannot be used to withdraw funds or check balances.",
+    "a": false,
+    "e": "False. In addition to depositing cash or checks, customers at Deposit ATMs can also withdraw funds and perform other transactions like checking their balance."
+  },
+  {
+    "t": "TF",
+    "q": "Deposit ATMs are typically found in bank branches or at specific locations where customers are expected to deposit funds frequently.",
+    "a": true,
+    "e": "True. They are strategically placed where deposit activity is frequent."
+  },
+  {
+    "t": "TF",
+    "q": "Mobile ATMs are placed in trucks or vehicles and can be moved to temporary locations such as public events or large gatherings.",
+    "a": true,
+    "e": "True. Mobile ATMs provide portable banking access for temporary events and gatherings."
+  },
+  {
+    "t": "TF",
+    "q": "Mobile ATMs are primarily designed to open new mortgage accounts and conduct video conferences with bank managers.",
+    "a": false,
+    "e": "False. Mobile ATMs offer cash withdrawal services and some basic transactions."
+  },
+  {
+    "t": "TF",
+    "q": "Interactive Teller Machines (ITMs) are advanced devices that allow customers to speak directly with a bank employee via video.",
+    "a": true,
+    "e": "True. Video interaction with a live bank teller is the defining feature of an ITM."
+  },
+  {
+    "t": "TF",
+    "q": "Interactive Teller Machines (ITMs) can sometimes offer additional services such as opening new accounts or changing account details.",
+    "a": true,
+    "e": "True. Beyond deposits, withdrawals, and inquiries, ITMs can support opening new accounts or modifying account details."
+  },
+  {
+    "t": "TF",
+    "q": "Cash withdrawal is the least frequently used service at ATMs.",
+    "a": false,
+    "e": "False. Cash withdrawal is the MOST frequently used service at ATMs."
+  },
+  {
+    "t": "TF",
+    "q": "Customers can withdraw cash from their accounts at an ATM using either a debit card or a credit card.",
+    "a": true,
+    "e": "True. The cash withdrawal service allows customers to withdraw cash using a debit or credit card."
+  },
+  {
+    "t": "TF",
+    "q": "Balance inquiry allows customers to quickly check their account balances on the ATM screen before making any transactions.",
+    "a": true,
+    "e": "True. This helps customers verify available funds prior to conducting transactions."
+  },
+  {
+    "t": "TF",
+    "q": "Inter-account transfer on an ATM allows a customer to transfer funds between different accounts they hold within the same bank.",
+    "a": true,
+    "e": "True. Some ATMs provide this service for moving money between a customer's accounts at the same bank."
+  },
+  {
+    "t": "TF",
+    "q": "ATMs can never be used to pay utility bills such as electricity, water, or telephone bills.",
+    "a": false,
+    "e": "False. Bill payment is one of the main services of ATMs, allowing payment of electricity, water, and telephone bills."
+  },
+  {
+    "t": "TF",
+    "q": "Some ATMs offer a service for printing account statements for specific periods, making it easier to track financial transactions.",
+    "a": true,
+    "e": "True. Printing account statements is one of the six main ATM services listed in the lecture."
+  },
+  {
+    "t": "TF",
+    "q": "The benefit of 'Convenience' in ATMs means allowing customers to access their financial accounts 24/7 from anywhere.",
+    "a": true,
+    "e": "True. 24/7 access from various locations provides high convenience to bank customers."
+  },
+  {
+    "t": "TF",
+    "q": "Most ATMs use technologies such as encryption and PINs to protect transactions.",
+    "a": true,
+    "e": "True. Encryption and Personal Identification Numbers (PINs) are core ATM security measures."
+  },
+  {
+    "t": "TF",
+    "q": "A debit card is an electronic card issued by a bank and directly linked to a customer's checking or savings account.",
+    "a": true,
+    "e": "True. This is the exact definition of a debit card."
+  },
+  {
+    "t": "TF",
+    "q": "A debit card works exactly like a credit card by allowing the customer to borrow money from the bank for every purchase.",
+    "a": false,
+    "e": "False. A debit card differs from a credit card in that funds are directly debited from the customer's account upon transaction, rather than borrowing from the bank."
+  },
+  {
+    "t": "TF",
+    "q": "A debit card can be used to withdraw cash from ATMs as well as to make purchases at stores and online.",
+    "a": true,
+    "e": "True. Debit cards serve both for ATM cash withdrawals and for in-store or online purchases."
+  },
+  {
+    "t": "TF",
+    "q": "In-store purchases using a debit card are conducted via point-of-sale (POS) terminals.",
+    "a": true,
+    "e": "True. Shops and stores use POS terminals to process debit card purchases."
+  },
+  {
+    "t": "TF",
+    "q": "Debit cards can be used for online shopping and electronic payments when this service is activated.",
+    "a": true,
+    "e": "True. Once activated, debit cards allow online purchases and electronic payments."
+  },
+  {
+    "t": "TF",
+    "q": "A debit card cannot be linked to accounts for automatic bill payments.",
+    "a": false,
+    "e": "False. One of the main services of a debit card is automatic bill payments, where it is linked to accounts to pay bills or financial obligations automatically."
+  },
+  {
+    "t": "TF",
+    "q": "The debit card helps customers better manage their expenses because they can only spend the amount available in their account.",
+    "a": true,
+    "e": "True. Spending is limited to the available account balance, which aids in expense management."
+  },
+  {
+    "t": "TF",
+    "q": "Using a debit card encourages customers to accumulate heavy bank debt because it is not linked to a bank account.",
+    "a": false,
+    "e": "False. Because the debit card is linked to a bank account and only spends available funds, it provides financial control and helps avoid debt."
+  },
+  {
+    "t": "TF",
+    "q": "One of the benefits of debit cards is 'Ease of use', meaning there is no need to carry cash and the card is widely accepted in stores and online.",
+    "a": true,
+    "e": "True. Replacing the need to carry physical cash and wide acceptance make debit cards easy to use."
+  },
+  {
+    "t": "TF",
+    "q": "Most debit cards use advanced account protection technologies, such as a personal identification number (PIN) and electronic transaction verification.",
+    "a": true,
+    "e": "True. PINs and electronic verification protect debit card transactions."
+  },
+  {
+    "t": "TF",
+    "q": "The debit card is the primary tool customers use to access ATM services.",
+    "a": true,
+    "e": "True. Customers primarily insert their debit card into an ATM to access its banking services."
+  },
+  {
+    "t": "TF",
+    "q": "When a debit card is inserted into an ATM, the system recognizes the customer's account and allows them to perform transactions like cash withdrawals, balance inquiries, and money transfers.",
+    "a": true,
+    "e": "True. This seamless recognition is the basis of the integration between ATMs and debit cards."
+  },
+  {
+    "t": "TF",
+    "q": "The integration between ATMs and debit cards reduces security and makes account management more difficult for customers.",
+    "a": false,
+    "e": "False. This integration provides a high level of convenience and security, enabling customers to easily manage their accounts."
+  },
+  {
+    "t": "TF",
+    "q": "For security reasons, your PIN should always be kept confidential and never shared with others.",
+    "a": true,
+    "e": "True. Keeping the PIN confidential is the first security consideration listed in the lecture."
+  },
+  {
+    "t": "TF",
+    "q": "It is preferable to use ATMs located in isolated, unlit locations rather than secure areas to avoid crowds.",
+    "a": false,
+    "e": "False. It is preferable to use ATMs located in secure areas and avoid using them in isolated locations."
+  },
+  {
+    "t": "TF",
+    "q": "Customers should monitor their accounts regularly for any unusual activity, especially when using their debit card for online purchases.",
+    "a": true,
+    "e": "True. Regular account monitoring helps detect any unauthorized or unusual activity early."
+  },
+  {
+    "t": "TF",
+    "q": "Fund deposit at an ATM only accepts coins and never accepts paper cash or checks.",
+    "a": false,
+    "e": "False. Deposit ATMs allow customers to deposit cash or checks directly into bank accounts."
+  },
+  {
+    "t": "TF",
+    "q": "Flexibility as a benefit of ATMs means that customers can use the machine anytime without needing to interact with branch staff.",
+    "a": true,
+    "e": "True. Self-service operation at any time without staff interaction defines ATM flexibility."
+  },
+  {
+    "t": "TF",
+    "q": "Online banking is considered a key aspect of technological advancement in the financial sector.",
+    "a": true,
+    "e": "True. Online banking represents a major technological advancement offering online financial solutions and services."
+  },
+  {
+    "t": "TF",
+    "q": "E-commerce has become an integral part of the global economy, necessitating a deeper understanding of its future challenges and opportunities.",
+    "a": true,
+    "e": "True. Its widespread impact makes understanding its future challenges and opportunities essential."
+  },
+  {
+    "t": "TF",
+    "q": "Standalone ATMs are directly connected to the bank branch's internal teller desks via video call by default.",
+    "a": false,
+    "e": "False. Interactive Teller Machines (ITMs) use video calls with bank employees, whereas Standalone ATMs are basic machines found in public places like malls and airports."
+  },
+  {
+    "t": "TF",
+    "q": "When using a debit card, the money is deducted from the customer's linked checking or savings account upon transaction.",
+    "a": true,
+    "e": "True. Funds are directly debited from the customer's account when a transaction takes place."
+  },
+  {
+    "t": "TF",
+    "q": "Point-of-sale (POS) terminals are mobile trucks that carry ATMs to outdoor concerts.",
+    "a": false,
+    "e": "False. POS terminals are devices used in stores and shops to process card purchases, whereas Mobile ATMs are placed in trucks or vehicles for temporary events."
+  }
+]
