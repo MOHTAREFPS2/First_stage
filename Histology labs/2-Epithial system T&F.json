@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The scientific study of tissues is called histology.",
+    "a": true,
+    "e": "True. Histology is defined as the scientific study of tissues."
+  },
+  {
+    "t": "TF",
+    "q": "The organs of the human body are composed of four basic tissue types: epithelial, connective, muscular, and nervous tissues.",
+    "a": true,
+    "e": "True. All organs in the human body are formed from these four fundamental tissues."
+  },
+  {
+    "t": "TF",
+    "q": "Brain, spinal cord, and nerves are examples of connective tissue.",
+    "a": false,
+    "e": "False. Brain, spinal cord, and nerves are examples of nervous tissue, whereas fat, bone, and tendon are examples of connective tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Muscular tissue includes cardiac muscle, smooth muscle, and skeletal muscle.",
+    "a": true,
+    "e": "True. Cardiac, smooth, and skeletal muscles are the three types of muscular tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissues are layers of cells that cover body surfaces and line cavities, serving in protection, absorption, and secretion.",
+    "a": true,
+    "e": "True. Epithelial tissues cover surfaces, line cavities, act as protective barriers, and perform absorption and secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissue lines the gastrointestinal (GI) tract, hollow organs, and forms the surface of the skin (epidermis).",
+    "a": true,
+    "e": "True. These are primary anatomical locations of epithelial tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Ciliated epithelium helps move particles and mucus along surfaces, aiding in respiratory health.",
+    "a": true,
+    "e": "True. This represents the transport function of ciliated epithelial tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissues are broadly divided into two main types: covering/lining epithelium and glandular epithelium.",
+    "a": true,
+    "e": "True. Covering and lining epithelium covers outer surfaces and lines cavities/ducts, while glandular epithelium forms the secreting portion of glands."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelia are classified based on three criteria: number of cell layers, shape of surface cells, and surface specializations.",
+    "a": true,
+    "e": "True. The three classification criteria are the number of layers (simple or stratified), shape of surface cells (squamous, cuboidal, columnar), and specializations (cilia, keratin, goblet cells)."
+  },
+  {
+    "t": "TF",
+    "q": "A simple epithelium consists of more than one layer of cells resting on the basement membrane.",
+    "a": false,
+    "e": "False. A simple epithelium consists of a single layer of cells, whereas a stratified (compound) epithelium consists of more than one layer."
+  },
+  {
+    "t": "TF",
+    "q": "Simple squamous epithelium consists of a single layer of flat cells and lines large body cavities, lungs, heart, blood vessels, and lymphatic vessels.",
+    "a": true,
+    "e": "True. Simple squamous epithelium is formed of a single layer of flattened cells lining these structures."
+  },
+  {
+    "t": "TF",
+    "q": "Endothelium is the simple squamous epithelium that forms the serous lining of body cavities (celom) and covers the mesentery.",
+    "a": false,
+    "e": "False. Endothelium lines blood vessels, heart, and lymphatics, whereas mesothelium forms the serous lining of body cavities and covers the mesentery."
+  },
+  {
+    "t": "TF",
+    "q": "Simple squamous epithelium consisting of flattened cells is also called pavement epithelium.",
+    "a": true,
+    "e": "True. Because of its flat, tile-like arrangement, simple squamous epithelium is also referred to as pavement epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "In a whole-mount specimen of thin mesentery, silver stain is used to outline individual simple squamous cells and hematoxylin is used to show the nuclei.",
+    "a": true,
+    "e": "True. Silver stain outlines the cell boundaries and hematoxylin stains the nuclei."
+  },
+  {
+    "t": "TF",
+    "q": "Simple squamous cells of the mesentery are genuinely multinucleated.",
+    "a": false,
+    "e": "False. The mesentery is covered on both sides with simple squamous epithelium, and the thinness of the specimen allows both surfaces to be seen, giving the false impression that the cells are multinucleated."
+  },
+  {
+    "t": "TF",
+    "q": "Simple cuboidal epithelium consists of a single layer of cube-like cells with large, spherical, central nuclei.",
+    "a": true,
+    "e": "True. This is the classic histological description of simple cuboidal epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "The primary functions of simple cuboidal epithelium are secretion and absorption.",
+    "a": true,
+    "e": "True. Simple cuboidal epithelium is specialized for secretion and absorption."
+  },
+  {
+    "t": "TF",
+    "q": "Simple cuboidal epithelium forms the walls of kidney tubules, ducts and secretory portions of small glands, and covers the ovary surface.",
+    "a": true,
+    "e": "True. These are the main anatomical locations of simple cuboidal epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "In simple columnar epithelium, each tall cell has a spherical nucleus located at the very apex (free surface) of the cell.",
+    "a": false,
+    "e": "False. Simple columnar cells have an oval nucleus located close to the basal region of the cell."
+  },
+  {
+    "t": "TF",
+    "q": "Simple columnar epithelium lines the digestive tract from the cardia of the stomach to the rectum.",
+    "a": true,
+    "e": "True. It lines the digestive tract from the cardia of the stomach to the rectum and functions in nutrient absorption."
+  },
+  {
+    "t": "TF",
+    "q": "Goblet cells are unicellular glands often found scattered in simple columnar epithelium that produce mucus.",
+    "a": true,
+    "e": "True. Goblet cells are mucus-producing unicellular glands found in simple columnar and pseudostratified columnar epithelia."
+  },
+  {
+    "t": "TF",
+    "q": "Non-ciliated simple columnar epithelium in the small intestine (such as the duodenum) often contains microvilli (brush border) and goblet cells.",
+    "a": true,
+    "e": "True. Non-ciliated simple columnar epithelium in the small intestine features an apical brush border of microvilli and scattered goblet cells."
+  },
+  {
+    "t": "TF",
+    "q": "Ciliated simple columnar epithelium is found within the bronchioles of the respiratory tract and in the oviduct (uterine tube) of the female reproductive tract.",
+    "a": true,
+    "e": "True. These are the two primary locations of ciliated simple columnar epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "In stratified squamous epithelium, all cell layers from the basement membrane to the surface are completely flattened.",
+    "a": false,
+    "e": "False. Only the cells at the free (apical) edge are flattened (squamous), while the cells in the lower layers have cuboidal or polygonal shapes."
+  },
+  {
+    "t": "TF",
+    "q": "Stratified squamous epithelium is found as a protective covering where friction is common, such as in the skin, mouth, and esophagus.",
+    "a": true,
+    "e": "True. Its multilayered structure protects underlying tissues in areas subject to mechanical friction."
+  },
+  {
+    "t": "TF",
+    "q": "In keratinized stratified squamous epithelium, keratin is deposited only in the basal cell layer attached to the basement membrane.",
+    "a": false,
+    "e": "False. Keratin is deposited in the apical layer and several layers below it, whereas non-keratinized stratified squamous epithelium has no keratin."
+  },
+  {
+    "t": "TF",
+    "q": "The epidermis of the skin is formed of stratified squamous epithelium resting on the fibrous connective tissue of the dermis.",
+    "a": true,
+    "e": "True. The epidermis is a keratinized stratified squamous epithelium supported by the underlying dermis."
+  },
+  {
+    "t": "TF",
+    "q": "Stratified cuboidal epithelium is a very common tissue type that lines the entire gastrointestinal tract.",
+    "a": false,
+    "e": "False. Stratified cuboidal epithelium is rare, consists of more than two layers of cuboidal cells, and is found in the large ducts of exocrine glands."
+  },
+  {
+    "t": "TF",
+    "q": "Stratified columnar epithelium is a rare tissue in which the surface cells are columnar, while the cells underneath vary in size and shape.",
+    "a": true,
+    "e": "True. In stratified columnar epithelium, only the superficial cells are columnar, and the tissue functions in protection and secretion."
+  },
+  {
+    "t": "TF",
+    "q": "The primary functions of stratified columnar epithelium are gas exchange and rapid filtration.",
+    "a": false,
+    "e": "False. The functions of stratified columnar epithelium are protection and secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Transitional epithelium is an elastic tissue that lines the organs of the urinary system, and the shape of its cells depends upon the amount of stretching.",
+    "a": true,
+    "e": "True. Transitional epithelium is specially adapted for stretching in urinary system organs."
+  },
+  {
+    "t": "TF",
+    "q": "In transitional epithelium, the most basal cells have a dome-shaped surface, while the superficial cells are cuboidal or columnar.",
+    "a": false,
+    "e": "False. The most basal cells are cuboidal or columnar in shape, whereas the superficial cells have a dome-shaped surface."
+  },
+  {
+    "t": "TF",
+    "q": "Pseudostratified columnar epithelium is a true stratified tissue because none of its upper cells touch the basement membrane.",
+    "a": false,
+    "e": "False. Pseudostratified columnar epithelium is NOT a true stratified tissue; it is classified as a simple epithelium because all of its cells are attached to the basement membrane, even though not all reach the apical surface."
+  },
+  {
+    "t": "TF",
+    "q": "Pseudostratified columnar epithelium looks layered (stratified) when viewed from the side because the nuclei of the cells are distributed at different levels between the apical and basal surfaces.",
+    "a": true,
+    "e": "True. The varying heights of the cells and the distribution of nuclei at different levels give the false impression of stratification."
+  },
+  {
+    "t": "TF",
+    "q": "Ciliated pseudostratified columnar epithelium is found in the lining of the trachea and upper respiratory tract.",
+    "a": true,
+    "e": "True. It lines the trachea and upper respiratory tract to move mucus and particles out of the lungs."
+  },
+  {
+    "t": "TF",
+    "q": "Non-ciliated pseudostratified columnar epithelium contains abundant cilia and goblet cells and lines the alveoli of the lungs.",
+    "a": false,
+    "e": "False. Non-ciliated pseudostratified columnar epithelium lacks cilia and goblet cells, and occurs primarily in parts of the male urethra and the epididymis."
+  },
+  {
+    "t": "TF",
+    "q": "All epithelial tissues rest on a basement membrane that separates them from the underlying connective tissue.",
+    "a": true,
+    "e": "True. Every epithelial tissue is attached at its basal surface to a basement membrane."
+  },
+  {
+    "t": "TF",
+    "q": "In histological sections of the intestine, the connective tissue layer immediately supporting the basement membrane is called the lamina propria.",
+    "a": true,
+    "e": "True. The lamina propria is the loose connective tissue underlying the basement membrane in mucous membranes like the intestine."
+  },
+  {
+    "t": "TF",
+    "q": "In the esophagus, the lining epithelium is a non-keratinized stratified squamous epithelium with plate-like squamous cells at the free surface.",
+    "a": true,
+    "e": "True. The esophagus is lined by non-keratinized stratified squamous epithelium to protect against friction from swallowed food."
+  },
+  {
+    "t": "TF",
+    "q": "In kidney histology sections, the proximal and distal convoluted tubules (pct and dct) are lined by simple cuboidal epithelium.",
+    "a": true,
+    "e": "True. Kidney tubules are lined by a single layer of cuboidal epithelial cells."
+  },
+  {
+    "t": "TF",
+    "q": "Glandular epithelium forms the secreting portion of glands and secretes hormones, enzymes, and other substances essential for bodily functions.",
+    "a": true,
+    "e": "True. Secretion of hormones, enzymes, and mucus is the primary role of glandular epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "Covering and lining epithelium forms the outer covering of the skin and internal organs, and lines body cavities, blood vessels, ducts, and the interior of respiratory and digestive systems.",
+    "a": true,
+    "e": "True. These are the main distributions of covering and lining epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "Microvilli, cilia, and stereocilia are surface specializations found on the basal surface of epithelial cells attached to the basement membrane.",
+    "a": false,
+    "e": "False. Cilia, microvilli, and stereocilia are apical (free surface) specializations of epithelial cells."
+  },
+  {
+    "t": "TF",
+    "q": "The brush border seen in the simple columnar epithelium of the duodenum is formed by microvilli.",
+    "a": true,
+    "e": "True. Microvilli on the apical surface of intestinal columnar cells form the brush border to increase surface area for absorption."
+  },
+  {
+    "t": "TF",
+    "q": "Blood capillaries and venules are found directly inside the stratified squamous epithelial layer of the epidermis.",
+    "a": false,
+    "e": "False. Epithelial tissue is avascular; capillaries and venules are located in the underlying fibrous connective tissue (dermis)."
+  },
+  {
+    "t": "TF",
+    "q": "In classification of epithelia, the term 'compound' is synonymous with 'stratified', meaning more than one cell layer.",
+    "a": true,
+    "e": "True. Epithelia are classified by the number of cell layers into simple (one layer) or stratified/compound (more than one layer)."
+  },
+  {
+    "t": "TF",
+    "q": "The urinary bladder is lined by simple squamous epithelium to allow urine absorption into the blood.",
+    "a": false,
+    "e": "False. The urinary bladder is lined by transitional epithelium, which stretches as the bladder fills."
+  },
+  {
+    "t": "TF",
+    "q": "The surface of the ovary is covered by a single layer of cuboidal cells (simple cuboidal epithelium).",
+    "a": true,
+    "e": "True. Simple cuboidal epithelium covers the surface of the ovaries."
+  },
+  {
+    "t": "TF",
+    "q": "Cilia in the respiratory tract and uterine tube are shorter than microvilli and function exclusively in nutrient absorption.",
+    "a": false,
+    "e": "False. Cilia are longer motile projections that move mucus, particles, or ova along epithelial surfaces, whereas microvilli are shorter and function in absorption."
+  },
+  {
+    "t": "TF",
+    "q": "Protection against mechanical injury, pathogens, and chemical exposure is one of the primary functions of epithelial tissue.",
+    "a": true,
+    "e": "True. Epithelial tissues act as a protective barrier against mechanical injury, pathogens, and chemicals."
+  }
+]
