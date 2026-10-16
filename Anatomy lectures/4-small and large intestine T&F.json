@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The small intestine extends from the pylorus to the ileo-cecal valve and is divided into the duodenum, jejunum, and ileum.",
+    "a": true,
+    "e": "True. The small intestine starts at the pylorus, ends at the ileo-cecal valve, and consists of the duodenum, jejunum, and ileum."
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum has a thinner layer of tissue compared to the other areas of the small intestine.",
+    "a": false,
+    "e": "False. The duodenum is the first section of the small intestine and has a thicker layer of tissue than the other areas."
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is a C-shaped tube, approximately 25 cm long, that curves around the tail of the pancreas.",
+    "a": false,
+    "e": "False. The duodenum is 25 cm long and curves around the head of the pancreas, not the tail."
+  },
+  {
+    "t": "TF",
+    "q": "The first part of the duodenum is 5 cm long, begins at the pylorus, and runs upward and backward on the right side of the L1 vertebra.",
+    "a": true,
+    "e": "True. The 1st part of the duodenum is 5 cm long and lies on the right side of the L1 vertebra."
+  },
+  {
+    "t": "TF",
+    "q": "The second part of the duodenum is 8 cm long and runs vertically downward in front of the left kidney.",
+    "a": false,
+    "e": "False. The 2nd part of the duodenum runs vertically downward in front of the right kidney and on the right side of the L1 and L2 vertebrae."
+  },
+  {
+    "t": "TF",
+    "q": "The medial border of the second part of the duodenum receives the bile duct and the main pancreatic duct at the major duodenal papilla.",
+    "a": true,
+    "e": "True. The bile duct and main pancreatic duct open into the medial border of the 2nd part at the major duodenal papilla."
+  },
+  {
+    "t": "TF",
+    "q": "The accessory pancreatic duct opens into the second part of the duodenum lower down than the major duodenal papilla.",
+    "a": false,
+    "e": "False. The accessory pancreatic duct opens higher up in the minor duodenal papilla."
+  },
+  {
+    "t": "TF",
+    "q": "The third part of the duodenum is 8 cm long and runs horizontally to the left in front of the vertebral column.",
+    "a": true,
+    "e": "True. The 3rd part is 8 cm long and runs horizontally to the left in front of the vertebral column and the lower margin of the head of the pancreas."
+  },
+  {
+    "t": "TF",
+    "q": "The fourth part of the duodenum is 5 cm long and runs upward and to the left to reach the duodeno-jejunal flexure.",
+    "a": true,
+    "e": "True. The 4th part is 5 cm long and ascends to the left to end at the duodeno-jejunal flexure."
+  },
+  {
+    "t": "TF",
+    "q": "Anteriorly, the superior (1st) part of the duodenum is related to the quadrate lobe of the liver and the gallbladder.",
+    "a": true,
+    "e": "True. The quadrate lobe of the liver and the gallbladder lie anterior to the 1st part of the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The gastroduodenal artery, common bile duct, hepatic portal vein, and inferior vena cava all lie anterior to the first part of the duodenum.",
+    "a": false,
+    "e": "False. These structures are posterior relations of the superior (1st) part of the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The omental foramen lies superior to the first part of the duodenum, while the head of the pancreas lies inferior to it.",
+    "a": true,
+    "e": "True. Superiorly, the 1st part is related to the omental foramen, and inferiorly to the head of the pancreas."
+  },
+  {
+    "t": "TF",
+    "q": "Posteriorly, the descending (2nd) part of the duodenum is related to the right renal hilum, ureter, and right renal vessels.",
+    "a": true,
+    "e": "True. The right renal hilum, ureter, and renal vessels lie directly behind the 2nd part of the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The right colic flexure is located medially to the descending (2nd) part of the duodenum.",
+    "a": false,
+    "e": "False. The right colic flexure lies laterally to the 2nd part of the duodenum, whereas the head of the pancreas lies medially."
+  },
+  {
+    "t": "TF",
+    "q": "The arterial supply of the duodenum is derived from the superior and inferior pancreaticoduodenal arteries.",
+    "a": true,
+    "e": "True. The duodenum is supplied by both the superior and inferior pancreaticoduodenal arteries."
+  },
+  {
+    "t": "TF",
+    "q": "The jejunum and ileum together measure about 6 meters in length, with the jejunum constituting the lower 3/5ths.",
+    "a": false,
+    "e": "False. The jejunum constitutes the upper 2/5ths of the 6-meter length, starting at the duodeno-jejunal junction."
+  },
+  {
+    "t": "TF",
+    "q": "The coils of the jejunum and ileum are attached to the posterior abdominal wall by a fan-shaped fold of peritoneum called the mesentery of the small intestine.",
+    "a": true,
+    "e": "True. The mesentery of the small intestine attaches the mobile coils of the jejunum and ileum to the posterior abdominal wall."
+  },
+  {
+    "t": "TF",
+    "q": "Compared to the ileum, the jejunum is located mainly in the lower right quadrant and has a thinner intestinal wall.",
+    "a": false,
+    "e": "False. The jejunum is located mainly in the upper left quadrant and has a thicker intestinal wall, while the ileum is in the lower right quadrant with a thinner wall."
+  },
+  {
+    "t": "TF",
+    "q": "The jejunum features longer vasa recta (straight arteries) and fewer arterial arcades than the ileum.",
+    "a": true,
+    "e": "True. The blood supply of the jejunum is characterized by fewer arterial arcades and longer vasa recta compared to the ileum."
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the jejunum contains more fat than the mesentery of the ileum, making the jejunum pink in color.",
+    "a": false,
+    "e": "False. The jejunum has less fat in its mesentery and is redder in color, whereas the ileum has more fat and is pink in color."
+  },
+  {
+    "t": "TF",
+    "q": "Plicae circulares (valves of Kerckring) are temporary folds of the mucosa and submucosa that disappear when the small intestine is distended.",
+    "a": false,
+    "e": "False. Plicae circulares are permanent structures; their presence does not depend on the state of distension of the small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "Plicae circulares are absent from the first few centimeters of the duodenum and from the distal part of the ileum.",
+    "a": true,
+    "e": "True. They are well-developed in the jejunum but absent in the initial part of the duodenum and the distal ileum."
+  },
+  {
+    "t": "TF",
+    "q": "Aggregate lymph follicles (Peyer's patches) are a prominent feature in the mucous membrane of the ileum.",
+    "a": true,
+    "e": "True. Peyer's patches (aggregate lymph follicles) are characteristically found in the mucosa and submucosa of the ileum."
+  },
+  {
+    "t": "TF",
+    "q": "The main functions of the large intestine are the absorption of water and electrolytes, and the storage of undigested material until it is expelled as feces.",
+    "a": true,
+    "e": "True. The large intestine absorbs water and electrolytes and stores feces prior to defecation."
+  },
+  {
+    "t": "TF",
+    "q": "The cecum is a pouch located in the right iliac fossa, and the appendix is attached to its antero-lateral surface.",
+    "a": false,
+    "e": "False. The appendix is attached to the postero-medial surface of the cecum."
+  },
+  {
+    "t": "TF",
+    "q": "The longitudinal muscle of the large intestine is folded into three strips called teniae coli, which converge at and cover the base of the appendix.",
+    "a": true,
+    "e": "True. The three teniae coli meet at the base of the appendix, serving as an important operative landmark."
+  },
+  {
+    "t": "TF",
+    "q": "The most common anatomical position of the vermiform appendix is the pelvic position (74%).",
+    "a": false,
+    "e": "False. The most common position of the appendix is retrocecal (74%), followed by the pelvic position (21%)."
+  },
+  {
+    "t": "TF",
+    "q": "McBurney's point is located at the junction of the medial one-third and lateral two-thirds of a line joining the umbilicus with the anterior superior iliac spine.",
+    "a": false,
+    "e": "False. McBurney's point lies at the junction of the medial two-thirds and lateral one-third on the line joining the umbilicus and the anterior superior iliac spine."
+  },
+  {
+    "t": "TF",
+    "q": "The terminal two-thirds of the appendicular artery lie in intimate contact with the appendix.",
+    "a": true,
+    "e": "True. The appendicular artery arises from the cecal branches of the ileocecal artery, and its terminal two-thirds are in intimate contact with the appendix."
+  },
+  {
+    "t": "TF",
+    "q": "Lymph nodes located directly on the colon are called paracolic lymph nodes, while those on the side are called epicolic lymph nodes.",
+    "a": false,
+    "e": "False. Lymph nodes on the colon are called epicolic, whereas those on the side are called paracolic lymph nodes."
+  },
+  {
+    "t": "TF",
+    "q": "The ascending colon is about 13 cm long and extends upward from the cecum to the inferior surface of the liver, where it turns left as the hepatic flexure.",
+    "a": true,
+    "e": "True. The ascending colon measures 13 cm and ends at the hepatic flexure beneath the liver."
+  },
+  {
+    "t": "TF",
+    "q": "The transverse colon is 40 cm long and is suspended across the abdomen by the transverse mesocolon between the hepatic and splenic flexures.",
+    "a": true,
+    "e": "True. The transverse colon is 40 cm long, begins at the hepatic flexure, and ends at the splenic flexure."
+  },
+  {
+    "t": "TF",
+    "q": "The descending colon is 35 cm long, whereas the sigmoid colon is 25 cm long.",
+    "a": false,
+    "e": "False. The descending colon is 25 cm long, and the sigmoid colon is 35 cm long."
+  },
+  {
+    "t": "TF",
+    "q": "The sigmoid colon begins at the pelvic brim and continues with the rectum at the level of the S3 vertebra.",
+    "a": true,
+    "e": "True. The sigmoid colon extends from the pelvic brim to the front of the S3 vertebra, where it becomes the rectum."
+  },
+  {
+    "t": "TF",
+    "q": "The sigmoid mesocolon attaches the sigmoid colon to the posterior pelvic wall, where the left external iliac vessels and the left ureter pass.",
+    "a": true,
+    "e": "True. The sigmoid mesocolon is related to the left external iliac vessels and the left ureter."
+  },
+  {
+    "t": "TF",
+    "q": "The rectum is 13 cm long, follows the curve of the sacrum and coccyx, and has a dilated lower part called the rectal ampulla.",
+    "a": true,
+    "e": "True. The rectum is 13 cm long, pierces the pelvic diaphragm at the tip of the coccyx, and features the rectal ampulla at its lower dilated portion."
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal is 5 cm long and extends from the pelvic diaphragm to the anal opening.",
+    "a": true,
+    "e": "True. The anal canal measures 5 cm from the pelvic diaphragm to the anus and is surrounded by anal sphincters."
+  },
+  {
+    "t": "TF",
+    "q": "The celiac artery is the artery of the foregut and supplies the gastrointestinal tract from the lower one-third of the esophagus to the middle of the second part of the duodenum.",
+    "a": true,
+    "e": "True. The celiac trunk supplies the foregut derivatives from the lower 1/3 of the esophagus to the middle of the 2nd part of the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The superior mesenteric artery is the artery of the midgut and supplies the gut from the middle of the second part of the duodenum to the proximal one-third of the descending colon.",
+    "a": false,
+    "e": "False. The superior mesenteric artery supplies the midgut up to the distal 1/3 of the transverse colon."
+  },
+  {
+    "t": "TF",
+    "q": "The inferior mesenteric artery supplies the hindgut, extending from the distal one-third of the transverse colon down to the half of the anal canal.",
+    "a": true,
+    "e": "True. The inferior mesenteric artery is the artery of the hindgut and supplies from the distal 1/3 of the transverse colon to the mid-anal canal."
+  },
+  {
+    "t": "TF",
+    "q": "The celiac artery arises from the abdominal aorta at the level of the L1 vertebra and gives off three main branches.",
+    "a": false,
+    "e": "False. The celiac artery arises from the abdominal aorta at the T12 level, not L1."
+  },
+  {
+    "t": "TF",
+    "q": "The short gastric arteries and the left gastro-epiploic artery are branches of the splenic artery.",
+    "a": true,
+    "e": "True. The splenic artery gives off pancreatic branches, the left gastro-epiploic artery, and the short gastric arteries to the fundus of the stomach."
+  },
+  {
+    "t": "TF",
+    "q": "The gastro-duodenal artery is a branch of the hepatic artery that divides into the right gastro-epiploic artery and the superior pancreatico-duodenal artery.",
+    "a": true,
+    "e": "True. The hepatic artery gives the gastro-duodenal artery, which divides into the right gastro-epiploic and superior pancreatico-duodenal arteries."
+  },
+  {
+    "t": "TF",
+    "q": "The cystic artery, which supplies the gallbladder, typically arises from the left hepatic artery.",
+    "a": false,
+    "e": "False. The cystic artery is a branch of the right hepatic artery."
+  },
+  {
+    "t": "TF",
+    "q": "The superior mesenteric artery runs downward behind the neck of the pancreas and in front of the third part of the duodenum.",
+    "a": true,
+    "e": "True. It arises below the celiac trunk, descends behind the neck of the pancreas, and crosses anterior to the 3rd part of the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "The left colic artery is a branch of the superior mesenteric artery, while the middle colic artery is a branch of the inferior mesenteric artery.",
+    "a": false,
+    "e": "False. The middle colic and right colic arteries arise from the superior mesenteric artery, whereas the left colic, sigmoid, and superior rectal arteries arise from the inferior mesenteric artery."
+  },
+  {
+    "t": "TF",
+    "q": "The inferior mesenteric artery arises from the abdominal aorta 4 cm above its bifurcation.",
+    "a": true,
+    "e": "True. It originates 4 cm above the aortic bifurcation and passes downward and to the left."
+  },
+  {
+    "t": "TF",
+    "q": "The portal vein is 5 cm long and is formed behind the neck of the pancreas by the union of the superior mesenteric vein and the inferior mesenteric vein.",
+    "a": false,
+    "e": "False. The portal vein is formed behind the neck of the pancreas by the union of the superior mesenteric vein and the splenic vein (the inferior mesenteric vein drains into the splenic vein)."
+  },
+  {
+    "t": "TF",
+    "q": "The left gastric vein, right gastric vein, and cystic veins drain directly into the portal vein.",
+    "a": true,
+    "e": "True. Alongside the splenic and superior mesenteric veins, the left gastric, right gastric, and cystic veins are listed as tributaries of the portal vein."
+  },
+  {
+    "t": "TF",
+    "q": "In the upper anal canal, a portosystemic anastomosis occurs between the superior rectal vein (portal) and the middle and inferior rectal veins (systemic).",
+    "a": true,
+    "e": "True. The superior rectal vein belongs to the portal system and anastomoses with the systemic middle and inferior rectal veins in the anal canal."
+  }
+]

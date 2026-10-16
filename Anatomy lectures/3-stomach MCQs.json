@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is the approximate food storage capacity of the adult stomach?",
+    "o": [
+      "500 ml",
+      "1000 ml",
+      "1500 ml",
+      "2500 ml"
+    ],
+    "a": 2,
+    "e": "The stomach is a dilated portion of the gastrointestinal tract that stores food with a capacity of about 1500 ml."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT one of the three main functions of the stomach?",
+    "o": [
+      "Stores food",
+      "Mixes food with gastric secretion to form chyme",
+      "Controls the rate of discharge of chyme to the small intestine",
+      "Secretes bile salts to emulsify dietary lipids"
+    ],
+    "a": 3,
+    "e": "The three main functions of the stomach are storing food, mixing it with gastric secretions to form chyme, and controlling the rate of chyme discharge into the small intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which abdominal regions does the stomach extend from beneath the left costal margin?",
+    "o": [
+      "Right hypochondriac and lumbar regions",
+      "Epigastric and umbilical regions",
+      "Hypogastric and left iliac regions",
+      "Right iliac and umbilical regions"
+    ],
+    "a": 1,
+    "e": "The stomach lies in the upper part of the abdomen, extending from beneath the left costal margin into the epigastric and umbilical regions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement accurately describes the mobility and shape of the stomach?",
+    "o": [
+      "It is C-shaped and completely retroperitoneal",
+      "It is J-shaped, relatively fixed at both ends, and very mobile in between",
+      "It is S-shaped, mobile at both ends, and fixed in the middle",
+      "It is U-shaped and completely fixed to the posterior abdominal wall"
+    ],
+    "a": 1,
+    "e": "The stomach is a J-shaped organ that is relatively fixed at both ends but very mobile in between."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the cardiac orifice located in relation to the costal cartilages and median plane?",
+    "o": [
+      "5 cm posterior to the 5th right costal cartilage, 5 cm right of the median plane",
+      "10 cm posterior to the 7th left costal cartilage, 2-3 cm left of the median plane",
+      "2 cm anterior to the 9th left costal cartilage, on the median plane",
+      "10 cm posterior to the 10th right costal cartilage, 2-3 cm right of the median plane"
+    ],
+    "a": 1,
+    "e": "The cardiac orifice lies 10 cm posterior to the 7th left costal cartilage and 2-3 cm to the left of the median plane (between the liver and diaphragm)."
+  },
+  {
+    "t": "MCQ",
+    "q": "At which vertebral level does the cardia of the stomach lie?",
+    "o": [
+      "T8",
+      "T10",
+      "T12",
+      "L1"
+    ],
+    "a": 1,
+    "e": "The cardia surrounds the cardiac orifice and lies 2-3 cm to the left of the median plane at the level of the tenth thoracic vertebra (T10)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the stomach is described as the most fixed part?",
+    "o": [
+      "Fundus",
+      "Body",
+      "Cardia",
+      "Pyloric antrum"
+    ],
+    "a": 2,
+    "e": "The cardia (which surrounds the cardiac orifice) is the most fixed part of the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure forms the right border of the stomach and connects to the liver via the lesser omentum?",
+    "o": [
+      "Greater curvature",
+      "Lesser curvature",
+      "Fundus",
+      "Cardiac notch"
+    ],
+    "a": 1,
+    "e": "The lesser curvature forms the right border of the stomach, extends from the cardiac orifice to the pylorus, and is connected to the liver by the lesser omentum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure extends from the upper part of the greater curvature of the stomach to the spleen?",
+    "o": [
+      "Lesser omentum",
+      "Greater omentum",
+      "Gastrosplenic omentum",
+      "Splenicorenal ligament"
+    ],
+    "a": 2,
+    "e": "The gastrosplenic omentum extends from the upper part of the greater curvature to the spleen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The greater omentum extends from the lower part of the greater curvature of the stomach to which structure?",
+    "o": [
+      "Ascending colon",
+      "Transverse colon",
+      "Sigmoid colon",
+      "Ileum"
+    ],
+    "a": 1,
+    "e": "The greater omentum extends from the lower part of the greater curvature to the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the stomach is dome-shaped, usually full of gas, and projects upward to the left of the cardiac orifice?",
+    "o": [
+      "Cardia",
+      "Fundus",
+      "Body",
+      "Pyloric canal"
+    ],
+    "a": 1,
+    "e": "The fundus is dome-shaped, full of gas, and projects upward to the left of the cardiac orifice in contact with the left dome of the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Up to which anatomical level can the fundus of the stomach reach in the midclavicular line?",
+    "o": [
+      "Third rib",
+      "Fifth rib",
+      "Seventh rib",
+      "Ninth rib"
+    ],
+    "a": 1,
+    "e": "The fundus is in contact with the left dome of the diaphragm and may reach the level of the fifth rib in the midclavicular line (inferior to the apex of the heart)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the anatomical landmark on the lower part of the lesser curvature that marks the boundary between the body of the stomach and the pyloric antrum?",
+    "o": [
+      "Incisura cardiaca",
+      "Incisura angularis (angular incisure)",
+      "Sulcus intermedius",
+      "Pyloric orifice"
+    ],
+    "a": 1,
+    "e": "The body of the stomach extends from the cardiac orifice to the incisura angularis (a notch in the lower part of the lesser curvature), while the pyloric antrum extends from the incisura angularis to the pylorus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the tubular pylorus lie in relation to the median plane?",
+    "o": [
+      "2-3 cm to the left of the median plane",
+      "Exactly on the median plane",
+      "2-3 cm to the right of the median plane",
+      "5-6 cm to the right of the median plane"
+    ],
+    "a": 2,
+    "e": "The pylorus is the tubular part of the stomach and lies 2-3 cm to the right of the median plane."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which muscle layer is markedly thickened to form the pyloric sphincter?",
+    "o": [
+      "Longitudinal muscle coat",
+      "Circular muscle coat",
+      "Oblique muscle coat",
+      "Muscularis mucosae"
+    ],
+    "a": 1,
+    "e": "As shown in the anatomical diagrams of the muscular coats, the circular muscle coat increases in thickness at the end of the pyloric canal to form the strong ring of the pyloric sphincter."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which ganglion does the pyloric sphincter receive its sympathetic innervation?",
+    "o": [
+      "Superior mesenteric ganglion",
+      "Inferior mesenteric ganglion",
+      "Celiac ganglion",
+      "Aorticorenal ganglion"
+    ],
+    "a": 2,
+    "e": "The pyloric sphincter controls the outflow of gastric contents into the duodenum and receives sympathetic innervation from the celiac ganglion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an ANTERIOR relation of the stomach?",
+    "o": [
+      "Pancreas",
+      "Left kidney",
+      "Left lobe of the liver",
+      "Splenic artery"
+    ],
+    "a": 2,
+    "e": "The anterior relations of the stomach include the anterior abdominal wall, left costal margin, left pleura and lung, diaphragm, and the left lobe of the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "What peritoneal cavity separates the posterior wall of the stomach from the structures of the 'stomach bed'?",
+    "o": [
+      "Greater sac",
+      "Lesser sac (omental bursa)",
+      "Rectovesical pouch",
+      "Hepatorenal recess"
+    ],
+    "a": 1,
+    "e": "The posterior wall of the stomach is covered by the peritoneum of the anterior wall of the lesser sac, separating the stomach from the stomach bed."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following structures is NOT part of the posterior 'stomach bed'?",
+    "o": [
+      "Left suprarenal gland",
+      "Splenic artery",
+      "Right kidney",
+      "Transverse mesocolon"
+    ],
+    "a": 2,
+    "e": "The stomach bed includes the spleen, left kidney, left suprarenal gland, splenic artery, pancreas, transverse colon, transverse mesocolon, and diaphragm (not the right kidney)."
+  },
+  {
+    "t": "MCQ",
+    "q": "All arteries supplying the stomach are derived directly or indirectly from branches of which major arterial trunk?",
+    "o": [
+      "Superior mesenteric artery",
+      "Inferior mesenteric artery",
+      "Celiac trunk",
+      "Thoracic aorta"
+    ],
+    "a": 2,
+    "e": "The arterial supply of the stomach is derived entirely from branches of the celiac trunk."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the direct origin of the left gastric artery?",
+    "o": [
+      "Splenic artery",
+      "Common hepatic artery",
+      "Celiac trunk",
+      "Gastroduodenal artery"
+    ],
+    "a": 2,
+    "e": "The left gastric artery arises directly from the celiac trunk."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which regions are supplied by the left gastric artery?",
+    "o": [
+      "Fundus and upper left part of the stomach",
+      "Lower third of the esophagus and upper right part of the stomach",
+      "Lower left part of the stomach and duodenum",
+      "Pyloric sphincter and first part of the duodenum"
+    ],
+    "a": 1,
+    "e": "The left gastric artery passes upward to the esophagus and descends along the lesser curvature to supply the lower third of the esophagus and the upper right part of the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which artery does the right gastric artery arise in the lecture text?",
+    "o": [
+      "Celiac trunk",
+      "Common hepatic artery",
+      "Splenic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 1,
+    "e": "The right gastric artery arises from the common hepatic artery at the upper border of the pylorus and runs to the left along the lesser curvature."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many short gastric arteries typically arise from the splenic artery to supply the fundus?",
+    "o": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "a": 2,
+    "e": "There are 6 short gastric arteries that arise from the splenic artery at the hilum of the spleen and pass forward in the gastrosplenic omentum to supply the fundus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which peritoneal fold transmits the short gastric arteries and the left gastro-epiploic artery from the hilum of the spleen to the stomach?",
+    "o": [
+      "Lesser omentum",
+      "Greater omentum",
+      "Gastrosplenic omentum",
+      "Splenicorenal ligament"
+    ],
+    "a": 2,
+    "e": "Both the short gastric arteries and the left gastro-epiploic artery arise from the splenic artery at the hilum of the spleen and pass in the gastrosplenic omentum to reach the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which artery does the right gastro-epiploic artery arise?",
+    "o": [
+      "Splenic artery",
+      "Celiac trunk",
+      "Gastroduodenal artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 2,
+    "e": "The right gastro-epiploic artery arises from the gastroduodenal artery and runs along the lower part of the greater curvature to supply the lower left part of the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which vein do the left and right gastric veins drain directly?",
+    "o": [
+      "Splenic vein",
+      "Superior mesenteric vein",
+      "Portal vein",
+      "Inferior vena cava"
+    ],
+    "a": 2,
+    "e": "The left and right gastric veins drain directly into the portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which vein do the short gastric and left gastroepiploic veins drain?",
+    "o": [
+      "Portal vein",
+      "Splenic vein",
+      "Superior mesenteric vein",
+      "Left renal vein"
+    ],
+    "a": 1,
+    "e": "The short gastric and left gastroepiploic veins drain into the splenic vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which vein does the right gastroepiploic vein drain?",
+    "o": [
+      "Portal vein",
+      "Splenic vein",
+      "Superior mesenteric vein",
+      "Inferior mesenteric vein"
+    ],
+    "a": 2,
+    "e": "The right gastroepiploic vein drains into the superior mesenteric vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "All lymph from the stomach eventually passes into which terminal group of lymph nodes?",
+    "o": [
+      "Superior mesenteric nodes",
+      "Celiac nodes",
+      "Para-aortic nodes",
+      "Inguinal nodes"
+    ],
+    "a": 1,
+    "e": "Lymph vessels of the stomach follow the arteries into local node groups, and from all of these nodes, the lymph eventually passes to the celiac nodes around the root of the celiac artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the pathway of lymph from the right gastric nodes before reaching the celiac nodes?",
+    "o": [
+      "To the splenic nodes at the hilum of the spleen",
+      "To the hepatic nodes along the hepatic artery",
+      "To the gastroduodenal nodes",
+      "Directly to the cisterna chyli"
+    ],
+    "a": 1,
+    "e": "Lymph from the right gastric nodes passes along the right gastric artery to the hepatic nodes (along the hepatic artery) and then to the celiac nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Lymph from the short gastric nodes and left gastroepiploic nodes drains first into which group of nodes?",
+    "o": [
+      "Hepatic nodes",
+      "Gastroduodenal nodes",
+      "Splenic nodes at the hilum of the spleen",
+      "Left gastric nodes"
+    ],
+    "a": 2,
+    "e": "Short gastric nodes and left gastroepiploic nodes drain to the splenic nodes at the hilum of the spleen, then to nodes along the splenic artery, and finally to the celiac nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior vagal trunk is formed mainly by which nerve?",
+    "o": [
+      "Right vagus nerve",
+      "Left vagus nerve",
+      "Greater splanchnic nerve",
+      "Left phrenic nerve"
+    ],
+    "a": 1,
+    "e": "The anterior vagal trunk is formed mainly by the left vagus nerve and enters the abdomen on the anterior surface of the esophagus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which branches are given off by the anterior vagal trunk to supply the liver and the pylorus?",
+    "o": [
+      "Celiac branch and splenic branch",
+      "Hepatic branch, which gives off the pyloric branch",
+      "Greater splanchnic branch and gastroduodenal branch",
+      "Right gastric branch and short gastric branches"
+    ],
+    "a": 1,
+    "e": "The anterior vagal trunk supplies the anterior surface of the stomach and gives off the hepatic branch, from which the pyloric branch passes down to the pylorus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior vagal trunk is formed mainly by the right vagus nerve and gives off a large branch to which plexus?",
+    "o": [
+      "Celiac plexus",
+      "Inferior hypogastric plexus",
+      "Phrenic plexus",
+      "Lumbar plexus"
+    ],
+    "a": 0,
+    "e": "The posterior vagal trunk supplies the posterior surface of the stomach and gives a large celiac branch to the celiac plexus."
+  },
+  {
+    "t": "MCQ",
+    "q": "How far down the intestinal tract is the celiac branch of the posterior vagal trunk distributed?",
+    "o": [
+      "To the duodenojejunal flexure",
+      "To the ileocecal junction",
+      "As far as the splenic flexure (left colic flexure)",
+      "To the rectosigmoid junction"
+    ],
+    "a": 2,
+    "e": "The large celiac branch of the posterior vagal trunk passes to the celiac and superior mesenteric plexuses and is distributed to the pancreas and intestine as far down as the splenic (left colic) flexure."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which spinal cord segments does the sympathetic nerve supply of the stomach originate, and via which nerve does it travel to the celiac plexus?",
+    "o": [
+      "T1 to T4 via the cardiopulmonary splanchnic nerves",
+      "T6 through T9 via the greater splanchnic nerve",
+      "T10 through T11 via the lesser splanchnic nerve",
+      "T12 via the least splanchnic nerve"
+    ],
+    "a": 1,
+    "e": "The sympathetic nerve supply of the stomach originates from the T6 through T9 segments of the spinal cord and passes to the celiac plexus through the greater splanchnic nerve."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the respective effects of the sympathetic and parasympathetic (vagal) nervous systems on the pyloric sphincter?",
+    "o": [
+      "Sympathetic is inhibitory; Parasympathetic is motor",
+      "Sympathetic is motor (constrictor); Parasympathetic is inhibitory (relaxer)",
+      "Both sympathetic and parasympathetic are motor",
+      "Both sympathetic and parasympathetic are inhibitory"
+    ],
+    "a": 1,
+    "e": "The pyloric sphincter receives motor fibers from the sympathetic system and inhibitory fibers from the parasympathetic vagus nerves."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which nerve fibers are responsible for transmitting pain sensation from the stomach?",
+    "o": [
+      "Parasympathetic vagal fibers",
+      "Sympathetic nerve fibers",
+      "Phrenic nerve fibers",
+      "Subcostal nerve fibers"
+    ],
+    "a": 1,
+    "e": "Sympathetic innervation of the stomach carries pain-transmitting nerve fibers, whereas parasympathetic vagal fibers are secretomotor to the glands and motor to the muscular wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the numerous longitudinal folds of the thick, vascular gastric mucous membrane called?",
+    "o": [
+      "Plicae circulares",
+      "Rugae",
+      "Haustra",
+      "Teniae coli"
+    ],
+    "a": 1,
+    "e": "The mucous membrane of the stomach is thick and vascular with numerous folds called rugae, which flatten when the stomach is distended."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the shape of the stomach typically vary between a short, obese person and a tall, thin person?",
+    "o": [
+      "J-shaped in short, obese persons; steer-horn in tall, thin persons",
+      "High and transversely arranged (steer-horn) in short, obese persons; elongated vertically (J-shaped) in tall, thin persons",
+      "S-shaped in both body types",
+      "Completely spherical in short, obese persons; C-shaped in tall, thin persons"
+    ],
+    "a": 1,
+    "e": "The stomach tends to be high and transversely arranged in the short, obese person (steer-horn stomach) and elongated vertically in the tall, thin person (J-shaped stomach)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone augments the vagal closure of the lower esophageal (cardiac) physiologic sphincter?",
+    "o": [
+      "Secretin",
+      "Cholecystokinin",
+      "Glucagon",
+      "Gastrin"
+    ],
+    "a": 3,
+    "e": "Closure of the lower esophageal physiologic sphincter is under vagal control and can be augmented by the hormone gastrin, while it is reduced in response to secretin, cholecystokinin, and glucagon."
+  },
+  {
+    "t": "MCQ",
+    "q": "In what order are the three smooth muscle layers of the stomach wall arranged from superficial (outer) to deep (inner)?",
+    "o": [
+      "Circular, longitudinal, oblique",
+      "Longitudinal, circular, oblique",
+      "Oblique, circular, longitudinal",
+      "Longitudinal, oblique, circular"
+    ],
+    "a": 1,
+    "e": "As shown in Figure 5-11, the muscular coat of the stomach consists of an outer longitudinal muscle coat, a middle circular muscle coat, and an inner oblique muscle coat."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate total length of the C-shaped duodenum?",
+    "o": [
+      "5 inches (12.5 cm)",
+      "10 inches (25 cm)",
+      "20 inches (50 cm)",
+      "30 inches (75 cm)"
+    ],
+    "a": 1,
+    "e": "The duodenum is a C-shaped tube about 10 inches (25 cm) long that curves around the head of the pancreas and joins the stomach to the jejunum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the first inch (2.5 cm) of the duodenum resemble the stomach in its peritoneal relations?",
+    "o": [
+      "It is completely retroperitoneal and fixed to the psoas muscle",
+      "It is covered on both anterior and posterior surfaces with peritoneum, with the lesser and greater omenta attached and the lesser sac behind it",
+      "It is surrounded entirely by the greater omentum and spleen",
+      "It lies inside the thoracic cavity above the diaphragm"
+    ],
+    "a": 1,
+    "e": "The first inch (2.5 cm) of the duodenum resembles the stomach because it is covered on its anterior and posterior surfaces with peritoneum, has the lesser omentum attached to its upper border and the greater omentum to its lower border, and has the lesser sac lying behind it."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what vertebral level and plane does the first part of the duodenum (2 inches / 5 cm long) lie?",
+    "o": [
+      "Right side of T10 on the subcostal plane",
+      "Right side of L1 on the transpyloric plane",
+      "Left side of L2 on the supracristal plane",
+      "Right side of L4 on the intertubercular plane"
+    ],
+    "a": 1,
+    "e": "The first part of the duodenum is 2 inches (5 cm) long, begins at the pylorus, and runs upward and backward on the right side of the first lumbar vertebra (L1), lying on the transpyloric plane."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structures lie ANTERIOR to the first part of the duodenum?",
+    "o": [
+      "Gastroduodenal artery, bile duct, and portal vein",
+      "Quadrate lobe of the liver and the gallbladder",
+      "Head of the pancreas",
+      "Entrance into the lesser sac (epiploic foramen)"
+    ],
+    "a": 1,
+    "e": "The anterior relations of the first part of the duodenum are the quadrate lobe of the liver and the gallbladder."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structures lie POSTERIOR to the first part of the duodenum?",
+    "o": [
+      "Quadrate lobe of the liver and gallbladder",
+      "Head of the pancreas and transverse colon",
+      "Lesser sac (first inch only), gastroduodenal artery, bile duct, portal vein, and inferior vena cava",
+      "Epiploic foramen and caudate lobe of the liver"
+    ],
+    "a": 2,
+    "e": "Posterior to the first part of the duodenum lie the lesser sac (first inch only), the gastroduodenal artery, the bile duct, the portal vein, and the inferior vena cava."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length and vertebral level of the second part of the duodenum?",
+    "o": [
+      "2 inches (5 cm) long, at the level of L1",
+      "3 inches (8 cm) long, running vertically in front of the hilum of the right kidney on the right side of L2 and L3",
+      "4 inches (10 cm) long, crossing anterior to the aorta at L3",
+      "1 inch (2.5 cm) long, ascending to the left of L2"
+    ],
+    "a": 1,
+    "e": "The second part of the duodenum is 3 inches (8 cm) long and runs vertically downward in front of the hilum of the right kidney on the right side of the second and third lumbar vertebrae (L2 and L3)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do the united bile duct and main pancreatic duct (ampulla) open into the second part of the duodenum?",
+    "o": [
+      "On the minor duodenal papilla",
+      "On the summit of the major duodenal papilla, about halfway down its medial border",
+      "On the anterior wall of the first part of the duodenum",
+      "At the duodenojejunal flexure"
+    ],
+    "a": 1,
+    "e": "About halfway down the medial border of the second part of the duodenum, the bile duct and main pancreatic duct pierce the wall and unite to form the ampulla, which opens on the summit of the major duodenal papilla (while the accessory pancreatic duct opens higher up on the minor duodenal papilla)."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is the shape and approximate length of the duodenum?",
+    "o": [
+      "J-shaped, 10 cm long",
+      "C-shaped, 25 cm long",
+      "S-shaped, 40 cm long",
+      "U-shaped, 15 cm long"
+    ],
+    "a": 1,
+    "e": "The duodenum is a C-shaped tube about 25 cm long that joins the stomach to the jejunum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which part of the duodenum do the bile duct and main pancreatic duct open via the major duodenal papilla?",
+    "o": [
+      "First part",
+      "Second part",
+      "Third part",
+      "Fourth part"
+    ],
+    "a": 1,
+    "e": "The medial border of the second part of the duodenum receives the bile duct and the main pancreatic duct in the major duodenal papilla."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the accessory pancreatic duct open into the duodenum?",
+    "o": [
+      "Major duodenal papilla",
+      "Minor duodenal papilla",
+      "Duodenojejunal flexure",
+      "Pyloric sphincter"
+    ],
+    "a": 1,
+    "e": "The accessory pancreatic duct opens higher up on the minor duodenal papilla."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the macroscopically visible circular folds of the mucous membrane in the small intestine called?",
+    "o": [
+      "Haustra",
+      "Teniae coli",
+      "Plicae circulares (valves of Kerkring)",
+      "Epiploic appendices"
+    ],
+    "a": 2,
+    "e": "The mucous membrane forms circular folds called plicae circulares (valves of Kerkring)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the total length of the jejunum and ileum combined?",
+    "o": [
+      "3 meters",
+      "6 meters",
+      "9 meters",
+      "12 meters"
+    ],
+    "a": 1,
+    "e": "The jejunum and ileum together are 6 m long."
+  },
+  {
+    "t": "MCQ",
+    "q": "What fraction of the total length of the small intestine (excluding the duodenum) does the jejunum form?",
+    "o": [
+      "Upper 1/3rd",
+      "Upper 2/5th",
+      "Lower 3/5th",
+      "Lower half"
+    ],
+    "a": 1,
+    "e": "The jejunum is the upper 2/5th of the length starting from the duodenojejunal junction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the ileum terminate?",
+    "o": [
+      "At the pyloric sphincter",
+      "At the duodenojejunal flexure",
+      "At the ileocecal junction",
+      "At the rectosigmoid junction"
+    ],
+    "a": 2,
+    "e": "The ileum ends at the ileocecal junction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following characteristics distinguishes the jejunum from the ileum?",
+    "o": [
+      "Jejunum is located mainly in the lower right quadrant",
+      "Jejunum has a thinner intestinal wall",
+      "Jejunum has longer vasa recta and fewer arterial arcades",
+      "Jejunum is pink in color with abundant fat"
+    ],
+    "a": 2,
+    "e": "The jejunum has longer vasa recta and less arcades compared to the ileum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the ileum primarily located in the abdominal cavity?",
+    "o": [
+      "Upper left quadrant",
+      "Lower right quadrant",
+      "Right hypochondriac region",
+      "Epigastric region"
+    ],
+    "a": 1,
+    "e": "The ileum is located mainly in the lower right quadrant."
+  },
+  {
+    "t": "MCQ",
+    "q": "What structures are specifically found in the mucous membrane of the ileum?",
+    "o": [
+      "Plicae circulares only",
+      "Peyer's patches (aggregate lymph follicles)",
+      "Gastric glands",
+      "Brunner's glands"
+    ],
+    "a": 1,
+    "e": "The ileum contains aggregate lymph follicles known as Peyer's patches."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the primary functions of the large intestine?",
+    "o": [
+      "Protein digestion and amino acid absorption",
+      "Bile salt synthesis and storage",
+      "Absorption of water & electrolytes and storage of undigested material",
+      "Carbohydrate breakdown and insulin secretion"
+    ],
+    "a": 2,
+    "e": "The function of the large intestine is the absorption of water & electrolytes and the storage of undigested material until expelled as feces."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which anatomical fossa is the cecum located?",
+    "o": [
+      "Left iliac fossa",
+      "Right iliac fossa",
+      "Right hypochondriac fossa",
+      "Pelvic cavity"
+    ],
+    "a": 1,
+    "e": "The cecum is a pouch located in the right iliac fossa."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the longitudinal muscle fibers arranged on the wall of the large intestine?",
+    "o": [
+      "As a continuous uniform sheet",
+      "Folded into three strips called taeniae coli",
+      "Spiral bands around the entire circumference",
+      "Scattered circular rings"
+    ],
+    "a": 1,
+    "e": "The longitudinal muscle fibers are folded into 3 strips called the taeniae coli."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the vermiform appendix attached to?",
+    "o": [
+      "The anterior surface of the duodenum",
+      "The postero-medial surface of the cecum",
+      "The apex of the liver",
+      "The terminal part of the ileum"
+    ],
+    "a": 1,
+    "e": "The appendix is attached to the postero-medial surface of the cecum."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the surface anatomy landmark known as McBurney's point used for?",
+    "o": [
+      "Locating the gallbladder",
+      "Locating the base of the vermiform appendix",
+      "Locating the duodenojejunal flexure",
+      "Locating the splenic flexure"
+    ],
+    "a": 1,
+    "e": "McBurney's point is the surface landmark where the appendix lies in the right iliac fossa."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is McBurney's point situated on the abdominal wall?",
+    "o": [
+      "At the junction of the medial one-third and lateral two-thirds of the line joining the umbilicus and ASIS",
+      "At the junction of the medial two-thirds and lateral one-third of the line joining the umbilicus with the anterior superior iliac spine",
+      "Exactly at the midpoint between the pubic symphysis and umbilicus",
+      "At the intersection of the transpyloric plane and midclavicular line"
+    ],
+    "a": 1,
+    "e": "McBurney's point is at the junction between the medial two-thirds and lateral one-third on a line joining the umbilicus with the anterior superior iliac spine."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the most common anatomical position of the tip of the vermiform appendix?",
+    "o": [
+      "Pelvic (21%)",
+      "Retrocecal (74%)",
+      "Subhepatic",
+      "Preileal"
+    ],
+    "a": 1,
+    "e": "The retrocecal position accounts for 74% of appendix locations."
+  },
+  {
+    "t": "MCQ",
+    "q": "What artery directly supplies the vermiform appendix?",
+    "o": [
+      "Appendicular artery",
+      "Middle colic artery",
+      "Left colic artery",
+      "Sigmoid artery"
+    ],
+    "a": 0,
+    "e": "The appendicular artery supplies the appendix."
+  },
+  {
+    "t": "MCQ",
+    "q": "During surgery, how can a surgeon reliably locate the appendix if it is hidden?",
+    "o": [
+      "By following the inferior mesenteric vein",
+      "By following the taeniae coli on the cecum to the point where they meet",
+      "By palpating the lesser curvature of the stomach",
+      "By identifying Peyer's patches on the ileum"
+    ],
+    "a": 1,
+    "e": "You follow the taeniae on the cecum to the point where they meet each other, which marks the appendix."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length of the ascending colon?",
+    "o": [
+      "13 cm",
+      "25 cm",
+      "35 cm",
+      "40 cm"
+    ],
+    "a": 0,
+    "e": "The ascending colon is 13 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ascending colon turns to the left beneath the inferior surface of the liver to form which structure?",
+    "o": [
+      "Splenic flexure (left colic flexure)",
+      "Hepatic flexure (right colic flexure)",
+      "Duodenojejunal flexure",
+      "Rectosigmoid junction"
+    ],
+    "a": 1,
+    "e": "The ascending colon extends upward to the inferior surface of the liver where it turns to form the hepatic flexure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length of the transverse colon?",
+    "o": [
+      "13 cm",
+      "25 cm",
+      "35 cm",
+      "40 cm"
+    ],
+    "a": 3,
+    "e": "The transverse colon is 40 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length of the descending colon?",
+    "o": [
+      "13 cm",
+      "25 cm",
+      "35 cm",
+      "40 cm"
+    ],
+    "a": 1,
+    "e": "The descending colon is 25 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what vertebral level does the sigmoid colon become continuous with the rectum?",
+    "o": [
+      "L1 vertebra",
+      "L5 vertebra",
+      "S3 vertebra",
+      "Tip of the coccyx"
+    ],
+    "a": 2,
+    "e": "The sigmoid colon begins at the pelvic brim and continues with the rectum at the S3 vertebra."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length of the rectum?",
+    "o": [
+      "5 cm",
+      "13 cm",
+      "25 cm",
+      "40 cm"
+    ],
+    "a": 1,
+    "e": "The rectum is 13 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the dilated lower part of the rectum called?",
+    "o": [
+      "Anal canal",
+      "Rectal ampulla",
+      "Sigmoid colon",
+      "Cecal pouch"
+    ],
+    "a": 1,
+    "e": "The dilated lower part of the rectum is called the rectal ampulla."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length of the anal canal?",
+    "o": [
+      "5 cm",
+      "13 cm",
+      "25 cm",
+      "40 cm"
+    ],
+    "a": 0,
+    "e": "The anal canal is 5 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery is considered the artery of the foregut?",
+    "o": [
+      "Celiac trunk",
+      "Superior mesenteric artery",
+      "Inferior mesenteric artery",
+      "Internal iliac artery"
+    ],
+    "a": 0,
+    "e": "The celiac artery is the artery of the foregut, supplying from the lower third of the esophagus to the middle of the second part of the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the gastrointestinal tract does the superior mesenteric artery supply as the artery of the midgut?",
+    "o": [
+      "From lower third of esophagus to middle of 2nd part of duodenum",
+      "From middle of 2nd part of duodenum to the distal third of the transverse colon",
+      "From distal third of transverse colon to half of the anal canal",
+      "From stomach to rectum"
+    ],
+    "a": 1,
+    "e": "The superior mesenteric artery supplies from the middle of the 2nd part of the duodenum to the distal 1/3rd of the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery supplies the hindgut structures from the distal third of the transverse colon down to half of the anal canal?",
+    "o": [
+      "Celiac trunk",
+      "Superior mesenteric artery",
+      "Inferior mesenteric artery",
+      "Middle sacral artery"
+    ],
+    "a": 2,
+    "e": "The inferior mesenteric artery is the artery of the hindgut, supplying from the distal 1/3rd of the transverse colon down to half of the anal canal."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what vertebral level does the celiac trunk arise from the abdominal aorta?",
+    "o": [
+      "T10",
+      "T12",
+      "L1",
+      "L3"
+    ],
+    "a": 1,
+    "e": "The celiac artery arises from the abdominal aorta at the T12 level."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a branch of the celiac trunk?",
+    "o": [
+      "Superior mesenteric artery",
+      "Left gastric artery",
+      "Ileocolic artery",
+      "Right colic artery"
+    ],
+    "a": 1,
+    "e": "The celiac trunk gives 3 branches including the left gastric artery, splenic artery, and hepatic artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gastroduodenal artery is a branch of which major vessel?",
+    "o": [
+      "Celiac trunk",
+      "Hepatic artery",
+      "Splenic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 1,
+    "e": "The hepatic artery gives off the gastroduodenal artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "What vessel is formed by the anastomosis of colic arteries around the concave margin of the large intestine?",
+    "o": [
+      "Marginal artery",
+      "Arcuate artery",
+      "Sigmoid artery",
+      "Appendicular artery"
+    ],
+    "a": 0,
+    "e": "The marginal artery is formed from the anastomosis of colic arteries around the concave margin of the large intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate length of the portal vein?",
+    "o": [
+      "2 cm",
+      "5 cm",
+      "10 cm",
+      "15 cm"
+    ],
+    "a": 1,
+    "e": "The portal vein is 5 cm long."
+  },
+  {
+    "t": "MCQ",
+    "q": "Behind the neck of the pancreas, the portal vein is formed by the union of which two veins?",
+    "o": [
+      "Inferior vena cava and splenic vein",
+      "Superior mesenteric vein and splenic vein",
+      "Left gastric vein and right gastric vein",
+      "Inferior mesenteric vein and superior mesenteric vein"
+    ],
+    "a": 1,
+    "e": "The portal vein is formed behind the neck of the pancreas by the union of the superior mesenteric vein and the splenic vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following veins is a direct tributary of the portal vein?",
+    "o": [
+      "Left gastric vein",
+      "Inferior vena cava",
+      "Renal vein",
+      "Internal iliac vein"
+    ],
+    "a": 0,
+    "e": "The tributaries of the portal vein include the left gastric vein, right gastric vein, cystic veins, splenic vein, inferior mesenteric vein, and superior mesenteric vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is one of the major portosystemic (portacaval) anastomoses located?",
+    "o": [
+      "Lower end of the esophagus",
+      "Arch of the aorta",
+      "Coronary sulcus of the heart",
+      "Renal pelvis"
+    ],
+    "a": 0,
+    "e": "Portosystemic anastomoses occur at the lower end of the esophagus (left gastric veins and esophageal veins)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What clinical condition can result when blood flow through the liver is obstructed, causing portosystemic anastomoses to open up?",
+    "o": [
+      "Myocardial infarction",
+      "Hepatic encephalopathy",
+      "Pulmonary embolism",
+      "Nephrotic syndrome"
+    ],
+    "a": 1,
+    "e": "In cases of obstruction to blood flow through the liver (such as cirrhosis), these sites open up and may cause hepatic encephalopathy."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the anatomical structure formed by the union of the bile duct and main pancreatic duct?",
+    "o": [
+      "Ampulla",
+      "Cystic duct",
+      "Pyloric canal",
+      "Duodenojejunal flexure"
+    ],
+    "a": 0,
+    "e": "The bile duct and main pancreatic duct unite to form the ampulla."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the duodenum is 5 cm long, begins at the pylorus, and runs upward and backward on the right side of the L1 vertebra?",
+    "o": [
+      "First part",
+      "Second part",
+      "Third part",
+      "Fourth part"
+    ],
+    "a": 0,
+    "e": "The 1st part of the duodenum is 5 cm long, begins at the pylorus, and runs upward and backward on the right side of the L1 vertebra."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the duodenum runs horizontally to the left in front of the vertebral column and lower margin of the head of the pancreas?",
+    "o": [
+      "First part",
+      "Second part",
+      "Third part",
+      "Fourth part"
+    ],
+    "a": 2,
+    "e": "The 3rd part is 8 cm long and runs horizontally to the left in front of the vertebral column and lower margin of the head of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the duodenum runs upward and to the left to form the duodenojejunal flexure?",
+    "o": [
+      "First part",
+      "Second part",
+      "Third part",
+      "Fourth part"
+    ],
+    "a": 3,
+    "e": "The 4th part is 5 cm long and runs upward and to the left to the duodenojejunal flexure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the fan-shaped fold of peritoneum that attaches the coils of the jejunum and ileum to the posterior abdominal wall?",
+    "o": [
+      "Lesser omentum",
+      "Greater omentum",
+      "Mesentery of the small intestine",
+      "Sigmoid mesocolon"
+    ],
+    "a": 2,
+    "e": "The coils of the jejunum and ileum are freely mobile and attached to the posterior abdominal wall by a fan-shaped fold of peritoneum called the mesentery of the small intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which lymph nodes are noted as particularly important in the lymphatic drainage of the colon?",
+    "o": [
+      "Epicolic lymph nodes",
+      "Paracolic lymph nodes",
+      "Central lymph nodes",
+      "Inguinal lymph nodes"
+    ],
+    "a": 1,
+    "e": "The lymph nodes on the side called paracolic are the important ones mentioned in the drainage of the colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do the rectal portosystemic anastomoses occur?",
+    "o": [
+      "Upper anal canal between the superior rectal vein and middle/inferior rectal veins",
+      "Rectal ampulla and sigmoid colon",
+      "Levator ani muscle plexus",
+      "Anal valves"
+    ],
+    "a": 0,
+    "e": "At the upper anal canal, anastomoses occur between the superior rectal vein (portal system) and middle/inferior rectal veins (systemic system)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which veins form a portosystemic anastomosis at the umbilicus via the falciform ligament?",
+    "o": [
+      "Paraumbilical veins and superior/inferior epigastric veins",
+      "Splenic vein and renal veins",
+      "Left gastric vein and azygos veins",
+      "Middle colic vein and lumbar veins"
+    ],
+    "a": 0,
+    "e": "The umbilical anastomosis involves the paraumbilical veins (portal) and superior/inferior epigastric veins (systemic)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the length and location of the second part of the duodenum?",
+    "o": [
+      "5 cm long, behind the liver",
+      "8 cm long, running vertically downward in front of the right kidney on the right side of L1 and L2 vertebrae",
+      "10 cm long, crossing the aorta horizontally",
+      "12 cm long, suspended by a mesentery"
+    ],
+    "a": 1,
+    "e": "The 2nd part is 8 cm long, runs vertically downward in front of the right kidney & on the right side of L1, L2 vertebrae."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which vessel gives rise to the right gastro-epiploic artery and superior pancreaticoduodenal artery?",
+    "o": [
+      "Splenic artery",
+      "Gastroduodenal artery",
+      "Inferior mesenteric artery",
+      "Left gastric artery"
+    ],
+    "a": 1,
+    "e": "The gastroduodenal artery divides into the right gastro-epiploic artery and the superior pancreaticoduodenal artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary characteristic of plicae circulares regarding distension?",
+    "o": [
+      "They disappear completely when the intestine is distended",
+      "They are permanent structures whose presence does not depend on the state of distension",
+      "They only appear during active digestion and peristalsis",
+      "They are temporary mucosal folds formed solely by gas pressure"
+    ],
+    "a": 1,
+    "e": "Plicae circulares are permanent structures, meaning their presence does not depend on the state of distension of the small intestine."
+  }
+]
