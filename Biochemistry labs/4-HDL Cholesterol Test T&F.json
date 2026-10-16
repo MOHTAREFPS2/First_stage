@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "HDL cholesterol is a type of lipid in the blood that helps healthcare providers understand a patient's risk for cardiovascular disease.",
+    "a": true,
+    "e": "True. HDL cholesterol (HDL-C) is a lipid measured on a lipid panel to assess cardiovascular disease risk."
+  },
+  {
+    "t": "TF",
+    "q": "On a standard lipid panel, HDL cholesterol is typically reported alongside LDL cholesterol, VLDL cholesterol, and triglycerides.",
+    "a": true,
+    "e": "True. A standard lipid panel includes HDL-C, LDL-C, VLDL-C, and triglycerides."
+  },
+  {
+    "t": "TF",
+    "q": "In general, an HDL cholesterol level on the higher end of normal suggests a higher risk for heart disease.",
+    "a": false,
+    "e": "False. An HDL cholesterol level on the higher end of normal suggests that the risk for heart disease is lower."
+  },
+  {
+    "t": "TF",
+    "q": "Like LDL cholesterol, HDL cholesterol should be kept as low as possible to protect heart health.",
+    "a": false,
+    "e": "False. LDL cholesterol should be kept low, whereas HDL cholesterol is beneficial when kept in the normal range, particularly toward the higher end of normal."
+  },
+  {
+    "t": "TF",
+    "q": "Abnormally high levels of HDL cholesterol (> 80 mg/dL) are always beneficial and never indicate an underlying problem.",
+    "a": false,
+    "e": "False. Abnormally high HDL levels may suggest an underlying dyslipidemia (an abnormal balance between good and bad cholesterol)."
+  },
+  {
+    "t": "TF",
+    "q": "Dyslipidemia refers to an abnormal balance between good and bad cholesterol.",
+    "a": true,
+    "e": "True. Dyslipidemia is defined in the lecture as an abnormal balance between good and bad cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "HDL stands for high-density lipoprotein, which is a particle made of lipids and carbohydrates.",
+    "a": false,
+    "e": "False. A lipoprotein is a particle made of lipids and proteins."
+  },
+  {
+    "t": "TF",
+    "q": "Cholesterol can easily travel solo through the bloodstream without needing a carrier particle.",
+    "a": false,
+    "e": "False. Cholesterol needs lipoproteins to transport it because its chemical structure keeps it from traveling solo through the blood."
+  },
+  {
+    "t": "TF",
+    "q": "Lipoproteins circulate in the blood and act like 'buses' whose main job is to transport cholesterol throughout the body to cells that need them.",
+    "a": true,
+    "e": "True. Lipoproteins function as transport vehicles (like buses) for cholesterol in the bloodstream."
+  },
+  {
+    "t": "TF",
+    "q": "HDL particles pick up extra cholesterol in the blood and deliver it directly to the kidneys for excretion in urine.",
+    "a": false,
+    "e": "False. HDL particles pick up extra cholesterol in the blood and deliver it to the liver."
+  },
+  {
+    "t": "TF",
+    "q": "The liver breaks down excess cholesterol delivered by HDL and eliminates it from the body through poop (feces).",
+    "a": true,
+    "e": "True. The liver processes the excess cholesterol brought by HDL and sends it out of the body through feces."
+  },
+  {
+    "t": "TF",
+    "q": "Having too much cholesterol in the blood raises the risk of plaque buildup in the artery walls.",
+    "a": true,
+    "e": "True. Excess blood cholesterol contributes to plaque buildup in artery walls, increasing cardiovascular risk."
+  },
+  {
+    "t": "TF",
+    "q": "In addition to transporting excess cholesterol, HDLs are helpful because they combat inflammation.",
+    "a": true,
+    "e": "True. HDLs help combat inflammation in addition to their role in cholesterol transport."
+  },
+  {
+    "t": "TF",
+    "q": "HDL particles promote blood clot formation to prevent bleeding in damaged arteries.",
+    "a": false,
+    "e": "False. HDLs play a beneficial role in preventing blood clots, not promoting them."
+  },
+  {
+    "t": "TF",
+    "q": "Normal and abnormal HDL cholesterol ranges for adults are identical for both males and females.",
+    "a": false,
+    "e": "False. Adult HDL cholesterol ranges vary by sex (e.g., the lower cutoff is 40 mg/dL for males and 50 mg/dL for females)."
+  },
+  {
+    "t": "TF",
+    "q": "For adult males, an HDL cholesterol level below 40 mg/dL is considered low.",
+    "a": true,
+    "e": "True. Low HDL in adult males is defined as below 40 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "For adult females, an HDL cholesterol level of 45 mg/dL is considered within the normal range.",
+    "a": false,
+    "e": "False. For adult females, low HDL is below 50 mg/dL, so 45 mg/dL is classified as low."
+  },
+  {
+    "t": "TF",
+    "q": "The normal HDL cholesterol range for adult males is 40 to 80 mg/dL.",
+    "a": true,
+    "e": "True. Normal HDL for adult males is 40 to 80 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "The normal HDL cholesterol range for adult females is 50 to 80 mg/dL.",
+    "a": true,
+    "e": "True. Normal HDL for adult females is 50 to 80 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "An HDL cholesterol level above 80 mg/dL is considered high for both adult males and adult females.",
+    "a": true,
+    "e": "True. High HDL is defined as above 80 mg/dL for everyone."
+  },
+  {
+    "t": "TF",
+    "q": "For kids and teens, a normal HDL cholesterol level is 45 to 80 mg/dL.",
+    "a": true,
+    "e": "True. The normal range for children and teenagers is 45 to 80 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "Metabolic syndrome is a combination of cardiovascular disease risk factors that includes higher-than-normal HDL levels.",
+    "a": false,
+    "e": "False. Metabolic syndrome includes lower-than-normal HDL levels."
+  },
+  {
+    "t": "TF",
+    "q": "Having a Body Mass Index (BMI) greater than 25 (overweight or obesity) can lower your HDL cholesterol level.",
+    "a": true,
+    "e": "True. A BMI greater than 25 is a known cause of low HDL levels."
+  },
+  {
+    "t": "TF",
+    "q": "Nicotine found in tobacco products lowers HDL cholesterol levels.",
+    "a": true,
+    "e": "True. Tobacco contains nicotine, which lowers HDL levels."
+  },
+  {
+    "t": "TF",
+    "q": "Unlike traditional cigarettes, e-cigarettes do not lower HDL cholesterol levels.",
+    "a": false,
+    "e": "False. All tobacco products, including e-cigarettes, contain nicotine and have the harmful effect of lowering HDL levels."
+  },
+  {
+    "t": "TF",
+    "q": "Insulin resistance caused by excess fat makes it difficult for insulin to manage blood sugar well and can lead to low HDL levels.",
+    "a": true,
+    "e": "True. Insulin resistance is a recognized cause of low HDL cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "Familial combined hyperlipidemia is a genetic condition that causes both HDL and LDL cholesterol to be too low.",
+    "a": false,
+    "e": "False. Familial combined hyperlipidemia causes HDL cholesterol to be too low and LDL cholesterol to be too high."
+  },
+  {
+    "t": "TF",
+    "q": "Apolipoprotein A1 (ApoA1) is a key structural component of HDL.",
+    "a": true,
+    "e": "True. ApoA1 is a primary protein component of HDL particles, and its deficiency causes low HDL."
+  },
+  {
+    "t": "TF",
+    "q": "ApoA1 deficiency is an acquired viral infection that causes dangerously high HDL levels.",
+    "a": false,
+    "e": "False. ApoA1 deficiency is a genetic condition in which people do not have enough Apolipoprotein A1, resulting in low HDL."
+  },
+  {
+    "t": "TF",
+    "q": "Tangier disease is a genetic condition that causes HDL cholesterol to be too low.",
+    "a": true,
+    "e": "True. Tangier disease is a genetic disorder characterized by severely low HDL cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "Certain medications, such as beta-blockers, some hormones, or some diuretics, can temporarily lower HDL cholesterol levels.",
+    "a": true,
+    "e": "True. Beta-blockers, certain hormones, and some diuretics can temporarily reduce HDL levels."
+  },
+  {
+    "t": "TF",
+    "q": "Alcohol use disorder is a potential cause of HDL cholesterol levels rising above 80 mg/dL.",
+    "a": true,
+    "e": "True. Alcohol use disorder is listed as one of the causes of high HDL (> 80 mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "Hypothyroidism is explicitly listed in the lecture as a main cause of HDL cholesterol exceeding 80 mg/dL.",
+    "a": false,
+    "e": "False. Hyperthyroidism (not hypothyroidism) is listed as a cause of high HDL (> 80 mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "Primary biliary cholangitis can cause a patient's HDL cholesterol level to be above 80 mg/dL.",
+    "a": true,
+    "e": "True. Primary biliary cholangitis is one of the causes of high HDL cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "Gene changes and side effects from medications can be causes of high HDL cholesterol (> 80 mg/dL).",
+    "a": true,
+    "e": "True. Both gene changes and medication side effects are listed among the causes of high HDL."
+  },
+  {
+    "t": "TF",
+    "q": "In the practical procedure for the HDL test, 1.0 ml of Working Reagent (WR) is pipetted into the Blank, Standard, and Sample tubes.",
+    "a": true,
+    "e": "True. All three tubes receive 1.0 ml of Working Reagent (WR)."
+  },
+  {
+    "t": "TF",
+    "q": "In the HDL test procedure, 50 μL of standard solution is added to the Blank tube.",
+    "a": false,
+    "e": "False. The Blank tube contains only 1.0 ml of WR; 50 μL of standard is added only to the Standard tube."
+  },
+  {
+    "t": "TF",
+    "q": "The volume of patient sample pipetted into the Sample tube in the HDL procedure is 50 μL.",
+    "a": true,
+    "e": "True. 50 μL of sample is added to 1.0 ml of WR in the Sample tube."
+  },
+  {
+    "t": "TF",
+    "q": "After pipetting the reagents and samples, the tubes should be mixed and incubated for 30 minutes at 25°C.",
+    "a": false,
+    "e": "False. The tubes should be mixed and incubated for 10 minutes at 37°C."
+  },
+  {
+    "t": "TF",
+    "q": "In the HDL cholesterol test, the absorbance (A) of the samples and standard is read against the Blank at a wavelength of 500 nm.",
+    "a": true,
+    "e": "True. Spectrophotometric absorbance is measured at 500 nm against the Blank."
+  },
+  {
+    "t": "TF",
+    "q": "In the HDL calculation formula, the concentration of the standard solution used is 100 mg/dL.",
+    "a": false,
+    "e": "False. The standard concentration used in the HDL calculation formula is 50 (mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "The formula to calculate HDL concentration in mg/dL is: (A sample / A standard) x 50.",
+    "a": true,
+    "e": "True. HDL conc (mg/dL) = (A sample / A standard) x 50."
+  },
+  {
+    "t": "TF",
+    "q": "To convert HDL concentration from mg/dL to mmol/L, you multiply the value in mg/dL by 0.0259.",
+    "a": true,
+    "e": "True. The conversion factor is: mg/dL x 0.0259 = mmol/L."
+  },
+  {
+    "t": "TF",
+    "q": "If the absorbance of the sample (A sample) is 0.30 and the absorbance of the standard (A standard) is 0.30, the HDL concentration is 50 mg/dL.",
+    "a": true,
+    "e": "True. (0.30 / 0.30) x 50 = 1 x 50 = 50 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "If A sample is 0.15 and A standard is 0.30, the calculated HDL concentration is 100 mg/dL.",
+    "a": false,
+    "e": "False. (0.15 / 0.30) x 50 = 0.5 x 50 = 25 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "If an adult male has A sample = 0.25 and A standard = 0.25, his resulting HDL level of 50 mg/dL is considered normal.",
+    "a": true,
+    "e": "True. 50 mg/dL falls within the normal range for adult males (40 to 80 mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "If an adult female has A sample = 0.22 and A standard = 0.25, her resulting HDL level of 44 mg/dL is considered normal.",
+    "a": false,
+    "e": "False. (0.22 / 0.25) x 50 = 44 mg/dL, which is considered Low for an adult female (normal is 50 to 80 mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "An HDL concentration of 100 mg/dL is equivalent to 2.59 mmol/L.",
+    "a": true,
+    "e": "True. 100 mg/dL x 0.0259 = 2.59 mmol/L."
+  },
+  {
+    "t": "TF",
+    "q": "If A sample is higher than A standard, the calculated HDL concentration will always be less than 50 mg/dL.",
+    "a": false,
+    "e": "False. If A sample is greater than A standard, the ratio (A sample / A standard) is greater than 1, so the concentration will be greater than 50 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "One of the main learning objectives of this practical session is to perform the HDL cholesterol test and calculate its level using sample and standard absorbance values.",
+    "a": true,
+    "e": "True. Performing the test and calculating the HDL level from sample and standard absorbances is a core objective of the session."
+  }
+]
