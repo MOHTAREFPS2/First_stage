@@ -1,0 +1,302 @@
+[
+{
+"t": "TF",
+"q": "Granulocytic leukocytes are divided into three groups: neutrophils, eosinophils, and basophils.",
+"a": true,
+"e": "True. Leukocytes are divided into granulocytes (neutrophils, eosinophils, and basophils) and agranulocytes (monocytes and lymphocytes)."
+},
+{
+"t": "TF",
+"q": "Agranulocytic leukocytes possess a multilobular nucleus, whereas granulocytic leukocytes possess a monolobular nucleus.",
+"a": false,
+"e": "False. All WBCs contain a nucleus, which is multilobular in granulocytic leukocytes and monolobular in agranulocytic leukocytes."
+},
+{
+"t": "TF",
+"q": "Neutrophils with a greater number of nuclear lobes are relatively younger than those with fewer lobes.",
+"a": false,
+"e": "False. Neutrophils having fewer nuclear lobes are younger, whilst those with more lobes are relatively older (up to five lobes generally)."
+},
+{
+"t": "TF",
+"q": "All circulating blood cells are derived from multipotent uncommitted stem cells in the bone marrow.",
+"a": true,
+"e": "True. The bone marrow contains multipotent uncommitted stem cells from which all cells in the circulating blood are derived."
+},
+{
+"t": "TF",
+"q": "Granulocytes and lymphocytes arise from the exact same committed stem cell pool in the bone marrow.",
+"a": false,
+"e": "False. Granulocytes and monocytes arise from the same committed stem cell pool (myeloblast), whereas lymphocytes, erythrocytes, and megakaryocytes develop from separate committed stem cell pools."
+},
+{
+"t": "TF",
+"q": "Neutrophils are termed 'microphages' and are the first white blood cells to migrate to the site of infection.",
+"a": true,
+"e": "True. Neutrophils (microphages) are average in size and are the first cells to migrate to the site of infection."
+},
+{
+"t": "TF",
+"q": "A single neutrophil can engulf up to 100 bacteria during phagocytosis.",
+"a": false,
+"e": "False. A neutrophil can engulf 5-25 bacteria, whereas a monocyte (macrophage) can engulf up to 100 bacteria."
+},
+{
+"t": "TF",
+"q": "The cytoplasmic granules of neutrophils respond to both acid and basic stains, appearing pinkish-red.",
+"a": true,
+"e": "True. Neutrophils have abundant cytoplasm with small pinkish-red granules that respond to both acid and basic stains."
+},
+{
+"t": "TF",
+"q": "The plasma half-life of neutrophils is approximately 24 hours before they migrate into tissues.",
+"a": false,
+"e": "False. The plasma half-life of neutrophils is around 6 hours, whereas monocytes remain in the blood for 24 hours."
+},
+{
+"t": "TF",
+"q": "Normally, neutrophils constitute 50% to 70% of the total white blood cell count.",
+"a": true,
+"e": "True. The normal percentage of neutrophils is 50-70% of total WBCs, with an absolute count of 2000-7500 per µL."
+},
+{
+"t": "TF",
+"q": "Eosinophils are characterized by a bilobed nucleus and abundant cytoplasm containing large red granules.",
+"a": true,
+"e": "True. Eosinophils are large cells with a bilobed (2 lobes) nucleus and abundant cytoplasm filled with large red granules."
+},
+{
+"t": "TF",
+"q": "Eosinophils predominate in the peripheral blood rather than in the tissues, with a ratio of 100 in blood to 1 in tissue.",
+"a": false,
+"e": "False. Eosinophils predominate in the tissue, with a ratio of one eosinophil in the blood for every 100 in the tissue."
+},
+{
+"t": "TF",
+"q": "The primary function of eosinophils is the detoxification of foreign proteins, particularly in allergic conditions.",
+"a": true,
+"e": "True. Eosinophils remain in the blood for 8-12 hours before migrating to tissues, where their main function is the detoxification of foreign proteins as in allergic conditions."
+},
+{
+"t": "TF",
+"q": "The normal absolute count of eosinophils is 200 to 800 cells per microliter of blood.",
+"a": false,
+"e": "False. The normal absolute count of eosinophils is 40-400 per µL (1-4%), whereas 200-800 per µL is the normal absolute count for monocytes."
+},
+{
+"t": "TF",
+"q": "Basophils have scanty cytoplasm containing large deep blue granules and a lobulated nucleus.",
+"a": true,
+"e": "True. Basophils are average in size with a lobulated nucleus and scanty cytoplasm containing large deep blue granules."
+},
+{
+"t": "TF",
+"q": "Basophils contain surface receptors for Immunoglobulin G (IgG), which triggers histamine release in hypersensitivity reactions.",
+"a": false,
+"e": "False. Basophils contain receptors for Immunoglobulin E (IgE); the combination of Basophils + IgE leads to histamine release and hypersensitivity."
+},
+{
+"t": "TF",
+"q": "Basophils contain heparin and increase during the healing process to maintain open blood vessels.",
+"a": true,
+"e": "True. Because basophils contain heparin (an anticoagulant), they increase in the healing process to maintain open vessels and promote healing."
+},
+{
+"t": "TF",
+"q": "Basophils are the least abundant leukocytes in normal peripheral blood, accounting for about 0.4% of total WBCs.",
+"a": true,
+"e": "True. The normal percentage of basophils is 0.4%, with an absolute count of 10-100 per µL."
+},
+{
+"t": "TF",
+"q": "Lymphocytes contain abundant cytoplasmic granules that stain deeply with acidic dyes.",
+"a": false,
+"e": "False. Lymphocytes are agranulocytes characterized by the absence of granules and scanty cytoplasm pushed to the periphery by a large round nucleus."
+},
+{
+"t": "TF",
+"q": "Lymphocytes play a major role in chronic infections such as tuberculosis (TB).",
+"a": true,
+"e": "True. Lymphocytes are variable in size (small or large) and play a major role in chronic infections like TB."
+},
+{
+"t": "TF",
+"q": "The normal percentage of lymphocytes in adult peripheral blood is 20% to 40%, with an absolute count of 1500 to 4000 per µL.",
+"a": true,
+"e": "True. Normally, lymphocytes represent 20-40% of total WBCs, corresponding to an absolute count of 1500-4000 per µL."
+},
+{
+"t": "TF",
+"q": "Monocytes are small, regular-sized cells with a multilobulated nucleus and scanty cytoplasm.",
+"a": false,
+"e": "False. Monocytes are irregular, large-sized cells with abundant agranular cytoplasm and a kidney-shaped or round nucleus."
+},
+{
+"t": "TF",
+"q": "Like neutrophils, monocytes are phagocytic and contain peroxidase enzymes.",
+"a": true,
+"e": "True. Monocytes share phagocytic activity and the presence of peroxidase enzymes with neutrophils."
+},
+{
+"t": "TF",
+"q": "Monocytes form the first line of defense against acute bacterial infection, arriving before neutrophils.",
+"a": false,
+"e": "False. Monocytes form the second line of defense against infection (after neutrophils) and migrate to tissues after 24 hours in the blood to become tissue macrophages."
+},
+{
+"t": "TF",
+"q": "The normal percentage of monocytes is 2% to 10% of the total WBC population.",
+"a": true,
+"e": "True. Monocytes normally account for 2-10% of total WBCs, with an absolute count of 200-800 per µL."
+},
+{
+"t": "TF",
+"q": "Leishman's stain is prepared by dissolving 0.15 g of Leishman's powder in 100 ml of acetone-rich methyl alcohol.",
+"a": false,
+"e": "False. Leishman's stain is prepared by titrating 0.15 g of Leishman's stain with 100 ml of acetone-free methyl alcohol."
+},
+{
+"t": "TF",
+"q": "When preparing a blood smear, the spreader slide should be held at an angle of 45 degrees in front of the drop of blood.",
+"a": true,
+"e": "True. The spreader slide is placed at a 45° angle in front of the blood drop, drawn back to contact the drop, and pushed smoothly forward."
+},
+{
+"t": "TF",
+"q": "A newly prepared blood smear should be dried quickly over a Bunsen burner flame to preserve cell morphology.",
+"a": false,
+"e": "False. The blood smear must be air-dried at room temperature."
+},
+{
+"t": "TF",
+"q": "In a satisfactory blood smear, red blood cells should be evenly distributed and close together without overlapping.",
+"a": true,
+"e": "True. A good blood film is evenly distributed with red blood cells close together and not overlapped."
+},
+{
+"t": "TF",
+"q": "Once air-dried, a blood smear should be stained as soon as possible, certainly within 1 to 2 hours.",
+"a": true,
+"e": "True. Staining of the dried blood film should be performed within 1 to 2 hours of preparation."
+},
+{
+"t": "TF",
+"q": "During the staining procedure, undiluted Leishman's stain is left on the blood film for 15 to 30 minutes before adding distilled water.",
+"a": false,
+"e": "False. Undiluted Leishman's stain is allowed to act for only 1 to 2 minutes; after diluting with distilled water (1:1 or 1:2), the diluted stain acts for 15-30 minutes."
+},
+{
+"t": "TF",
+"q": "After the diluted Leishman's stain has acted, it should be washed off with 70% alcohol until the film turns deep blue.",
+"a": false,
+"e": "False. The stain is washed off with distilled water until the blood film has a pink color."
+},
+{
+"t": "TF",
+"q": "To perform the differential WBC count, the stained smear is first examined under the 10x objective and then counted using the 100x oil immersion objective.",
+"a": true,
+"e": "True. A low-power objective (10x) is used to select an area with plenty of WBCs, followed by the oil immersion objective (100x) to examine morphology and count cells."
+},
+{
+"t": "TF",
+"q": "In the manual differential leukocyte count, 100 WBCs are counted following a specific zig-zag (battlement) track to determine cell percentages.",
+"a": true,
+"e": "True. Counting 100 WBCs along the designated directional track directly yields the percentage of each WBC type."
+},
+{
+"t": "TF",
+"q": "Neutrophilia during pregnancy, exercise, and nervousness is caused by the movement of marginated neutrophils into the circulating bloodstream.",
+"a": true,
+"e": "True. Physiological states like pregnancy, exercise, and nervousness mobilize marginated neutrophils into the circulating blood pool."
+},
+{
+"t": "TF",
+"q": "Non-infectious inflammatory disorders such as rheumatic fever and rheumatoid arthritis are known causes of neutrophilia.",
+"a": true,
+"e": "True. Neutrophilia is seen in any acute insult, including bacterial infections and non-infectious inflammatory disorders like rheumatic fever and rheumatoid arthritis."
+},
+{
+"t": "TF",
+"q": "Typhoid fever, measles, influenza, and infectious hepatitis typically cause marked neutrophilia.",
+"a": false,
+"e": "False. Bacterial infections like typhoid fever and viral infections such as measles, influenza, and infectious hepatitis are common causes of neutropenia (decreased neutrophil count)."
+},
+{
+"t": "TF",
+"q": "Hypersplenism and systemic lupus erythematosus (SLE) can cause neutropenia through increased destruction of neutrophils.",
+"a": true,
+"e": "True. Autoimmune diseases like SLE target neutrophils for destruction, and a large spleen (hypersplenism) also increases neutrophil destruction."
+},
+{
+"t": "TF",
+"q": "Anorexia nervosa (starvation), radiation, and chemotherapy are recognized causes of neutropenia.",
+"a": true,
+"e": "True. Nutritional deficiency (anorexia nervosa) and bone marrow suppression from radiation or chemotherapy lead to a fall in neutrophil count."
+},
+{
+"t": "TF",
+"q": "Parasitic infestations are the single most common cause of eosinophilia, followed by allergic disorders.",
+"a": false,
+"e": "False. Allergies are the most common cause of eosinophilia, while parasites are the second most common cause."
+},
+{
+"t": "TF",
+"q": "Elevated secretion of corticosteroids in states of severe stress, shock, trauma, or surgery can produce eosinopenia.",
+"a": true,
+"e": "True. Eosinopenia (low eosinophil count) is produced by elevated corticosteroid secretion during severe stress, shock, trauma, surgery, and major pyogenic infections."
+},
+{
+"t": "TF",
+"q": "Myxedema, chicken pox, Hodgkin disease, and post-splenectomy are all associated with basophilia.",
+"a": true,
+"e": "True. Causes of basophilia include myeloproliferative diseases, hemolytic anemia, allergic reactions, chicken pox, myxedema, Hodgkin disease, post-splenectomy, estrogens, and antithyroid medications."
+},
+{
+"t": "TF",
+"q": "Basopenia (a rapid decrease in basophils) is characteristically associated with an acute anaphylactic reaction.",
+"a": true,
+"e": "True. A rapid drop in circulating basophils is associated with an anaphylactic reaction."
+},
+{
+"t": "TF",
+"q": "Monocytosis commonly occurs during the recovery phase of an acute infection and in chronic inflammatory diseases like malaria, syphilis, and brucellosis.",
+"a": true,
+"e": "True. Causes of monocytosis include the recovery phase of acute infections, chronic inflammatory disorders (TB, malaria, syphilis, brucellosis, Crohn's disease), hematologic neoplasms, and phosphorus/carbon disulfide poisoning."
+},
+{
+"t": "TF",
+"q": "Relative lymphocytosis (lymphocytes > 40%) is considered an abnormal pathological finding in infants and children aged 4 months to 4 years.",
+"a": false,
+"e": "False. Relative lymphocytosis (>40% lymphocytes) is normal in infants and children aged 4 months to 4 years."
+},
+{
+"t": "TF",
+"q": "Splenomegaly with splenic sequestration of granulocytes can result in relative lymphocytosis.",
+"a": true,
+"e": "True. Relative lymphocytosis can be caused by acute viral infections and splenomegaly with splenic sequestration of granulocytes."
+},
+{
+"t": "TF",
+"q": "In adults, absolute lymphocytosis is diagnosed when the total lymphocyte count in blood exceeds 4000 cells/µL.",
+"a": true,
+"e": "True. Absolute lymphocytosis is diagnosed when total lymphocytes exceed 4000/µL in adults, 7000/µL in older children, and 9000/µL in infants."
+},
+{
+"t": "TF",
+"q": "Lymphocytic leukemia is the most common cause of absolute lymphocytosis.",
+"a": true,
+"e": "True. Lymphocytic leukemia is the most common cause of absolute lymphocytosis, alongside acute viral infections like measles, rubella, and chicken pox."
+},
+{
+"t": "TF",
+"q": "Among all white blood cells, lymphocytes are the most resistant to whole-body irradiation.",
+"a": false,
+"e": "False. Lymphocytes are the most sensitive blood cells to whole-body irradiation, making radiation a major cause of lymphopenia."
+},
+{
+"t": "TF",
+"q": "Acquired Immunodeficiency Syndrome (AIDS), corticosteroid use, and recent common cold infections are causes of lymphopenia.",
+"a": true,
+"e": "True. Lymphopenia is characteristic of AIDS and can also be caused by recent temporary infections (like the common cold), radiation, and corticosteroid use."
+}
+]
