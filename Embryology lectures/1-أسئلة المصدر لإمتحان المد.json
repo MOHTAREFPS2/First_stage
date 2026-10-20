@@ -1,0 +1,1454 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Following is the term which shows together activity of spermatogenesis and oogenesis:",
+    "o": [
+      "Stereognosis",
+      "Morphogenesis",
+      "Gametogenesis",
+      "Evolutionary science"
+    ],
+    "a": 2,
+    "e": "Gametogenesis means the formation of gametes, which includes both spermatogenesis (formation of sperm) and oogenesis (formation of ova)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Characters of parents are transmitted to offspring through:",
+    "o": [
+      "Codes borne on strand of DNA",
+      "Codes borne on strand of RNA",
+      "Chromosomes",
+      "All of the above"
+    ],
+    "a": 0,
+    "e": "Traits of a new individual are determined by specific genes (DNA codes) on chromosomes inherited from the father and the mother."
+  },
+  {
+    "t": "MCQ",
+    "q": "Following are the number of chromosomes held by a typical human somatic cell:",
+    "o": [
+      "46 chromosomes",
+      "47 chromosomes",
+      "48 chromosomes",
+      "49 chromosomes"
+    ],
+    "a": 0,
+    "e": "In somatic cells, chromosomes appear as 23 homologous pairs to form the diploid number of 46."
+  },
+  {
+    "t": "MCQ",
+    "q": "Following are the number of chromosomes held by a typical gamete:",
+    "o": [
+      "23 chromosomes",
+      "24 chromosomes",
+      "25 chromosomes",
+      "26 chromosomes"
+    ],
+    "a": 0,
+    "e": "Each gamete (sperm or oocyte) contains a haploid number of 23 chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "As a result of fertilization:",
+    "o": [
+      "Diploid number of chromosomes is restored",
+      "Haploid number of chromosomes is restored",
+      "Triploid number of chromosomes is restored",
+      "Quadruploid number of chromosomes is restored"
+    ],
+    "a": 0,
+    "e": "The union of the haploid gametes (23 chromosomes each) at fertilization restores the diploid number of 46 chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cell that carries out special function of reproduction is called:",
+    "o": [
+      "Stellate cell",
+      "Basket cell",
+      "Gamete",
+      "Amacrine cell"
+    ],
+    "a": 2,
+    "e": "Gametes (sperm and ovum) are the highly specialized sex cells responsible for reproduction."
+  },
+  {
+    "t": "MCQ",
+    "q": "The number of chromosomes in each somatic cell in man is:",
+    "o": [
+      "Diploid and is 46",
+      "Triploid and is 69",
+      "Haploid and is 23",
+      "Quadruploid and is 92"
+    ],
+    "a": 0,
+    "e": "Human somatic cells contain 23 homologous pairs of chromosomes, forming the diploid number of 46."
+  },
+  {
+    "t": "MCQ",
+    "q": "The number of autosomes seen in man is:",
+    "o": [
+      "44",
+      "45",
+      "46",
+      "47"
+    ],
+    "a": 0,
+    "e": "There are 22 pairs of matching chromosomes (44 autosomes) and one pair of sex chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "In man, following are the number of chromosomes seen normally:",
+    "o": [
+      "44 autosomes & one X-chromosome and one Y-chromosome",
+      "44 autosomes & two Y-chromosomes",
+      "45 autosomes & one Y-chromosome and one X-chromosome",
+      "46 autosomes & two X-chromosomes"
+    ],
+    "a": 0,
+    "e": "Genetically male individuals have 22 pairs of autosomes (44) and one pair of sex chromosomes (XY)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In woman, normally there are:",
+    "o": [
+      "45 autosomes & one X-chromosome and one Y-chromosome",
+      "46 autosomes & one X-chromosome and one Y-chromosome",
+      "44 autosomes & two X-chromosomes",
+      "47 autosomes & two X-chromosomes"
+    ],
+    "a": 2,
+    "e": "Genetically female individuals have 44 autosomes (22 pairs) and two X sex chromosomes (XX)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromatids are united to each other at a light staining area called:",
+    "o": [
+      "Centromere",
+      "Kinetochore",
+      "Telomere",
+      "All of the above"
+    ],
+    "a": 0,
+    "e": "Double-chromatid chromosomes consist of two sister chromatids joined at the centromere."
+  },
+  {
+    "t": "MCQ",
+    "q": "Homologous chromosomes are:",
+    "o": [
+      "Pair of chromosomes which are exactly alike",
+      "Pair of chromosomes which are not exactly alike",
+      "Two pairs of chromosomes which are exactly alike",
+      "Three pairs of chromosomes which are exactly alike"
+    ],
+    "a": 0,
+    "e": "Homologous chromosomes are matching pairs of chromosomes (one maternal and one paternal) that pair up during meiosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Each chromosome on itself bears a large number of structures called:",
+    "o": [
+      "Telomere",
+      "Centromere",
+      "Genes",
+      "All of the above"
+    ],
+    "a": 2,
+    "e": "Humans have approximately 23,000 genes located on 46 chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Genes are made up of:",
+    "o": [
+      "DNA",
+      "RNA",
+      "Enzymes",
+      "Nucleocapsid"
+    ],
+    "a": 0,
+    "e": "Genes are composed of DNA, which duplicates during the S phase of the cell cycle."
+  },
+  {
+    "t": "MCQ",
+    "q": "Usual method of cell division seen in most tissues is:",
+    "o": [
+      "Meiosis",
+      "Mitosis",
+      "Amitosis",
+      "Diakinesis"
+    ],
+    "a": 1,
+    "e": "Mitosis can occur in all somatic cells, whereas meiosis only occurs during the formation of sex gametes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Daughter cell resulting from a mitotic division is:",
+    "o": [
+      "Similar to the parent cell and has the same number of chromosomes (46)",
+      "Double to the parent cell & has double the number of chromosomes (92)",
+      "Triple to the parent cell & has triple the number of chromosomes (138)",
+      "Quarter to the parent cell & has 4 times the original number of chromosomes (184)"
+    ],
+    "a": 0,
+    "e": "Mitosis is a process in which the cell divides to produce daughter cells that are genetically identical copies of the parent cell with 46 chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Mitosis is characterized by which of the following?",
+    "o": [
+      "One cell divides giving rise to four daughter cells",
+      "Daughter cells are genetically identical to parent cell",
+      "Daughter cells receive 23 chromosomes",
+      "Each chromosome replicates its RNA"
+    ],
+    "a": 1,
+    "e": "In mitosis, the nucleus divides to produce genetically identical daughter cells with the full diploid complement."
+  },
+  {
+    "t": "MCQ",
+    "q": "The kind of cell division that takes place in the testis and ovary for formation of gametes is called:",
+    "o": [
+      "Mitosis",
+      "Meiosis",
+      "Amitosis",
+      "Diakinesis"
+    ],
+    "a": 1,
+    "e": "Gametogenesis is the creation of specialized sex cells in the gonads through meiosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gamete resulting from meiosis has:",
+    "o": [
+      "Diploid number of chromosomes",
+      "Haploid number of chromosomes",
+      "Triploid number of chromosomes",
+      "Quadruploid number of chromosomes"
+    ],
+    "a": 1,
+    "e": "Meiosis divides a diploid germ cell to create haploid gametes containing 23 chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The type of cell division which causes the daughter cells to have chromosomes identical in number and in genetic content to those in mother cells is called:",
+    "o": [
+      "Mitosis",
+      "Meiosis",
+      "Amitosis",
+      "Diakinesis"
+    ],
+    "a": 0,
+    "e": "Mitosis produces genetically identical copies of the parent cell."
+  },
+  {
+    "t": "MCQ",
+    "q": "The division in which the number of chromosomes is reduced to half the normal number and the genetic information in the various gametes produced is not identical is called:",
+    "o": [
+      "Mitosis",
+      "Meiosis",
+      "Amitosis",
+      "Diakinesis"
+    ],
+    "a": 1,
+    "e": "Meiosis leads to a halving of the chromosome number per nucleus (to 23) and introduces genetic variation."
+  },
+  {
+    "t": "MCQ",
+    "q": "The period between two successive divisions is called:",
+    "o": [
+      "Interphase",
+      "Prophase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "a": 0,
+    "e": "Interphase (comprising G1, S, and G2 phases) is the period between cell divisions."
+  },
+  {
+    "t": "MCQ",
+    "q": "DNA of each chromosome has undergone duplication in:",
+    "o": [
+      "Early interphase",
+      "Late interphase (S phase)",
+      "Anaphase",
+      "Metaphase"
+    ],
+    "a": 1,
+    "e": "DNA synthesis and duplication occur during the S phase of interphase before the cell enters division."
+  },
+  {
+    "t": "MCQ",
+    "q": "Two chromatids constituting the chromosome are clearly seen:",
+    "o": [
+      "Towards the beginning of prophase",
+      "Metaphase",
+      "Towards the end of prophase",
+      "Anaphase"
+    ],
+    "a": 2,
+    "e": "After DNA synthesis, chromosomes condense during prophase and appear as double-chromatid chromosomes towards late prophase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Spindle forms due to:",
+    "o": [
+      "Centrioles producing a number of microtubules passing from one pole to the other",
+      "Nuclear membrane breaking down & nucleoli disappearing",
+      "Chromatin material breaking into smaller fragments",
+      "Centriole moving to opposite pole of the cell"
+    ],
+    "a": 0,
+    "e": "Two spindle poles form and between them extend the mitotic spindle fibres (microtubules) that attach to the kinetochore."
+  },
+  {
+    "t": "MCQ",
+    "q": "Centromere splits in:",
+    "o": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "a": 2,
+    "e": "During anaphase of mitosis (and meiosis II), the centromere splits and the 2 daughter chromosomes are pulled apart to separate poles."
+  },
+  {
+    "t": "MCQ",
+    "q": "Chromosomes are arranged at the equator and are attached to the spindle in:",
+    "o": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "a": 1,
+    "e": "During metaphase, chromosomes align along the equatorial plane attached to spindle microtubules via their kinetochores."
+  },
+  {
+    "t": "MCQ",
+    "q": "Two daughter nuclei are formed in:",
+    "o": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "a": 3,
+    "e": "In telophase, the nuclear membrane reforms around the separated chromosomes at each pole before the cytoplasm divides."
+  },
+  {
+    "t": "MCQ",
+    "q": "Division of the nucleus is always accompanied by:",
+    "o": [
+      "Division of cytoplasm",
+      "Division of protoplasm",
+      "Division of nucleoli",
+      "All of the above"
+    ],
+    "a": 0,
+    "e": "The nucleus divides first, followed by division of the cytoplasm using an actin contractile ring."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many successive divisions take place in meiosis?",
+    "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "a": 0,
+    "e": "Meiosis comprises two successive cell divisions: the first and second meiotic divisions (Meiosis I and Meiosis II)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Duplication of DNA content of chromosomes takes place in:",
+    "o": [
+      "First meiotic division",
+      "Second meiotic division",
+      "Mitotic division",
+      "Both first meiotic division and mitotic division"
+    ],
+    "a": 3,
+    "e": "DNA replication (S phase) occurs prior to mitosis and prior to the first meiotic division, but not before the second meiotic division."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following events take place in early and late prophase EXCEPT:",
+    "o": [
+      "Chromosomes seen distinctly",
+      "Centrioles move apart",
+      "Nuclear membrane disappears & spindle forms",
+      "DNA undergoes duplication"
+    ],
+    "a": 3,
+    "e": "DNA duplication occurs during the S phase of interphase, prior to the onset of prophase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Pairing or close apposition of homologous chromosomes is referred to as:",
+    "o": [
+      "Synapsis",
+      "Conjugation",
+      "Both Synapsis and Conjugation",
+      "Nondisjunction"
+    ],
+    "a": 2,
+    "e": "In prophase of the first meiotic division, homologous chromosomes approach each other and pair (synapsis/conjugation)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Point of adherence at the site where chromatids cross during meiosis I is called:",
+    "o": [
+      "Chiasma (Chiasmata)",
+      "Diplomata",
+      "Zygomata",
+      "Archimata"
+    ],
+    "a": 0,
+    "e": "As homologous chromosomes separate during crossover, points of interchange are temporarily united and form an X-like structure called a chiasma."
+  },
+  {
+    "t": "MCQ",
+    "q": "Crossover is a critical event in:",
+    "o": [
+      "Mitosis",
+      "Meiosis I",
+      "Meiosis II",
+      "None of the above"
+    ],
+    "a": 1,
+    "e": "Crossovers are critical events in meiosis I where chromatid segments are exchanged between paired homologous chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Crossing over occurs more frequently among genes that are ................ on a chromosome:",
+    "o": [
+      "Near",
+      "Closer",
+      "Between",
+      "Far apart"
+    ],
+    "a": 3,
+    "e": "The approximately 30 to 40 crossovers with each meiotic I division are most frequent between genes that are far apart on a chromosome."
+  },
+  {
+    "t": "MCQ",
+    "q": "Anaphase of 1st meiotic division differs from mitosis in that:",
+    "o": [
+      "There is splitting of centromere",
+      "There is no splitting of centromere",
+      "Chromatids separate into single chromosomes",
+      "Two chromosomes of each pair move to the same pole"
+    ],
+    "a": 1,
+    "e": "In meiosis I, homologous double-chromatid chromosomes separate without splitting of the centromere; centromere splitting occurs in meiosis II."
+  },
+  {
+    "t": "MCQ",
+    "q": "The resulting daughter cell has the following number of chromosomes at the end of the 1st meiotic division:",
+    "o": [
+      "23",
+      "46",
+      "22",
+      "47"
+    ],
+    "a": 0,
+    "e": "The first meiotic division reduces the chromosome number from diploid (46) to haploid (23 double-chromatid chromosomes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Two daughter nuclei formed in the first meiotic division are seen in:",
+    "o": [
+      "Prophase stage of 1st meiotic division",
+      "Anaphase stage of 1st meiotic division",
+      "Metaphase stage of 1st meiotic division",
+      "Telophase stage of 1st meiotic division"
+    ],
+    "a": 3,
+    "e": "Telophase I marks the end of the first meiotic division where two haploid daughter cells are formed."
+  },
+  {
+    "t": "MCQ",
+    "q": "The second meiotic division is similar to:",
+    "o": [
+      "Mitosis",
+      "1st meiotic division",
+      "Amitosis",
+      "Diakinesis"
+    ],
+    "a": 0,
+    "e": "Meiosis II is similar to mitosis in that double-chromatid chromosomes align at the metaphase spindle and split at the centromere into single-chromatid chromosomes, though without prior DNA replication."
+  },
+  {
+    "t": "MCQ",
+    "q": "Daughter cells resulting from the 2nd meiotic division:",
+    "o": [
+      "Are not genetically alike because of crossing over at 1st meiotic division",
+      "Are genetically identical because of the coiling of chromosomes",
+      "Contain 46 chromosomes each",
+      "Are diploid cells"
+    ],
+    "a": 0,
+    "e": "All resulting haploid gametes are genetically different from each other due to crossover in meiosis I and random distribution of homologous chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The third step that takes place in the process of genetic shuffling (recombination) is:",
+    "o": [
+      "Fertilization",
+      "Masculinization",
+      "Arborization",
+      "Feminization"
+    ],
+    "a": 0,
+    "e": "After crossover in meiosis I and random chromosome distribution, fertilization restores the diploid number and completes genetic recombination."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the fourth week, primordial germ cells migrate to the developing gonads from the:",
+    "o": [
+      "Amniotic sac",
+      "Yolk sac",
+      "Chorionic cavity",
+      "Allantois"
+    ],
+    "a": 1,
+    "e": "During the fourth week, primordial germ cells (PGCs) begin to migrate from the wall of the yolk sac toward the developing gonads, arriving by the end of the fifth week."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is the embryonic structure to which primordial germ cells migrate to form the testis?",
+    "o": [
+      "Genital ridge",
+      "Nephric ridge",
+      "Prostatic bud",
+      "Paramesonephric duct"
+    ],
+    "a": 0,
+    "e": "Primordial germ cells migrate along the hindgut mesentery to the genital ridge; if PGCs carry the Y chromosome (SRY gene), the gonad develops into a testis."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the indifferent stage (first 6 weeks), male development of the testis is determined by:",
+    "o": [
+      "SRY gene on the Y chromosome",
+      "X chromosome inactivation",
+      "Paramesonephric duct proliferation",
+      "Absence of primordial germ cells"
+    ],
+    "a": 0,
+    "e": "In the first 6 weeks after conception, male and female gonads are similar (indifferent stage); if PGCs carry a Y chromosome with the SRY gene, the testis forms."
+  },
+  {
+    "t": "MCQ",
+    "q": "At birth, primordial germ cells in the male are located in the:",
+    "o": [
+      "Epididymis",
+      "Sex cords of the testis",
+      "Vas deferens",
+      "Paramesonephric duct"
+    ],
+    "a": 1,
+    "e": "At birth, primordial germ cells (PMGs) are present in the solid sex cords of the testis, which later acquire a lumen at puberty to become seminiferous tubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "At puberty in males, the sex cords acquire a lumen and become:",
+    "o": [
+      "Rete testis",
+      "Seminiferous tubules",
+      "Epididymis",
+      "Efferent ductules"
+    ],
+    "a": 1,
+    "e": "At puberty, the sex cords acquire a lumen and become the seminiferous tubules, and PGCs give rise to spermatogonial stem cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "The principal piece of a spermatozoon is part of the:",
+    "o": [
+      "Head",
+      "Neck",
+      "Middle piece",
+      "Tail"
+    ],
+    "a": 3,
+    "e": "The tail (flagellum) beyond the annulus is the principal piece of the spermatozoon."
+  },
+  {
+    "t": "MCQ",
+    "q": "The process of morphological transformation of a spermatid into a spermatozoon is called:",
+    "o": [
+      "Spermatogenesis",
+      "Spermiation",
+      "Spermiogenesis (Spermateleosis)",
+      "Fertilization"
+    ],
+    "a": 2,
+    "e": "Spermiogenesis (also called spermateleosis) is the series of morphological changes resulting in the transformation of spermatids into spermatozoa."
+  },
+  {
+    "t": "MCQ",
+    "q": "The axial filament (axoneme) of the spermatozoon passes through the:",
+    "o": [
+      "Head only",
+      "Acrosomal cap",
+      "Middle piece and tail",
+      "Nucleus"
+    ],
+    "a": 2,
+    "e": "The axial filament (axoneme) arises from the distal centriole and passes through the middle piece and tail of the spermatozoon."
+  },
+  {
+    "t": "MCQ",
+    "q": "The total length of a mature human spermatozoon measures approximately:",
+    "o": [
+      "20 micrometers",
+      "60 to 66 micrometers",
+      "120 micrometers",
+      "200 micrometers"
+    ],
+    "a": 1,
+    "e": "A mature spermatozoon consists of a head (~5 µm), neck (~1 µm), middle piece (~5 µm), and tail (~55 µm), totaling about 60–66 µm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The length of the head of a mature spermatozoon is approximately:",
+    "o": [
+      "4 to 5 micrometers",
+      "15 micrometers",
+      "25 micrometers",
+      "55 micrometers"
+    ],
+    "a": 0,
+    "e": "The head of the spermatozoon measures about 4 to 5 µm in length, while the tail measures about 55 µm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The nucleus in the head of a mature spermatozoon consists of:",
+    "o": [
+      "24 chromosomes",
+      "25 chromosomes",
+      "23 highly condensed chromosomes",
+      "46 highly condensed chromosomes"
+    ],
+    "a": 2,
+    "e": "During spermiogenesis, the haploid nucleus (23 chromosomes: 22 autosomes + X or Y) undergoes condensation."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior part of the head of a spermatozoon is covered by the:",
+    "o": [
+      "Basal body",
+      "Acrosomal cap (Galea capitis)",
+      "Connecting piece",
+      "Annulus"
+    ],
+    "a": 1,
+    "e": "The acrosome forms a distinct cap (acrosomal cap) covering the anterior portion of the spermatozoon nucleus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The enzymes of the acrosome help in:",
+    "o": [
+      "Splitting of spermatozoon",
+      "Connecting the head with the neck",
+      "Penetration of spermatozoon into the ovum during fertilization",
+      "Neutralizing the acidic reaction of the fallopian tube"
+    ],
+    "a": 2,
+    "e": "The acrosome contains hydrolytic enzymes that are released when the sperm reaches an ovum to digest the outer membrane (zona pellucida) and allow penetration."
+  },
+  {
+    "t": "MCQ",
+    "q": "The part of the sperm containing proteolytic/hydrolytic enzymes to digest the zona pellucida is the:",
+    "o": [
+      "Capacitor",
+      "Head nucleus",
+      "Corona",
+      "Acrosome"
+    ],
+    "a": 3,
+    "e": "The acrosome is derived from the Golgi apparatus and contains enzymes to digest the outer coverings of the egg during fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "The centrioles of the spermatozoon are located in the:",
+    "o": [
+      "Acrosome",
+      "Neck of spermatozoon",
+      "Principal piece of spermatozoon",
+      "End piece of spermatozoon"
+    ],
+    "a": 1,
+    "e": "The centrioles migrate beneath the nucleus to the neck region (1 µm), where the proximal centriole forms the attachment point and the distal centriole forms the axoneme."
+  },
+  {
+    "t": "MCQ",
+    "q": "At the point where the middle piece of the spermatozoon joins the principal piece (tail), the axial filament passes through a ring-like structure called the:",
+    "o": [
+      "Dichotomous",
+      "Manchette",
+      "Annulus",
+      "Postnuclear cap"
+    ],
+    "a": 2,
+    "e": "The annulus forms the ring-like juncture between the middle piece and the principal piece of the sperm tail."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spiral sheath which surrounds the axial filament in the middle piece of a spermatozoon is made up of:",
+    "o": [
+      "Golgi bodies",
+      "Lysosomes",
+      "Nucleolus",
+      "Mitochondria"
+    ],
+    "a": 3,
+    "e": "Mitochondria form a spiral assembly around the flagellum that defines the middle piece and generates ATP for tail movement."
+  },
+  {
+    "t": "MCQ",
+    "q": "The microfilaments/microtubules running the length of the sperm tail (flagellum) are arranged in which system?",
+    "o": [
+      "9 + 2 system",
+      "9 + 0 system",
+      "6 + 2 system",
+      "4 + 4 system"
+    ],
+    "a": 0,
+    "e": "The tail (flagellum) contains microfilaments arranged in the usual 9+2 system seen in eukaryotic organisms to provide forward motion."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the human male, formation of gametes (spermatozoa) begins at:",
+    "o": [
+      "Early embryonic period",
+      "Birth",
+      "Puberty and continues through reproductive and old age periods",
+      "Childhood period only"
+    ],
+    "a": 2,
+    "e": "Spermatogenesis begins at puberty and continues throughout adult reproductive life."
+  },
+  {
+    "t": "MCQ",
+    "q": "Spermatozoa are formed in the:",
+    "o": [
+      "Wall of seminiferous tubules of the testis",
+      "Rete testis",
+      "Epididymis",
+      "Vas deferens"
+    ],
+    "a": 0,
+    "e": "Spermatogenesis occurs in the wall of the seminiferous tubules of the testis after puberty."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are functions of Sertoli cells EXCEPT:",
+    "o": [
+      "Support and protect germ cells",
+      "Provide nutrition to developing sperm",
+      "Phagocytosis of residual cytoplasm and regulation of spermatogenesis",
+      "Secretion of LH hormone into the blood"
+    ],
+    "a": 3,
+    "e": "Sertoli cells support, protect, nourish, perform phagocytosis, and regulate spermatogenesis, whereas gonadotropic hormones are secreted by the anterior pituitary."
+  },
+  {
+    "t": "MCQ",
+    "q": "Spermatogonia type A divide by which process to maintain a continuous reserve of stem cells?",
+    "o": [
+      "Mitosis",
+      "Meiosis I",
+      "Meiosis II",
+      "Spermiogenesis"
+    ],
+    "a": 0,
+    "e": "Type A spermatogonia divide by mitosis to provide a continuous reserve of cells, some of which become Type B spermatogonia that enter spermatogenesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement found in spermatogonia (Type A and Type B) is:",
+    "o": [
+      "46, XY (44 + X + Y)",
+      "45, X",
+      "23, X (22 + X)",
+      "23, Y (22 + Y)"
+    ],
+    "a": 0,
+    "e": "Spermatogonia are diploid cells containing 46, XY chromosomes (44 autosomes + XY)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The number of chromosomes present in a primary spermatocyte is:",
+    "o": [
+      "22 + X",
+      "22 + Y",
+      "44 + X + Y (46, XY)",
+      "45 + X"
+    ],
+    "a": 2,
+    "e": "Each primary spermatocyte is diploid (2n) and contains 22 pairs of autosomes and one pair of sex chromosomes (XY), totaling 46, XY."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture notes, primary spermatocytes remain in the prophase of the 1st meiotic division for:",
+    "o": [
+      "16 days",
+      "2 hours",
+      "40 years",
+      "5 months"
+    ],
+    "a": 0,
+    "e": "Spermatogonia form primary spermatocytes, which remain in the prophase of the 1st meiotic division for 16 days before completing meiosis I."
+  },
+  {
+    "t": "MCQ",
+    "q": "A primary spermatocyte divides to form two secondary spermatocytes by:",
+    "o": [
+      "1st meiotic division",
+      "2nd meiotic division",
+      "Mitotic division",
+      "Spermiogenesis"
+    ],
+    "a": 0,
+    "e": "Completion of the 1st meiotic division divides a primary spermatocyte into two haploid secondary spermatocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Each secondary spermatocyte contains:",
+    "o": [
+      "22 + X chromosomes only",
+      "22 + Y chromosomes only",
+      "22 + X or 22 + Y chromosomes (23, X or 23, Y)",
+      "44 + X + Y chromosomes"
+    ],
+    "a": 2,
+    "e": "Each secondary spermatocyte has a haploid set of chromosomes: either (22 + X) or (22 + Y)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Each primary spermatocyte ultimately gives rise to how many spermatids?",
+    "o": [
+      "1 spermatid and 3 polar bodies",
+      "2 spermatids",
+      "4 spermatids (two with 23,X and two with 23,Y)",
+      "8 spermatids"
+    ],
+    "a": 2,
+    "e": "Two secondary spermatocytes divide in the 2nd meiotic division to form 4 spermatids of equal cytoplasm, two with 23,X and two with 23,Y."
+  },
+  {
+    "t": "MCQ",
+    "q": "The newly formed spermatid before spermiogenesis is more or less:",
+    "o": [
+      "Spherical / Circular",
+      "Pyriform",
+      "Elongated with a flagellum",
+      "Quadrilateral"
+    ],
+    "a": 0,
+    "e": "The newly formed spermatid is almost perfectly spherical (circular) and has a well-developed Golgi apparatus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organelle is transformed into the acrosomal cap of a spermatozoon?",
+    "o": [
+      "Mitochondria",
+      "Nucleus",
+      "Golgi apparatus",
+      "Centriole"
+    ],
+    "a": 2,
+    "e": "Small vesicles of the Golgi apparatus fuse to form pro-acrosomic granules and the acrosomic vesicle, which flattens to form the acrosomal cap."
+  },
+  {
+    "t": "MCQ",
+    "q": "During spermiogenesis, the developing axoneme (axial filament of the tail) grows out of the:",
+    "o": [
+      "Golgi apparatus",
+      "Proximal centriole",
+      "Distal centriole",
+      "Manchette"
+    ],
+    "a": 2,
+    "e": "The proximal centriole gives rise to the attachment point of the tail, whereas the distal centriole gives rise to the developing axoneme (flagellum)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the acrosomal and maturation phases of spermiogenesis, the postnuclear cap is formed from the:",
+    "o": [
+      "Golgi apparatus",
+      "Manchette microtubules",
+      "Mitochondrial spiral",
+      "Outer acrosomal membrane"
+    ],
+    "a": 1,
+    "e": "The manchette forms in the region of the caudal half of the nucleus and its microtubules form the postnuclear cap."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are changes that occur during spermiogenesis EXCEPT:",
+    "o": [
+      "Formation of the acrosome",
+      "Condensation of the nucleus",
+      "Formation of neck, middle piece, and tail",
+      "Accumulation and conservation of large amounts of cytoplasm"
+    ],
+    "a": 3,
+    "e": "During spermiogenesis, most of the cytoplasm is shed (removed), whereas cytoplasm is conserved and accumulated in oogenesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The process by which mature spermatozoa are released from the protective Sertoli cells into the lumen of the seminiferous tubule is called:",
+    "o": [
+      "Spermiogenesis",
+      "Spermiation",
+      "Capacitation",
+      "Acrosome reaction"
+    ],
+    "a": 1,
+    "e": "Spermiation is the release of mature spermatozoa from Sertoli cells into the lumen of the seminiferous tubule while removing remaining unnecessary cytoplasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Non-motile spermatozoa are transported from the seminiferous tubules to the epididymis by:",
+    "o": [
+      "Their own rapid flagellar motility",
+      "Testicular fluid secreted by Sertoli cells and peristaltic contraction",
+      "Ciliary action of the vas deferens",
+      "Capacitation"
+    ],
+    "a": 1,
+    "e": "Newly released spermatozoa lack motility and are transported to the epididymis in testicular fluid secreted by Sertoli cells with the aid of peristaltic contraction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Spermatozoa acquire motility when they pass through the:",
+    "o": [
+      "Seminiferous tubule",
+      "Epididymis",
+      "Rete testis",
+      "Prostatic urethra"
+    ],
+    "a": 1,
+    "e": "Spermatozoa are non-motile when released into the seminiferous tubules and acquire motility in the epididymis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The process of sperm maturation (or activation) that occurs post-ejaculation in the female genital tract is called:",
+    "o": [
+      "Capacitation",
+      "Spermiation",
+      "Spermiogenesis",
+      "Spermatocytosis"
+    ],
+    "a": 0,
+    "e": "Capacitation is the post-ejaculation activation of sperm in the female genital tract; without it, sperm have a reduced capacity to fertilize the egg."
+  },
+  {
+    "t": "MCQ",
+    "q": "Capacitation of the sperm:",
+    "o": [
+      "Is caused by the zona pellucida",
+      "Occurs in the seminiferous tubules of the male",
+      "Prevents polyspermy",
+      "Is essential for fertilization and the ability to undergo the acrosome reaction"
+    ],
+    "a": 3,
+    "e": "Capacitation occurs post-ejaculation in the female tract and is essential for fertilizing the egg and undergoing a stimulated acrosome reaction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT part of spermiogenesis?",
+    "o": [
+      "Transformation of rounded spermatids into spermatozoa",
+      "Formation of the acrosomal cap from the Golgi apparatus",
+      "Condensation of the spermatid nucleus",
+      "Meiotic division of primary spermatocytes"
+    ],
+    "a": 3,
+    "e": "Meiotic division occurs during the spermatocyte phase (spermatocytosis), whereas spermiogenesis is the morphological differentiation of haploid spermatids into spermatozoa."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many chromosomal types (with respect to sex chromosomes) are present in normal spermatozoa?",
+    "o": [
+      "2 types (23,X and 23,Y)",
+      "3 types",
+      "4 types",
+      "1 type (23,X only)"
+    ],
+    "a": 0,
+    "e": "Normal spermatozoa contain a haploid nucleus with either an X or a Y chromosome: 23,X (22+X) or 23,Y (22+Y)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Morphological abnormalities of spermatozoa include all of the following EXCEPT:",
+    "o": [
+      "Giant sperm",
+      "Dwarf sperm",
+      "Sperm joined in the head or in the tail",
+      "High hyper-motility"
+    ],
+    "a": 3,
+    "e": "Morphologically abnormal sperm may be giants, dwarfs, or joined in the head or tail; they lack motility and do not fertilize the egg."
+  },
+  {
+    "t": "MCQ",
+    "q": "A numerical abnormality in which there are a few number of sperms in semen is called:",
+    "o": [
+      "Oligospermia",
+      "Aspermia",
+      "Necrospermia",
+      "Teratospermia"
+    ],
+    "a": 0,
+    "e": "Oligospermia means a few number of sperms in semen, aspermia means no sperms at all, and necrospermia means sperms are found dead."
+  },
+  {
+    "t": "MCQ",
+    "q": "A condition in which there are no sperms at all in the semen is called:",
+    "o": [
+      "Oligospermia",
+      "Aspermia",
+      "Necrospermia",
+      "Spermiation"
+    ],
+    "a": 1,
+    "e": "Aspermia is defined in the lecture notes as having no sperms at all in semen."
+  },
+  {
+    "t": "MCQ",
+    "q": "A condition in which sperms are found dead in the semen is called:",
+    "o": [
+      "Oligospermia",
+      "Aspermia",
+      "Necrospermia",
+      "Capacitation"
+    ],
+    "a": 2,
+    "e": "Necrospermia is defined as sperms found dead in the semen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Both spermatogenesis and oogenesis possess three main phases in the following order:",
+    "o": [
+      "Period of multiplication, period of growth, period of maturation",
+      "Period of maturation, period of growth, period of multiplication",
+      "Period of growth, period of multiplication, period of capacitation",
+      "Period of meiosis, period of mitosis, period of spermiation"
+    ],
+    "a": 0,
+    "e": "Gametogenesis in both sexes consists of 1) Period of multiplication (mitosis), 2) Period of growth (forming primary spermatocyte/oocyte), and 3) Period of maturation (meiosis I & II)."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the period of multiplication in oogenesis, oogonia (2N) increase in number in the ovary through:",
+    "o": [
+      "Mitotic division",
+      "First meiotic division",
+      "Second meiotic division",
+      "Cytodifferentiation"
+    ],
+    "a": 0,
+    "e": "In the period of multiplication, primordial germ cells/oogonia (2N) multiply by mitotic cell division before birth."
+  },
+  {
+    "t": "MCQ",
+    "q": "Oogonia and developing ovarian follicles are located in which part of the ovary?",
+    "o": [
+      "Medulla",
+      "Cortex",
+      "Hilum",
+      "Uterine tube"
+    ],
+    "a": 1,
+    "e": "Oogonia and developing follicles are situated in the cortex of the ovary beneath the superficial (germinal) epithelium."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true differences between spermatogenesis and oogenesis EXCEPT:",
+    "o": [
+      "One primary spermatocyte gives rise to four spermatozoa",
+      "One primary oocyte forms only one mature ovum and polar bodies",
+      "One primary spermatocyte divides into two secondary spermatocytes",
+      "One primary oocyte divides into two equal secondary oocytes"
+    ],
+    "a": 3,
+    "e": "A primary oocyte undergoes unequal cytokinesis in meiosis I to form one large secondary oocyte and one small first polar body, not two secondary oocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement found in an oogonium is:",
+    "o": [
+      "44 + X + Y",
+      "44 + X + X (46, XX)",
+      "22 + X (23, X)",
+      "22 + Y (23, Y)"
+    ],
+    "a": 1,
+    "e": "Oogonia are diploid (2n) female germ cells containing 46, XX chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement seen in a primary oocyte is:",
+    "o": [
+      "44 + X + X (46, XX)",
+      "44 + X + Y (46, XY)",
+      "22 + X (23, X)",
+      "22 + Y (23, Y)"
+    ],
+    "a": 0,
+    "e": "During the period of growth, diploid oogonia (2N) enlarge to form diploid primary oocytes (46, XX)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement seen in a secondary oocyte is:",
+    "o": [
+      "22 + X (23, X)",
+      "44 + X",
+      "44 + X + X (46, XX)",
+      "44 + X + Y"
+    ],
+    "a": 0,
+    "e": "Completion of the first meiotic division produces a haploid secondary oocyte containing 23, X (22 + X) chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement seen in the 1st and 2nd polar bodies is:",
+    "o": [
+      "22 + X (23, X)",
+      "22 + Y (23, Y)",
+      "44 + X + X",
+      "44 + X + Y"
+    ],
+    "a": 0,
+    "e": "During meiosis, one primary oocyte gives rise to four daughter cells (one mature oocyte and three polar bodies), each with 22 + X chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The chromosomal complement seen in a mature ovum is:",
+    "o": [
+      "44 + X + X",
+      "44 + X + Y",
+      "22 + X (23, X)",
+      "22 + Y"
+    ],
+    "a": 2,
+    "e": "The mature ovum is haploid (1N) and contains 22 autosomes plus one X chromosome (22 + X)."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the formation of the secondary oocyte from the primary oocyte:",
+    "o": [
+      "1/2 of the cytoplasm goes to each daughter cell",
+      "Almost all the cytoplasm is conserved in one large daughter cell (secondary oocyte)",
+      "Most of the cytoplasm is shed as residual bodies",
+      "No cytoplasm is transferred"
+    ],
+    "a": 1,
+    "e": "In oogenesis, cytoplasm is conserved in one large gamete (secondary oocyte/ovum), while the polar bodies receive almost no cytoplasm and degenerate."
+  },
+  {
+    "t": "MCQ",
+    "q": "The 1st polar body receives:",
+    "o": [
+      "1/2 of the chromosomes and 1/2 of the cytoplasm from the primary oocyte",
+      "1/2 of the chromosomes (haploid set) and almost no cytoplasm from the primary oocyte",
+      "Almost all the chromosomes and 1/2 of the cytoplasm from the primary oocyte",
+      "Almost all the chromosomes and almost all the cytoplasm from the primary oocyte"
+    ],
+    "a": 1,
+    "e": "The first meiotic division of a primary oocyte produces a haploid secondary oocyte that receives most of the cytoplasm and a haploid first polar body that receives practically none."
+  },
+  {
+    "t": "MCQ",
+    "q": "Between birth and puberty, all primary oocytes in the female ovary remain arrested in:",
+    "o": [
+      "Prophase of the 1st meiotic division (diplotene/dictyate state)",
+      "Metaphase of the 1st meiotic division",
+      "Anaphase of the 1st meiotic division",
+      "Metaphase of the 2nd meiotic division"
+    ],
+    "a": 0,
+    "e": "In females, all primary oocytes begin meiosis I before birth and arrest in prophase I (diplotene/dictyate state) until puberty/ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "With each menstrual cycle after puberty:",
+    "o": [
+      "Primary oocytes are stimulated to mature and complete the 1st meiotic division shortly before ovulation",
+      "Primary oocytes complete the 2nd meiotic division before ovulation",
+      "Oogonia multiply by mitosis to form new primary oocytes",
+      "Secondary oocytes arrest in prophase I"
+    ],
+    "a": 0,
+    "e": "Following puberty, during each menstrual cycle, pituitary gonadotrophin stimulates a primary oocyte to complete meiosis I hours/the day before ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "The first meiotic division of a primary oocyte produces:",
+    "o": [
+      "3 unequal daughter cells",
+      "4 equal daughter cells",
+      "2 unequal daughter cells (secondary oocyte and 1st polar body)",
+      "2 equal daughter cells"
+    ],
+    "a": 2,
+    "e": "In meiosis I of oogenesis, a diploid primary oocyte divides into two haploid daughter cells of unequal size: the secondary oocyte and the first polar body."
+  },
+  {
+    "t": "MCQ",
+    "q": "Each daughter cell produced from a primary oocyte after the 1st meiotic division has:",
+    "o": [
+      "Haploid number of chromosomes (23)",
+      "Diploid number of chromosomes (46)",
+      "Triploid number of chromosomes (69)",
+      "Quadruploid number of chromosomes (92)"
+    ],
+    "a": 0,
+    "e": "The first meiotic division reduces the chromosome number from diploid (2N = 46) to haploid (1N = 23) in both the secondary oocyte and the first polar body."
+  },
+  {
+    "t": "MCQ",
+    "q": "When the secondary oocyte enters the second meiotic division, ovulation takes place while the oocyte is arrested in:",
+    "o": [
+      "Metaphase II",
+      "Prophase II",
+      "Anaphase II",
+      "Telophase II"
+    ],
+    "a": 0,
+    "e": "At the time of ovulation, the secondary oocyte undergoes meiosis II and arrests at metaphase II."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ovulated mammalian oocyte is arrested at:",
+    "o": [
+      "Prophase of meiosis I",
+      "Metaphase of meiosis I",
+      "Prophase of meiosis II",
+      "Metaphase of meiosis II"
+    ],
+    "a": 3,
+    "e": "Primary oocytes arrest in prophase I before birth, whereas ovulated secondary oocytes are arrested in metaphase of meiosis II until fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "What stimulus triggers the secondary oocyte to complete the second meiotic division?",
+    "o": [
+      "Entry/penetration of the sperm (fertilization)",
+      "FSH secretion at birth",
+      "Formation of the primordial follicle",
+      "Degeneration of the corpus albicans"
+    ],
+    "a": 0,
+    "e": "The secondary oocyte arrests at metaphase II and will not complete meiosis II without penetration of the sperm (fertilization)."
+  },
+  {
+    "t": "MCQ",
+    "q": "If the ovulated secondary oocyte is NOT fertilized, what happens to it?",
+    "o": [
+      "It completes meiosis II and forms two ova",
+      "It degenerates without completing meiosis II",
+      "It reverts to a primordial follicle",
+      "It implants in the myometrium"
+    ],
+    "a": 1,
+    "e": "If not fertilized, the secondary oocyte remains arrested in metaphase II and degenerates after ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture notes, approximately how many primary oocytes are present in a normal newborn baby girl's ovaries, and how many will be released during her reproductive years?",
+    "o": [
+      "About 2 million at birth; about 400 to 500 released during reproductive years",
+      "About 400 at birth; all 400 released during reproductive years",
+      "About 300,000 at birth; about 7 million released",
+      "None at birth; oogenesis begins at puberty"
+    ],
+    "a": 0,
+    "e": "A normal baby girl has about 2 million primary oocytes in her ovaries at birth (reduced to ~300,000 by age 7), and only about 400 to 500 oocytes are released during her reproductive years."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the developing ovarian follicle, the flat epithelial cells surrounding the oocyte are known as:",
+    "o": [
+      "Primordial germ cells",
+      "Primary oocytes",
+      "Follicular cells",
+      "Sertoli cells"
+    ],
+    "a": 2,
+    "e": "The epithelial cells surrounding the primary oocyte in the ovary are follicular cells, derived from the superficial epithelium of the ovary."
+  },
+  {
+    "t": "MCQ",
+    "q": "The zona pellucida appears between the:",
+    "o": [
+      "Follicular cells and the oocyte",
+      "Theca interna and theca externa",
+      "Ovary and uterine tube",
+      "Endometrium and myometrium"
+    ],
+    "a": 0,
+    "e": "The zona pellucida is a glycoprotein layer that forms around the primary oocyte between the oocyte and the surrounding follicular (granulosa) cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fluid-filled cavity that appears within the follicular (granulosa) cells of a maturing follicle is called the:",
+    "o": [
+      "Antrum",
+      "Theca",
+      "Zona pellucida",
+      "Blastocoele"
+    ],
+    "a": 0,
+    "e": "As the follicle matures into a Graafian follicle, fluid accumulates in a cavity called the antrum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Follicular cells seen sticking to the outside of the zona pellucida of the secondary oocyte at ovulation form the:",
+    "o": [
+      "Zona reaction",
+      "Theca externa",
+      "Corona radiata",
+      "Corpus albicans"
+    ],
+    "a": 2,
+    "e": "Around the zona pellucida of the mature/ovulated oocyte, surrounding follicular cells form the corona radiata."
+  },
+  {
+    "t": "MCQ",
+    "q": "Ovulation is defined as:",
+    "o": [
+      "Proliferation of oogonia in the ovary",
+      "Arrest of the primary oocyte in prophase I",
+      "Release/shedding of the oocyte from the ovary",
+      "Degeneration of polar bodies"
+    ],
+    "a": 2,
+    "e": "Ovulation is the release (discharge) of the secondary oocyte from the mature Graafian follicle of the ovary."
+  },
+  {
+    "t": "MCQ",
+    "q": "After ovulation, the ruptured ovarian follicle transforms into the:",
+    "o": [
+      "Primordial follicle",
+      "Corpus luteum",
+      "Graafian follicle",
+      "Oogonium"
+    ],
+    "a": 1,
+    "e": "Following ovulation, the ruptured follicle (corpus hemorrhagicum) transforms into the early and mature corpus luteum, composed of luteal cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "The corpus luteum is characterized morphologically as a:",
+    "o": [
+      "Brown body",
+      "Red body",
+      "Yellow body",
+      "Green body"
+    ],
+    "a": 2,
+    "e": "The corpus luteum is a yellow body formed by luteal cells in the ovary after follicular rupture."
+  },
+  {
+    "t": "MCQ",
+    "q": "At the end of its functional life, the corpus luteum degenerates to form a white fibrous scar in the ovary called the:",
+    "o": [
+      "Corpus albicans",
+      "Primary follicle",
+      "Cumulus oophorus",
+      "Antrum"
+    ],
+    "a": 0,
+    "e": "When the corpus luteum regresses, it forms the white fibrous body known as the corpus albicans."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the wall of the uterus, the myometrium refers to the:",
+    "o": [
+      "Thin layer of skeletal muscle",
+      "Mucous membrane lining the inside wall",
+      "Thick middle layer of smooth muscle",
+      "Peritoneal covering lining the outside wall"
+    ],
+    "a": 2,
+    "e": "The uterus wall consists of three layers: endometrium (inner mucosal lining), myometrium (thick middle smooth muscle layer), and perimetrium (outer peritoneal covering)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inner mucous membrane lining the body and fundus of the uterus is the:",
+    "o": [
+      "Myometrium",
+      "Perimetrium",
+      "Endometrium",
+      "Infundibulum"
+    ],
+    "a": 2,
+    "e": "The endometrium is the inner mucosal lining of the uterus where the fetus develops."
+  },
+  {
+    "t": "MCQ",
+    "q": "The outer peritoneal covering of the uterus is called the:",
+    "o": [
+      "Endometrium",
+      "Myometrium",
+      "Perimetrium",
+      "Cervix"
+    ],
+    "a": 2,
+    "e": "The perimetrium is the outer peritoneal layer covering the uterus."
+  },
+  {
+    "t": "MCQ",
+    "q": "If an ovum (22 + X) is fertilized by an X-bearing spermatozoon (22 + X), the resulting chromosome complement of the zygote is:",
+    "o": [
+      "44 + X + Y (Male)",
+      "44 + X + X (Female)",
+      "45 + X",
+      "22 + X"
+    ],
+    "a": 1,
+    "e": "Union of a maternal oocyte (22 + X) with an X-bearing sperm (22 + X) restores the diploid number of 46 (44 + XX), producing a genetically female individual."
+  },
+  {
+    "t": "MCQ",
+    "q": "If an ovum (22 + X) is fertilized by a Y-bearing spermatozoon (22 + Y), the resulting chromosome complement of the zygote is:",
+    "o": [
+      "44 + X + X (Female)",
+      "47 + X + X + Y",
+      "44 + X + Y (Male)",
+      "45 + X"
+    ],
+    "a": 2,
+    "e": "Union of a maternal oocyte (22 + X) with a Y-bearing sperm (22 + Y) produces a 46, XY (44 + XY) genetically male zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "In female somatic cells (XX), how many X chromosomes remain transcriptionally active to maintain proper gene dosage?",
+    "o": [
+      "Only one copy of the X chromosome is active (the other undergoes X-inactivation)",
+      "Both X chromosomes remain fully active in all cells",
+      "Neither X chromosome is active",
+      "The X chromosome converts into a Y chromosome"
+    ],
+    "a": 0,
+    "e": "In females (XX), gene dosage is regulated by X-inactivation so that only one copy of the X chromosome needs to be active."
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding the comparison between spermatogenesis and oogenesis, which statement is CORRECT?",
+    "o": [
+      "Diplotene stage is very long (dictyate state) in oogenesis and relatively short in spermatogenesis",
+      "Spermatogenesis produces 1 gamete and 3 polar bodies, whereas oogenesis produces 4 equal gametes",
+      "Spermatogenesis stops at metaphase II before ejaculation",
+      "Oogenesis sheds most of its cytoplasm as residual bodies"
+    ],
+    "a": 0,
+    "e": "In oogenesis, the diplotene stage is very long (dictyate state) and cytoplasm is conserved in 1 large gamete (+ 2-3 polar bodies), whereas in spermatogenesis diplotene is relatively short, cytoplasm is shed, and 4 small equal haploid sperms are formed."
+  }
+]
