@@ -1,0 +1,632 @@
+[
+  {
+    "t": "MCQ",
+    "q": "During normal quiet inspiration, which muscle is primarily responsible for increasing thoracic volume?",
+    "o": [
+      "Internal intercostal muscle",
+      "Abdominal rectus muscle",
+      "Diaphragm",
+      "Sternocleidomastoid muscle",
+      "Scalene muscle"
+    ],
+    "a": 2,
+    "e": "Normal quiet inspiration is accomplished almost entirely by the contraction of the diaphragm, which pulls the lower surfaces of the lungs downward and increases vertical thoracic volume."
+  },
+  {
+    "t": "MCQ",
+    "q": "During normal expiration, the primary mechanism responsible for reducing lung volume is:",
+    "o": [
+      "Contraction of the diaphragm",
+      "Contraction of the external intercostal muscles",
+      "Elastic recoil of the lungs and chest wall",
+      "Contraction of the sternocleidomastoid muscles",
+      "Contraction of the scalene muscles"
+    ],
+    "a": 2,
+    "e": "Normal quiet expiration is a passive process driven by the elastic recoil of the lungs and chest wall as the diaphragm relaxes, without requiring active muscle contraction."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate alveolar pressure during normal inspiration?",
+    "o": [
+      "+5 cm H₂O",
+      "+1 cm H₂O",
+      "0 cm H₂O",
+      "−1 cm H₂O",
+      "−7.5 cm H₂O"
+    ],
+    "a": 3,
+    "e": "During normal inspiration, alveolar pressure decreases to approximately −1 cm H₂O, creating a slight subatmospheric pressure gradient that pulls about 0.5 L of air into the lungs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Transpulmonary pressure is defined as the difference between:",
+    "o": [
+      "Pleural pressure and atmospheric pressure",
+      "Alveolar pressure and pleural pressure",
+      "Atmospheric pressure and alveolar pressure",
+      "Pulmonary arterial pressure and venous pressure",
+      "Alveolar pressure and atmospheric pressure"
+    ],
+    "a": 1,
+    "e": "Transpulmonary pressure is the pressure difference between the alveoli and the pleural space (outer surfaces of the lungs), representing the elastic recoil forces of the lungs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following cells is responsible for secreting pulmonary surfactant?",
+    "o": [
+      "Type I alveolar cells",
+      "Type II alveolar cells",
+      "Pulmonary endothelial cells",
+      "Goblet cells",
+      "Ciliated epithelial cells"
+    ],
+    "a": 1,
+    "e": "Type II alveolar epithelial cells (granular pneumocytes) contain lipid lamellar bodies that synthesize and secrete pulmonary surfactant into the alveolar lining fluid."
+  },
+  {
+    "t": "MCQ",
+    "q": "The major effect of pulmonary surfactant is to:",
+    "o": [
+      "Increase alveolar surface tension",
+      "Decrease lung compliance",
+      "Increase alveolar collapse",
+      "Decrease alveolar surface tension",
+      "Increase airway resistance"
+    ],
+    "a": 3,
+    "e": "Pulmonary surfactant, composed mainly of dipalmitoylphosphatidylcholine (DPPC), disrupts intermolecular attraction between water molecules lining the alveoli, markedly decreasing alveolar surface tension, increasing lung compliance, and preventing alveolar collapse."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the law of Laplace, the pressure required to keep an alveolus open is:",
+    "o": [
+      "Directly proportional to its radius",
+      "Inversely proportional to its radius",
+      "Independent of surface tension",
+      "Independent of alveolar size",
+      "Directly proportional to alveolar volume only"
+    ],
+    "a": 1,
+    "e": "According to Laplace's law (P = 2T/r), the collapsing pressure inside an alveolus is directly proportional to surface tension (T) and inversely proportional to its radius (r), meaning smaller alveoli require greater pressure to stay open unless surfactant reduces surface tension."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pulmonary volume represents the amount of air remaining in the lungs after the most forceful expiration?",
+    "o": [
+      "Tidal volume",
+      "Inspiratory reserve volume",
+      "Expiratory reserve volume",
+      "Residual volume",
+      "Inspiratory capacity"
+    ],
+    "a": 3,
+    "e": "Residual volume (averaging about 1200 mL) is the volume of air that remains in the lungs even after a maximal forceful expiration, keeping the alveoli aerated between breaths."
+  },
+  {
+    "t": "MCQ",
+    "q": "Functional residual capacity (FRC) is equal to:",
+    "o": [
+      "Tidal volume + inspiratory reserve volume",
+      "Inspiratory reserve volume + expiratory reserve volume",
+      "Expiratory reserve volume + residual volume",
+      "Vital capacity + residual volume",
+      "Tidal volume + residual volume"
+    ],
+    "a": 2,
+    "e": "Functional residual capacity (FRC) represents the volume of air remaining in the lungs at the end of a normal quiet expiration and equals the sum of expiratory reserve volume (ERV) and residual volume (RV)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A healthy adult has a tidal volume of 500 mL and a respiratory rate of 12 breaths/min. What is the approximate minute respiratory volume?",
+    "o": [
+      "2 L/min",
+      "4.2 L/min",
+      "5 L/min",
+      "6 L/min",
+      "7.2 L/min"
+    ],
+    "a": 3,
+    "e": "Minute respiratory volume is the total volume of new air moved into the respiratory passages each minute, calculated as Tidal Volume × Respiratory Rate: 500 mL × 12 breaths/min = 6000 mL/min (6 L/min)."
+  },
+  {
+    "t": "MCQ",
+    "q": "If tidal volume is 500 mL, dead space is 150 mL, and respiratory rate is 12 breaths/min, what is the alveolar ventilation?",
+    "o": [
+      "1.8 L/min",
+      "3.0 L/min",
+      "4.2 L/min",
+      "5.0 L/min",
+      "6.0 L/min"
+    ],
+    "a": 2,
+    "e": "Alveolar ventilation is the rate at which new air reaches the gas-exchange areas, calculated as Respiratory Rate × (Tidal Volume − Dead Space): 12 × (500 − 150) = 12 × 350 = 4200 mL/min (4.2 L/min)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following represents physiological dead space?",
+    "o": [
+      "Anatomical dead space only",
+      "Alveolar dead space only",
+      "Anatomical dead space + alveolar dead space",
+      "Residual volume + tidal volume",
+      "Expiratory reserve volume + residual volume"
+    ],
+    "a": 2,
+    "e": "Physiological dead space is the total volume of inspired air that does not participate in gas exchange, comprising the conducting airways (anatomical dead space) plus non-perfused or non-functional alveoli (alveolar dead space)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which neurotransmitter released by parasympathetic fibers causes bronchiolar constriction?",
+    "o": [
+      "Norepinephrine",
+      "Epinephrine",
+      "Dopamine",
+      "Acetylcholine",
+      "Serotonin"
+    ],
+    "a": 3,
+    "e": "Parasympathetic fibers traveling in the vagus nerves secrete acetylcholine, which binds to muscarinic (M3) receptors on bronchiolar smooth muscle to cause mild-to-moderate constriction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Epinephrine causes bronchodilation mainly through stimulation of:",
+    "o": [
+      "α₁-adrenergic receptors",
+      "β₁-adrenergic receptors",
+      "β₂-adrenergic receptors",
+      "Muscarinic receptors",
+      "Nicotinic receptors"
+    ],
+    "a": 2,
+    "e": "Circulating epinephrine released from the adrenal medullae strongly stimulates β₂-adrenergic receptors on bronchial smooth muscle, relaxing the airways and causing bronchodilation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pulmonary circulation zone has continuous blood flow during both systole and diastole?",
+    "o": [
+      "Zone 1",
+      "Zone 2",
+      "Zone 3",
+      "Zone 4",
+      "Zone 5"
+    ],
+    "a": 2,
+    "e": "In Zone 3 (typically in the lower regions of the lungs), pulmonary capillary pressure remains higher than alveolar air pressure throughout both systole and diastole, resulting in continuous blood flow."
+  },
+  {
+    "t": "MCQ",
+    "q": "In Zone 1 of the lung, which pressure relationship is present?",
+    "o": [
+      "Pa > Pv > PA",
+      "PA > Pa > Pv",
+      "Pv > Pa > PA",
+      "Pa > PA > Pv",
+      "Pv > PA > Pa"
+    ],
+    "a": 1,
+    "e": "In Zone 1 (no blood flow throughout the cardiac cycle), alveolar air pressure (PA) exceeds both pulmonary arterial pressure (Pa) and pulmonary venous pressure (Pv), compressing the pulmonary capillaries closed."
+  },
+  {
+    "t": "MCQ",
+    "q": "A decrease in alveolar oxygen concentration causes pulmonary arterioles to:",
+    "o": [
+      "Dilate",
+      "Constrict",
+      "Remain unchanged",
+      "Completely collapse",
+      "Increase blood flow"
+    ],
+    "a": 1,
+    "e": "Unlike systemic vessels that dilate in response to hypoxia, pulmonary arterioles constrict when alveolar oxygen falls (hypoxic pulmonary vasoconstriction), diverting blood flow away from poorly ventilated alveoli toward better-aerated areas."
+  },
+  {
+    "t": "MCQ",
+    "q": "The normal mean pulmonary capillary pressure is approximately:",
+    "o": [
+      "2 mm Hg",
+      "7 mm Hg",
+      "15 mm Hg",
+      "28 mm Hg",
+      "40 mm Hg"
+    ],
+    "a": 1,
+    "e": "The normal mean hydrostatic pressure in the pulmonary capillaries is approximately 7 mm Hg, which is well below the plasma colloid osmotic pressure (28 mm Hg), helping prevent fluid filtration into the alveoli."
+  },
+  {
+    "t": "MCQ",
+    "q": "Pulmonary wedge pressure is mainly used as an indirect estimate of:",
+    "o": [
+      "Right atrial pressure",
+      "Pulmonary arterial pressure",
+      "Left atrial pressure",
+      "Systemic arterial pressure",
+      "Alveolar pressure"
+    ],
+    "a": 2,
+    "e": "Pulmonary capillary wedge pressure (PCWP), measured via a balloon-tipped catheter wedged into a small pulmonary artery branch, reflects downstream pressure in the pulmonary veins and left atrium."
+  },
+  {
+    "t": "MCQ",
+    "q": "The most common cardiac cause of pulmonary edema described in the text is:",
+    "o": [
+      "Right-sided heart failure",
+      "Left-sided heart failure",
+      "Pulmonary hypertension",
+      "Aortic stenosis",
+      "Systemic hypotension"
+    ],
+    "a": 1,
+    "e": "Left-sided heart failure or mitral valve disease causes blood to dam up in the pulmonary circulation, markedly increasing pulmonary capillary hydrostatic pressure and forcing fluid into the interstitial spaces and alveoli."
+  },
+  {
+    "t": "MCQ",
+    "q": "Respiratory gases normally diffuse across a membrane primarily according to differences in:",
+    "o": [
+      "Total gas concentration",
+      "Partial pressure",
+      "Atmospheric humidity",
+      "Blood viscosity",
+      "Hemoglobin concentration"
+    ],
+    "a": 1,
+    "e": "Net diffusion of any respiratory gas across the alveolar-capillary membrane is driven directly by the difference in partial pressure of that gas between the alveoli and the pulmonary capillary blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "At normal body temperature, the partial pressure of water vapor in fully humidified air is approximately:",
+    "o": [
+      "21 mm Hg",
+      "40 mm Hg",
+      "47 mm Hg",
+      "76 mm Hg",
+      "104 mm Hg"
+    ],
+    "a": 2,
+    "e": "At normal body temperature (37°C), air entering the respiratory passages becomes completely humidified, and the vapor pressure of water at this temperature is 47 mm Hg."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is the approximate normal alveolar PO₂?",
+    "o": [
+      "40 mm Hg",
+      "47 mm Hg",
+      "95 mm Hg",
+      "104 mm Hg",
+      "149 mm Hg"
+    ],
+    "a": 3,
+    "e": "Under normal resting ventilation and oxygen consumption, alveolar PO₂ averages approximately 104 mm Hg, reflecting the balance between fresh oxygen delivery by ventilation and continuous absorption into pulmonary capillaries."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which factor would most directly decrease the rate of gas diffusion across the respiratory membrane?",
+    "o": [
+      "Increased membrane surface area",
+      "Increased pressure difference",
+      "Decreased membrane thickness",
+      "Increased membrane thickness",
+      "Increased gas solubility"
+    ],
+    "a": 3,
+    "e": "According to Fick's law of diffusion, the rate of gas diffusion is inversely proportional to membrane thickness; therefore, increased thickness (e.g., from edema fluid or fibrosis) directly decreases gas diffusion."
+  },
+  {
+    "t": "MCQ",
+    "q": "The approximate total surface area of the respiratory membrane in a healthy adult is:",
+    "o": [
+      "7 m²",
+      "20 m²",
+      "40 m²",
+      "70 m²",
+      "150 m²"
+    ],
+    "a": 3,
+    "e": "The total surface area of the respiratory membrane across the ~300 million alveoli in a normal adult is approximately 70 square meters, facilitating rapid gas exchange."
+  },
+  {
+    "t": "MCQ",
+    "q": "Compared with oxygen, carbon dioxide diffuses through the respiratory membrane approximately:",
+    "o": [
+      "2 times faster",
+      "5 times faster",
+      "10 times faster",
+      "20 times faster",
+      "50 times faster"
+    ],
+    "a": 3,
+    "e": "Because carbon dioxide is more than 20 times as soluble in body fluids as oxygen, its diffusion coefficient—and consequently its diffusion rate across the respiratory membrane—is about 20 times greater than that of oxygen."
+  },
+  {
+    "t": "MCQ",
+    "q": "If alveolar ventilation is zero (VA = 0), the alveolar PO₂ will approach approximately:",
+    "o": [
+      "20 mm Hg",
+      "40 mm Hg",
+      "60 mm Hg",
+      "104 mm Hg",
+      "149 mm Hg"
+    ],
+    "a": 1,
+    "e": "When there is no alveolar ventilation (VA = 0, so VA/Q = 0) while blood continues to perfuse the alveolus, the alveolar air comes into complete equilibrium with mixed venous blood, which has a PO₂ of 40 mm Hg."
+  },
+  {
+    "t": "MCQ",
+    "q": "If the VA/Q ratio approaches infinity, the alveolar gas composition approaches that of:",
+    "o": [
+      "Mixed venous blood",
+      "Arterial blood",
+      "Humidified inspired air",
+      "Expired air",
+      "Tissue fluid"
+    ],
+    "a": 2,
+    "e": "When capillary blood flow is zero (Q = 0, so VA/Q = ∞), there is no capillary absorption of O₂ or excretion of CO₂, so alveolar air composition becomes identical to humidified inspired air (PO₂ ≈ 149 mm Hg, PCO₂ ≈ 0 mm Hg)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the upright lung, the VA/Q ratio is normally highest at the:",
+    "o": [
+      "Base",
+      "Middle region",
+      "Apex",
+      "Hilum",
+      "Diaphragmatic surface"
+    ],
+    "a": 2,
+    "e": "In an upright person, both blood flow and ventilation decrease from the base to the apex of the lung, but blood flow decreases much more markedly than ventilation, resulting in a high VA/Q ratio (physiologic dead space) at the apex."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what percentage of oxygen in arterial blood is transported in chemical combination with hemoglobin?",
+    "o": [
+      "3%",
+      "25%",
+      "50%",
+      "75%",
+      "97%"
+    ],
+    "a": 4,
+    "e": "Normally, about 97% of the oxygen transported from the lungs to the tissues is carried in reversible chemical combination with hemoglobin inside red blood cells, while the remaining 3% is dissolved in plasma and blood cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an alveolar PO₂ of 104 mmHg, while the PO₂ of blood entering the pulmonary capillary is 40 mmHg. What is the initial driving pressure for O₂ diffusion?",
+    "o": [
+      "40 mmHg",
+      "64 mmHg",
+      "104 mmHg",
+      "144 mmHg"
+    ],
+    "a": 1,
+    "e": "The initial pressure gradient driving oxygen diffusion from the alveolus into the pulmonary capillary is the difference between alveolar PO₂ (104 mmHg) and venous blood PO₂ (40 mmHg): 104 − 40 = 64 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "Under normal resting conditions, pulmonary capillary blood becomes almost completely saturated with oxygen after approximately:",
+    "o": [
+      "The entire length of the pulmonary capillary",
+      "The first half of the pulmonary capillary",
+      "The first third of the pulmonary capillary",
+      "The final third of the pulmonary capillary"
+    ],
+    "a": 2,
+    "e": "Under resting conditions, blood PO₂ rises to nearly match alveolar PO₂ (104 mmHg) by the time blood has moved one-third of the distance through the pulmonary capillary, providing a 3-fold safety factor when transit time shortens during exercise."
+  },
+  {
+    "t": "MCQ",
+    "q": "During strenuous exercise, oxygen utilization may increase approximately 20-fold. Which change most directly helps maintain adequate pulmonary oxygen transfer?",
+    "o": [
+      "Decreased pulmonary blood flow",
+      "Approximately threefold increase in pulmonary diffusing capacity",
+      "Decreased alveolar ventilation",
+      "Increased pulmonary capillary pressure alone"
+    ],
+    "a": 1,
+    "e": "During strenuous exercise, oxygen diffusing capacity increases nearly threefold due to the opening of previously dormant pulmonary capillaries, dilation of already open capillaries, and a better match between ventilation and perfusion."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a poorly ventilated region of the lung with markedly reduced alveolar PO₂. According to the mechanism described in the lecture, pulmonary vessels supplying this region will most likely:",
+    "o": [
+      "Dilate to increase blood flow",
+      "Remain unchanged",
+      "Constrict and divert blood toward better-ventilated regions",
+      "Increase bronchial circulation only"
+    ],
+    "a": 2,
+    "e": "Low alveolar oxygen concentration induces hypoxic pulmonary vasoconstriction in the adjacent arterioles, increasing local vascular resistance and redistributing blood flow to better-aerated lung regions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which combination best explains why arterial PO₂ is lower than the PO₂ of fully oxygenated pulmonary capillary blood?",
+    "o": [
+      "Diffusion limitation and low inspired PO₂",
+      "Bronchial venous blood entering the pulmonary venous circulation",
+      "Increased pulmonary arterial pressure",
+      "Reduced hemoglobin concentration"
+    ],
+    "a": 1,
+    "e": "Although blood leaving alveolar capillaries has a PO₂ of about 104 mmHg, systemic arterial PO₂ drops to about 95 mmHg because deoxygenated venous blood from the bronchial circulation (~2% of cardiac output) bypasses gas-exchange areas and empties directly into the pulmonary veins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what proportion of cardiac output is normally supplied by the bronchial circulation?",
+    "o": [
+      "1–2%",
+      "5–10%",
+      "15–20%",
+      "25–30%"
+    ],
+    "a": 0,
+    "e": "About 1% to 2% of the total cardiac output flows through the bronchial arteries to supply oxygenated blood to the supporting connective tissue, septa, and large/small bronchi of the lungs."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient develops pulmonary edema due to a marked increase in pulmonary capillary pressure. According to the lecture, significant pulmonary edema is expected when pulmonary capillary pressure rises above approximately:",
+    "o": [
+      "15 mmHg",
+      "21 mmHg",
+      "28 mmHg",
+      "40 mmHg"
+    ],
+    "a": 2,
+    "e": "Because normal plasma colloid osmotic pressure is 28 mmHg (providing an acute safety factor of 21 mmHg above the normal 7 mmHg capillary pressure), pulmonary capillary pressure must rise above 28 mmHg for acute lethal pulmonary edema to develop rapidly."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pulmonary circulation normally has a relatively low pressure despite receiving the entire cardiac output. Which pressure combination is closest to normal pulmonary arterial pressure?",
+    "o": [
+      "25/8 mmHg",
+      "40/20 mmHg",
+      "80/40 mmHg",
+      "120/80 mmHg"
+    ],
+    "a": 0,
+    "e": "In a healthy individual, systolic pulmonary arterial pressure averages about 25 mmHg and diastolic pulmonary arterial pressure averages about 8 mmHg, with a mean pulmonary arterial pressure of 15 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "A pulmonary artery pressure measurement is unavailable, but pulmonary wedge pressure is obtained. The main physiological value of pulmonary wedge pressure is that it provides an estimate of:",
+    "o": [
+      "Right atrial pressure",
+      "Pulmonary arterial pressure",
+      "Left atrial pressure",
+      "Systemic arterial pressure"
+    ],
+    "a": 2,
+    "e": "Pulmonary wedge pressure (normally ~5 mmHg) is clinically used to estimate left atrial pressure and evaluate left ventricular filling and pulmonary congestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient develops pulmonary edema after damage to the pulmonary capillary membrane. Which mechanism best explains the development of edema?",
+    "o": [
+      "Reduced capillary permeability",
+      "Increased movement of fluid from capillaries into the pulmonary interstitium",
+      "Increased plasma colloid osmotic pressure",
+      "Increased lymphatic removal of fluid"
+    ],
+    "a": 1,
+    "e": "Direct damage to pulmonary capillary membranes (such as from pneumonia or inhalation of toxic gases) increases capillary permeability, causing rapid leakage of both fluid and plasma proteins out of the capillaries into the pulmonary interstitium and alveoli."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which combination represents important protective mechanisms against pulmonary edema?",
+    "o": [
+      "Positive interstitial pressure and reduced lymphatic flow",
+      "Negative interstitial pressure and active lymphatic pumping",
+      "Increased pulmonary capillary pressure and protein accumulation",
+      "Increased interstitial fluid and decreased lymphatic drainage"
+    ],
+    "a": 1,
+    "e": "Continuous active pumping by the pulmonary lymphatics creates a slightly negative interstitial fluid pressure in the lungs, which pulls any fluid that enters the alveoli across the epithelium into the interstitium to be drained away, keeping the alveoli dry."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient develops pulmonary edema despite initially functioning lymphatic drainage. Which adaptation can occur chronically to improve removal of pulmonary interstitial fluid?",
+    "o": [
+      "Reduction of lymphatic capacity",
+      "Approximately tenfold increase in lymphatic pumping capacity",
+      "Complete cessation of lymphatic drainage",
+      "Reduction in pulmonary blood flow"
+    ],
+    "a": 1,
+    "e": "When pulmonary capillary pressure remains chronically elevated (for more than 2 weeks), the pulmonary lymphatics expand dramatically and can increase their fluid-carrying capacity up to 10-fold, preventing lethal edema even at high capillary pressures."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best explains why CO₂ can diffuse across the respiratory membrane more rapidly than O₂?",
+    "o": [
+      "CO₂ has a higher alveolar partial pressure",
+      "CO₂ is approximately 20 times more diffusible than O₂",
+      "CO₂ binds more strongly to hemoglobin",
+      "CO₂ requires no partial-pressure gradient"
+    ],
+    "a": 1,
+    "e": "Carbon dioxide is roughly 20 times more soluble in water and biological membranes than oxygen, giving it a diffusion coefficient and diffusing capacity across the respiratory membrane about 20 times greater than those of oxygen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately 97% of oxygen transported in arterial blood is carried:",
+    "o": [
+      "Dissolved directly in plasma",
+      "As bicarbonate",
+      "Chemically combined with hemoglobin",
+      "As carbaminohemoglobin"
+    ],
+    "a": 2,
+    "e": "About 97% of the oxygen carried from the lungs to the systemic tissues is bound reversibly to the iron atoms of hemoglobin within red blood cells, while only 3% travels dissolved in plasma."
+  },
+  {
+    "t": "MCQ",
+    "q": "A person rapidly ascends to high altitude. Which response is expected as part of the initial physiological adaptation?",
+    "o": [
+      "Decreased ventilation",
+      "Increased ventilation",
+      "Decreased red blood cell concentration",
+      "Decreased pulmonary diffusing capacity"
+    ],
+    "a": 1,
+    "e": "Upon acute ascent to high altitude, reduced barometric pressure lowers arterial PO₂, which stimulates peripheral arterial chemoreceptors to immediately increase pulmonary ventilation."
+  },
+  {
+    "t": "MCQ",
+    "q": "After several days at high altitude, which combination represents appropriate acclimatization?",
+    "o": [
+      "Decreased ventilation + decreased RBC concentration",
+      "Increased ventilation + increased RBC concentration + increased diffusing capacity",
+      "Decreased vascularity + decreased oxygen utilization",
+      "Decreased ventilation + increased pulmonary edema"
+    ],
+    "a": 1,
+    "e": "Principal mechanisms of acclimatization to high altitude include a marked increase in pulmonary ventilation, increased red blood cell and hemoglobin concentration, increased diffusing capacity of the lungs, increased vascularity of peripheral tissues, and enhanced cellular ability to use oxygen."
+  },
+  {
+    "t": "MCQ",
+    "q": "A person remains at high altitude for a prolonged period. Which change may contribute to improved tissue oxygen delivery?",
+    "o": [
+      "Reduced tissue vascularity",
+      "Increased tissue vascularity",
+      "Reduced ability of cells to utilize oxygen",
+      "Reduced RBC concentration"
+    ],
+    "a": 1,
+    "e": "Chronic hypoxia stimulates angiogenesis (growth of new capillaries in peripheral tissues), increasing tissue vascularity and shortening the diffusion distance for oxygen to reach cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient at high altitude develops hypoxemia. Low arterial PO₂ stimulates peripheral chemoreceptors primarily located in the:",
+    "o": [
+      "Medulla and pons",
+      "Carotid and aortic bodies",
+      "Pulmonary veins",
+      "Left atrium"
+    ],
+    "a": 1,
+    "e": "Decreased arterial PO₂ stimulates peripheral chemoreceptors located in the carotid bodies (at the bifurcation of the common carotid arteries) and aortic bodies (along the arch of the aorta), which send afferent signals to the brainstem respiratory center to increase ventilation."
+  },
+  {
+    "t": "MCQ",
+    "q": "During strenuous exercise, oxygen consumption increases markedly. However, arterial PO₂, PCO₂, and pH remain relatively close to normal. Which explanation is most consistent with the lecture?",
+    "o": [
+      "Ventilation decreases as metabolism increases",
+      "Ventilation increases in parallel with increased metabolism",
+      "Pulmonary blood flow stops increasing",
+      "Tissue oxygen consumption becomes independent of blood flow"
+    ],
+    "a": 1,
+    "e": "During exercise, neurogenic signals from the brain and exercising muscles increase alveolar ventilation almost exactly in step with the increased rate of oxygen consumption and carbon dioxide formation, keeping arterial PO₂, PCO₂, and pH nearly normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with impaired lymphatic drainage develops pleural effusion. Which of the following could contribute to accumulation of pleural fluid?",
+    "o": [
+      "Increased plasma colloid osmotic pressure",
+      "Increased lymphatic drainage",
+      "Lymphatic obstruction",
+      "Decreased capillary permeability"
+    ],
+    "a": 2,
+    "e": "Pleural effusion occurs when fluid entry into the pleural space exceeds removal; blockage of lymphatic drainage from the pleural cavity prevents normal clearance of fluid and proteins, leading to fluid accumulation."
+  }
+]
