@@ -1,0 +1,848 @@
+[
+  {
+    "t": "MCQ",
+    "q": "All of the following are examples of channels/transporters that utilize ATP except:",
+    "o": [
+      "Sodium Potassium pump",
+      "Hydrogen Potassium pump",
+      "Calcium channel",
+      "Calcium pump"
+    ],
+    "a": 2,
+    "e": "Ion channels (such as calcium channels) mediate passive transport down an electrochemical gradient without utilizing ATP, whereas pumps (ATPases) use ATP for active transport."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are examples of channels/transporters that utilize ATP except:",
+    "o": [
+      "Sodium Potassium pump",
+      "Hydrogen Potassium pump",
+      "Calcium pump",
+      "Chloride channel"
+    ],
+    "a": 3,
+    "e": "Chloride channels allow passive movement of chloride ions across the cell membrane without ATP expenditure, unlike ATP-driven ion pumps."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which one of the following is false regarding cell physiology?",
+    "o": [
+      "Red blood cells are non-nucleated",
+      "Platelets contain multiple nuclei",
+      "Mitochondria are the site where ATP is produced",
+      "Golgi apparatus is where carbohydrates are synthesized/modified"
+    ],
+    "a": 1,
+    "e": "Platelets are cytoplasmic fragments derived from megakaryocytes and completely lack a nucleus; they do not contain multiple nuclei."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true regarding movement of particles across the cell membrane except:",
+    "o": [
+      "Water moves easily via the mechanism of osmosis",
+      "Lipid-soluble particles move easier than water-soluble particles through the membrane",
+      "Gases move down their concentration gradient by diffusion",
+      "Facilitated diffusion is transporting molecules actively across from areas with high to low concentration"
+    ],
+    "a": 3,
+    "e": "Facilitated diffusion is a passive transport mechanism (requiring no ATP) that uses carrier proteins to move substances down their concentration gradient, not actively."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is true regarding the cell membrane?",
+    "o": [
+      "Phospholipids are arranged in two layers with their hydrophilic fatty acids arranged to the interior of the membrane and their hydrophobic heads on inner and outer surfaces",
+      "Carbohydrate is never a part of the cell membrane as the cell membrane is composed of lipid and protein only",
+      "Channel proteins are a type of structural proteins that are constantly open",
+      "Ligand-gated channels open in response to internal ligands like hormones or neurotransmitters"
+    ],
+    "a": 2,
+    "e": "Non-gated channel (leak) proteins form open pores across the cell membrane, whereas phospholipids have hydrophilic phosphate heads facing the exterior/interior surfaces and hydrophobic fatty acid tails in the interior, and carbohydrates (~3%) form glycoproteins and glycolipids."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true regarding cell physiology except:",
+    "o": [
+      "Glucose transport across the kidneys is an example of active transport",
+      "Large protein molecules leave the cell using specific protein carriers",
+      "Sodium potassium pump is an example of active transport",
+      "Water moves freely across the cell membrane via the process of osmosis"
+    ],
+    "a": 1,
+    "e": "Large protein molecules exit the cell via exocytosis (active vesicular transport), not via specific transmembrane protein carriers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is true regarding the transport of molecules across the cell membrane?",
+    "o": [
+      "Active transport means transport of substances via specific pumps that doesn't consume any ATP",
+      "Facilitated diffusion requires expenditure of energy",
+      "Facilitated diffusion involves a substance following its concentration gradient",
+      "Water-soluble particles can be transmitted across the lipid bilayer without a carrier or channel protein"
+    ],
+    "a": 2,
+    "e": "Facilitated diffusion is a passive process in which a substance moves down (follows) its concentration gradient with the aid of a transport protein and without consuming ATP."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true regarding the movement of particles across the cell membrane except:",
+    "o": [
+      "Small charged molecules cross the lipid portion of the membrane easily",
+      "Ions, charged molecules, and large molecules cannot cross the lipid bilayer easily",
+      "Active transport requires ATP (energy) to transport particles against their gradient",
+      "An example of simple diffusion is the exchange of gases in the lungs"
+    ],
+    "a": 0,
+    "e": "Charged molecules and ions are polar/hydrophilic and cannot easily cross the hydrophobic lipid core of the plasma membrane; they require specific ion channels or carriers."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true regarding cell membrane HLA/MHC antigens and immunity except:",
+    "o": [
+      "Human leukocyte antigen (HLA) class I proteins are expressed on the surface of all nucleated cells",
+      "Antibodies can opsonize/present foreign antigens for phagocytic cells",
+      "Humoral immunity (IgG) can be transmitted from the mother to her infant",
+      "Human leukocyte antigen (HLA) class II is expressed in all nucleated cells"
+    ],
+    "a": 3,
+    "e": "HLA (MHC) class I antigens are expressed on the surface of all nucleated cells, whereas HLA class II antigens are restricted to professional antigen-presenting cells (such as macrophages, dendritic cells, and B lymphocytes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are true regarding membrane proteins except:",
+    "o": [
+      "Channel proteins are ion channels specific for K+, Na+, Ca2+ that are always open",
+      "Calcium ATPase is an example of a carrier/pump protein",
+      "Voltage-gated channels are gated by alterations in membrane potential",
+      "Ligand-gated channels open in response to the binding of a chemical messenger"
+    ],
+    "a": 0,
+    "e": "Ion channels specific for Na+, K+, and Ca2+ are predominantly gated (voltage-gated or ligand-gated) and regulated rather than always being open."
+  },
+  {
+    "t": "MCQ",
+    "q": "Concerning the cell organelles, all of the following are false except:",
+    "o": [
+      "Mitochondria are the primary site of cellular protein synthesis",
+      "The nucleus is the powerhouse of the cell",
+      "Lysosomes contain hydrolytic enzymes",
+      "Golgi apparatus transfers amino acids via tRNA to form protein"
+    ],
+    "a": 2,
+    "e": "Lysosomes are the digestive organelles of the cell and contain hydrolytic enzymes (proteases, lipases, carbohydrases, and nucleases), whereas mitochondria are the powerhouse of the cell and ribosomes on the RER synthesize proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Water molecules are transported to and from the cell via:",
+    "o": [
+      "Osmosis",
+      "Calcium transport",
+      "Facilitated diffusion via GLUT",
+      "Primary active transport"
+    ],
+    "a": 0,
+    "e": "Osmosis is the passive movement of water across a selectively permeable membrane (mainly through aquaporin channels) from a region of lower solute concentration to higher solute concentration."
+  },
+  {
+    "t": "MCQ",
+    "q": "The maintenance of a relatively constant internal environment of the body is called:",
+    "o": [
+      "Endocytosis",
+      "Physiology",
+      "Homeostasis",
+      "Hemolysis"
+    ],
+    "a": 2,
+    "e": "Homeostasis is the maintenance of relatively constant internal conditions (such as temperature, pH, electrolytes, and blood glucose) in the extracellular fluid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following can cross the cell membrane lipid bilayer passively by simple diffusion?",
+    "o": [
+      "Protein",
+      "Calcium ions (Ca2+)",
+      "Carbon dioxide (CO2)",
+      "Glucose"
+    ],
+    "a": 2,
+    "e": "Carbon dioxide (CO2) is a small, nonpolar, lipid-soluble gas that crosses the plasma membrane directly by simple diffusion without requiring channels or carriers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a characteristic of facilitated transport (facilitated diffusion)?",
+    "o": [
+      "Consumes ATP energy",
+      "Has no maximum transport rate (no Vmax)",
+      "Uses carrier proteins",
+      "Moves substances against their electrochemical gradient"
+    ],
+    "a": 2,
+    "e": "Facilitated diffusion is a passive process that requires specific membrane carrier proteins, does not consume ATP, and exhibits carrier saturation (Vmax)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Facilitated diffusion differs from simple diffusion across the cell membrane in that facilitated diffusion:",
+    "o": [
+      "Consumes metabolic energy (ATP)",
+      "Has no maximum transport capacity",
+      "Uses membrane carrier proteins",
+      "Moves substances against their concentration gradient"
+    ],
+    "a": 2,
+    "e": "Unlike simple diffusion, facilitated diffusion requires specific membrane carrier proteins (such as GLUT for glucose) and reaches a maximum transport rate (Vmax) when all carriers are saturated."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following structures bind with or pass through integral proteins when crossing the cell membrane, except:",
+    "o": [
+      "Water",
+      "Oxygen (O2)",
+      "Glucose",
+      "Potassium (K+)"
+    ],
+    "a": 1,
+    "e": "Oxygen (O2) is a nonpolar, lipid-soluble molecule that diffuses directly through the phospholipid bilayer by simple diffusion without binding to integral membrane proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "A researcher is studying a membrane protein that spans the entire lipid bilayer. This protein is classified as a(n):",
+    "o": [
+      "Peripheral protein",
+      "Enzymatic surface protein",
+      "Integral protein",
+      "Cholesterol molecule"
+    ],
+    "a": 2,
+    "e": "Integral (transmembrane) proteins span the entire thickness of the phospholipid bilayer, whereas peripheral proteins are attached to only one surface of the membrane."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary role of the extracellular fluid (ECF)?",
+    "o": [
+      "Provide structural support to the cell",
+      "Store the cell's genetic information",
+      "Act as the lifeline of the cell by delivering nutrients and removing metabolic wastes",
+      "Synthesize new proteins for the cell"
+    ],
+    "a": 2,
+    "e": "The extracellular fluid (ECF) serves as the internal environment and 'lifeline' of the cells, delivering oxygen and nutrients while removing metabolic waste products."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main difference between passive transport and active transport across the cell membrane?",
+    "o": [
+      "Passive transport moves substances against their concentration gradient, whereas active transport moves them down their gradient",
+      "Passive transport does not require cellular energy (ATP), whereas active transport requires energy",
+      "Passive transport always requires carrier proteins, whereas active transport never uses proteins",
+      "Passive transport only transports macromolecules, whereas active transport only transports water"
+    ],
+    "a": 1,
+    "e": "Passive transport moves substances down their concentration or electrical gradient without requiring energy (ATP), whereas active transport requires energy (directly or indirectly) to move substances against their gradient."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following cell organelles is correctly matched with its primary function?",
+    "o": [
+      "Smooth endoplasmic reticulum — Protein synthesis",
+      "Lysosomes — Production of cellular energy (ATP)",
+      "Golgi apparatus — Modification, sorting, and packaging of proteins for secretion",
+      "Mitochondria — Storage of hydrolytic digestive enzymes"
+    ],
+    "a": 2,
+    "e": "The Golgi apparatus modifies, sorts, and packages proteins synthesized on the rough ER into secretory vesicles or lysosomes, whereas the SER synthesizes lipids/steroids and detoxifies drugs, lysosomes contain hydrolytic enzymes, and mitochondria produce ATP."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which physiological process maintains relatively constant conditions in the internal environment while continuously interacting with and adjusting to internal and external changes?",
+    "o": [
+      "Homeostasis",
+      "Hemostasis",
+      "Pinocytosis",
+      "Transcription"
+    ],
+    "a": 0,
+    "e": "Homeostasis is the dynamic process of maintaining a stable internal environment (ECF) despite continuous changes in the internal and external environments."
+  },
+  {
+    "t": "TF",
+    "q": "tRNA transfers amino acids to ribosomes in the smooth endoplasmic reticulum.",
+    "a": false,
+    "e": "False. tRNA transfers amino acids to ribosomes (which are attached to the rough endoplasmic reticulum or free in the cytosol) for protein synthesis, whereas the smooth endoplasmic reticulum lacks ribosomes and is involved in lipid and steroid synthesis and detoxification."
+  },
+  {
+    "t": "TF",
+    "q": "Exocytosis is a process that needs calcium and energy to excrete material outside the cell.",
+    "a": true,
+    "e": "True. Exocytosis is an active vesicular transport process that requires energy (ATP), calcium ions (Ca2+), and SNARE proteins to fuse secretory vesicles with the plasma membrane and release their contents outside the cell."
+  },
+  {
+    "t": "TF",
+    "q": "The intracellular fluid contains 2/3rd of the total body fluid.",
+    "a": true,
+    "e": "True. Water accounts for about 60% of body weight, of which 2/3rd is intracellular fluid (ICF) inside the cells and 1/3rd is extracellular fluid (ECF)."
+  },
+  {
+    "t": "TF",
+    "q": "The MHC (major histocompatibility complex) is required to find a compatible foreign organ in blood transfusion.",
+    "a": false,
+    "e": "False. MHC (HLA) antigens on nucleated cells are used in selecting a compatible donor for organ transplantation, whereas ABO and Rh blood group antigens on red blood cells are matched for blood transfusions."
+  },
+  {
+    "t": "TF",
+    "q": "MHC (major histocompatibility complex) is used by the immune system to distinguish self-cells or antigens from non-self-cells or antigens.",
+    "a": true,
+    "e": "True. HLA (MHC) antigens are unique for each individual, enabling the immune system to recognize self-cells and distinguish them from foreign (non-self) cells or antigens."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organelles is called the 'Suicidal Bag' of the cell?",
+    "o": [
+      "Mitochondria",
+      "Endoplasmic reticulum",
+      "Lysosome",
+      "Ribosome"
+    ],
+    "a": 2,
+    "e": "Lysosomes are called 'suicidal bags' because they contain potent hydrolytic enzymes that, if released when the lysosomal membrane is severely damaged, can digest the cell itself (autolysis)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The term Endoplasmic Reticulum (ER) was coined by:",
+    "o": [
+      "Camillo Golgi",
+      "Keith Porter",
+      "Robert Brown",
+      "Carl Benda"
+    ],
+    "a": 1,
+    "e": "Keith Porter coined the term endoplasmic reticulum in 1953 after observing its lacy network structure by electron microscopy."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organelles has a continuous connection with the nuclear membrane?",
+    "o": [
+      "Golgi apparatus",
+      "Lysosome",
+      "Rough endoplasmic reticulum (RER)",
+      "Smooth endoplasmic reticulum (SER)"
+    ],
+    "a": 2,
+    "e": "The outer nuclear membrane is continuous with the membrane of the rough endoplasmic reticulum (RER), allowing direct continuity between the perinuclear space and the ER lumen."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the rough endoplasmic reticulum (RER), ribosomes are located on:",
+    "o": [
+      "The cytoplasmic side",
+      "The luminal side",
+      "Both the cytoplasmic and luminal sides",
+      "All throughout the lipid core"
+    ],
+    "a": 0,
+    "e": "Ribosomes attach to the outer (cytoplasmic) surface of the rough endoplasmic reticulum membrane and translocate newly synthesized polypeptides into the ER lumen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following statements is true regarding the endoplasmic reticulum (ER)?",
+    "o": [
+      "ER provides a structural framework to the cell",
+      "ER acts as an intracellular transporting system",
+      "SER is involved in the synthesis of lipids",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "The endoplasmic reticulum provides structural support, serves as an intracellular transport network, and its smooth portion (SER) synthesizes lipids and steroid hormones."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following statements is correct regarding the Golgi apparatus?",
+    "o": [
+      "Sorting and packaging of proteins and lipids",
+      "Processing secretory granules such as melanin granules",
+      "Packaging hormones for exocytosis",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "The Golgi apparatus functions as the cell's processing, sorting, and packaging center, producing secretory vesicles for exocytosis as well as lysosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The term Golgi apparatus is named after its discoverer:",
+    "o": [
+      "Camillo Golgi",
+      "Robert Brown",
+      "Robert Hooke",
+      "Carl Benda"
+    ],
+    "a": 0,
+    "e": "The Golgi apparatus was discovered and described by the Italian physician and scientist Camillo Golgi in 1898."
+  },
+  {
+    "t": "MCQ",
+    "q": "F0-F1 ATP synthase particles are located on:",
+    "o": [
+      "Thylakoids",
+      "Inner mitochondrial membrane",
+      "Golgi vacuoles",
+      "None of the above"
+    ],
+    "a": 1,
+    "e": "F0-F1 ATP synthase complexes are embedded in the inner mitochondrial membrane (cristae), where they synthesize ATP during oxidative phosphorylation."
+  },
+  {
+    "t": "MCQ",
+    "q": "In mitochondria, the cristae act as sites for:",
+    "o": [
+      "Protein synthesis",
+      "Phosphorylation of flavoproteins",
+      "Breakdown of macromolecules",
+      "Oxidation-reduction reactions (oxidative phosphorylation)"
+    ],
+    "a": 3,
+    "e": "Mitochondrial cristae are folds of the inner membrane that increase the surface area for the electron transport chain (oxidation-reduction reactions) and oxidative phosphorylation."
+  },
+  {
+    "t": "MCQ",
+    "q": "The mitochondrial inner membrane is uniquely rich in which phospholipid?",
+    "o": [
+      "Phosphatidylinositol",
+      "Phosphatidylserine",
+      "Cardiolipin",
+      "Phosphatidylcholine"
+    ],
+    "a": 2,
+    "e": "Cardiolipin is a specialized diphosphatidylglycerol lipid abundant in the inner mitochondrial membrane, where it maintains membrane impermeability to ions and supports electron transport chain complexes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a function of the mitochondrion?",
+    "o": [
+      "Electron transport and associated ATP production",
+      "Fatty acid breakdown (beta-oxidation)",
+      "Non-shivering thermogenesis",
+      "Glycolysis and associated ATP production"
+    ],
+    "a": 3,
+    "e": "Glycolysis takes place exclusively in the cytosol, whereas beta-oxidation, the citric acid cycle, oxidative phosphorylation, and uncoupled thermogenesis occur in the mitochondria."
+  },
+  {
+    "t": "MCQ",
+    "q": "Who coined the term 'mitochondria'?",
+    "o": [
+      "Albert von Kölliker",
+      "Carl Benda",
+      "Walther Flemming",
+      "Robert Brown"
+    ],
+    "a": 1,
+    "e": "Carl Benda coined the term 'mitochondria' (from Greek 'mitos' meaning thread and 'chondros' meaning granule) in 1898."
+  },
+  {
+    "t": "MCQ",
+    "q": "The cell nucleus was first discovered by:",
+    "o": [
+      "Robert Hooke",
+      "Eduard Strasburger",
+      "Robert Brown",
+      "None of the above"
+    ],
+    "a": 2,
+    "e": "Scottish botanist Robert Brown discovered and named the cell nucleus in 1831."
+  },
+  {
+    "t": "MCQ",
+    "q": "The nuclear membrane is in continuous connection with the:",
+    "o": [
+      "Smooth endoplasmic reticulum (SER)",
+      "Rough endoplasmic reticulum (RER)",
+      "Golgi apparatus",
+      "Lysosomes"
+    ],
+    "a": 1,
+    "e": "The outer membrane of the nuclear envelope is directly continuous with the rough endoplasmic reticulum (RER)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The number of nuclear pores in a cell depends on the:",
+    "o": [
+      "Size of the cell",
+      "Transcriptional activity of the cell",
+      "DNA content of the cell",
+      "All of the above"
+    ],
+    "a": 1,
+    "e": "Cells with high transcriptional and protein-synthetic activity require greater RNA export and protein import, and therefore possess a higher density of nuclear pores."
+  },
+  {
+    "t": "MCQ",
+    "q": "The DNA-to-protein ratio in eukaryotic chromatin is approximately:",
+    "o": [
+      "3:1",
+      "2:1",
+      "1:1",
+      "4:1"
+    ],
+    "a": 2,
+    "e": "Chromatin is composed of roughly equal masses of DNA and histone/non-histone proteins, giving an approximate DNA-to-protein ratio of 1:1."
+  },
+  {
+    "t": "MCQ",
+    "q": "The primary function of the nucleolus is:",
+    "o": [
+      "mRNA synthesis",
+      "DNA replication",
+      "Histone synthesis",
+      "Ribosomal RNA (rRNA) and ribosomal subunit synthesis"
+    ],
+    "a": 3,
+    "e": "The nucleolus is rich in rRNA and serves as the site of ribosomal RNA transcription and assembly of ribosomal subunits."
+  },
+  {
+    "t": "MCQ",
+    "q": "The basic proteins associated with DNA in the nucleus are:",
+    "o": [
+      "Nucleohistones",
+      "Nucleoprotamines",
+      "Both (a) and (b)",
+      "None of these"
+    ],
+    "a": 2,
+    "e": "Positively charged basic proteins in the nucleus include histones (in somatic chromatin) and protamines (in condensed sperm chromatin), which bind negatively charged DNA."
+  },
+  {
+    "t": "MCQ",
+    "q": "Lysosomes are present in all of the following mammalian cells except:",
+    "o": [
+      "Muscle cells",
+      "Acinar cells",
+      "Mature erythrocytes (red blood cells)",
+      "Hepatocytes"
+    ],
+    "a": 2,
+    "e": "Mature mammalian erythrocytes lack a nucleus and all membrane-bound organelles, including lysosomes, mitochondria, ER, and Golgi apparatus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a function of lysosomes?",
+    "o": [
+      "Autophagy (digestion of worn-out organelles)",
+      "Autolysis (self-digestion of damaged cells)",
+      "Intracellular digestion of engulfed particles",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "Lysosomes mediate intracellular digestion of phagocytosed material, autophagy of old organelles, and autolysis when the cell is severely damaged."
+  },
+  {
+    "t": "MCQ",
+    "q": "Lysosomes can be involved in:",
+    "o": [
+      "Extracellular digestion",
+      "Intracellular digestion",
+      "Both (a) and (b)",
+      "None of the above"
+    ],
+    "a": 2,
+    "e": "Lysosomes primarily perform intracellular digestion, and in specialized cells (such as osteoclasts resorbing bone) they also release enzymes by exocytosis for extracellular digestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Who cytochemically identified lysosomes by electron microscopy?",
+    "o": [
+      "Alex Novikoff",
+      "Albert Claude",
+      "George Palade",
+      "None of the above"
+    ],
+    "a": 0,
+    "e": "While Christian de Duve discovered lysosomes biochemically, Alex Novikoff first visualized and cytochemically identified lysosomes using electron microscopy."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following contain functional ribosomes for translation except:",
+    "o": [
+      "Nucleus (nucleoplasm)",
+      "Mitochondrion",
+      "Chloroplast",
+      "Cytoplasm"
+    ],
+    "a": 0,
+    "e": "Functional ribosomes translate proteins in the cytoplasm, rough ER, mitochondria, and chloroplasts; although ribosomal subunits are assembled in the nucleolus, mature translating ribosomes operate outside the nucleus."
+  },
+  {
+    "t": "MCQ",
+    "q": "In 70S and 80S ribosomes, 'S' stands for:",
+    "o": [
+      "S.I. unit",
+      "Solubility factor",
+      "Svedberg unit",
+      "None of the above"
+    ],
+    "a": 2,
+    "e": "'S' stands for the Svedberg unit, which measures the sedimentation rate of particles during ultracentrifugation based on size, mass, and shape."
+  },
+  {
+    "t": "MCQ",
+    "q": "80S ribosomes are found in:",
+    "o": [
+      "Eukaryotes",
+      "Prokaryotes",
+      "Both eukaryotes and prokaryotes",
+      "Bacteria only"
+    ],
+    "a": 0,
+    "e": "Cytoplasmic and RER-bound ribosomes of eukaryotic cells are 80S ribosomes, whereas prokaryotic ribosomes are 70S."
+  },
+  {
+    "t": "MCQ",
+    "q": "The subunits of eukaryotic 80S ribosomes are:",
+    "o": [
+      "40S and 50S",
+      "30S and 50S",
+      "40S and 60S",
+      "20S and 60S"
+    ],
+    "a": 2,
+    "e": "Eukaryotic 80S ribosomes consist of a small 40S subunit and a large 60S subunit."
+  },
+  {
+    "t": "MCQ",
+    "q": "The subunits of prokaryotic 70S ribosomes are:",
+    "o": [
+      "40S and 50S",
+      "30S and 40S",
+      "30S and 50S",
+      "20S and 50S"
+    ],
+    "a": 2,
+    "e": "Prokaryotic (and mitochondrial) 70S ribosomes consist of a small 30S subunit and a large 50S subunit."
+  },
+  {
+    "t": "MCQ",
+    "q": "70S ribosomes occur primarily in:",
+    "o": [
+      "Viruses",
+      "Prokaryotes",
+      "Eukaryotic cytoplasm",
+      "Plasma membrane"
+    ],
+    "a": 1,
+    "e": "70S ribosomes are characteristic of prokaryotic cells (as well as endosymbiotic organelles like mitochondria and chloroplasts)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Ribosomes are chemically composed of:",
+    "o": [
+      "RNA only",
+      "RNA and proteins",
+      "RNA, DNA, and proteins",
+      "Nucleic acids, proteins, and lipids"
+    ],
+    "a": 1,
+    "e": "Ribosomes are ribonucleoprotein particles made up exclusively of ribosomal RNA (rRNA) and ribosomal proteins, with no lipid membrane or DNA."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rough endoplasmic reticulum (RER) is especially well developed in cells actively engaged in:",
+    "o": [
+      "Protein synthesis",
+      "Nucleotide synthesis",
+      "Lipid synthesis",
+      "Glycogen storage"
+    ],
+    "a": 0,
+    "e": "Because the rough ER is studded with ribosomes, it is abundant in cells that actively synthesize proteins for secretion, membranes, or lysosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The nucleus contains:",
+    "o": [
+      "Mitochondria",
+      "Golgi apparatus",
+      "Chromosomes",
+      "Lysosomes"
+    ],
+    "a": 2,
+    "e": "The nucleus houses the cell's genetic material (DNA organized with histones into chromatin and condensed chromosomes), whereas mitochondria, Golgi, and lysosomes are cytoplasmic organelles."
+  },
+  {
+    "t": "MCQ",
+    "q": "The plasma membrane is functionally:",
+    "o": [
+      "Freely permeable to all solutes",
+      "Selectively permeable",
+      "Completely impermeable",
+      "Permeable only to macromolecules"
+    ],
+    "a": 1,
+    "e": "The plasma membrane is selectively permeable (semipermeable), allowing lipid-soluble molecules to pass freely while regulating the passage of water, ions, and polar molecules via channels, carriers, and pumps."
+  },
+  {
+    "t": "MCQ",
+    "q": "The most widely accepted structural model of the plasma membrane is the:",
+    "o": [
+      "Sandwich model",
+      "Unit membrane model",
+      "Lamellar model",
+      "Fluid-mosaic model"
+    ],
+    "a": 3,
+    "e": "The fluid-mosaic model (proposed by Singer and Nicolson) describes the plasma membrane as a fluid phospholipid bilayer with a mosaic of integral and peripheral proteins, cholesterol, and carbohydrates."
+  },
+  {
+    "t": "MCQ",
+    "q": "The plasma membrane is primarily composed of:",
+    "o": [
+      "Glycoproteins only",
+      "Lipoproteins (lipids and proteins)",
+      "Chromoproteins",
+      "Lipids only"
+    ],
+    "a": 1,
+    "e": "The cell membrane is primarily composed of proteins (~50%) and lipids (~38%, including phospholipids and cholesterol), along with a small fraction of carbohydrates (~3%)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Ribosomes contain the maximum amount of:",
+    "o": [
+      "Steroids",
+      "Lipids",
+      "RNA",
+      "DNA"
+    ],
+    "a": 2,
+    "e": "Ribosomal RNA (rRNA) constitutes approximately 60% of the mass of a ribosome, with ribosomal proteins making up the remaining 40%."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure is present in animal cells but is absent from higher plant cells?",
+    "o": [
+      "Centrioles",
+      "Golgi apparatus",
+      "Mitochondria",
+      "Endoplasmic reticulum"
+    ],
+    "a": 0,
+    "e": "Animal cells contain paired centrioles within the centrosome to organize mitotic spindle microtubules, whereas higher plant cells lack centrioles."
+  },
+  {
+    "t": "MCQ",
+    "q": "A unit cell membrane is approximately how thick?",
+    "o": [
+      "50-60 Å thick",
+      "60-70 Å thick",
+      "75-100 Å thick",
+      "100-120 Å thick"
+    ],
+    "a": 2,
+    "e": "The plasma membrane has an average thickness of 7.5 nm (75 Å, or within the 75-100 Å unit membrane range)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Aerobic cellular respiration is performed by:",
+    "o": [
+      "Glyoxysomes",
+      "Mitochondria",
+      "Lysosomes",
+      "Chloroplasts"
+    ],
+    "a": 1,
+    "e": "Mitochondria are the powerhouse of the cell and contain the enzymes of the citric acid cycle and oxidative phosphorylation required for aerobic respiration."
+  },
+  {
+    "t": "MCQ",
+    "q": "The Gibbs-Donnan effect across a semipermeable membrane creates:",
+    "o": [
+      "Facilitated diffusion",
+      "Surface tension",
+      "Oncotic (colloid osmotic) pressure and electrical gradient",
+      "None of the above"
+    ],
+    "a": 2,
+    "e": "Non-diffusible intracellular proteins trap diffusible counter-ions via the Gibbs-Donnan effect, creating an asymmetric ion distribution and colloid osmotic pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "Transmembrane potential results primarily due to:",
+    "o": [
+      "Donnan effect and selective ion permeability",
+      "Active transport only without ion diffusion",
+      "Simple diffusion of uncharged gases",
+      "Exocytosis of proteins"
+    ],
+    "a": 0,
+    "e": "The resting transmembrane potential arises from the Gibbs-Donnan effect (non-diffusible intracellular anions) combined with selective membrane permeability to ions and Na+/K+ pump activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rate of simple diffusion of a substance across a membrane depends primarily on the:",
+    "o": [
+      "Presence of ATP",
+      "Concentration gradient of the solute",
+      "Saturation of carrier proteins",
+      "Pinocytotic vesicle formation"
+    ],
+    "a": 1,
+    "e": "In simple diffusion, the net flux of a solute is directly proportional to its concentration gradient across the membrane."
+  },
+  {
+    "t": "MCQ",
+    "q": "Homeostasis means maintaining a:",
+    "o": [
+      "Static, unchangeable external environment",
+      "Complete absence of metabolic waste production",
+      "Relatively constant internal environment of the body",
+      "High intracellular sodium concentration"
+    ],
+    "a": 2,
+    "e": "Homeostasis is defined as the maintenance of a relatively constant internal environment (ECF) of the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "Simple diffusion is most rapid in a:",
+    "o": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Gel"
+    ],
+    "a": 2,
+    "e": "Because gas molecules have higher kinetic energy and greater intermolecular spacing, diffusion occurs most rapidly in the gas phase."
+  },
+  {
+    "t": "MCQ",
+    "q": "In osmosis, net movement of __________ occurs through a selectively permeable membrane:",
+    "o": [
+      "Solvent (water)",
+      "Non-penetrating solute",
+      "Both (a) and (b)",
+      "Integral proteins"
+    ],
+    "a": 0,
+    "e": "Osmosis is the passive net movement of solvent (water) molecules across a selectively permeable membrane from a region of lower solute concentration to higher solute concentration."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are membrane-bound cell organelles except:",
+    "o": [
+      "Endoplasmic reticulum",
+      "Lysosome",
+      "Ribosomes",
+      "Peroxisome"
+    ],
+    "a": 2,
+    "e": "Ribosomes are non-membranous ribonucleoprotein complexes composed of rRNA and proteins, whereas the ER, lysosomes, and peroxisomes are enclosed by lipid membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Whereas peripheral membrane proteins mainly function as enzymes, intrinsic (integral) proteins span the cell membrane to function as:",
+    "o": [
+      "Ion channels, carriers, pumps, and receptors",
+      "Extracellular matrix fibers only",
+      "Chromatin histones",
+      "Ribosomal subunits"
+    ],
+    "a": 0,
+    "e": "According to the lecture (Slides 13, 18, and 19), peripheral proteins act mainly as enzymes on one side of the membrane, whereas integral (intrinsic) proteins span the membrane to act as ion channels, carriers, active transport pumps, and receptors."
+  }
+]
