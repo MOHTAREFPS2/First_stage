@@ -731,5 +731,70 @@
     ],
     "a": 2,
     "e": "Immediately after sperm penetration triggers the completion of meiosis II, the nucleus of the mature ovum swells to form the haploid female pronucleus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The part of the sperm containing proteolytic enzymes to digest the zona pellucida is the:",
+    "o": [
+      "capacitor",
+      "head",
+      "corona",
+      "acrosome",
+      "cumulus"
+    ],
+    "a": 3,
+    "e": "The acrosome is the part of the sperm containing proteolytic enzymes to digest the zona pellucida. It is exposed by the process of capacitation. Then, under the influence of substances released by corona radiata cells, it releases its proteolytic enzymes and penetrates the oocyte."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ovulated mammalian oocyte is arrested at:",
+    "o": [
+      "prophase of meiosis I",
+      "metaphase of meiosis I",
+      "prophase of meiosis II",
+      "metaphase of meiosis II",
+      "none of the above"
+    ],
+    "a": 3,
+    "e": "The long arrest in meiosis occurs in the primary oocyte. These descendants of oogonia begin meiosis before birth and stop dividing during prophase of the first division. Years later, this first division is completed just prior to ovulation. Ovulated secondary oocytes then stop at metaphase II until fertilized."
+  },
+  {
+    "t": "MCQ",
+    "q": "Haploid nuclei that fuse at fertilization are called:",
+    "o": [
+      "homunculi",
+      "mitotic figures",
+      "centrioles",
+      "nucleoli",
+      "pronuclei"
+    ],
+    "a": 4,
+    "e": "After the sperm reaches the ovum, it deposits its genetic load, the male pronucleus, into the cytoplasm of the egg. After finally completing the meiotic division that had begun years before, the female pronucleus fuses with the male pronucleus to create the diploid nucleus of the zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "Capacitation of the sperm:",
+    "o": [
+      "is caused by the zona pellucida",
+      "occurs in the male",
+      "prevents polyspermy",
+      "is essential for fertilization",
+      "removes the head of the sperm"
+    ],
+    "a": 3,
+    "e": "Capacitation involves removing the glycoprotein coat and seminal plasma proteins from the head of the sperm, exposing the acrosome and allowing the acrosome reaction to occur. Capacitation occurs within the female genital tract, and without its occurrence, fertilization could not occur."
+  },
+  {
+    "t": "MCQ",
+    "q": "With the light microscope, the zona pellucida appears as a translucent membrane surrounding the:",
+    "o": [
+      "primary oocyte",
+      "zygote",
+      "morula",
+      "very early blastocyst",
+      "all of the above are correct"
+    ],
+    "a": 4,
+    "e": "The zona pellucida persists until early in the blastocyst stage. It dissolves during the blastocyst stage in order that implantation may occur."
   }
 ]
