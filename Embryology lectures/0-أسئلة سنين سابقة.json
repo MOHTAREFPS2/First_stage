@@ -1,0 +1,735 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following is not a function of the yolk sac in humans?",
+    "o": [
+      "Site of origin of primordial germ cells",
+      "Site of origin of fetal blood cells",
+      "Provides nourishment/metabolic reserves for the embryo",
+      "Site of origin of epithelium of the primitive gut",
+      "Facilitates transfer of nutrients into the early embryo"
+    ],
+    "a": 2,
+    "e": "In humans, the yolk sac gives rise to primordial germ cells (which migrate to the gonads during the 4th week), early blood cells, and the primitive gut epithelium, rather than storing large metabolic reserves."
+  },
+  {
+    "t": "MCQ",
+    "q": "Meiosis is completed within the gonads during gametogenesis in which sex?",
+    "o": [
+      "Gametogenesis in human female",
+      "Gametogenesis in human male",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 1,
+    "e": "Spermatogenesis completes both meiotic divisions inside the seminiferous tubules of the testis, whereas oogenesis only completes meiosis II in the uterine tube if fertilization occurs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Female pronucleus are fully formed:",
+    "o": [
+      "Before fertilization",
+      "After fertilization",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 1,
+    "e": "Note: Marked as 'Neither A nor B' (index 3) in the first exam bank, and 'Formation of a female pronucleus' (after completion of meiosis II at fertilization) in the BRS section. Penetration of the sperm induces the secondary oocyte to complete meiosis II and form the female pronucleus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The secondary oocyte undergoes completion of the second maturation division:",
+    "o": [
+      "Before ovulation",
+      "At fertilization",
+      "After ovulation",
+      "Prenatally",
+      "At puberty"
+    ],
+    "a": 1,
+    "e": "The secondary oocyte arrests at metaphase of meiosis II at ovulation and only completes the second meiotic division upon penetration by a sperm at fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "All is true about primary oocytes except:",
+    "o": [
+      "Are arrested in prophase of the first meiotic division",
+      "Continue to form after birth",
+      "Together, with surrounding epithelial cells, form a primordial follicle",
+      "Suffer from atresia until only approximately 40,000 are left at puberty"
+    ],
+    "a": 1,
+    "e": "All primary oocytes are formed before birth (by the 5th month of fetal life); no new primary oocytes are formed after birth."
+  },
+  {
+    "t": "MCQ",
+    "q": "At fertilization:",
+    "o": [
+      "The ovum completes the 2nd meiotic division",
+      "Cleavage is initiated",
+      "The sex of the individual is determined",
+      "The diploid number of chromosomes is restored",
+      "All of the above"
+    ],
+    "a": 4,
+    "e": "Fertilization triggers the completion of meiosis II in the secondary oocyte, restores the diploid number (46 chromosomes), determines genetic sex (XX or XY), and initiates cleavage."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following contains abundant nutrient reserves?",
+    "o": [
+      "Female gametes",
+      "Male gametes",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 0,
+    "e": "During oogenesis, cytoplasm is conserved in one large gamete (the ovum) to provide abundant cytoplasmic and nutrient reserves, whereas spermatids shed most of their cytoplasm. (Note: Highlighted as 'Neither A nor B' [index 3] in page 5 of the file with reference to yolk, though lecture slide 51 states cytoplasm is conserved in the large female gamete)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following determines the genetic sex of the zygote?",
+    "o": [
+      "Female gametes",
+      "Male gametes",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 1,
+    "e": "Female gametes all carry an X chromosome (22+X), whereas male gametes carry either an X or a Y chromosome (22+X or 22+Y), thereby determining the genetic sex of the zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "Primary oocytes have developed by the time of birth. From puberty to menopause, these germ cells remain suspended in the meiotic prophase. The oocyte of a mature follicle is induced to undergo the first meiotic division just prior to ovulation as a result of which of the following hormonal stimuli:",
+    "o": [
+      "The cessation of progesterone secretion",
+      "The gradual elevation of FSH titers",
+      "The low estrogen titers associated with the maturing follicle",
+      "The slow elevation of progesterone produced by luteal cells",
+      "The surge of luteinizing hormone initiated by high estrogen titers"
+    ],
+    "a": 4,
+    "e": "High estrogen levels from the maturing follicle trigger a surge of luteinizing hormone (LH), which induces the primary oocyte to complete meiosis I shortly before ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 26 year old man had viral influenza with fever 39.5°C for 3 days. Since spermatogenesis cannot occur above a scrotal temperature of 35.5°C, he was left with no viable sperm on his recovery. The time required for spermatogenesis, spermiogenesis, passage of a viable sperm to the epididymis is approximately:",
+    "o": [
+      "3 days",
+      "1 week",
+      "5 weeks",
+      "2 months",
+      "4 months"
+    ],
+    "a": 3,
+    "e": "The complete process of spermatogenesis, spermiogenesis, and transport to the epididymis takes approximately 2 months (around 64–74 days)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which of the following is precursor cell mitosis evident after puberty:",
+    "o": [
+      "Female gametes",
+      "Male gametes",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 1,
+    "e": "Type A spermatogonia in males continue to divide by mitosis from puberty throughout adulthood to maintain a continuous reserve of stem cells, whereas oogonia cease mitosis before birth."
+  },
+  {
+    "t": "MCQ",
+    "q": "Gonia cells produced during gametogenesis are usually present in 65-year old individuals of which sex:",
+    "o": [
+      "Gametogenesis in human female",
+      "Gametogenesis in human male",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "a": 1,
+    "e": "Spermatogonia remain present and mitotically active in the seminiferous tubules of males throughout adult life, whereas oogonia are no longer present after birth in females."
+  },
+  {
+    "t": "MCQ",
+    "q": "How much DNA does a primary spermatocyte contain?",
+    "o": [
+      "2N",
+      "1N",
+      "6N",
+      "4N"
+    ],
+    "a": 3,
+    "e": "A primary spermatocyte has replicated its DNA in S phase before entering meiosis I, so it contains 46 duplicated chromosomes and 4N DNA content. (Note: Marked as 2N [index 0] on page 17 of the online quiz screenshot, and 4N on page 47 of BRS Embryology)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fusion of a sperm and an egg cell initially produces which of the following?",
+    "o": [
+      "stem cell",
+      "morula",
+      "gamete",
+      "zygote",
+      "blastocyst"
+    ],
+    "a": 3,
+    "e": "Development begins with fertilization, the process by which the male gamete (sperm) and female gamete (oocyte) unite to give rise to a zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following does not occur if the SRY gene is present in the fetus?",
+    "o": [
+      "The Müllerian ducts disappear.",
+      "The Wolffian duct becomes the male genital ducts.",
+      "None of these are correct.",
+      "The testes develop.",
+      "The urethra and genital tracts remain separate."
+    ],
+    "a": 4,
+    "e": "In males (with the SRY gene on the Y chromosome), the testes develop, Wolffian ducts form male genital ducts, Müllerian ducts regress, and the urethra and genital tracts unite rather than remaining separate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Oogenesis and spermatogenesis describe the process of meiosis in females and males respectively. What statement about the two processes is true?",
+    "o": [
+      "Oogenesis forms two polar bodies while spermatogenesis only forms one",
+      "Both produce the same number of viable gametes",
+      "Oogenesis produces a larger gamete than spermatogenesis",
+      "Both are halted in an intermediate step until puberty"
+    ],
+    "a": 2,
+    "e": "Oogenesis conserves cytoplasm in one large gamete (the ovum) and produces polar bodies, whereas spermatogenesis produces four small, equal-sized sperm."
+  },
+  {
+    "t": "MCQ",
+    "q": "This phase in the development of sperm has no counterpart in ovum-development:",
+    "o": [
+      "spermiogenesis",
+      "phase of multiplication",
+      "phase of growth",
+      "polar body formation"
+    ],
+    "a": 0,
+    "e": "Both spermatogenesis and oogenesis share multiplication, growth, and maturation phases, but only spermatogenesis includes spermiogenesis (the morphological transformation of spherical spermatids into elongated spermatozoa)."
+  },
+  {
+    "t": "MCQ",
+    "q": "During this phase, the nuclear envelope begins to disappear:",
+    "o": [
+      "cytokinesis",
+      "S phase",
+      "Anaphase",
+      "Prometaphase"
+    ],
+    "a": 3,
+    "e": "During cell division, breakdown of the nuclear envelope occurs at prometaphase, allowing spindle microtubules to attach to the kinetochores of chromosomes."
+  },
+  {
+    "t": "MCQ",
+    "q": "In humans, the number of ova and sperms that would be produced from 100 secondary oocytes and 100 secondary spermatocytes during gametogenesis is:",
+    "o": [
+      "50 ova, 100 sperms",
+      "100 ova, 100 sperms",
+      "100 ova, 200 sperms",
+      "200 ova, 200 sperms"
+    ],
+    "a": 2,
+    "e": "Each secondary oocyte (1N) divides in meiosis II to form 1 mature ovum and 1 second polar body (100 ova total), while each secondary spermatocyte (1N) divides in meiosis II to form 2 spermatids/sperms (200 sperms total)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The undifferentiated primordial germ cells are larger in size and their chromatin rich nuclei are distinct in:",
+    "o": [
+      "growth phase",
+      "multiplication phase",
+      "maturation phase",
+      "all of these"
+    ],
+    "a": 1,
+    "e": "Primordial germ cells are distinct during the multiplication phase as they migrate from the yolk sac and divide mitotically to produce oogonia or spermatogonia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Typically, in humans, gametes are disease-free or even in other animals as:",
+    "o": [
+      "gametes are immune to diseases",
+      "germs cannot attack gametes",
+      "germplasm is segregated easily and not subjected to diseases from which somatic cells may suffer",
+      "none of these"
+    ],
+    "a": 2,
+    "e": "Primordial germ cells (germplasm) are segregated early in development and protected from many somatic cell pathologies."
+  },
+  {
+    "t": "MCQ",
+    "q": "Phenomena that creates female gametes, oogenesis is ceased at prophase I up till puberty. This describes the DNA content of a female's gametes during her childhood:",
+    "o": [
+      "23 chromosomes, 23 chromatids",
+      "23 chromosomes, 46 chromatids",
+      "46 chromosomes, 92 chromatids",
+      "46 chromosomes, 46 chromatids"
+    ],
+    "a": 2,
+    "e": "During childhood, female gametes are primary oocytes arrested in prophase I (diplotene stage) after DNA replication, so they contain the diploid number of 46 duplicated chromosomes (92 chromatids, 4N DNA)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Atretic follicles occur in:",
+    "o": [
+      "Liver",
+      "Testis",
+      "Thymus",
+      "Ovary"
+    ],
+    "a": 3,
+    "e": "In the ovary, most primary oocytes and developing ovarian follicles degenerate through atresia before and after puberty."
+  },
+  {
+    "t": "MCQ",
+    "q": "All but one of the following statements are true. Which of them is false?",
+    "o": [
+      "Number of oogonia grows especially during puberty",
+      "Oogonia are able to undergo mitotic division",
+      "Common fate of oogonia is death by apoptosis",
+      "Oogonia are diploid cells"
+    ],
+    "a": 0,
+    "e": "Oogonia multiply by mitosis only during fetal life; all oogonia have either developed into primary oocytes or degenerated before birth, so their number does not increase during puberty."
+  },
+  {
+    "t": "MCQ",
+    "q": "The part of the sperm containing proteolytic enzymes to digest the zona pellucida is the:",
+    "o": [
+      "capacitor",
+      "head",
+      "corona",
+      "acrosome",
+      "cumulus"
+    ],
+    "a": 3,
+    "e": "The acrosome is a cap-like structure over the sperm head derived from the Golgi apparatus that contains hydrolytic/proteolytic enzymes to digest the outer membranes of the ovum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Capacitation of the sperm:",
+    "o": [
+      "Is caused by the Zona Pellucida",
+      "Occurs in the male",
+      "Prevents polyspermy",
+      "Is essential for fertilisation",
+      "Removes the head of the sperm"
+    ],
+    "a": 3,
+    "e": "Capacitation is the post-ejaculation maturation/activation process of sperm in the female reproductive tract; without capacitation, sperm have a reduced capacity to undergo the acrosome reaction and fertilize the egg."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ovulated mammalian oocyte is arrested at:",
+    "o": [
+      "prophase of meiosis I",
+      "metaphase of meiosis I",
+      "prophase of meiosis II",
+      "metaphase of meiosis II",
+      "none of the above"
+    ],
+    "a": 3,
+    "e": "At ovulation, the secondary oocyte is arrested at metaphase of meiosis II and will not continue division without fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding oogenesis, all statements are correct, EXCEPT:",
+    "o": [
+      "It starts during fetal life.",
+      "It is completed during puberty.",
+      "It continues till menopause.",
+      "Primary oocytes are formed after birth.",
+      "The second meiotic division is completed after fertilization."
+    ],
+    "a": 3,
+    "e": "All primary oocytes are formed before birth during fetal life; no new primary oocytes are formed after birth."
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding spermatogenesis:",
+    "o": [
+      "It starts before birth.",
+      "Primary spermatocytes have a haploid number of chromosomes.",
+      "Spermiogenesis is a process by which a spermatid is transformed into a mature sperm.",
+      "Spermiogenesis occurs in the fallopian (uterine) tube.",
+      "The first meiotic division is a reduction division by which a secondary spermatocyte divides into two spermatids."
+    ],
+    "a": 2,
+    "e": "Spermiogenesis is the series of morphological changes that transform haploid spermatids into mature spermatozoa inside the testis."
+  },
+  {
+    "t": "MCQ",
+    "q": "A complicated process of growth and change converts the spermatid into a:",
+    "o": [
+      "Spermatogonia",
+      "Primary spermatocyte",
+      "Secondary spermatocyte",
+      "Functional sperm",
+      "Spermiogenesis"
+    ],
+    "a": 3,
+    "e": "During spermiogenesis, the spherical spermatid undergoes acrosome formation, nuclear condensation, tail formation, and shedding of cytoplasm to become a functional sperm (spermatozoon)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which are called sperm mother cells?",
+    "o": [
+      "Spermatids",
+      "Spermatogonia",
+      "Spermatocytes",
+      "Primordial germ cells",
+      "Spermiogenesis"
+    ],
+    "a": 1,
+    "e": "Spermatogonia are the diploid germ cells in the basal compartment of the seminiferous tubules known as sperm mother cells, which divide mitotically and give rise to primary spermatocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "From a primary Oocyte:",
+    "o": [
+      "One egg is produced",
+      "Three eggs are produced",
+      "Four eggs are produced",
+      "Two eggs are produced",
+      "None of above"
+    ],
+    "a": 0,
+    "e": "During meiosis, one primary oocyte gives rise to four daughter cells (each with 22+X chromosomes), but only one develops into a mature ovum (egg) while the other three become polar bodies."
+  },
+  {
+    "t": "MCQ",
+    "q": "Each centriole in the mature sperm consists of:",
+    "o": [
+      "2 central and 9 peripheral fibrils",
+      "3 central and 6 peripheral fibrils",
+      "4 central and 5 peripheral fibrils",
+      "9 central and 2 peripheral fibrils",
+      "7 central and 6 peripheral fibrils"
+    ],
+    "a": 0,
+    "e": "The axial filament (axoneme) of the sperm tail derived from the distal centriole is arranged in the classic eukaryotic 9 + 2 microtubule system (2 central and 9 peripheral doublets)."
+  },
+  {
+    "t": "MCQ",
+    "q": "At the end of spermatogenesis each primary spermatocyte gives rise to:",
+    "o": [
+      "Only one spermatid",
+      "Two spermatids",
+      "Three spermatids",
+      "Four spermatids",
+      "None of above"
+    ],
+    "a": 3,
+    "e": "Each primary spermatocyte undergoes two meiotic divisions: meiosis I forms 2 secondary spermatocytes, and meiosis II forms 4 haploid spermatids (two with 23,X and two with 23,Y)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Gametogenesis is the formation of:",
+    "o": [
+      "Gonads",
+      "Ova",
+      "Sperms",
+      "Gametes",
+      "None of above"
+    ],
+    "a": 3,
+    "e": "Gametogenesis means the formation of highly specialized sex cells, the gametes (both sperm and ova)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Spermatozoa get their nourishment from the:",
+    "o": [
+      "Nucleus",
+      "Cytoplasm",
+      "Sertoli cells",
+      "Ciliated Epithelium"
+    ],
+    "a": 2,
+    "e": "Sertoli cells in the seminiferous tubules support, protect, and provide nutrition to developing germ cells and spermatozoa, as well as phagocytosing excess cytoplasm and regulating spermatogenesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which is unique in the oogenesis:",
+    "o": [
+      "Polar body formation",
+      "Meiotic division",
+      "Unequal cytoplasmic division",
+      "Mitotic division"
+    ],
+    "a": 0,
+    "e": "Oogenesis is characterized by unequal cytokinesis leading to polar body formation, conserving most of the cytoplasm in a single mature ovum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following undergoes differentiation process:",
+    "o": [
+      "Spermatogonia",
+      "Primary spermatocyte",
+      "Secondary spermatocyte",
+      "Spermatids"
+    ],
+    "a": 3,
+    "e": "Haploid spermatids undergo a cell differentiation process (spermiogenesis) without further cell division to transform into mature spermatozoa."
+  },
+  {
+    "t": "MCQ",
+    "q": "The process of transformation of a spermatid into a spermatozoan is called as:",
+    "o": [
+      "Spermatogenesis",
+      "Gametogenesis",
+      "Spermiogenesis",
+      "Sperm maturation"
+    ],
+    "a": 2,
+    "e": "Spermiogenesis is the final phase of spermatogenesis in which spherical spermatids undergo morphological changes (acrosome, neck, middle piece, tail formation, and shedding of cytoplasm) to form spermatozoa."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a major characteristic of meiosis I?",
+    "o": [
+      "Splitting of the centromere",
+      "Pairing of homologous chromosomes",
+      "Reducing the amount of DNA to 1N",
+      "Achieving the diploid number of chromosomes",
+      "Producing primordial germ cells"
+    ],
+    "a": 1,
+    "e": "Synapsis (pairing of homologous chromosomes) and crossing over are hallmark events of prophase I in meiosis I."
+  },
+  {
+    "t": "MCQ",
+    "q": "A normal somatic cell contains a total of 46 chromosomes. What is the normal complement of chromosomes found in a sperm?",
+    "o": [
+      "22 autosomes plus a sex chromosome",
+      "23 autosomes plus a sex chromosome",
+      "22 autosomes",
+      "23 autosomes",
+      "23 paired autosomes"
+    ],
+    "a": 0,
+    "e": "A normal human gamete (sperm or ovum) is haploid (23 chromosomes total), containing 22 autosomes plus 1 sex chromosome (either X or Y)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following describes the number of chromosomes and amount of DNA in a gamete?",
+    "o": [
+      "46 chromosomes, 1N",
+      "46 chromosomes, 2N",
+      "23 chromosomes, 1N",
+      "23 chromosomes, 2N",
+      "23 chromosomes, 4N"
+    ],
+    "a": 2,
+    "e": "Mature gametes (sperm and ovum) have completed both meiotic divisions and contain 23 single-chromatid chromosomes with 1N DNA content."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following chromosome compositions in a sperm normally results in the production of a genetic female if fertilization occurs?",
+    "o": [
+      "23 homologous pairs of chromosomes",
+      "22 homologous pairs of chromosomes",
+      "23 autosomes plus an X chromosome",
+      "22 autosomes plus a Y chromosome",
+      "22 autosomes plus an X chromosome"
+    ],
+    "a": 4,
+    "e": "An oocyte always carries 22 autosomes plus an X chromosome; fertilization by a sperm carrying 22 autosomes plus an X chromosome produces a 46,XX genetic female."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the process of meiosis, DNA replication of each chromosome occurs, forming a structure consisting of two sister chromatids attached to a single centromere. What is this structure?",
+    "o": [
+      "A duplicated chromosome",
+      "Two chromosomes",
+      "A synapsed chromosome",
+      "A crossover chromosome",
+      "A homologous pair"
+    ],
+    "a": 0,
+    "e": "DNA replication during S phase converts a single-chromatid chromosome into a double-chromatid (duplicated) chromosome held together at one centromere."
+  },
+  {
+    "t": "MCQ",
+    "q": "All primary oocytes are formed by:",
+    "o": [
+      "week 4 of embryonic life",
+      "month 5 of fetal life",
+      "birth",
+      "month 5 of infancy",
+      "puberty"
+    ],
+    "a": 1,
+    "e": "In females, oogonia proliferate and all primary oocytes are formed during fetal life (by the 5th month of gestation)."
+  },
+  {
+    "t": "MCQ",
+    "q": "When does formation of primary spermatocytes begin?",
+    "o": [
+      "During week 4 of embryonic life",
+      "During month 5 of fetal life",
+      "At birth",
+      "During month 5 of infancy",
+      "At puberty"
+    ],
+    "a": 4,
+    "e": "Spermatogenesis begins at puberty when sex cords acquire a lumen to become seminiferous tubules and spermatogonia differentiate into primary spermatocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the production of female gametes, which of the following cells can remain dormant for 12 to 40 years?",
+    "o": [
+      "Primordial germ cell",
+      "Primary oocyte",
+      "Secondary oocyte",
+      "First polar body",
+      "Second polar body"
+    ],
+    "a": 1,
+    "e": "Primary oocytes arrest in the diplotene stage of prophase I before birth and remain dormant until stimulated to ovulate between puberty (around age 12) and menopause (around age 50)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the production of male gametes, which of the following cells remains dormant for 12 years?",
+    "o": [
+      "Primordial germ cell",
+      "Primary spermatocyte",
+      "Secondary spermatocyte",
+      "Spermatid",
+      "Sperm"
+    ],
+    "a": 0,
+    "e": "Primordial germ cells (pale germ cells) are present in the sex cords of the testis at birth and remain dormant until puberty (around age 12), when they differentiate into spermatogonial stem cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many sperm will be ejaculated by a normal fertile male during sexual intercourse?",
+    "o": [
+      "10 million",
+      "20 million",
+      "35 million",
+      "100 million",
+      "350 million"
+    ],
+    "a": 4,
+    "e": "A normal fertile male ejaculates approximately 3.5 mL of semen containing about 100 million sperm/mL, totaling around 350 million sperm."
+  },
+  {
+    "t": "MCQ",
+    "q": "A young woman enters puberty with approximately 40,000 primary oocytes in her ovary. About how many of these primary oocytes will be ovulated over the entire reproductive life of the woman?",
+    "o": [
+      "40,000",
+      "35,000",
+      "480",
+      "48",
+      "12"
+    ],
+    "a": 2,
+    "e": "Only about 400 to 500 (approx. 480) oocytes are ovulated during a woman's reproductive years (12 ovulations per year over ~40 years); the rest degenerate via atresia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Fetal sex can be diagnosed by noting the presence or absence of the Barr body in cells obtained from the amniotic fluid. What is the etiology of the Barr body?",
+    "o": [
+      "Inactivation of both X chromosomes",
+      "Inactivation of homologous chromosomes",
+      "Inactivation of one Y chromosome",
+      "Inactivation of one X chromosome",
+      "Inactivation of one chromatid"
+    ],
+    "a": 3,
+    "e": "In female somatic cells (XX), gene dosage compensation is achieved by random inactivation of one X chromosome, which condenses into a Barr body."
+  },
+  {
+    "t": "MCQ",
+    "q": "How much DNA does a primary spermatocyte contain?",
+    "o": [
+      "1N",
+      "2N",
+      "4N",
+      "6N",
+      "8N"
+    ],
+    "a": 2,
+    "e": "Primary spermatocytes have undergone DNA replication during S phase prior to meiosis I, giving them 46 duplicated chromosomes and a 4N amount of DNA."
+  },
+  {
+    "t": "MCQ",
+    "q": "During meiosis, pairing of homologous chromosomes occurs, which permits large segments of DNA to be exchanged. What is this process called?",
+    "o": [
+      "Synapsis",
+      "Nondisjunction",
+      "Alignment",
+      "Crossing over",
+      "Disjunction"
+    ],
+    "a": 3,
+    "e": "Crossing over is the critical event in meiosis I where chromatid segments are exchanged between paired homologous chromosomes, forming a chiasma and redistributing genetic material."
+  },
+  {
+    "t": "MCQ",
+    "q": "During ovulation, the secondary oocyte resides at what specific stage of meiosis?",
+    "o": [
+      "Prophase of meiosis I",
+      "Prophase of meiosis II",
+      "Metaphase of meiosis I",
+      "Metaphase of meiosis II",
+      "Meiosis is completed at the time of ovulation"
+    ],
+    "a": 3,
+    "e": "The secondary oocyte enters meiosis II before ovulation and arrests at metaphase II; it will not complete meiosis II unless fertilized."
+  },
+  {
+    "t": "MCQ",
+    "q": "Concerning maturation of the female gamete (oogenesis), when do the oogonia enter meiosis I and undergo DNA replication to form primary oocytes?",
+    "o": [
+      "During fetal life",
+      "At birth",
+      "At puberty",
+      "With each ovarian cycle",
+      "Following fertilization"
+    ],
+    "a": 0,
+    "e": "Oogonia proliferate by mitosis and differentiate into primary oocytes (entering meiosis I after DNA replication) during fetal life before birth."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do primordial germ cells initially develop?",
+    "o": [
+      "In the gonads at week 4 of embryonic development",
+      "In the yolk sac at week 4 of embryonic development",
+      "In the gonads at month 5 of embryonic development",
+      "In the yolk sac at month 5 of embryonic development",
+      "In the gonads at puberty"
+    ],
+    "a": 1,
+    "e": "Primordial germ cells originate in the wall of the yolk sac and begin migrating during the fourth week toward the developing gonads, where they arrive by the end of the fifth week."
+  },
+  {
+    "t": "MCQ",
+    "q": "When does a secondary oocyte complete its second meiotic division to become a mature ovum?",
+    "o": [
+      "At ovulation",
+      "Before ovulation",
+      "At fertilization",
+      "At puberty",
+      "Before birth"
+    ],
+    "a": 2,
+    "e": "Penetration of the secondary oocyte by a sperm at fertilization induces the completion of meiosis II, forming a mature ovum and a second polar body."
+  },
+  {
+    "t": "MCQ",
+    "q": "In oogenesis, which of the following events occurs immediately following the completions of meiosis II?",
+    "o": [
+      "Degeneration of the zona pellucida",
+      "Sperm penetration of the corona radiata",
+      "Formation of a female pronucleus",
+      "Appearance of the blastocyst",
+      "Completion of cleavage"
+    ],
+    "a": 2,
+    "e": "Immediately after sperm penetration triggers the completion of meiosis II, the nucleus of the mature ovum swells to form the haploid female pronucleus."
+  }
+]
