@@ -1,0 +1,302 @@
+[
+{
+"t": "TF",
+"q": "The kidneys are paired retroperitoneal organs, each comprising about 1 million nephrons.",
+"a": true,
+"e": "True. Each kidney is a retroperitoneal organ containing approximately 1 million nephrons acting as independent functional units."
+},
+{
+"t": "TF",
+"q": "To achieve their physiological functions, the kidneys receive a blood supply amounting to about 50% of the cardiac output.",
+"a": false,
+"e": "False. The kidneys receive about 25% of the cardiac output, not 50%."
+},
+{
+"t": "TF",
+"q": "The glomeruli act as filters that are permeable to water and low molecular weight substances, but impermeable to macromolecules.",
+"a": true,
+"e": "True. Glomerular permeability allows water and low molecular weight solutes to pass while restricting macromolecules."
+},
+{
+"t": "TF",
+"q": "Proteins larger than albumin (68 kDa) are readily filtered at the glomerulus under normal conditions.",
+"a": false,
+"e": "False. Proteins smaller than albumin (68 kDa) are filtered, while albumin and larger proteins are normally restricted."
+},
+{
+"t": "TF",
+"q": "Negatively charged molecules are filtered more readily at the glomerulus than positively charged molecules.",
+"a": false,
+"e": "False. Positively charged molecules are filtered more readily than those with a negative charge."
+},
+{
+"t": "TF",
+"q": "The endocrine functions of the kidney include the ability to synthesize renin, erythropoietin, and calcitriol.",
+"a": true,
+"e": "True. Renin, erythropoietin, and calcitriol are all hormones synthesized by the kidneys."
+},
+{
+"t": "TF",
+"q": "Aldosterone and parathyroid hormone (PTH) are synthesized directly by the renal tubules.",
+"a": false,
+"e": "False. The kidneys respond to aldosterone and PTH, rather than synthesizing them."
+},
+{
+"t": "TF",
+"q": "The kidneys play an endocrine role in inactivating or excreting hormones such as insulin and glucagon.",
+"a": true,
+"e": "True. Insulin and glucagon are inactivated or excreted by the kidneys."
+},
+{
+"t": "TF",
+"q": "Chemical tests of renal function are primarily valuable in determining the exact underlying cause of renal disease rather than assessing its progress.",
+"a": false,
+"e": "False. Chemical tests are mainly of value in detecting the presence of renal disease and assessing its progress; they are of less value in determining the causes."
+},
+{
+"t": "TF",
+"q": "Pre-renal causes of impaired renal function are essentially the result of a physiological response to hypovolaemia or a drop in blood pressure.",
+"a": true,
+"e": "True. Reduced renal perfusion from hypovolaemia or hypotension triggers the physiological responses characteristic of pre-renal impairment."
+},
+{
+"t": "TF",
+"q": "In pre-renal renal impairment, there is a decrease in GFR accompanied by an immediate loss of tubular function.",
+"a": false,
+"e": "False. In pre-renal impairment, there is a decrease in GFR, but tubular function is preserved."
+},
+{
+"t": "TF",
+"q": "Stimulation of vasopressin and the renin-angiotensin-aldosterone system in pre-renal impairment causes the excretion of small volumes of concentrated urine with a low sodium content.",
+"a": true,
+"e": "True. This hormonal activation conserves water and sodium, producing small volumes of concentrated urine with low Na+."
+},
+{
+"t": "TF",
+"q": "Treating congestive cardiac failure patients with potent diuretics always improves their renal blood flow.",
+"a": false,
+"e": "False. Renal blood flow falls in congestive cardiac failure and may be further reduced if such patients are treated with potent diuretics."
+},
+{
+"t": "TF",
+"q": "If pre-renal causes of impaired renal function are not treated promptly by restoring renal perfusion, they can progress to intrinsic renal failure.",
+"a": true,
+"e": "True. Prolonged uncorrected renal hypoperfusion can lead to intrinsic renal damage."
+},
+{
+"t": "TF",
+"q": "Post-renal causes of impaired renal function occur due to outflow obstruction, such as renal stones, prostatism, or genitourinary cancer.",
+"a": true,
+"e": "True. Obstruction at the ureter, bladder, or urethra by stones, prostatic enlargement, or tumors causes post-renal impairment."
+},
+{
+"t": "TF",
+"q": "In the absence of large changes in filtration pressure or glomerular membrane structure, the GFR provides a useful index of the number of functioning glomeruli.",
+"a": true,
+"e": "True. Under these conditions, GFR reflects the surface area of the filtration membrane and thus the number of functioning glomeruli."
+},
+{
+"t": "TF",
+"q": "Accurate measurement of GFR by clearance tests requires a substance that is filtered at the glomerulus and completely reabsorbed by the tubules.",
+"a": false,
+"e": "False. The substance must be filtered at the glomerulus and neither reabsorbed nor secreted by the tubules."
+},
+{
+"t": "TF",
+"q": "The formula for calculating renal clearance of a substance is UV/P, where U is urine concentration, V is urine volume per minute, and P is plasma concentration.",
+"a": true,
+"e": "True. Clearance is calculated as (Urine concentration × Urine flow rate) / Plasma concentration."
+},
+{
+"t": "TF",
+"q": "Inulin is an endogenous protein produced by the human liver that serves as the routine clinical test for GFR.",
+"a": false,
+"e": "False. Inulin is an exogenous complex plant carbohydrate requiring IV infusion, making it impractical for routine clinical use."
+},
+{
+"t": "TF",
+"q": "Inulin remains the original standard against which other measures of GFR are assessed.",
+"a": true,
+"e": "True. Despite being impractical for routine use, inulin clearance is the gold standard for GFR assessment."
+},
+{
+"t": "TF",
+"q": "Creatine is synthesized in the liver, kidneys, and pancreas, and then transported principally to muscle and brain.",
+"a": true,
+"e": "True. Creatine is synthesized in those three organs and transported to muscle and brain for energy metabolism."
+},
+{
+"t": "TF",
+"q": "About 1-2% of the total muscle creatine pool is converted daily to creatinine through an enzymatic oxidation reaction.",
+"a": false,
+"e": "False. The daily conversion of 1-2% of muscle creatine to creatinine occurs through the spontaneous, nonenzymatic loss of water."
+},
+{
+"t": "TF",
+"q": "Endogenous creatinine production reflects the body's total muscle mass.",
+"a": true,
+"e": "True. Because creatinine derives from the muscle creatine pool, its production is proportional to total muscle mass."
+},
+{
+"t": "TF",
+"q": "Up to 10% of urinary creatinine is actively secreted into the urine by the renal tubules.",
+"a": true,
+"e": "True. While freely filtered, a small amount is reabsorbed and up to 10% of urinary creatinine is actively secreted by the tubules."
+},
+{
+"t": "TF",
+"q": "At normal levels of GFR, the effects of tubular secretion and analytical overestimation of plasma creatinine tend to cancel each other out.",
+"a": true,
+"e": "True. This cancellation makes creatinine clearance a reasonable approximation of true GFR at normal renal function."
+},
+{
+"t": "TF",
+"q": "As the true GFR falls, creatinine clearance progressively underestimates the true GFR.",
+"a": false,
+"e": "False. As the GFR falls, creatinine clearance progressively overestimates the true GFR due to the increasing proportion of tubular secretion."
+},
+{
+"t": "TF",
+"q": "If endogenous production of creatinine remains constant, plasma creatinine concentration is inversely proportional to creatinine clearance.",
+"a": true,
+"e": "True. With constant daily production and excretion, plasma creatinine varies inversely with clearance."
+},
+{
+"t": "TF",
+"q": "The adult reference range for serum creatinine is higher in females (64–111 µmol/L) than in males (50–98 µmol/L).",
+"a": false,
+"e": "False. The reference range is higher in males (64–111 µmol/L) than in females (50–98 µmol/L) due to greater average muscle mass in males."
+},
+{
+"t": "TF",
+"q": "Measurement of creatinine clearance is much more precise than the measurement of plasma creatinine alone.",
+"a": false,
+"e": "False. Plasma creatinine is more precise because creatinine clearance introduces two extra sources of imprecision: timed urine volume collection and urine creatinine measurement."
+},
+{
+"t": "TF",
+"q": "Under less ideal urine collection conditions, the imprecision of creatinine clearance measurements can reach 20-30%.",
+"a": true,
+"e": "True. Imprecision is about 10% under ideal conditions and increases to 20–30% under less ideal conditions."
+},
+{
+"t": "TF",
+"q": "Patients treated with corticosteroids may have abnormally low plasma creatinine concentrations due to the protein catabolic effect of the steroids.",
+"a": true,
+"e": "True. Corticosteroids induce protein catabolism and reduce muscle mass, leading to lower plasma creatinine."
+},
+{
+"t": "TF",
+"q": "Plasma creatinine is usually elevated during normal pregnancy because fetal creatinine synthesis is increased.",
+"a": false,
+"e": "False. Although creatinine synthesis increases in pregnancy, plasma creatinine is usually low due to fluid retention and the physiological rise in GFR."
+},
+{
+"t": "TF",
+"q": "A high meat intake or vigorous exercise can cause a temporary or transient increase in plasma creatinine concentration.",
+"a": true,
+"e": "True. Both high dietary meat intake and strenuous exercise are non-renal causes of transient plasma creatinine elevation."
+},
+{
+"t": "TF",
+"q": "Plasma creatinine may be analytically underestimated in the presence of high concentrations of acetoacetate or cephalosporin antibiotics.",
+"a": false,
+"e": "False. High concentrations of acetoacetate or cephalosporin antibiotics cause analytical overestimation of plasma creatinine in some methods."
+},
+{
+"t": "TF",
+"q": "Drugs such as salicylates and cimetidine elevate plasma creatinine by competing with creatinine for its tubular transport mechanism, thereby reducing its tubular secretion.",
+"a": true,
+"e": "True. By inhibiting active tubular secretion of creatinine, these drugs cause plasma creatinine levels to rise without an actual drop in GFR."
+},
+{
+"t": "TF",
+"q": "Urea is formed in the kidneys from ammonia released by the deamination of amino acids.",
+"a": false,
+"e": "False. Urea is formed in the liver, not the kidneys, from ammonia released by amino acid deamination."
+},
+{
+"t": "TF",
+"q": "Over 75% of nonprotein nitrogen is excreted as urea, mainly by the kidneys.",
+"a": true,
+"e": "True. Urea represents the major route of nonprotein nitrogen excretion (over 75%), primarily via renal excretion."
+},
+{
+"t": "TF",
+"q": "As a test of renal function, plasma urea is superior to plasma creatinine because urea is not reabsorbed by the renal tubules.",
+"a": false,
+"e": "False. Plasma urea is inferior to plasma creatinine because 50% or more of filtered urea is passively reabsorbed through the tubules, and it is heavily affected by diet."
+},
+{
+"t": "TF",
+"q": "The fraction of filtered urea that is passively reabsorbed through the tubules increases when the urine flow rate decreases, such as in dehydration.",
+"a": true,
+"e": "True. Slow urine flow rates during dehydration enhance passive tubular reabsorption of urea."
+},
+{
+"t": "TF",
+"q": "In extreme starvation, plasma urea concentration may rise because increased muscle protein breakdown provides the major source of fuel.",
+"a": true,
+"e": "True. While mild/early starvation lowers urea due to fewer dietary amino acids, extreme starvation increases endogenous muscle protein catabolism, raising plasma urea."
+},
+{
+"t": "TF",
+"q": "Severe chronic liver disease typically leads to a marked elevation in plasma urea concentration.",
+"a": false,
+"e": "False. In severe liver disease, hepatic urea synthesis is impaired, leading to a fall in plasma urea concentration."
+},
+{
+"t": "TF",
+"q": "Haemorrhage into the upper gastrointestinal tract can cause an increased plasma urea concentration because the blood acts as a 'protein meal'.",
+"a": true,
+"e": "True. Digested blood proteins in the GI tract are absorbed as amino acids and deaminated in the liver, increasing urea production."
+},
+{
+"t": "TF",
+"q": "In pre-renal impairment of renal function, plasma creatinine increases disproportionately more than plasma urea.",
+"a": false,
+"e": "False. Plasma urea increases disproportionately more than plasma creatinine in pre-renal impairment due to increased passive tubular reabsorption of urea."
+},
+{
+"t": "TF",
+"q": "In post-renal obstruction, back-pressure on the renal tubules enhances back-diffusion of urea, causing plasma urea to rise disproportionately more than plasma creatinine.",
+"a": true,
+"e": "True. Tubular back-pressure promotes urea back-diffusion into the circulation much more than creatinine."
+},
+{
+"t": "TF",
+"q": "Cystatin C is a small protein produced at a constant rate by all nucleated cells.",
+"a": true,
+"e": "True. All nucleated cells produce cystatin C at a constant rate."
+},
+{
+"t": "TF",
+"q": "After being filtered at the glomerulus, Cystatin C is excreted completely intact in the urine without any tubular reabsorption.",
+"a": false,
+"e": "False. Cystatin C is freely filtered at the glomerulus and then reabsorbed and broken down in the proximal tubule."
+},
+{
+"t": "TF",
+"q": "Cystatin C concentrations are not affected by dietary meat intake, but may be influenced by thyroid status and obesity.",
+"a": true,
+"e": "True. Unlike creatinine, cystatin C is independent of meat intake, though thyroid disease and obesity can affect its levels."
+},
+{
+"t": "TF",
+"q": "The widespread routine clinical adoption of Cystatin C has been hampered primarily because its measurement is much more expensive than that of creatinine.",
+"a": true,
+"e": "True. High immunoassay costs multiplied by large daily laboratory testing volumes limit its routine use."
+},
+{
+"t": "TF",
+"q": "As GFR increases, the precision and accuracy of eGFR equations increase, allowing laboratories to report exact numbers up to 150 mL/min/1.73 m².",
+"a": false,
+"e": "False. As GFR increases, the precision and accuracy of eGFR decrease, so most laboratories report values simply as >60 mL/min/1.73 m²."
+},
+{
+"t": "TF",
+"q": "The estimated GFR (eGFR) is the basis for detecting and staging chronic kidney disease.",
+"a": true,
+"e": "True. eGFR calculations incorporating age, sex, and serum creatinine form the standard basis for detecting and staging CKD."
+}
+]
