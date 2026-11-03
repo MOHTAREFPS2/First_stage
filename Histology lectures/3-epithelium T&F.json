@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The four basic tissues of the body are epithelial, connective, muscular, and nervous tissues.",
+    "a": true,
+    "e": "True. The basic tissues of the body are epithelial, connective, muscular, and nervous tissue."
+  },
+  {
+    "t": "TF",
+    "q": "The epithelium of the gastrointestinal tract (GIT) is ectodermal in origin.",
+    "a": false,
+    "e": "False. The epithelium of the GIT is endodermal in origin, whereas skin is ectodermal and serous membranes are mesodermal."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissue consists of crowded cells with minimal intercellular space.",
+    "a": true,
+    "e": "True. Epithelial tissue consists of crowded cells with minimal intercellular space that bind together by cell junctions."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissue is rich in blood vessels and lymphatics.",
+    "a": false,
+    "e": "False. Epithelium is avascular (contains no blood vessels nor lymphatics) and receives nutrition by diffusion from the underlying connective tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissue contains nerves and has a high power of regeneration.",
+    "a": true,
+    "e": "True. Although avascular, epithelium contains nerves and has a high power of regeneration (renewal)."
+  },
+  {
+    "t": "TF",
+    "q": "Epithelial tissue modified to perform a contractile function is called neuroepithelium.",
+    "a": false,
+    "e": "False. Epithelial tissue with a contractile function is called myoepithelium, whereas neuroepithelium acts as sensation receptors."
+  },
+  {
+    "t": "TF",
+    "q": "Simple squamous epithelium consists of one layer of flat cells with flat bulging nuclei.",
+    "a": true,
+    "e": "True. Simple squamous epithelium is formed of one layer of flat cells with flat bulging nuclei."
+  },
+  {
+    "t": "TF",
+    "q": "The simple squamous epithelium lining serous membranes such as the pleura, pericardium, and peritoneum is called endothelium.",
+    "a": false,
+    "e": "False. Simple squamous epithelium lining serous membranes (pleura, pericardium, peritoneum) is called mesothelium, while endothelium lines blood vessels and the heart."
+  },
+  {
+    "t": "TF",
+    "q": "Simple squamous epithelium lines the lung alveoli to facilitate gas exchange.",
+    "a": true,
+    "e": "True. Simple squamous epithelium forms a thin membrane in lung alveoli for gas exchange."
+  },
+  {
+    "t": "TF",
+    "q": "Simple cuboidal epithelium is formed of a single layer of cube-like cells with basal oval nuclei.",
+    "a": false,
+    "e": "False. Simple cuboidal epithelium has a single central rounded nucleus, whereas simple columnar epithelium has basal oval nuclei."
+  },
+  {
+    "t": "TF",
+    "q": "Thyroid follicles and kidney tubules are lined by simple cuboidal epithelium.",
+    "a": true,
+    "e": "True. Simple cuboidal epithelium is found in thyroid follicles, kidney tubules, ducts of salivary glands, and the surface of the ovary."
+  },
+  {
+    "t": "TF",
+    "q": "The main functions of simple columnar epithelium are secretion and absorption.",
+    "a": true,
+    "e": "True. Simple columnar epithelium functions primarily in secretion (e.g., stomach) and absorption (e.g., small intestine)."
+  },
+  {
+    "t": "TF",
+    "q": "Absorptive simple columnar cells in the small intestine have motile cilia to increase surface area.",
+    "a": false,
+    "e": "False. Absorptive simple columnar cells in the small intestine have microvilli (not cilia) to increase surface area."
+  },
+  {
+    "t": "TF",
+    "q": "In pseudostratified columnar epithelium, not all cells rest on the basement membrane.",
+    "a": false,
+    "e": "False. In pseudostratified columnar epithelium, all cells rest on the basement membrane, though some cannot reach the surface."
+  },
+  {
+    "t": "TF",
+    "q": "The trachea is lined by pseudostratified columnar ciliated epithelium with motile cilia and goblet cells.",
+    "a": true,
+    "e": "True. The upper respiratory tract (such as the trachea) is lined by pseudostratified columnar epithelium with motile cilia and goblet cells."
+  },
+  {
+    "t": "TF",
+    "q": "In stratified squamous epithelium, the basement membrane is clear and wavy.",
+    "a": true,
+    "e": "True. Stratified squamous epithelium rests on a clear and wavy basement membrane."
+  },
+  {
+    "t": "TF",
+    "q": "The cornea and esophagus are lined by keratinized stratified squamous epithelium.",
+    "a": false,
+    "e": "False. Wet surfaces like the oral cavity, esophagus, cornea, and anal canal are lined by non-keratinized stratified squamous epithelium."
+  },
+  {
+    "t": "TF",
+    "q": "Keratinized stratified squamous epithelium covers dry exposed surfaces like the epidermis of the skin and is impermeable to water.",
+    "a": true,
+    "e": "True. Keratinized stratified squamous epithelium covers the epidermis of the skin, resists friction, and is impermeable to water."
+  },
+  {
+    "t": "TF",
+    "q": "Stratified columnar epithelium is a very common type of epithelium found in lung alveoli.",
+    "a": false,
+    "e": "False. Stratified columnar epithelium is a rare type found in parts of the pharynx, uterus, vas deferens, largest ducts of exocrine glands, and anorectal junction."
+  },
+  {
+    "t": "TF",
+    "q": "Transitional epithelium (uroepithelium) lines the renal pelvis, ureter, urinary bladder, and prostatic urethra.",
+    "a": true,
+    "e": "True. Transitional epithelium is the lining epithelium of the urinary tract (pelvis, ureter, urinary bladder, and prostatic urethra)."
+  },
+  {
+    "t": "TF",
+    "q": "In the stretched state of transitional epithelium (full bladder), the epithelium consists of 6 to 8 layers of dome-shaped cells.",
+    "a": false,
+    "e": "False. In the stretched state (full bladder), the superficial cells become flat and the intermediate layers glide on each other into 2-3 layers; the 6-8 layers with dome-shaped facet cells occur in the relaxed state."
+  },
+  {
+    "t": "TF",
+    "q": "Endocrine glands are ductless glands whose secretions (hormones) are carried by the blood.",
+    "a": true,
+    "e": "True. Endocrine glands (such as the thyroid and pituitary glands) have no duct system and their hormones are carried by blood."
+  },
+  {
+    "t": "TF",
+    "q": "The goblet cell is an example of a multicellular exocrine gland.",
+    "a": false,
+    "e": "False. The goblet cell is a unicellular exocrine gland formed of one cell only, whereas salivary glands are multicellular."
+  },
+  {
+    "t": "TF",
+    "q": "Goblet cells are flask-shaped with a slender base, basophilic cytoplasm, a basal nucleus, and an expanded apex filled with mucous granules.",
+    "a": true,
+    "e": "True. Under LM, a goblet cell is flask-shaped with a slender base, basal nucleus, basophilic cytoplasm, and an expanded apex containing PAS-positive mucous granules."
+  },
+  {
+    "t": "TF",
+    "q": "The parotid gland produces a serous secretion that is watery and contains proteins and enzymes.",
+    "a": true,
+    "e": "True. Serous secretion is watery with proteins and enzymes, as in the parotid gland."
+  },
+  {
+    "t": "TF",
+    "q": "A mucous acinus has a narrow lumen and is lined by pyramidal cells with rounded central nuclei.",
+    "a": false,
+    "e": "False. A mucous acinus has a wide lumen and is lined by cuboidal cells with flattened basal nuclei, whereas a serous acinus has a narrow lumen and pyramidal cells with rounded nuclei near the center."
+  },
+  {
+    "t": "TF",
+    "q": "Serous acini exhibit basal basophilia and apical acidophilic secretory granules.",
+    "a": true,
+    "e": "True. The cytoplasm of serous acinar cells shows basal basophilia and apical acidophilic secretory granules."
+  },
+  {
+    "t": "TF",
+    "q": "Merocrine (eccrine) secretion involves discharging the secretion by exocytosis with no loss of cytoplasm, as in salivary glands.",
+    "a": true,
+    "e": "True. Merocrine secretion is the most common mode, discharging secretion via exocytosis without cytoplasmic loss (e.g., salivary glands)."
+  },
+  {
+    "t": "TF",
+    "q": "Sebaceous glands secrete their fatty product via apocrine secretion.",
+    "a": false,
+    "e": "False. Sebaceous glands secrete via holocrine secretion (the whole cell is lost with the secretion), whereas lactating mammary glands use apocrine secretion."
+  },
+  {
+    "t": "TF",
+    "q": "A tubuloalveolar gland has a secretory part shaped like a tubule terminated by an alveolus.",
+    "a": true,
+    "e": "True. According to the shape of the secretory part, tubuloalveolar glands have a tubular part terminated by an alveolus."
+  },
+  {
+    "t": "TF",
+    "q": "Taste buds in the tongue papillae and olfactory epithelium in the nose are examples of neuroepithelium.",
+    "a": true,
+    "e": "True. Both taste buds (for taste sensation) and olfactory mucosa (for smell) are examples of neuroepithelium."
+  },
+  {
+    "t": "TF",
+    "q": "Myoepithelial cells contain actin, myosin, and intermediate filaments, and are more numerous around serous acini than mucous acini.",
+    "a": false,
+    "e": "False. While myoepithelial cells do contain actin, myosin, and intermediate filaments, they are more numerous in mucous acini than in serous acini."
+  },
+  {
+    "t": "TF",
+    "q": "Microvilli are finger-like apical projections coated by glycocalyx that are shorter than cilia.",
+    "a": true,
+    "e": "True. Microvilli are finger-like projections shorter than cilia, coated by glycocalyx, found in the small intestine and proximal convoluted tubules (PCT) of the kidney."
+  },
+  {
+    "t": "TF",
+    "q": "Stereocilia in the epididymis are motile cilia with a core of microtubules.",
+    "a": false,
+    "e": "False. Stereocilia are not true cilia; they are non-motile, long microvilli with a core of actin filaments and no microtubules."
+  },
+  {
+    "t": "TF",
+    "q": "In tight (occluding) junctions, the outer layers of adjacent cell membranes fuse to give a penta-laminar appearance under the electron microscope.",
+    "a": true,
+    "e": "True. At tight junctions, the outer membrane layers fuse, creating a penta-laminar appearance by EM (3 electron-dense and 2 electron-light layers)."
+  },
+  {
+    "t": "TF",
+    "q": "Zonula occludens between the endothelial cells of brain capillaries prevents the passage of toxic and harmful materials into brain tissue.",
+    "a": true,
+    "e": "True. Zonula occludens encircles the entire cell circumference in intestinal columnar cells and brain capillary endothelial cells, preventing toxic materials from entering brain tissue."
+  },
+  {
+    "t": "TF",
+    "q": "In Zonula adherens, the adjacent cell membranes are separated by a space of 15-20 nm filled with glycoprotein filamentous material.",
+    "a": true,
+    "e": "True. In zonula adherens (belt desmosomes), the 15-20 nm intercellular space is filled with filamentous glycoprotein (cell coat materials)."
+  },
+  {
+    "t": "TF",
+    "q": "Macula adherens (desmosome) encircles the entire circumference of the cell like a belt.",
+    "a": false,
+    "e": "False. Macula adherens appears as a circular or spot-like junction, whereas zonula junctions encircle the entire cell circumference."
+  },
+  {
+    "t": "TF",
+    "q": "Desmosomes (macula adherens) are prominent in the epidermis of the skin and provide firm adhesion between cells.",
+    "a": true,
+    "e": "True. Macula adherens is found in the epidermis of the skin and provides firm cell-to-cell adhesion by joining keratin intermediate filaments to the plasma membrane."
+  },
+  {
+    "t": "TF",
+    "q": "Gap junctions (nexus) allow the passage of ions, amino acids, sugars, and steroids directly from one cell to another.",
+    "a": true,
+    "e": "True. The connexon channels of gap junctions allow ions and small molecules (amino acids, sugars, steroids) to pass between cells."
+  },
+  {
+    "t": "TF",
+    "q": "Gap junctions are found exclusivamente in epithelial cells and are absent in cardiac muscle and nerve cells.",
+    "a": false,
+    "e": "False. Gap junctions are found in cardiac muscle fibers, nerve cells, bone cells, and smooth muscle fibers to allow coordinated action and electrical impulse transmission."
+  },
+  {
+    "t": "TF",
+    "q": "The epithelial junctional complex from the luminal surface downward consists of zonula occludens, zonula adherens, and macula adherens.",
+    "a": true,
+    "e": "True. The junctional complex binds cells near their luminal surface and consists of zonula occludens, followed by zonula adherens, and macula adherens below them."
+  },
+  {
+    "t": "TF",
+    "q": "The basal lamina is 20-100 nm thick and can be easily seen with a standard light microscope.",
+    "a": false,
+    "e": "False. The basal lamina is 20-100 nm thick (too thin for light microscopy) and is only seen by electron microscopy (EM)."
+  },
+  {
+    "t": "TF",
+    "q": "A hemidesmosome resembles one-half of a desmosome and binds epithelial cells to the underlying basement membrane via integrins.",
+    "a": true,
+    "e": "True. Hemidesmosomes resemble half of a desmosome and use transmembrane integrin proteins to link the basal cytoplasmic plaque to the basal lamina."
+  },
+  {
+    "t": "TF",
+    "q": "The basement membrane is a cellular structure observed under the light microscope using H&E stain only.",
+    "a": false,
+    "e": "False. The basement membrane is a non-cellular sheet-like structure observed under the light microscope using special staining such as PAS."
+  },
+  {
+    "t": "TF",
+    "q": "The basal lamina is secreted by epithelial cells, whereas the reticular lamina is secreted by connective tissue cells such as fibroblasts.",
+    "a": true,
+    "e": "True. The basement membrane is the union of the basal lamina (secreted by epithelial cells) and the reticular lamina (containing type III collagen secreted by fibroblasts)."
+  },
+  {
+    "t": "TF",
+    "q": "The basement membrane acts as a mechanical barrier that prevents malignant cells from invading deeper tissues and supports angiogenesis.",
+    "a": true,
+    "e": "True. Functions of the basement membrane include acting as a mechanical barrier against malignant cell invasion, supporting angiogenesis, and serving as a selective permeability filter."
+  },
+  {
+    "t": "TF",
+    "q": "Metaplasia is an irreversible malignant transformation of one type of epithelial tissue into another.",
+    "a": false,
+    "e": "False. Metaplasia is a reversible adaptive response to chronic irritation or inflammation."
+  },
+  {
+    "t": "TF",
+    "q": "In cholera, the toxin compromises the integrity of macula adherens, leading to skin blisters.",
+    "a": false,
+    "e": "False. In cholera, the integrity of tight junctions is affected, causing loss of tissue fluid into the intestinal lumen."
+  },
+  {
+    "t": "TF",
+    "q": "Pemphigus (bullous) disease is caused by autoimmune reactions that impair desmosome function in the epidermis or oral mucosa.",
+    "a": true,
+    "e": "True. Pemphigus disease results from abnormal desmosome function due to autoimmune reactions, reducing cell-to-cell adhesion and causing fluid accumulation (blisters)."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What produces the graded variations in the histological structure within connective tissue?",
+    "o": [
+      "Only the number of blood vessels",
+      "Different combinations and densities of cells, fibers, and extracellular matrix components",
+      "The thickness of the basement membrane",
+      "The presence or absence of nerve endings"
+    ],
+    "a": 1,
+    "e": "Different combinations and densities of the cells, fibers, and other extracellular matrix components produce graded variations in histological structure within connective tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many major types of connective tissue are there according to the classification?",
+    "o": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "a": 1,
+    "e": "There are three major types of connective tissue (Embryonic, Connective tissue proper, and Specialized connective tissue) with their subdivisions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified under embryonic connective tissue?",
+    "o": [
+      "Areolar connective tissue",
+      "Reticular connective tissue",
+      "Mesenchymal connective tissue",
+      "Elastic connective tissue"
+    ],
+    "a": 2,
+    "e": "Embryonic connective tissue includes mesenchymal connective tissue (in the developing embryo and fetus) and mucous connective tissue (in the umbilical cord)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is mucous connective tissue primarily located as a principal component?",
+    "o": [
+      "Tendons and ligaments",
+      "Umbilical cord",
+      "Spleen and lymph nodes",
+      "Dermis of the adult skin"
+    ],
+    "a": 1,
+    "e": "Mucous connective tissue is mainly found in the umbilical cord, where it is referred to as Wharton's jelly."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is considered a subdivision of loose connective tissue proper?",
+    "o": [
+      "Regular dense tissue",
+      "Cartilage",
+      "Areolar tissue",
+      "Bone"
+    ],
+    "a": 2,
+    "e": "Loose connective tissue proper includes areolar tissue, adipose tissue, and reticular tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following belongs to supporting specialized connective tissue?",
+    "o": [
+      "Blood and lymph",
+      "Bone and cartilage",
+      "Adipose and reticular tissue",
+      "Mesenchyme and mucous tissue"
+    ],
+    "a": 1,
+    "e": "Supporting connective tissue is a type of specialized connective tissue represented by bone and cartilage."
+  },
+  {
+    "t": "MCQ",
+    "q": "Connective tissue is classified according to the amount, type, arrangement, and abundance of:",
+    "o": [
+      "Cells, fibers, and ground substance",
+      "Desmosomes, tight junctions, and gap junctions",
+      "Epithelial layers and basement membranes",
+      "Actin and myosin filaments"
+    ],
+    "a": 0,
+    "e": "Connective tissue is classified according to the amount, type, arrangement, and abundance of cells, fibers, and ground substance."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the cells of mesenchymal connective tissue characterized?",
+    "o": [
+      "Multilocular cells with central nuclei and numerous mitochondria",
+      "Undifferentiated elongated cells with pale-staining cytoplasm and small processes",
+      "Large unilocular cells with flattened peripheral nuclei",
+      "Polygonal keratinized cells"
+    ],
+    "a": 1,
+    "e": "Mesenchymal connective tissue contains elongated mesenchymal cells that are undifferentiated and have pale-staining cytoplasm with small processes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of fibers are found scattered within mesenchymal connective tissue?",
+    "o": [
+      "Thick elastic fibers",
+      "Dense collagen bundles",
+      "Scattered reticular fibers",
+      "Sharpey's fibers"
+    ],
+    "a": 2,
+    "e": "Mesenchymal connective tissue contains considerable ground substance, scattered reticular fibers, and elongated mesenchymal cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main component of the abundant jelly-like matrix in mucoid (mucous) connective tissue?",
+    "o": [
+      "Hyaluronan",
+      "Chondroitin sulfate",
+      "Type I collagen",
+      "Elastin"
+    ],
+    "a": 0,
+    "e": "Mucoid (mucous) connective tissue exhibits an abundant jelly-like matrix composed chiefly of hyaluronan with sparse collagen fibers and scattered fibroblasts."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the specific name given to the mucoid connective tissue found in the umbilical cord?",
+    "o": [
+      "Lamina propria",
+      "Wharton's jelly",
+      "Haversian system",
+      "Brush border"
+    ],
+    "a": 1,
+    "e": "In the umbilical cord, mucoid connective tissue is a principal component and is referred to as Wharton's jelly."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which adult anatomical structure can mucoid connective tissue still be found?",
+    "o": [
+      "Capsules of the liver",
+      "Achilles tendon",
+      "Nucleus pulposus of the intervertebral disk",
+      "Aortic wall"
+    ],
+    "a": 2,
+    "e": "Besides the umbilical cord, fetal subdermal tissue, and developing dental pulp, mucoid tissue is found in the nucleus pulposus of the intervertebral disk in adult tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is another common name for loose connective tissue?",
+    "o": [
+      "Areolar connective tissue",
+      "Mucoid connective tissue",
+      "Fibrous connective tissue",
+      "Myeloid tissue"
+    ],
+    "a": 0,
+    "e": "Loose connective tissue is also called areolar connective tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following statements accurately describes loose (areolar) connective tissue?",
+    "o": [
+      "It is poorly vascularized and highly resistant to stress",
+      "It has abundant ground substance, numerous cells, and fewer fibers",
+      "It has a clear predominance of dense collagen bundles over ground substance",
+      "It is less prevalent in the body than dense connective tissue"
+    ],
+    "a": 1,
+    "e": "Loose connective tissue is more prevalent than dense connective tissue and is characterized by abundant ground substance, numerous cells, and fewer fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fiber type predominates among the fibers of loose (areolar) connective tissue?",
+    "o": [
+      "Reticular fibers",
+      "Elastic fibers",
+      "Collagen fibers",
+      "Muscle fibers"
+    ],
+    "a": 2,
+    "e": "Although loose connective tissue has fewer fibers overall compared to dense tissue, collagen fibers predominate."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the most common cell type found in loose (areolar) connective tissue?",
+    "o": [
+      "Chondrocytes",
+      "Fibroblasts",
+      "Osteocytes",
+      "Erythrocytes"
+    ],
+    "a": 1,
+    "e": "The cells in loose connective tissue include fibroblasts (being the most common cell type), in addition to adipose cells, mast cells, and macrophages."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are cells typically present in loose (areolar) connective tissue EXCEPT:",
+    "o": [
+      "Fibroblasts",
+      "Mast cells",
+      "Macrophages",
+      "Goblet cells"
+    ],
+    "a": 3,
+    "e": "Loose connective tissue contains fibroblasts, adipose cells, mast cells, and macrophages."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a primary function of loose connective tissue?",
+    "o": [
+      "Resisting extreme traction forces in a single direction",
+      "Supporting epithelial tissue and filling spaces between muscle and nerve fibers",
+      "Producing heat in hibernating animals",
+      "Forming the rigid skeleton of the body"
+    ],
+    "a": 1,
+    "e": "Loose connective tissue supports epithelial tissue, forms a layer around small blood and lymphatic vessels, and fills spaces between muscle and nerve fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Loose (areolar) connective tissue is found in all of the following locations EXCEPT:",
+    "o": [
+      "Lamina propria of the digestive tract",
+      "Papillary layer of the dermis",
+      "Tendons and ligaments",
+      "Mesentery and hypodermis"
+    ],
+    "a": 2,
+    "e": "Loose connective tissue is found in the lamina propria of the digestive tract, mesentery, papillary layer of dermis, hypodermis, and lining of peritoneal and pleural cavities, whereas tendons and ligaments are dense regular connective tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does dense connective tissue differ from loose connective tissue?",
+    "o": [
+      "It has more cell types and abundant ground substance",
+      "It is richly vascularized and very flexible",
+      "It has fewer cell types, poor vascularity, and a clear predominance of collagen fibers over ground substance",
+      "It contains no fibroblasts"
+    ],
+    "a": 2,
+    "e": "Dense connective tissue has the same components as loose connective tissue, but fewer cell types, a clear predominance of collagen fibers over ground substance, and is poorly vascularized."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells are the most abundant in both dense regular and dense irregular connective tissue?",
+    "o": [
+      "Macrophages",
+      "Mast cells",
+      "Fibroblasts",
+      "Adipocytes"
+    ],
+    "a": 2,
+    "e": "In both regular and irregular dense connective tissue, fibroblasts are the most abundant cells located between the dense collagen bundles."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main functional adaptation of dense regular connective tissue?",
+    "o": [
+      "Resisting stress from all directions equally",
+      "Providing resistance to traction forces in a single specific direction",
+      "Thermal insulation and energy storage",
+      "Filtering lymph and blood"
+    ],
+    "a": 1,
+    "e": "Dense regular connective tissue provides resistance to traction forces in a single specific direction with little stretch."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the collagen fibers arranged in dense regular connective tissue?",
+    "o": [
+      "In a random and irregular meshwork",
+      "In a loose, widely spaced net",
+      "Densely packed in a regular and parallel arrangement",
+      "In concentric calcified lamellae"
+    ],
+    "a": 2,
+    "e": "Dense regular connective tissue contains densely packed collagen fibers that exhibit a regular and parallel arrangement with little ground substance."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is dense regular connective tissue predominantly found?",
+    "o": [
+      "Tendons and ligaments",
+      "Capsules of organs",
+      "Spleen and bone marrow",
+      "Umbilical cord"
+    ],
+    "a": 0,
+    "e": "Dense regular connective tissue is found in tendons and ligaments."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is dense irregular connective tissue able to resist stress from all directions?",
+    "o": [
+      "Because it contains a fluid ground substance",
+      "Because its collagen fibers exhibit a random and irregular orientation",
+      "Because it consists purely of unilocular adipocytes",
+      "Because its fibers are arranged in strict parallel bundles"
+    ],
+    "a": 1,
+    "e": "Dense irregular connective tissue provides a strong fiber meshwork to resist stress from all directions because its collagen fibers exhibit a random and irregular orientation (with some elastic fibers)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which of the following sites is dense irregular connective tissue present?",
+    "o": [
+      "Dermis of the skin and capsules of different organs",
+      "Dental pulp of developing teeth",
+      "Perirenal region of infants",
+      "Blood vessels as endothelium"
+    ],
+    "a": 0,
+    "e": "Dense irregular connective tissue is present in the dermis of the skin and in the capsules of different organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two tissues are classified as specialized connective tissues with a fluid ground substance?",
+    "o": [
+      "Bone and cartilage",
+      "Blood and lymphoid tissue (lymph)",
+      "Areolar and reticular tissue",
+      "White and brown adipose tissue"
+    ],
+    "a": 1,
+    "e": "Specialized fluid connective tissue includes blood and lymphoid tissue (lymph), which contain various cells, specific fibers, and a fluid ground substance."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the specialized fibroblasts found in reticular connective tissue called in the lecture?",
+    "o": [
+      "Chondroblasts",
+      "Reticulocytes",
+      "Myofibroblasts",
+      "Osteoblasts"
+    ],
+    "a": 1,
+    "e": "Reticular connective tissue contains a network of branched reticular fibers, reticulocytes (specialized fibroblasts), and macrophages."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main function of reticular connective tissue?",
+    "o": [
+      "Providing the architectural framework for parenchymal organs",
+      "Attaching muscles to bones",
+      "Storing lipids as a single large droplet",
+      "Enabling recoil in large arteries"
+    ],
+    "a": 0,
+    "e": "Reticular connective tissue provides the architectural framework for parenchymal organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Reticular connective tissue forms the architectural framework for all of the following organs EXCEPT:",
+    "o": [
+      "Liver and pancreas",
+      "Lymphoid nodes and spleen",
+      "Bone marrow and endocrine glands",
+      "Tendons and vertebral ligaments"
+    ],
+    "a": 3,
+    "e": "Reticular tissue supports parenchymal organs such as the pancreas, liver, lymphoid nodes, spleen, bone marrow, and endocrine glands."
+  },
+  {
+    "t": "MCQ",
+    "q": "What gives elastic connective tissue its typical yellow color and great elasticity?",
+    "o": [
+      "Numerous mitochondria containing colored cytochrome",
+      "An abundance of thick elastic fibers",
+      "High concentrations of carotene in adipocytes",
+      "Abundant hyaluronan ground substance"
+    ],
+    "a": 1,
+    "e": "Elastic tissue is composed of thick elastic fibers; the abundance of these fibers causes its typical yellow color and great elasticity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Besides thick elastic fibers, what occupies the interstitial space of elastic connective tissue?",
+    "o": [
+      "A sparse network of collagen fibers and fibroblasts",
+      "Only macrophages and mast cells",
+      "Calcified osteoid matrix",
+      "Wharton's jelly"
+    ],
+    "a": 0,
+    "e": "Elastic tissue consists of thick elastic fibers with a sparse network of collagen fibers and fibroblasts filling the interstitial space."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is elastic connective tissue typically found?",
+    "o": [
+      "Umbilical cord and dental pulp",
+      "Vertebral ligaments, lungs, large arteries, and dermis of the skin",
+      "Spleen, liver, and bone marrow",
+      "Palms of the hands and soles of the feet"
+    ],
+    "a": 1,
+    "e": "Elastic tissue is able to recoil after stretching and is usually found in the vertebral ligaments, lungs, large arteries, and dermis of the skin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells are the predominant component of adipose tissue?",
+    "o": [
+      "Fibroblasts",
+      "Adipocytes",
+      "Reticulocytes",
+      "Mesenchymal cells"
+    ],
+    "a": 1,
+    "e": "Adipose tissue consists predominantly of adipocytes, which are the primary site for fat storage and heat production."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the blood and nerve supply of adipose tissue characterized?",
+    "o": [
+      "Completely avascular",
+      "Poorly vascularized with no nerves",
+      "Rich neurovascular supply",
+      "Supplied only by lymphatic diffusion"
+    ],
+    "a": 2,
+    "e": "Adipose tissue has a rich neurovascular supply."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does adipose tissue form pads that act specifically as shock absorbers?",
+    "o": [
+      "In the lungs and pleura",
+      "In the soles and palms",
+      "In the liver and spleen",
+      "In the dental pulp"
+    ],
+    "a": 1,
+    "e": "In the soles and palms, deposits of adipose tissue in the form of pads act as shock absorbers."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are listed functions of adipose tissue EXCEPT:",
+    "o": [
+      "Thermal insulation of the body",
+      "Helping to keep some organs in place",
+      "Shaping the surface of the body in the subcutaneous layer",
+      "Transmitting electrical nerve impulses"
+    ],
+    "a": 3,
+    "e": "Functions of adipose tissue include thermal insulation, filling spaces between tissues, keeping organs in place, shaping the body surface subcutaneously, and acting as shock absorbers in palms and soles."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the adipose cells in white adipose tissue classified morphologically?",
+    "o": [
+      "Multilocular adipose cells",
+      "Unilocular adipose cells",
+      "Stellate mesenchymal cells",
+      "Squamous epithelial cells"
+    ],
+    "a": 1,
+    "e": "White adipose tissue is composed of unilocular adipose cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "In white adipose tissue, how is lipid stored inside the adipocyte?",
+    "o": [
+      "As multiple small droplets scattered in the cytoplasm",
+      "In the form of a single, large droplet making up 85% of the cell weight",
+      "Inside the nucleus",
+      "Attached to extracellular collagen bundles"
+    ],
+    "a": 1,
+    "e": "In white adipose tissue, lipid is stored in the form of a single, large droplet in the cytoplasm, accounting for 85% of the cell weight."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the shape and position of the nucleus in a white (unilocular) adipocyte?",
+    "o": [
+      "Spherical and central",
+      "Flattened and displaced to the periphery of the cell",
+      "Binucleated and dome-shaped",
+      "Lobulated and basal"
+    ],
+    "a": 1,
+    "e": "Due to the single large lipid droplet, the flattened nucleus of each white adipocyte is displaced to the periphery of the cell."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary specialization of white adipose tissue?",
+    "o": [
+      "Long-term energy storage",
+      "Rapid heat generation in infants",
+      "Hematopoiesis",
+      "Resisting unidirectional mechanical traction"
+    ],
+    "a": 0,
+    "e": "White adipose tissue is found throughout the adult human body and is specialized for long-term energy storage."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells make up about half the total number of cells in white adipose tissue alongside adipocytes?",
+    "o": [
+      "Osteoblasts and osteoclasts",
+      "Fibroblasts and macrophages",
+      "Chondrocytes and mast cells",
+      "Red and white blood cells"
+    ],
+    "a": 1,
+    "e": "In white adipose tissue, fibroblasts and macrophages make up half the total number of cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fibers form the fine network that supports white adipose tissue?",
+    "o": [
+      "Thick yellow elastic fibers",
+      "Reticular fibers",
+      "Dense parallel collagen bundles",
+      "Myofibrils"
+    ],
+    "a": 1,
+    "e": "Reticular fibers form a fine network that supports white adipose tissue, which is subdivided into incomplete lobules by connective tissue partitions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why are the cells of brown adipose tissue described as multilocular?",
+    "o": [
+      "Because they contain multiple nuclei",
+      "Because they contain many small lipid inclusions (droplets) in the cytoplasm",
+      "Because they branch into multiple tissue layers",
+      "Because they secrete multiple hormones"
+    ],
+    "a": 1,
+    "e": "Brown adipose tissue is composed of multilocular adipose cells because they contain many small lipid inclusions (multiple droplets) in the cytoplasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is responsible for the characteristic brown color of brown adipose tissue?",
+    "o": [
+      "Melanin pigment granules in the cytoplasm",
+      "Numerous mitochondria containing colored cytochrome and a large number of blood capillaries",
+      "Dense bundles of yellow elastic fibers",
+      "Lipofuscin accumulation in aging cells"
+    ],
+    "a": 1,
+    "e": "The brown color of brown adipose tissue is due to numerous mitochondria (which contain colored cytochrome) and a large number of blood capillaries in the tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the nucleus of a brown adipocyte differ from that of a white adipocyte?",
+    "o": [
+      "It is flattened and peripheral",
+      "It is completely absent in mature cells",
+      "It has a central nucleus with a relatively large amount of cytoplasm",
+      "It is spindle-shaped and located outside the cell"
+    ],
+    "a": 2,
+    "e": "Cells of brown adipose tissue have a central nucleus, numerous mitochondria, and a relatively large amount of cytoplasm compared to unilocular cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which of the following groups or locations is brown adipose tissue notably found?",
+    "o": [
+      "Throughout the entire subcutaneous layer of elderly adults",
+      "In hibernating animals, human embryos, infants, and the perirenal region in adults",
+      "In the tendons, ligaments, and cornea",
+      "In the Wharton's jelly of the umbilical cord"
+    ],
+    "a": 1,
+    "e": "Brown adipose tissue is more abundant in hibernating animals and is also found in the human embryo, in infants, and in the perirenal region in adults."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is white adipose tissue organized structurally at the tissue level?",
+    "o": [
+      "Arranged in concentric Haversian systems",
+      "Subdivided into incomplete lobules by partitions of connective tissue",
+      "Formed of stratified layers resting on a basement membrane",
+      "Arranged as parallel avascular bundles"
+    ],
+    "a": 1,
+    "e": "White adipose tissue is subdivided into incomplete lobules by a partition of connective tissue containing a rich vascular and nerve network."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which connective tissue type is present in the dental pulp of developing teeth and subdermal connective tissue of the fetus?",
+    "o": [
+      "Dense regular connective tissue",
+      "Mucoid (mucous) connective tissue",
+      "Elastic connective tissue",
+      "Brown adipose tissue"
+    ],
+    "a": 1,
+    "e": "Mucoid (mucous) connective tissue is found in the umbilical cord, subdermal connective tissue of the fetus, dental pulp of developing teeth, and the adult nucleus pulposus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which connective tissue has an ability to differentiate into different types of connective tissues?",
+    "o": [
+      "Mature dense regular connective tissue",
+      "Mesenchymal connective tissue",
+      "Elastic connective tissue",
+      "White adipose tissue"
+    ],
+    "a": 1,
+    "e": "Mesenchymal connective tissue contains undifferentiated mesenchymal cells and is capable of differentiating into different types of connective tissues."
+  }
+]
