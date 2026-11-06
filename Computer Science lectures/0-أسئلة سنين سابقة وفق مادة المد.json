@@ -1,0 +1,542 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is meant by Protocols in computer networks?",
+    "o": [
+      "A set of rules and standards that define how data is exchanged between devices.",
+      "Physical cables used to connect computers in a local area network.",
+      "Hardware devices used to boost wireless signals across buildings.",
+      "Storage units used for backup and disaster recovery."
+    ],
+    "a": 0,
+    "e": "Protocols are a set of rules and standards that define how data is exchanged between devices, such as IP and TCP. (منهاج الحاسوب الجزء الأول - ص1 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How does a switch direct data within a network?",
+    "o": [
+      "By broadcasting data to all connected devices regardless of their destination.",
+      "The switch identifies the target device based on its MAC address and directs data to the appropriate port, reducing congestion.",
+      "By converting digital signals into analog signals over telephone lines.",
+      "By assigning public IP addresses to wide area networks."
+    ],
+    "a": 1,
+    "e": "In data routing, the switch identifies the target device based on its MAC address and directs the data to the appropriate port, reducing congestion. (منهاج الحاسوب الجزء الأول - ص10 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is meant by a Modem?",
+    "o": [
+      "A device that converts digital signals into analog signals and vice versa, enabling communication over telephone or cable lines.",
+      "A simple connector that distributes data to all devices without boosting the signal.",
+      "A software application used to clean up temporary files on a hard drive.",
+      "A specialized storage unit used exclusively in SAN networks."
+    ],
+    "a": 0,
+    "e": "Modems convert digital signals from a computer into analog signals (and vice versa), enabling communication over telephone or cable lines and linking a LAN to the Internet. (منهاج الحاسوب الجزء الأول - ص3، ص14 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is considered a benefit of using a router in networks?",
+    "o": [
+      "Reducing efficiency and increasing cost.",
+      "Improving efficiency and providing an additional layer of security through firewalls.",
+      "Slowing down data transfer speed.",
+      "Preventing network expansion."
+    ],
+    "a": 1,
+    "e": "Benefits of using a router include improved efficiency, increased security through firewalls and security settings, ease of management, and easy expansion. (منهاج الحاسوب الجزء الأول - ص10 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of network covers a larger geographic area than a LAN but smaller than a WAN?",
+    "o": [
+      "LAN",
+      "WAN",
+      "SAN",
+      "MAN"
+    ],
+    "a": 3,
+    "e": "A Metropolitan Area Network (MAN) covers a larger geographic area than a Local Area Network (LAN) but smaller than a Wide Area Network (WAN), typically covering a city or urban area. (منهاج الحاسوب الجزء الأول - ص4 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of switch allows advanced configuration and monitoring?",
+    "o": [
+      "Managed Switch",
+      "Unmanaged Switch",
+      "Active Hub",
+      "Passive Hub"
+    ],
+    "a": 0,
+    "e": "A Managed Switch allows advanced configuration and monitoring, providing better control over the network, whereas an unmanaged switch requires no configuration. (منهاج الحاسوب الجزء الأول - ص11 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following best defines a computer network?",
+    "o": [
+      "A group of unrelated computers",
+      "A group of connected devices that share resources and information",
+      "A single computer with multiple programs",
+      "A wireless signal used for data storage"
+    ],
+    "a": 1,
+    "e": "A network is a group of connected devices that can communicate with each other to share resources and information. (منهاج الحاسوب الجزء الأول - ص1 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the context of MAN networks, what government services do these networks support?",
+    "o": [
+      "Electronic games only",
+      "Public safety, transportation management, and e-government services",
+      "Personal email only",
+      "Online shopping only"
+    ],
+    "a": 1,
+    "e": "MANs play an essential role in facilitating communications between government agencies, supporting vital functions such as public safety, transportation management, and e-government services. (منهاج الحاسوب الجزء الأول - ص5 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What does the abbreviation LAN stand for?",
+    "o": [
+      "Large Area Network",
+      "Local Area Network",
+      "Logical Access Network",
+      "Linear Array Network"
+    ],
+    "a": 1,
+    "e": "LAN stands for Local Area Network, which connects devices within a limited geographic area such as a home, office, or building. (منهاج الحاسوب الجزء الأول - ص2 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the basic components of a Wide Area Network (WAN)?",
+    "o": [
+      "Routers, workstations, modems, and transmission media (wired and wireless lines)",
+      "Bluetooth and smartwatches only",
+      "Hard drives and CPU fans only",
+      "Standalone ATMs and debit cards"
+    ],
+    "a": 0,
+    "e": "A WAN has four main components: Routers, Modems, Workstations, and Wired and wireless lines (transmission media). (منهاج الحاسوب الجزء الأول - ص3 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following represents the Health and Fitness applications of a Personal Area Network (PAN)?",
+    "o": [
+      "Wearable devices, such as smartwatches and fitness trackers, exchanging data with smartphones to help users track their health and activity.",
+      "Connecting multinational corporate branches across different continents via satellites.",
+      "Providing centralized block-level data storage for enterprise database servers.",
+      "Managing city-wide traffic lights and municipal utilities."
+    ],
+    "a": 0,
+    "e": "In PANs, wearable devices such as smartwatches and fitness trackers use PAN technologies (like Bluetooth) to exchange data with smartphones to track health and activity. (منهاج الحاسوب الجزء الأول - ص6 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which protocols are supported by a Storage Area Network (SAN)?",
+    "o": [
+      "HTTP, FTP, and SMTP",
+      "FC (Fibre Channel), iSCSI, and FCoE (Fibre Channel over Ethernet)",
+      "WPA2 and WPA3 only",
+      "Bluetooth and Zigbee"
+    ],
+    "a": 1,
+    "e": "SANs support multiple storage protocols such as FC (Fibre Channel), iSCSI (Internet Small Computer Systems Interface), and FCoE (Fibre Channel over Ethernet). (منهاج الحاسوب الجزء الأول - ص7 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main challenge in using a hub in a large network?",
+    "o": [
+      "High cost and complexity of setup",
+      "Inefficiency and limited security because it sends data to all connected devices",
+      "Needs very complex configuration",
+      "Inability to connect to more than one device"
+    ],
+    "a": 1,
+    "e": "The main challenges of a hub are inefficiency (sending data to all devices causes congestion), limited security (all devices receive the data), and lack of intelligence. (منهاج الحاسوب الجزء الأول - ص12-13 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following are key network infrastructure hardware components used in WANs and networks?",
+    "o": [
+      "Routers, switches, firewalls, and modems",
+      "Keyboards, mice, and speakers",
+      "Word processors and spreadsheets",
+      "Thermal paste and cooling fans"
+    ],
+    "a": 0,
+    "e": "Network infrastructure relies on hardware components such as routers, switches, firewalls, and modems to route, switch, convert, and secure traffic. (منهاج الحاسوب الجزء الأول / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following lists the basic components of a WAN?",
+    "o": [
+      "Routers, modems, workstations, wired and wireless lines",
+      "Bluetooth only",
+      "Local area network only",
+      "USB cables and printers only"
+    ],
+    "a": 0,
+    "e": "A WAN consists of routers, modems, workstations, and wired/wireless communication lines (fiber optics, DSL, Wi-Fi). (منهاج الحاسوب الجزء الأول - ص3 / أسئلة النص)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is responsible if the printer is NOT responding?",
+    "o": [
+      "Printer power",
+      "Printer driver",
+      "Printer connection",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "Troubleshooting peripheral issues requires checking power, physical cable/wireless connections, and device drivers. (فاينل حاسوب كورس 1 - نظري س7 / الجزء الثالث)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How does e-commerce benefit businesses?",
+    "o": [
+      "Increases infrastructure investments",
+      "Reduces operational costs",
+      "Limits access to global markets",
+      "Requires customers to visit physical branches"
+    ],
+    "a": 1,
+    "e": "E-commerce offers significant advantages such as saving time and effort, reducing costs, and expanding access to global markets without requiring substantial infrastructure investments. (فاينل حاسوب كورس 1 - نظري س11 / الجزء الثاني ص1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a common challenge faced by e-commerce and online businesses?",
+    "o": [
+      "High foot traffic",
+      "Cybersecurity threats",
+      "Lack of 24/7 availability",
+      "Excessive physical branch staff"
+    ],
+    "a": 1,
+    "e": "Cybersecurity threats and security concerns are major challenges facing online and e-commerce services. (فاينل حاسوب كورس 1 - نظري س12، ومد حاسوب س8 وس15 / الجزء الأول والثاني)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main purpose of network operation and software?",
+    "o": [
+      "Develop software applications",
+      "Manage resources on individual isolated systems",
+      "Scan for hardware dust",
+      "Coordinate and manage network resources"
+    ],
+    "a": 3,
+    "e": "Network software and operations enable network management, resource coordination, and performance analysis across connected devices. (فاينل حاسوب كورس 1 - نظري س13 / الجزء الأول ص1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How do computers in a network communicate with each other?",
+    "o": [
+      "Electrical signals only",
+      "Using individual hard drives",
+      "Exchanging data packets",
+      "Isolated processing units"
+    ],
+    "a": 2,
+    "e": "Computers in a network communicate by exchanging data packets governed by network protocols such as TCP/IP. (فاينل حاسوب كورس 1 - نظري س14، ومد حاسوب س14 / الجزء الأول)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What transmission medium is most commonly used for short-distance wired communication within a building (LAN)?",
+    "o": [
+      "Fiber optic cable",
+      "Twisted pair cable (Ethernet)",
+      "Satellite communication",
+      "Transoceanic submarine cable"
+    ],
+    "a": 1,
+    "e": "Twisted pair (Ethernet) cables are the standard medium for short-distance wired LAN connections inside buildings. (فاينل حاسوب كورس 1 - نظري س15 / الجزء الأول)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tool is used to clean up temporary files and free up disk space in Windows?",
+    "o": [
+      "Disk Cleanup",
+      "Ping",
+      "Wireshark",
+      "Traceroute"
+    ],
+    "a": 0,
+    "e": "To resolve slow performance, users should clean up temporary files using tools like Disk Cleanup. (فاينل حاسوب كورس 1 - نظري س16 / الجزء الثالث ص5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of network spans a large geographic area, often a city, country, or even continents/the globe?",
+    "o": [
+      "LAN",
+      "PAN",
+      "WAN",
+      "MAN"
+    ],
+    "a": 2,
+    "e": "A Wide Area Network (WAN) covers large geographic areas, such as cities, countries, or even continents/the globe. (فاينل حاسوب كورس 1 - نظري س17، ومد حاسوب س7 / الجزء الأول ص3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tool can be used to diagnose hardware and driver issues in Windows?",
+    "o": [
+      "Task Manager",
+      "Device Manager",
+      "Windows Media Player",
+      "Disk Cleanup"
+    ],
+    "a": 1,
+    "e": "Device Manager is the primary Windows tool used to inspect hardware status and diagnose hardware/driver issues. (فاينل حاسوب كورس 1 - نظري س19 وعملي س1، ومد حاسوب س23 / الجزء الثالث)"
+  },
+  {
+    "t": "MCQ",
+    "q": "If your computer is making strange or loud noises, what is the most likely cause?",
+    "o": [
+      "Faulty fan or hardware (such as hard drive/cooling fan)",
+      "Outdated web browser",
+      "Low battery",
+      " Strong Wi-Fi password"
+    ],
+    "a": 0,
+    "e": "Loud fan noise is a symptom of computer overheating/faulty fan, and abnormal noises are a symptom of storage (hard drive) hardware issues. (فاينل حاسوب كورس 1 - نظري س20، ومد حاسوب س17 / الجزء الثالث ص2-3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What should you check if you experience no sound from your computer?",
+    "o": [
+      "Ensure the volume is turned up and check audio player controls",
+      "Check the audio cables and speakers",
+      "Verify if headphones work properly",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "When troubleshooting audio issues, check the volume and audio controls, inspect speaker cables, and test with headphones. (فاينل حاسوب كورس 1 - نظري س21 وعملي س16 / الجزء الثالث)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the benefit of using a strong password for Wi-Fi and network devices?",
+    "o": [
+      "Slows down internet speed",
+      "To protect data and prevent unauthorized access",
+      "Increases hardware overheating",
+      "Disables the firewall"
+    ],
+    "a": 1,
+    "e": "Using strong passwords and encryption (such as WPA3/WPA2) ensures that devices and data are protected from unauthorized access. (فاينل حاسوب كورس 1 - نظري س24 / الجزء الأول ص13، ص16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following devices connects multiple computers, printers, and other hardware devices within a local area network (LAN)?",
+    "o": [
+      "Switches",
+      "Modem",
+      "Client",
+      "ISP Core Router"
+    ],
+    "a": 0,
+    "e": "A switch is a network device used to connect multiple devices within a local area network (LAN) and route data between them. (فاينل حاسوب كورس 1 - نظري س26 / الجزء الأول ص10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the main advantages of a computer network?",
+    "o": [
+      "Sharing resources (such as printers, files, and internet access), enabling communication and collaboration, and improving efficiency",
+      "Isolating computers so they cannot exchange information",
+      "Increasing communication costs within a single room",
+      "Eliminating the need for any security measures"
+    ],
+    "a": 0,
+    "e": "Computer networks enable communication and data exchange between devices, allow sharing of resources (printers, files, internet), and enhance collaboration and productivity. (فاينل حاسوب كورس 1 - Essay Q1 / الجزء الأول ص1-2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the steps to prevent a computer from getting viruses and malware?",
+    "o": [
+      "Install and regularly update reliable antivirus software",
+      "Keep the operating system and drivers updated regularly",
+      "Avoid downloading untrusted software and files",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "Best practices to avoid viruses and problems include using reliable and regularly updated antivirus software, keeping the OS and drivers updated, and only installing software from trusted sources. (فاينل حاسوب كورس 1 - عملي س2 / الجزء الثالث ص5-6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What could be a potential cause of computer overheating?",
+    "o": [
+      "Dust accumulation in vents and fans",
+      "Faulty cooling fan",
+      "Insufficient ventilation",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "Computer overheating is caused by dust buildup in vents/fans, faulty fans, or placing the computer in a poorly ventilated area. (فاينل حاسوب كورس 1 - عملي س3، ومد حاسوب س9 / الجزء الثالث ص2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of a firewall?",
+    "o": [
+      "To speed up the internet connection",
+      "To monitor traffic and protect the network against unauthorized access and cyber threats",
+      "To clean up temporary files on hard drives",
+      "To enhance graphics card performance"
+    ],
+    "a": 1,
+    "e": "A firewall is used to monitor and filter incoming and outgoing traffic to protect the network from cyber threats and unauthorized access. (فاينل حاسوب كورس 1 - عملي س4 / الجزء الأول ص9، ص16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tool can be used to repair or check corrupted system and disk files in Windows?",
+    "o": [
+      "Disk Defragmenter",
+      "System File Checker (SFC) / CHKDSK",
+      "Task Scheduler",
+      "Windows Media Player"
+    ],
+    "a": 1,
+    "e": "System File Checker (SFC) and CHKDSK are used to check and repair corrupted system and storage drive files. (فاينل حاسوب كورس 1 - عملي س5 / الجزء الثالث ص3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What could cause frequent system crashing or freezing?",
+    "o": [
+      "Overheating",
+      "Faulty fan or hardware (RAM/Hard drive malfunction)",
+      "Corrupt software or operating system errors",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "System crashes and freezes can stem from hardware failures (overheating, RAM, hard drive) or software malfunctions (corrupt software, OS errors, malware). (فاينل حاسوب كورس 1 - عملي س7 / الجزء الثالث ص1، ص4، ص8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the first step in troubleshooting network connectivity issues?",
+    "o": [
+      "Replace all network cables immediately",
+      "Check physical connections, cables, and hardware",
+      "Reinstall the operating system",
+      "Disable all network devices permanently"
+    ],
+    "a": 1,
+    "e": "When troubleshooting network and internet problems, the first step is to check basic physical cable connections, Wi-Fi settings, and hardware devices. (فاينل حاسوب كورس 1 - عملي س8 و17، ومد حاسوب س3 / الجزء الأول ص21 والجزء الثالث ص6، ص8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How can you fix a computer not recognizing external hardware (such as a mouse or keyboard)?",
+    "o": [
+      "Check that the device is properly connected to the USB port (or check batteries for wireless devices)",
+      "Update or reinstall the device drivers",
+      "Test the hardware on another port or computer",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "For unresponsive peripherals (mouse/keyboard/USB), check USB connections or batteries, reinstall/update drivers, and test the device. (فاينل حاسوب كورس 1 - عملي س9 / الجزء الثالث ص4، ص8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What should you do if your computer or network is infected with malware?",
+    "o": [
+      "Run an antivirus scan and remove suspicious programs",
+      "Disconnect from the internet to prevent spreading/remote control",
+      "Restore critical data from a regular backup if files were corrupted",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "To handle malware infections, scan the device with updated antivirus software, remove suspicious programs, and use backups to restore corrupted or deleted data. (فاينل حاسوب كورس 1 - عملي س10 / الجزء الأول ص17 والجزء الثالث ص5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a recommended step when troubleshooting slow internet or network issues?",
+    "o": [
+      "Reinstall the web browser immediately",
+      "Format the hard drive",
+      "Replace the monitor",
+      "Restart (reboot) the router and check cable/Wi-Fi connections"
+    ],
+    "a": 3,
+    "e": "Solutions for network and internet problems include checking cable/Wi-Fi connections, restarting (rebooting) the router, and resetting network settings (ipconfig /renew). (فاينل حاسوب كورس 1 - عملي س11 / الجزء الأول ص21 والجزء الثالث ص6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What should you do if your computer freezes when running applications?",
+    "o": [
+      "Use Task Manager to close unresponsive programs or restart the device (e.g., holding the power button if completely unresponsive)",
+      "Break the computer screen",
+      "Shake the computer vigorously",
+      "Uninstall the antivirus software"
+    ],
+    "a": 0,
+    "e": "When a system freezes, use Task Manager to close unresponsive applications or restart the device, and check that RAM/CPU resources and updates are sufficient. (فاينل حاسوب كورس 1 - عملي س12، ومد حاسوب س21 / الجزء الثالث ص4، ص7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What should you do if the computer does not turn on (Dead Computer) when pressing the power button?",
+    "o": [
+      "Ensure the computer is connected to a working power source and check the power cable",
+      "Test the electrical outlet and make sure the surge protector is on",
+      "Check the battery or Power Supply Unit (PSU)",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "For a dead/unresponsive computer, ensure it is connected to a power source, check the power cable and electrical outlet, and inspect the power supply unit (PSU). (فاينل حاسوب كورس 1 - عملي س13 و15، ومد حاسوب س4 / الجزء الثالث ص2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "If your computer's screen is blank (Display Issue), what is a possible cause and solution?",
+    "o": [
+      "The computer is in Sleep mode or the monitor is not plugged in",
+      "The monitor cable is loose or disconnected",
+      "Faulty graphics card settings or screen hardware",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "For black/blank screen display issues, ensure monitor cables and power are properly connected, test the screen/cable, and check graphics card settings. (فاينل حاسوب كورس 1 - عملي س14 / الجزء الثالث ص3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which network type is typically used in a small office, home, or single building?",
+    "o": [
+      "LAN",
+      "WAN",
+      "MAN",
+      "SAN"
+    ],
+    "a": 0,
+    "e": "A Local Area Network (LAN) connects computers and devices within a limited geographic area such as a home, office, or building. (مد حاسوب كورس 1 - س5 / الجزء الأول ص2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an example of a network threat?",
+    "o": [
+      "Firewall",
+      "Antivirus software",
+      "Malware",
+      "Data encryption"
+    ],
+    "a": 2,
+    "e": "Viruses and malware, DDoS attacks, hacking, phishing, and internal threats are the primary network threats, whereas firewalls, antivirus, and encryption are security protections. (مد حاسوب كورس 1 - س11 / الجزء الأول ص17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of network component provides services and resources to other users on the network?",
+    "o": [
+      "Passive Hub",
+      "Coaxial cable",
+      "Mouse",
+      "Servers"
+    ],
+    "a": 3,
+    "e": "Servers are powerful devices that provide services and resources to other users on the network. (مد حاسوب كورس 1 - س16 وس19 / الجزء الأول ص1، ص4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of high-speed transmission media uses light pulses to transmit data in networks (such as WANs, MANs, and SANs)?",
+    "o": [
+      "Coaxial cable",
+      "Twisted pair wire",
+      "Optical fiber cable (Fiber optics)",
+      "Analog telephone line"
+    ],
+    "a": 2,
+    "e": "Optical fiber cables (fiber optics) transmit data using light and provide high-speed connectivity in WANs, MANs, and SANs. (مد حاسوب كورس 1 - س20 / الجزء الأول ص3-4، ص7)"
+  }
+]
