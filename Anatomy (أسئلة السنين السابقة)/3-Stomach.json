@@ -1,0 +1,123 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The vagus nerve supplies all the following except:",
+    "o": [
+      "descending colon",
+      "ileum",
+      "cecum",
+      "stomach"
+    ],
+    "a": 0,
+    "e": "The vagus nerve supplies the gastrointestinal tract up to the distal third of the transverse colon. The descending colon is supplied by the pelvic splanchnic nerves. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q1)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, blood supply arises from the midgut arteries.",
+    "a": false,
+    "e": "False. The stomach is a foregut derivative and receives blood from the celiac trunk. (File: اسئلة-التشريح-النظري.pdf, Q59)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, body extends inferiorly to the angular notch.",
+    "a": true,
+    "e": "True. The incisura angularis (angular notch) on the lesser curvature marks the junction of the body and the pyloric part. (File: اسئلة-التشريح-النظري.pdf, Q60)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, fundus lies above the level of the oesophageal opening.",
+    "a": true,
+    "e": "True. The fundus is the dome-shaped portion projecting superiorly above the level of the cardiac orifice. (File: اسئلة-التشريح-النظري.pdf, Q61)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, cardiac orifice is closely related to the aorta.",
+    "a": true,
+    "e": "True. The aorta descends posterior to the diaphragm just behind the esophageal hiatus and cardiac orifice. (File: اسئلة-التشريح-النظري.pdf, Q62)"
+  },
+  {
+    "t": "TF",
+    "q": "In the stomach, right border is known as its greater curvature.",
+    "a": false,
+    "e": "False. The right border forms the shorter, concave lesser curvature. The left border forms the greater curvature. (File: اسئلة-التشريح-النظري.pdf, Q63)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastro-epiploic artery.",
+    "a": true,
+    "e": "True. The left gastro-epiploic (gastro-omental) artery arises from the splenic artery near the hilum of the spleen. (File: اسئلة-التشريح-النظري.pdf, Q86)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: short gastric.",
+    "a": true,
+    "e": "True. Short gastric arteries branch from the splenic artery to supply the fundus of the stomach. (File: اسئلة-التشريح-النظري.pdf, Q87)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastric.",
+    "a": false,
+    "e": "False. The left gastric artery is a direct branch of the celiac trunk. (File: اسئلة-التشريح-النظري.pdf, Q88)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastric.",
+    "a": false,
+    "e": "False. The right gastric artery typically arises from the proper hepatic artery. (File: اسئلة-التشريح-النظري.pdf, Q89)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastro-epiploic.",
+    "a": false,
+    "e": "False. The right gastro-epiploic artery is a branch of the gastroduodenal artery. (File: اسئلة-التشريح-النظري.pdf, Q90)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The incisura angularis separated type of stomach:",
+    "o": [
+      "Fundus and body",
+      "Cardia and fundus",
+      "Body and pyloric antrum",
+      "Pyloric antrum and pyloric canal"
+    ],
+    "a": 2,
+    "e": "The angular incisure (incisura angularis) is a notch on the lesser curvature that marks the anatomical separation between the body of the stomach and the pyloric part (antrum). (File: مد تشريح كورس 1.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transpyloric plane's clinical significance is:",
+    "o": [
+      "divided the abdomen into egual halves",
+      "markes the level the liver",
+      "crossponding the level the pyloric sphincter",
+      "abdomanal grith",
+      "indicates the level kidney"
+    ],
+    "a": 2,
+    "e": "The transpyloric plane (L1 level) corresponds clinically to the level of the pylorus of the stomach. (File: مد تشريح كورس 1.pdf, Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The main nerve that innervates the anterior surface of the stomach is:",
+    "o": [
+      "Left vagus nerve",
+      "Right vagus nerve",
+      "Splanchinic nerve",
+      "phrinc nerve"
+    ],
+    "a": 0,
+    "e": "The left vagus nerve rotates during embryonic gut development to become the anterior vagal trunk, innervating the anterior surface. (File: مد تشريح كورس 1.pdf, Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The left gastric artery supplies the:",
+    "o": [
+      "Lesser curvature",
+      "Greater curvature",
+      "Body of the stomach",
+      "Fundus of the stomach"
+    ],
+    "a": 0,
+    "e": "The left gastric artery runs along the lesser curvature of the stomach, supplying it and anastomosing with the right gastric artery. (File: مد تشريح 2 كورس 1.pdf, Q22)"
+  }
+]

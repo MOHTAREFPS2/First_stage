@@ -1,0 +1,498 @@
+[
+  {
+    "t": "MCQ",
+    "q": "All of the following are associated with the transpyloric plane except:",
+    "o": [
+      "hilus of the kidney",
+      "fundus of the gallbladder",
+      "duodenojejunal junction",
+      "tip of the 10th costal cartilage"
+    ],
+    "a": 3,
+    "e": "The transpyloric plane lies at the level of L1 and the tip of the 9th costal cartilage, not the 10th. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The Internal pudendal artery is the artery that supplies the penis and is a branch of:",
+    "o": [
+      "posterior internal iliac artery",
+      "anterior internal iliac artery",
+      "anterior external iliac artery",
+      "posterior external iliac artery"
+    ],
+    "a": 1,
+    "e": "The internal pudendal artery arises from the anterior division of the internal iliac artery and is the main blood supply to the perineum. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The midgut, which extends from the middle of the descending (2nd) part of the duodenum to the distal third of the transverse colon, receives its blood supply from which of the major unpaired vessel?",
+    "o": [
+      "Celiac trunk",
+      "Inferior mesenteric artery (IMA)",
+      "Superior mesenteric artery (SMA)",
+      "Common iliac artery"
+    ],
+    "a": 2,
+    "e": "The Superior Mesenteric Artery (SMA) is the artery of the midgut, supplying structures from the distal duodenum to the proximal 2/3 of the transverse colon. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery in the mesoappendix gives rise to the appendicular artery?",
+    "o": [
+      "Right colic artery",
+      "Middle colic artery",
+      "Ileocolic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 2,
+    "e": "The appendicular artery is typically a branch of the ileocolic artery, which itself is a branch of the superior mesenteric artery. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatic portal vein is formed by the superior mesenteric vein and splenic vein at which anatomical location?",
+    "o": [
+      "At the head of the pancreas",
+      "At the body of the pancreas",
+      "At the tail of the pancreas",
+      "Behind the neck of the pancreas"
+    ],
+    "a": 3,
+    "e": "The portal vein is formed posterior to the neck of the pancreas (at the level of L1) by the union of the superior mesenteric vein and the splenic vein. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the portosystemic anastomosis of the rectum, which systemic veins anastomose with the superior rectal vein (portal)?",
+    "o": [
+      "Inferior vena cava",
+      "Middle & inferior rectal veins",
+      "Renal veins",
+      "Left gastric vein"
+    ],
+    "a": 1,
+    "e": "The superior rectal vein (portal system) anastomoses with the middle and inferior rectal veins (systemic system draining into internal iliac and internal pudendal veins). (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate weight and the location of a healthy adult spleen?",
+    "o": [
+      "300 grams, located in the right hypochondrium",
+      "50 grams, located in the epigastrium",
+      "200 grams, located in the left iliac fossa",
+      "150 grams, located in the left hypochondrium"
+    ],
+    "a": 3,
+    "e": "The normal spleen weighs approximately 150 grams and is deeply located in the left hypochondriac region. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The right testicular vein typically drains directly into the:",
+    "o": [
+      "Right renal vein",
+      "Inferior vena cava",
+      "Left renal vein",
+      "Portal vein"
+    ],
+    "a": 1,
+    "e": "The right testicular vein drains directly into the inferior vena cava, whereas the left testicular vein drains into the left renal vein. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q21)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a direct branch of the celiac trunk?",
+    "o": [
+      "Left gastric artery",
+      "Splenic artery",
+      "Common hepatic artery",
+      "Superior mesenteric artery"
+    ],
+    "a": 3,
+    "e": "The celiac trunk divides into three main branches: the left gastric, common hepatic, and splenic arteries. The SMA is a separate direct branch of the abdominal aorta. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q25)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk is surrounded by a plexus of nerves.",
+    "a": true,
+    "e": "True. The coeliac plexus (a major autonomic plexus) densely surrounds the coeliac trunk. (File: اسئلة-التشريح-النظري.pdf, Q44)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk supplies the foregut and structures derived from it.",
+    "a": true,
+    "e": "True. It is the primary artery supplying the embryonic foregut. (File: اسئلة-التشريح-النظري.pdf, Q45)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk has three main branches.",
+    "a": true,
+    "e": "True. The branches are the left gastric, common hepatic, and splenic arteries. (File: اسئلة-التشريح-النظري.pdf, Q46)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk supplies the lower oesophagus.",
+    "a": true,
+    "e": "True. It supplies the lower oesophagus via oesophageal branches of the left gastric artery. (File: اسئلة-التشريح-النظري.pdf, Q47)"
+  },
+  {
+    "t": "TF",
+    "q": "The coeliac trunk arise at the level of the inferior border of the pancrease.",
+    "a": false,
+    "e": "False. It arises from the aorta at the level of T12, superior to the pancreas. (File: اسئلة-التشريح-النظري.pdf, Q48)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is an important site of portosystemic anastomosis.",
+    "a": false,
+    "e": "False. The main sites are the lower esophagus, rectum, umbilicus, and bare area of the liver. (File: اسئلة-التشريح-النظري.pdf, Q56)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over fundus of the stomach.",
+    "a": false,
+    "e": "False. It crosses the pylorus, not the fundus (which is located much higher). (File: اسئلة-التشريح-النظري.pdf, Q76)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Intervertebral disc between L3-4.",
+    "a": false,
+    "e": "False. It corresponds to the lower border of L1 vertebra. (File: اسئلة-التشريح-النظري.pdf, Q77)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Neck of the pancreas.",
+    "a": true,
+    "e": "True. The neck of the pancreas lies directly on the transpyloric plane. (File: اسئلة-التشريح-النظري.pdf, Q78)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Hilum of the kidney.",
+    "a": true,
+    "e": "True. It typically passes through the hila of both kidneys. (File: اسئلة-التشريح-النظري.pdf, Q79)"
+  },
+  {
+    "t": "TF",
+    "q": "Concerning the trans pyloric plane it crosses over Duodeno-jejunal junction.",
+    "a": true,
+    "e": "True. The DJ flexure sits slightly below or on the transpyloric plane. (File: اسئلة-التشريح-النظري.pdf, Q80)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastro-epiploic artery.",
+    "a": true,
+    "e": "True. The left gastro-epiploic (gastro-omental) artery arises from the splenic artery near the hilum of the spleen. (File: اسئلة-التشريح-النظري.pdf, Q86)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: short gastric.",
+    "a": true,
+    "e": "True. Short gastric arteries branch from the splenic artery to supply the fundus of the stomach. (File: اسئلة-التشريح-النظري.pdf, Q87)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: left gastric.",
+    "a": false,
+    "e": "False. The left gastric artery is a direct branch of the celiac trunk. (File: اسئلة-التشريح-النظري.pdf, Q88)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastric.",
+    "a": false,
+    "e": "False. The right gastric artery typically arises from the proper hepatic artery. (File: اسئلة-التشريح-النظري.pdf, Q89)"
+  },
+  {
+    "t": "TF",
+    "q": "Branches of splenic artery: right gastro-epiploic.",
+    "a": false,
+    "e": "False. The right gastro-epiploic artery is a branch of the gastroduodenal artery. (File: اسئلة-التشريح-النظري.pdf, Q90)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein Obstruction may be manifested by dilated paraumbilical veins.",
+    "a": true,
+    "e": "True. Portal hypertension shunts blood via paraumbilical veins to systemic veins, causing caput medusae. (File: اسئلة-التشريح-النظري.pdf, Q101)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein is formed by the union of superior and inferior mesenteric veins.",
+    "a": false,
+    "e": "False. It is formed by the union of the superior mesenteric vein and the splenic vein. (File: اسئلة-التشريح-النظري.pdf, Q102)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein caries venous blood from the spleen.",
+    "a": true,
+    "e": "True. Blood from the spleen returns via the splenic vein, a major tributary forming the portal vein. (File: اسئلة-التشريح-النظري.pdf, Q103)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein notches the bare area of the liver.",
+    "a": false,
+    "e": "False. The IVC grooves the bare area of the liver, not the portal vein (which enters at the porta hepatis). (File: اسئلة-التشريح-النظري.pdf, Q104)"
+  },
+  {
+    "t": "TF",
+    "q": "Regarding the portal vein runs from the lesser omentum with a branch of the coeliac artery.",
+    "a": true,
+    "e": "True. It runs in the free edge of the lesser omentum alongside the hepatic artery proper (a branch of the common hepatic from the celiac). (File: اسئلة-التشريح-النظري.pdf, Q105)"
+  },
+  {
+    "t": "TF",
+    "q": "The kidney drain lymph to para-aortic lymph glands.",
+    "a": true,
+    "e": "True. Lymphatics follow the renal veins to the lateral aortic (para-aortic) nodes. (File: اسئلة-التشريح-النظري.pdf, Q112)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava leaves the abdomen via the caval opening of the diaphragm at the level of the 8th thoracic vertebrae.",
+    "a": true,
+    "e": "True. The IVC passes through the caval opening of the central tendon at T8. (File: اسئلة-التشريح-النظري.pdf, Q121)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava is formed on the front of the 3rd lumber vertebra by the union of the two common iliac veins.",
+    "a": false,
+    "e": "False. The IVC is formed at the level of L5. (File: اسئلة-التشريح-النظري.pdf, Q122)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava receive tributaries from both gonadal veins.",
+    "a": false,
+    "e": "False. The right gonadal vein drains directly into the IVC, but the left gonadal vein drains into the left renal vein. (File: اسئلة-التشريح-النظري.pdf, Q123)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava receives several hepatic veins.",
+    "a": true,
+    "e": "True. Right, middle, and left hepatic veins drain into the IVC just below the diaphragm. (File: اسئلة-التشريح-النظري.pdf, Q124)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior vena cava lies to the left of aorta.",
+    "a": false,
+    "e": "False. The IVC is located on the right side of the abdominal aorta. (File: اسئلة-التشريح-النظري.pdf, Q125)"
+  },
+  {
+    "t": "TF",
+    "q": "Portal vien resive from spleen.",
+    "a": true,
+    "e": "True. The portal vein is formed directly by the splenic vein merging with the superior mesenteric vein. (File: مد تشريح كورس 1.pdf, Q15)"
+  },
+  {
+    "t": "TF",
+    "q": "Inferior mesentric artery supply ascending and sigmoid and rtectum.",
+    "a": false,
+    "e": "False. The inferior mesenteric artery supplies the hindgut, which includes the descending colon, sigmoid colon, and upper rectum (not the ascending colon). (File: مد تشريح كورس 1.pdf, Q22)"
+  },
+  {
+    "t": "TF",
+    "q": "Abdominal aorta bifurcates at the L5 vertebral level.",
+    "a": false,
+    "e": "False. The abdominal aorta typically bifurcates into the common iliac arteries at the level of the L4 vertebra. (File: مد تشريح كورس 1.pdf, Q39)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transpyloric plane's clinical significance is:",
+    "o": [
+      "divided the abdomen into egual halves",
+      "markes the level the liver",
+      "crossponding the level the pyloric sphincter",
+      "abdomanal grith",
+      "indicates the level kidney"
+    ],
+    "a": 2,
+    "e": "The transpyloric plane (L1 level) corresponds clinically to the level of the pylorus of the stomach. (File: مد تشريح كورس 1.pdf, Q14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal circulation is unique type of circulation because it:",
+    "o": [
+      "Carries oxygenated blood",
+      "Carries deoxygenated blood",
+      "Bypasses the lungs",
+      "Drain directly into IVC"
+    ],
+    "a": 1,
+    "e": "While not the most precise anatomical definition of a portal system (which is connecting two capillary beds), in the context of the options, the portal vein uniquely carries deoxygenated yet nutrient-rich blood from the GI tract to the liver. (File: مد تشريح كورس 1.pdf, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The characteristic \"caput medusae\" appearance with portal hypertension is a result of:",
+    "o": [
+      "increase blood flow through the splenic vein.",
+      "Dilated paraumbilical veins",
+      "Dilated in inferior vena cava.",
+      "increase blood flow through the supperior mesenteric vein.",
+      "Dilated superior vena cava."
+    ],
+    "a": 1,
+    "e": "Caput medusae is caused by the dilation of the paraumbilical veins, which anastomose with systemic superficial epigastric veins during portal hypertension. (File: مد تشريح كورس 1.pdf, Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein drains from all the following except:",
+    "o": [
+      "pancras",
+      "spleen",
+      "stomach",
+      "kidney",
+      "gall bladder"
+    ],
+    "a": 3,
+    "e": "The kidneys drain into the systemic venous system via the renal veins to the IVC, not into the portal venous system. (File: مد تشريح كورس 1.pdf, Q31)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein drains into:",
+    "o": [
+      "IVC",
+      "Splenic vein",
+      "Superior mesenteric vein",
+      "Hepatic sinusoid",
+      "Hepatic vein"
+    ],
+    "a": 3,
+    "e": "The portal vein delivers blood into the liver, where it empties into the hepatic sinusoids for processing. (File: مد تشريح 2 كورس 1.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein is located:",
+    "o": [
+      "Lateral to the IVC",
+      "Posterior to the IVC",
+      "Superior to the IVC",
+      "Medial to the IVC",
+      "Anterior the IVC"
+    ],
+    "a": 4,
+    "e": "The portal vein is formed posterior to the neck of the pancreas and ascends anterior to the IVC as it enters the hepatoduodenal ligament. (File: مد تشريح 2 كورس 1.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All the following are branches of the celiac trunk except:",
+    "o": [
+      "Left gastric artery",
+      "Splenic artery",
+      "Common hepatic artery",
+      "Right gastric artery",
+      "Left gastric artery"
+    ],
+    "a": 3,
+    "e": "The right gastric artery is typically a branch of the proper hepatic artery, not a direct branch of the celiac trunk. (File: مد تشريح 2 كورس 1.pdf, Q19)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein receives blood from all the following except:",
+    "o": [
+      "Stomach",
+      "Kidney",
+      "Spleen",
+      "Pancreas",
+      "Small intestine"
+    ],
+    "a": 1,
+    "e": "The kidneys drain directly into the systemic venous system via the renal veins to the IVC, circumventing the portal system. (File: مد تشريح 2 كورس 1.pdf, Q20)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The left gastric artery supplies the:",
+    "o": [
+      "Lesser curvature",
+      "Greater curvature",
+      "Body of the stomach",
+      "Fundus of the stomach"
+    ],
+    "a": 0,
+    "e": "The left gastric artery runs along the lesser curvature of the stomach, supplying it and anastomosing with the right gastric artery. (File: مد تشريح 2 كورس 1.pdf, Q22)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Retroperitoneal refers to:",
+    "o": [
+      "Posterior to the peritoneum",
+      "Anterior to the peritoneum",
+      "Outside the peritoneum"
+    ],
+    "a": 0,
+    "e": "Retroperitoneal structures are located posterior to the parietal peritoneum of the abdominal cavity. (File: مد تشريح 2 كورس 1.pdf, Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Portal-systemic anastomoses can be seen in all the following locations except:",
+    "o": [
+      "Esophagus",
+      "Rectum",
+      "Umbilicus",
+      "Brain",
+      "Abdominal wall"
+    ],
+    "a": 3,
+    "e": "The brain does not have a portal-systemic venous anastomosis. The classic sites are esophageal, rectal, and paraumbilical. (File: مد تشريح 2 كورس 1.pdf, Q27)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The marginal artery is located on the:",
+    "o": [
+      "Convex border of the large intestine",
+      "Concave border of the large intestine"
+    ],
+    "a": 1,
+    "e": "The marginal artery of Drummond runs along the inner, concave (mesenteric) border of the large intestine. (File: مد تشريح 2 كورس 1.pdf, Q31)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein is formed by the union of the:",
+    "o": [
+      "Superior mesenteric vein and splenic vein",
+      "Inferior mesenteric vein and splenic vein"
+    ],
+    "a": 0,
+    "e": "The hepatic portal vein is formed directly by the confluence of the superior mesenteric vein and the splenic vein behind the neck of the pancreas. (File: مد تشريح 2 كورس 1.pdf, Q32)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All the following drain into the IVC except:",
+    "o": [
+      "Renal vein",
+      "Splenic vein",
+      "Azygos vein",
+      "Common iliac vein"
+    ],
+    "a": 1,
+    "e": "The splenic vein drains into the portal venous system, not the inferior vena cava (IVC). (File: مد تشريح 2 كورس 1.pdf, Q34)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The middle and inferior rectal arteries are branches of:",
+    "o": [
+      "External iliac artery",
+      "Internal iliac artery",
+      "Femoral artery",
+      "Popliteal artery",
+      "Aorta"
+    ],
+    "a": 1,
+    "e": "The middle rectal artery is a direct branch of the internal iliac, and the inferior rectal is a branch of the internal pudendal, which also originates from the internal iliac artery. (File: فاينل تشريح كورس 1.pdf, Q25)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs drains into para-aortic lymph nodes?",
+    "o": [
+      "Ovaries",
+      "Uterus",
+      "Testes",
+      "Both A and C"
+    ],
+    "a": 3,
+    "e": "Gonads (both ovaries and testes) follow their arterial supply origins and drain superiorly into the para-aortic (lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ(s) drains its lymph primarily to the lumbar para-aortic nodes?",
+    "o": [
+      "Uterus",
+      "Ovary",
+      "Both",
+      "Neither"
+    ],
+    "a": 1,
+    "e": "The ovaries drain superiorly along the gonadal vessels to the lumbar (para-aortic) nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
+  }
+]

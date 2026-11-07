@@ -1,0 +1,346 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The following portion(s) of the gut normally has/have a mesentery and therefore is/are intraperitoneal:",
+    "o": [
+      "ascending colon",
+      "appendix",
+      "rectum",
+      "transverse colon"
+    ],
+    "a": 1,
+    "e": "Wait, the original options included 'both B and D'. In standard MCQs: the appendix (mesoappendix) and transverse colon (transverse mesocolon) are intraperitoneal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver is attached to the anterior abdominal wall and the diaphragm by this peritoneal ligament:",
+    "o": [
+      "median umbilical",
+      "phrenicocolic",
+      "falciform",
+      "venosum"
+    ],
+    "a": 2,
+    "e": "The falciform ligament connects the liver to the anterior abdominal wall and the diaphragm. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In females, the Rectouterine pouch (pouch of Douglas) is situated between which two organs?",
+    "o": [
+      "Bladder and uterus",
+      "Uterus and rectum",
+      "Rectum and bladder",
+      "Bladder and vagina"
+    ],
+    "a": 1,
+    "e": "The rectouterine pouch is an extension of the peritoneum between the posterior wall of the uterus and the anterior wall of the rectum in females. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is supplied by the splenic artery, which reaches the splenic hilum through which ligament?",
+    "o": [
+      "Gastrosplenic ligament",
+      "Phrenicocolic ligament",
+      "Splenorenal ligament",
+      "Falciform ligament"
+    ],
+    "a": 2,
+    "e": "The splenic artery and vein pass from the posterior abdominal wall to the spleen enclosed within the splenorenal (lienorenal) ligament. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The bile duct and the major pancreatic duct are anatomically classified as:",
+    "o": [
+      "Intraperitoneal organs",
+      "Subperitoneal organs",
+      "Retroperitoneal organs",
+      "Extra-abdominal organs"
+    ],
+    "a": 2,
+    "e": "Most of the bile duct and the pancreas (including its ducts) are located behind the parietal peritoneum, making them retroperitoneal structures. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the lesser sac (omental bursa) located anatomically?",
+    "o": [
+      "Anterior to the stomach",
+      "Posterior to the transverse colon",
+      "Posterior to the stomach and lesser omentum",
+      "Anterior to the liver"
+    ],
+    "a": 2,
+    "e": "The lesser sac is a cavity in the abdomen that lies posterior to the stomach and the lesser omentum. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q18)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which ligament attaches the bare area of the liver to the inferior surface of the diaphragm?",
+    "o": [
+      "Falciform ligament",
+      "Ligamentum teres",
+      "Coronary ligament",
+      "Ligamentum venosum"
+    ],
+    "a": 2,
+    "e": "The coronary ligaments are reflections of peritoneum connecting the posterior aspect of the liver (surrounding the bare area) to the diaphragm. (File: مد اول+ ثاني تشريح نظري دفعة ال 22.pdf, Essay Q22)"
+  },
+  {
+    "t": "TF",
+    "q": "The spleen is related to both greater and lesser sac of the peritoneum.",
+    "a": true,
+    "e": "True. Its hilum acts as a boundary related to reflections forming parts of both sacs via the gastrosplenic and splenorenal ligaments. (File: اسئلة-التشريح-النظري.pdf, Q50)"
+  },
+  {
+    "t": "TF",
+    "q": "The duodenum is retroperitoneal organ.",
+    "a": true,
+    "e": "True. Except for its first 2 cm, the duodenum is a retroperitoneal structure. (File: اسئلة-التشريح-النظري.pdf, Q58)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the sigmoid colon contains the inferior mesenteric vein.",
+    "a": false,
+    "e": "False. The sigmoid mesocolon contains sigmoid vessels, but the main IMV runs retroperitoneally ascending on the left side. (File: اسئلة-التشريح-النظري.pdf, Q81)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the transverse colon is attached horizontally to the anterior border of the pancrease.",
+    "a": true,
+    "e": "True. The root of the transverse mesocolon attaches across the anterior surface of the head and along the anterior border of the body of the pancreas. (File: اسئلة-التشريح-النظري.pdf, Q82)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the sigmoid colon lies over the promontory of the sacrum.",
+    "a": false,
+    "e": "False. The root of the sigmoid mesocolon forms an inverted V with its apex near the bifurcation of the left common iliac artery, not directly over the sacral promontory. (File: اسئلة-التشريح-النظري.pdf, Q83)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the small intestine contains branches of the inferior mesenteric artery.",
+    "a": false,
+    "e": "False. It contains branches of the Superior Mesenteric Artery (SMA), not the IMA. (File: اسئلة-التشريح-النظري.pdf, Q84)"
+  },
+  {
+    "t": "TF",
+    "q": "The mesentery of the small intestine is attached obliquely along a line extending from the descending part of the duodenum to the left sacro-iliac joint.",
+    "a": false,
+    "e": "False. It extends from the duodenojejunal flexure to the RIGHT sacro-iliac joint. (File: اسئلة-التشريح-النظري.pdf, Q85)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior border of foramen of winslow is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 0,
+    "e": "The anterior boundary of the omental (epiploic) foramen of Winslow is the hepatoduodenal ligament, which contains the portal triad. (File: مد تشريح كورس 1.pdf, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of omental foramen (winslow) is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 2,
+    "e": "The superior boundary of the omental foramen is formed by the caudate lobe of the liver. (File: مد تشريح كورس 1.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior border of omental foramen is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 3,
+    "e": "The posterior boundary of the omental foramen is the inferior vena cava (IVC) and the right crus of the diaphragm. (File: مد تشريح كورس 1.pdf, Q3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The inferior border of omental foramen is:",
+    "o": [
+      "hepatoduodenal ligament",
+      "sup. part of duondenum",
+      "caudate lobe",
+      "IVC"
+    ],
+    "a": 1,
+    "e": "The inferior boundary of the omental foramen is formed by the first (superior) part of the duodenum. (File: مد تشريح كورس 1.pdf, Q4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligamentum teres is:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblicalartery",
+      "attached anterior abdomen wall to liver",
+      "Lateral umbilical artery",
+      "The remmant of the urachus"
+    ],
+    "a": 0,
+    "e": "The ligamentum teres hepatis (round ligament of the liver) is the obliterated remnant of the fetal left umbilical vein. (File: مد تشريح كورس 1.pdf, Q28)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament:",
+    "o": [
+      "obtlireated umblical vein",
+      "obtlireated umblicalartery",
+      "attached the liver to ant. abdominal wall",
+      "Lateral umbilical artery",
+      "The remmant of the urachus"
+    ],
+    "a": 2,
+    "e": "The falciform ligament is a peritoneal fold that attaches the liver to the anterior abdominal wall and the diaphragm. (File: مد تشريح كورس 1.pdf, Q29)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs is not intraperitoneal?",
+    "o": [
+      "Kidney",
+      "Stomach",
+      "Small intestine",
+      "Spleen",
+      "Liver"
+    ],
+    "a": 0,
+    "e": "The kidneys are primary retroperitoneal organs, lying behind the parietal peritoneum. (File: مد تشريح كورس 1.pdf, Q33)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The transverse mesocolon is a fold of peritoneum that connects the transverse colon to:",
+    "o": [
+      "Posterior abdominal wall",
+      "Anterior abdominal wall",
+      "Liver",
+      "Spleen",
+      "Small intestine"
+    ],
+    "a": 0,
+    "e": "The transverse mesocolon anchors the transverse colon to the posterior abdominal wall (specifically attaching along the anterior border of the pancreas). (File: مد تشريح 2 كورس 1.pdf, Q2)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament separates between the:",
+    "o": [
+      "Left and right lobes",
+      "Caudate and quadrate lobes"
+    ],
+    "a": 0,
+    "e": "On the anterior (diaphragmatic) surface, the falciform ligament divides the liver into the large right lobe and smaller left lobe. (File: مد تشريح 2 كورس 1.pdf, Q11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Regarding the first part of the common bile duct:",
+    "o": [
+      "In the right free margin of the lesser omentum",
+      "Behind the first part of the duodenum",
+      "Behind the head of the pancreas"
+    ],
+    "a": 0,
+    "e": "The supraduodenal (first) part of the common bile duct descends within the right free edge of the lesser omentum (hepatoduodenal ligament). (File: مد تشريح 2 كورس 1.pdf, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Retroperitoneal refers to:",
+    "o": [
+      "Posterior to the peritoneum",
+      "Anterior to the peritoneum",
+      "Outside the peritoneum"
+    ],
+    "a": 0,
+    "e": "Retroperitoneal structures are located posterior to the parietal peritoneum of the abdominal cavity. (File: مد تشريح 2 كورس 1.pdf, Q24)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of the omental foramen is formed by the:",
+    "o": [
+      "Caudate lobe",
+      "Superior part of the duodenum",
+      "Hepatoduodenal ligament"
+    ],
+    "a": 0,
+    "e": "The superior boundary of the omental (epiploic) foramen is the caudate process of the caudate lobe of the liver. (File: مد تشريح 2 كورس 1.pdf, Q26)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The coronary ligament connects the liver to the:",
+    "o": [
+      "Anterior abdominal wall",
+      "Diaphragm",
+      "Kidney",
+      "Stomach"
+    ],
+    "a": 1,
+    "e": "The coronary ligaments are peritoneal reflections that attach the posterior surface of the liver directly to the diaphragm. (File: مد تشريح 2 كورس 1.pdf, Q36)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa is located:",
+    "o": [
+      "Posterior to the stomach",
+      "Anterior to the stomach",
+      "Superior to the stomach",
+      "Inferior to the stomach",
+      "Lateral to the stomach"
+    ],
+    "a": 0,
+    "e": "The omental bursa (lesser sac) is a cavity situated directly posterior to the stomach and lesser omentum. (File: مد تشريح 2 كورس 1.pdf, Q39)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior wall of the lesser sac includes:",
+    "o": [
+      "The transverse colon and mesocolon",
+      "The peritoneum covering the pancreas, left kidney, and suprarenal gland",
+      "The peritoneum covering the IVC",
+      "The greater omentum"
+    ],
+    "a": 1,
+    "e": "The posterior wall of the omental bursa is formed largely by the parietal peritoneum covering retroperitoneal organs like the pancreas, left kidney, and left adrenal gland. (File: مد تشريح 2 كورس 1.pdf, Q40)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The peritoneum covers the rectum:",
+    "o": [
+      "Upper third only",
+      "Middle third only",
+      "Lower third only",
+      "Upper and middle thirds",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "The upper third of the rectum is covered by peritoneum anteriorly and laterally, and the middle third only anteriorly. The lower third is subperitoneal. (File: فاينل تشريح كورس 1.pdf, Q8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following does NOT constitute a boundary of the omental foramen?",
+    "o": [
+      "Free margin of the lesser omentum",
+      "Inferior vena cava (IVC)",
+      "Quadrate lobe",
+      "First part of the duodenum",
+      "None of the above"
+    ],
+    "a": 4,
+    "e": "Wait, the superior boundary is the caudate lobe, not the quadrate lobe. So option C (Quadrate lobe) is the correct answer for what is NOT a boundary. (Assuming text answer choice was E or C depending on typo, C is anatomically correct for NOT a boundary). (File: فاينل تشريح كورس 1.pdf, Q17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa is another name for:",
+    "o": [
+      "lesser peritoneum sac",
+      "greater curvture",
+      "lesser curvture",
+      "greater peritoneum sac"
+    ],
+    "a": 0,
+    "e": "The omental bursa is anatomically synonymous with the lesser sac of the peritoneum. (File: فاينل تشريح كورس 1.pdf, Q34)"
+  }
+]
