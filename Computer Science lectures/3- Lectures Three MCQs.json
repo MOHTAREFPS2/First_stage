@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following is considered an internal factor that can cause common computer errors?",
+    "o": [
+      "Power outages",
+      "Malware or system corruption",
+      "Physical cable damage",
+      "Poor room ventilation"
+    ],
+    "a": 1,
+    "e": "According to the lecture, internal factors include malware or system corruption, whereas power outages are external factors[span_0](start_span)[span_0](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is considered an external factor leading to computer errors?",
+    "o": [
+      "System corruption",
+      "Malware infection",
+      "Power outages",
+      "Outdated software drivers"
+    ],
+    "a": 2,
+    "e": "Power outages and hardware malfunctions are classified as external factors causing computer errors[span_1](start_span)[span_1](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical first step in the general computer troubleshooting process?",
+    "o": [
+      "Replacing the motherboard",
+      "Implementing feasible solutions",
+      "Identifying the symptoms and understanding the problem",
+      "Formatting the hard drive"
+    ],
+    "a": 2,
+    "e": "Troubleshooting typically begins with identifying the symptoms and understanding the problem, followed by analyzing causes and implementing solutions[span_2](start_span)[span_2](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT a primary goal or benefit of computer troubleshooting?",
+    "o": [
+      "Minimizing system downtime",
+      "Enhancing users' technical skills",
+      "Increasing maintenance costs",
+      "Improving data security"
+    ],
+    "a": 2,
+    "e": "Troubleshooting aims to reduce maintenance costs, minimize downtime, improve data security, and enhance technical skills[span_3](start_span)[span_3](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are hardware problems primarily defined in computer troubleshooting?",
+    "o": [
+      "Errors in programming syntax",
+      "Physical malfunctions in computer components",
+      "Incompatibility between applications and the OS",
+      "Corrupted network protocols"
+    ],
+    "a": 1,
+    "e": "Hardware problems relate directly to physical malfunctions in computer components[span_4](start_span)[span_4](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the main symptoms of a 'Dead Computer' (Computer Not Working)?",
+    "o": [
+      "Loud fan noise and slow performance",
+      "Flickering screen and blurry image",
+      "Unresponsive when turned on or no power indicators",
+      "Unwanted pop-up ads appearing"
+    ],
+    "a": 2,
+    "e": "A dead computer shows no power indicators and remains completely unresponsive when turned on[span_5](start_span)[span_5](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "If a computer is completely unresponsive to power and checking the power cable and outlet does not fix it, which component should be checked next?",
+    "o": [
+      "Graphics card",
+      "Power Supply Unit (PSU)",
+      "Hard Disk Drive (HDD)",
+      "Sound card"
+    ],
+    "a": 1,
+    "e": "If power cable and outlet checks fail to resolve a dead computer, the Power Supply Unit (PSU) should be checked[span_6](start_span)[span_6](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Sudden shutdowns, slow performance, and loud fan noises are classic symptoms of which hardware issue?",
+    "o": [
+      "Display issues",
+      "Mouse or keyboard issues",
+      "Computer overheating",
+      "Network disconnection"
+    ],
+    "a": 2,
+    "e": "Sudden shutdown, slow performance, and loud fan noise are the primary symptoms of computer overheating[span_7](start_span)[span_7](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which material on the processor may need to be replaced to resolve severe computer overheating?",
+    "o": [
+      "NAND flash memory",
+      "Thermal paste",
+      "Actuator arm",
+      "BIOS battery"
+    ],
+    "a": 1,
+    "e": "Replacing the thermal paste on the processor is a key solution for fixing computer overheating[span_8](start_span)[span_8](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a symptom of computer display issues?",
+    "o": [
+      "Inability to save files",
+      "Loud clicking noises from the case",
+      "Black screen, flickering screen, or blurry image",
+      "Deleted personal files"
+    ],
+    "a": 2,
+    "e": "Display issues manifest as a black screen, flickering screen, or blurry image[span_9](start_span)[span_9](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hardware component should be checked or replaced if display issues persist after verifying the monitor and cables?",
+    "o": [
+      "Graphics card",
+      "Power Supply Unit",
+      "Network interface card",
+      "CPU cooling fan"
+    ],
+    "a": 0,
+    "e": "Checking graphics card settings or replacing a faulty graphics card is a direct solution for display issues[span_10](start_span)[span_10](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture diagrams, which of the following is a potential cause for a laptop screen not working?",
+    "o": [
+      "Full hard drive cache",
+      "Faulty backlight or inverter",
+      "Outdated antivirus software",
+      "Corrupted mouse driver"
+    ],
+    "a": 1,
+    "e": "A faulty backlight or inverter, along with faulty display cables, RAM/motherboard issues, and driver problems, can cause a laptop screen to fail[span_11](start_span)[span_11](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the common symptoms of storage issues (Hard Drive/SSD issues)?",
+    "o": [
+      "Flickering screen and blurry text",
+      "Slow performance, inability to save files, or abnormal noises",
+      "Unresponsive keyboard and mouse",
+      "No internet connection"
+    ],
+    "a": 1,
+    "e": "Storage issues cause slow computer performance, an inability to save files, or abnormal noises[span_12](start_span)[span_12](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which built-in command-line tool is recommended for checking a hard drive for storage issues?",
+    "o": [
+      "ipconfig",
+      "ping",
+      "CHKDSK",
+      "tracert"
+    ],
+    "a": 2,
+    "e": "The CHKDSK tool is used to check the hard drive for errors when diagnosing storage issues[span_13](start_span)[span_13](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Based on the storage architecture diagram, which component is found in a 3.5-inch HDD but NOT in a 2.5-inch SSD?",
+    "o": [
+      "NAND Flash Memory",
+      "Controller",
+      "Platters and Spindle",
+      "Cache"
+    ],
+    "a": 2,
+    "e": "Mechanical components like platters, spindle, R/W head, and actuator arm are parts of an HDD, whereas SSDs use NAND Flash Memory, cache, and a controller[span_14](start_span)[span_14](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Based on the storage architecture diagram, which component is used for primary data storage inside a 2.5-inch SSD?",
+    "o": [
+      "Magnetic Platters",
+      "NAND Flash Memory",
+      "Actuator Axis",
+      "Read/Write Head"
+    ],
+    "a": 1,
+    "e": "An SSD utilizes NAND Flash Memory, a controller, and cache instead of moving mechanical parts[span_15](start_span)[span_15](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What should you check first if a wireless mouse or keyboard becomes unresponsive?",
+    "o": [
+      "The thermal paste on the CPU",
+      "The USB port connection or the device's batteries",
+      "The graphics card settings",
+      "The router settings"
+    ],
+    "a": 1,
+    "e": "For unresponsive mice or keyboards, you should check the USB port connection or batteries (for wireless devices) and try reinstalling drivers[span_16](start_span)[span_16](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Software problems primarily relate to malfunctions in which two areas?",
+    "o": [
+      "Power cables and electrical outlets",
+      "Operating systems or applications",
+      "Fans and heat sinks",
+      "Platters and actuators"
+    ],
+    "a": 1,
+    "e": "Software issues are defined as malfunctions in operating systems or applications[span_17](start_span)[span_17](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two hardware resources must be sufficient to prevent the system from freezing when running applications?",
+    "o": [
+      "PSU and Monitor",
+      "RAM and CPU",
+      "Keyboard and Mouse",
+      "Router and Modem"
+    ],
+    "a": 1,
+    "e": "Ensuring that device resources, specifically RAM and CPU, are sufficient is a key solution to prevent system freezes[span_18](start_span)[span_18](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "When error messages appear while running a specific program, which of the following is an appropriate solution?",
+    "o": [
+      "Replace the power supply unit",
+      "Clean the computer vents",
+      "Reinstall the program and check OS compatibility",
+      "Run the ipconfig /renew command"
+    ],
+    "a": 2,
+    "e": "Software errors are resolved by reinstalling the program, checking its compatibility with the operating system, and installing software updates[span_19](start_span)[span_19](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the 'Types of Errors' diagram in the lecture, what are the three main classifications of software/programming errors?",
+    "o": [
+      "Hardware, Network, and Power Errors",
+      "Syntax, Logical, and Runtime Errors",
+      "Virus, Worm, and Bot Errors",
+      "HDD, SSD, and RAM Errors"
+    ],
+    "a": 1,
+    "e": "The diagram classifies errors into Syntax Errors, Logical Errors, and Runtime Errors[span_20](start_span)[span_20](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Device slowdown, the appearance of unwanted ads, and sudden deletion of files are primary symptoms of what issue?",
+    "o": [
+      "CPU Overheating",
+      "Display cable disconnection",
+      "Viruses and Malware",
+      "Faulty keyboard drivers"
+    ],
+    "a": 2,
+    "e": "Viruses and malware cause the device to slow down, display unwanted ads, or delete files[span_21](start_span)[span_21](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT listed as a type of malicious threat/issue in the malware diagram?",
+    "o": [
+      "Ransomware",
+      "Worms",
+      "BIOS",
+      "Bots"
+    ],
+    "a": 2,
+    "e": "The diagram illustrates Worms, Virus, Ransomware, Bots, and Spam as security/malware threats[span_22](start_span)[span_22](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which utility tool is specifically recommended in the text to clean up temporary files and fix slow software performance?",
+    "o": [
+      "Task Manager",
+      "Disk Cleanup",
+      "CHKDSK",
+      "Ping"
+    ],
+    "a": 1,
+    "e": "Disk Cleanup is used to clean up temporary files to resolve slow performance[span_23](start_span)[span_23](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following actions helps resolve slow file opening and slow application launching?",
+    "o": [
+      "Opening more background programs",
+      "Closing unnecessary background programs and uninstalling unused programs",
+      "Replacing the monitor cable",
+      "Changing the Wi-Fi password"
+    ],
+    "a": 1,
+    "e": "Slow performance is addressed by closing unnecessary background programs, uninstalling unused programs, and cleaning temporary files[span_24](start_span)[span_24](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which command prompt instruction is used to reset network settings when troubleshooting internet problems?",
+    "o": [
+      "chkdsk /f",
+      "ipconfig /renew",
+      "format c:",
+      "dir /w"
+    ],
+    "a": 1,
+    "e": "The command 'ipconfig /renew' is run in the command prompt to reset network settings[span_25](start_span)[span_25](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the Wi-Fi troubleshooting diagram, which of the following is a common cause of intermittent Wi-Fi disruptions?",
+    "o": [
+      "Corrupted thermal paste",
+      "Overheating routers and network overload",
+      "Faulty monitor inverter",
+      "Fragmented hard drive platters"
+    ],
+    "a": 1,
+    "e": "Causes of Wi-Fi disruptions include overheating routers, network overload, ISP service interruptions, and connecting to the wrong Wi-Fi network[span_26](start_span)[span_26](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How can you solve an intermittent Wi-Fi connection caused by router issues, according to the lecture infographic?",
+    "o": [
+      "Provide adequate ventilation for the router and update/reset router software",
+      "Reinstall the graphics driver",
+      "Run Disk Cleanup on the router",
+      "Replace the computer's CMOS battery"
+    ],
+    "a": 0,
+    "e": "Solutions for intermittent Wi-Fi include providing adequate ventilation for the router, balancing network load, updating/resetting router software, or changing your ISP[span_27](start_span)[span_27](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is listed as a best practice to avoid computer problems?",
+    "o": [
+      "Install software from any available website",
+      "Never update drivers once installed",
+      "Ensure you only install software from trusted sources",
+      "Keep the computer in an enclosed, unventilated cabinet"
+    ],
+    "a": 2,
+    "e": "Best practices include installing software only from trusted sources, regular updates, using reliable antivirus, regular backups, and periodic physical cleaning[span_28](start_span)[span_28](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is it recommended to clean computer components periodically?",
+    "o": [
+      "To delete temporary software files",
+      "To prevent dust buildup",
+      "To update the operating system automatically",
+      "To increase internet browsing speed"
+    ],
+    "a": 1,
+    "e": "Periodic physical cleaning of computer components prevents dust buildup, which otherwise leads to overheating[span_29](start_span)[span_29](end_span)[span_30](start_span)[span_30](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which networking tools are specifically mentioned in Section 3.2 for diagnosing issues?",
+    "o": [
+      "CHKDSK and Disk Cleanup",
+      "ping and tracert",
+      "BIOS and CMOS",
+      "Word and Excel"
+    ],
+    "a": 1,
+    "e": "Section 3.2 highlights Task Manager, networking tools like 'ping' and 'tracert', and system diagnostic software as key diagnostic tools[span_31](start_span)[span_31](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the 'Initial Understanding of the Problem' phase, why should you ask the user about recent system changes?",
+    "o": [
+      "To charge them extra maintenance fees",
+      "Because recent software updates, hardware installations, or setting modifications are often the cause of the problem",
+      "To test the user's programming knowledge",
+      "Because system changes automatically delete all backups"
+    ],
+    "a": 1,
+    "e": "Recent system changes like software updates, hardware installations, or settings modifications are frequently the root cause of new technical problems[span_32](start_span)[span_32](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What helps narrow down the scope of a problem during the initial understanding phase?",
+    "o": [
+      "Checking if the problem is related to a specific device or program",
+      "Immediately formatting the operating system",
+      "Replacing all peripheral cables at once",
+      "Turning off the antivirus software"
+    ],
+    "a": 0,
+    "e": "Checking whether the issue is tied to a specific device or program helps narrow down the scope of the problem[span_33](start_span)[span_33](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In Section 3.2 (Troubleshooting Steps), what is the very first physical action to take?",
+    "o": [
+      "Reinstall the operating system",
+      "Check the basic connections and ensure all cables and peripherals are functioning",
+      "Replace the RAM modules",
+      "Open the Power Supply Unit"
+    ],
+    "a": 1,
+    "e": "Troubleshooting steps begin with checking basic connections, ensuring cables are properly connected, and verifying that peripherals work[span_34](start_span)[span_34](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is restarting the device recommended early in the troubleshooting steps?",
+    "o": [
+      "It permanently repairs broken hardware",
+      "It cleans dust from the cooling fans",
+      "It can sometimes resolve temporary errors",
+      "It upgrades the CPU speed"
+    ],
+    "a": 2,
+    "e": "Restarting the device is a simple fix that can often resolve temporary software or system errors[span_35](start_span)[span_35](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What should a troubleshooter do when error messages appear on the screen?",
+    "o": [
+      "Ignore them and turn off the monitor",
+      "Examine them and note their codes for online research to find explanations and solutions",
+      "Immediately replace the hard drive",
+      "Uninstall the web browser"
+    ],
+    "a": 1,
+    "e": "Error messages and their codes should be noted and researched online to find accurate explanations and possible solutions[span_36](start_span)[span_36](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Under 'Identifying the Problem', what are the three main categories used to isolate and determine the source of an issue?",
+    "o": [
+      "Input, Output, and Storage",
+      "Hardware-related, Software-related, and Network-related",
+      "Syntax, Logical, and Runtime",
+      "Desktop, Laptop, and Tablet"
+    ],
+    "a": 1,
+    "e": "To identify the problem, it is isolated and categorized as hardware-related, software-related, or network-related[span_37](start_span)[span_37](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the 'process of elimination' work in a systematic troubleshooting approach?",
+    "o": [
+      "Deleting all user files to free up space",
+      "Removing or disabling suspicious items one by one to determine their impact and pinpoint the exact source",
+      "Replacing all hardware components simultaneously",
+      "Uninstalling all drivers at the same time"
+    ],
+    "a": 1,
+    "e": "The process of elimination involves removing or disabling suspicious items one by one to observe the effect and pinpoint the exact cause[span_38](start_span)[span_38](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the 7-step 'Step-by-step Troubleshooting process' diagram, what is Step 1?",
+    "o": [
+      "Apply the chosen solution",
+      "Collect relevant information",
+      "Document the entire process",
+      "Evaluate the outcome"
+    ],
+    "a": 1,
+    "e": "Step 1 in the diagram is 'Collect relevant information[span_39](start_span)'[span_39](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the 7-step troubleshooting diagram, what step immediately follows 'Clearly define the problem' (Step 2)?",
+    "o": [
+      "Identify the most likely cause (Step 3)",
+      "Document the entire Troubleshooting process (Step 7)",
+      "Apply the chosen solution (Step 5)",
+      "Evaluate the outcome (Step 6)"
+    ],
+    "a": 0,
+    "e": "Step 2 is 'Clearly define the problem', which is immediately followed by Step 3: 'Identify the most likely cause[span_40](start_span)'[span_40](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Step 4 in the 7-step troubleshooting process diagram?",
+    "o": [
+      "Collect relevant information",
+      "Develop an action plan and test potential solutions",
+      "Clearly define the problem",
+      "Document the entire process"
+    ],
+    "a": 1,
+    "e": "Step 4 in the diagram is 'Develop an action plan and test potential solutions[span_41](start_span)'[span_41](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the 7-step troubleshooting diagram, what must be done in Step 6 right after 'Apply the chosen solution' (Step 5)?",
+    "o": [
+      "Collect relevant information",
+      "Identify the most likely cause",
+      "Evaluate the outcome",
+      "Clearly define the problem"
+    ],
+    "a": 2,
+    "e": "After applying the chosen solution in Step 5, Step 6 is to 'Evaluate the outcome[span_42](start_span)'[span_42](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the final step (Step 7) in the 'Step-by-step Troubleshooting process' diagram?",
+    "o": [
+      "Restart the router",
+      "Document the entire Troubleshooting process",
+      "Develop an action plan",
+      "Apply the chosen solution"
+    ],
+    "a": 1,
+    "e": "Step 7, the final step in the diagram, is to 'Document the entire Troubleshooting process[span_43](start_span)'[span_43](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the best practices at the end of the lecture, why is 'Documentation' of troubleshooting steps important?",
+    "o": [
+      "To increase the size of hard drive backups",
+      "To ensure that problems do not recur",
+      "To slow down background applications",
+      "To test the keyboard keys"
+    ],
+    "a": 1,
+    "e": "Documenting the troubleshooting steps taken helps ensure that the same problems do not recur[span_44](start_span)[span_44](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "When should you back up your data according to the troubleshooting best practices on page 8?",
+    "o": [
+      "Only after the hard drive fails completely",
+      "Before working on the system",
+      "Only when buying a new monitor",
+      "Once every ten years"
+    ],
+    "a": 1,
+    "e": "Under Regular Backups, the text emphasizes making sure to back up your data before working on the system[span_45](start_span)[span_45](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the backup strategy diagram on page 9, why should you rotate between two external hard drives (#1 and #2) and bring one off-site?",
+    "o": [
+      "To keep the hard drives cool",
+      "To protect backups in a separate physical location (like an office or family home) in case of local disaster",
+      "Because hard drives only work in different locations",
+      "To improve Wi-Fi signal strength"
+    ],
+    "a": 1,
+    "e": "Rotating drives #1 and #2 and keeping one off-site (e.g., at an office or family member's house) ensures your data remains safe if something happens to your primary location[span_46](start_span)[span_46](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the 'Common Error Messages' diagram (page 2), what does the '404' error code mean?",
+    "o": [
+      "Access Denied",
+      "Insufficient Disk Space",
+      "Page Not Found",
+      "Invalid Username or Password"
+    ],
+    "a": 2,
+    "e": "In the Arabic diagram on page 2, error 1 is '404 - لم يتم العثور على الصفحة' which translates to '404 - Page Not Found[span_47](start_span)'[span_47](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is included in the 'Common Error Messages' infographic on page 2?",
+    "o": [
+      "CPU Fan Error",
+      "Connection Timed Out and Insufficient Disk Space",
+      "Thermal Paste Depleted",
+      "CMOS Checksum Bad"
+    ],
+    "a": 1,
+    "e": "The infographic lists 6 common errors: 404 Page Not Found, Connection Timed Out (انتهت مهلة الاتصال), Invalid Username/Password, Insufficient Disk Space (مساحة القرص غير كافية), File Not Found, and Access Denied[span_48](start_span)[span_48](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "If a user cannot save any new files and hears abnormal clicking noises from their desktop case, how should this problem be categorized?",
+    "o": [
+      "Network-related issue",
+      "Hardware-related storage issue",
+      "Software compatibility error",
+      "Display driver issue"
+    ],
+    "a": 1,
+    "e": "Inability to save files accompanied by abnormal physical noises is a hardware-related storage issue (Hard Drive malfunction)[span_49](start_span)[span_49](end_span)[span_50](start_span)[span_50](end_span)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which Windows utility is specifically mentioned in Section 3.2 for monitoring running applications and diagnosing system issues?",
+    "o": [
+      "Task Manager",
+      "Paint",
+      "Notepad",
+      "Calculator"
+    ],
+    "a": 0,
+    "e": "Task Manager is explicitly mentioned in Section 3.2 alongside ping, tracert, and system diagnostic software as a right tool for diagnosing issues[span_51](start_span)[span_51](end_span)."
+  }
+]
