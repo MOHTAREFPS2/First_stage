@@ -1,0 +1,1694 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The liver is:",
+    "o": [
+      "The largest single mass of lymphoid tissue",
+      "A purely exocrine organ",
+      "Located only in the left hypochondrium",
+      "The largest gland in the body"
+    ],
+    "a": 3,
+    "e": "The liver is the largest gland in the body and has a wide variety of functions."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the adult, the liver weighs about:",
+    "o": [
+      "1/20 of body weight",
+      "1/100 of body weight",
+      "1/50 of body weight",
+      "1/10 of body weight"
+    ],
+    "a": 2,
+    "e": "The liver weighs 1/50 of body weight in the adult and 1/20 in the infant."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the infant, the liver weighs about:",
+    "o": [
+      "1/50 of body weight",
+      "1/100 of body weight",
+      "1/200 of body weight",
+      "1/20 of body weight"
+    ],
+    "a": 3,
+    "e": "In the infant the liver weighs 1/20 of body weight, relatively much larger than in the adult."
+  },
+  {
+    "t": "MCQ",
+    "q": "As an endocrine organ, the liver secretes:",
+    "o": [
+      "Albumin, prothrombin and fibrinogen",
+      "Insulin and glucagon",
+      "Bile and bile salts",
+      "Thyroxine"
+    ],
+    "a": 0,
+    "e": "The liver is exocrine (bile) and endocrine (albumin, prothrombin and fibrinogen)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Functions of the liver include all of the following EXCEPT:",
+    "o": [
+      "Secretion of bile and bile salts",
+      "Secretion of insulin",
+      "Detoxication",
+      "Storage of glycogen and vitamins"
+    ],
+    "a": 1,
+    "e": "Liver functions: secretion of bile and bile salts; metabolism of carbohydrate, fat and protein; formation of heparin and anticoagulant substances; detoxication; storage of glycogen and vitamins; and activation of vitamin D. Insulin comes from the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "Among its many functions, the liver performs the:",
+    "o": [
+      "Production of insulin",
+      "Activation of vitamin D",
+      "Filtration of urine",
+      "Production of red blood cells in adults"
+    ],
+    "a": 1,
+    "e": "The liver activates vitamin D, stores glycogen and vitamins, forms heparin and anticoagulants, and detoxifies."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver is an exocrine gland because it:",
+    "o": [
+      "Secretes albumin",
+      "Secretes bile",
+      "Produces heparin",
+      "Stores glycogen"
+    ],
+    "a": 1,
+    "e": "Its exocrine product is bile; its endocrine products include albumin, prothrombin and fibrinogen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The greater part of the liver is situated under cover of the:",
+    "o": [
+      "Left costal margin",
+      "Right costal margin",
+      "Xiphoid process",
+      "Pelvic brim"
+    ],
+    "a": 1,
+    "e": "The greater part of the liver lies under cover of the right costal margin; the diaphragm separates it from the pleura, lungs, pericardium and heart."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver occupies the:",
+    "o": [
+      "Right iliac fossa",
+      "Epigastrium only",
+      "Umbilical region only",
+      "Right hypochondrium and epigastrium, extending to the left hypochondrium"
+    ],
+    "a": 3,
+    "e": "It occupies the right hypochondrium and epigastrium and extends to the left hypochondrium."
+  },
+  {
+    "t": "MCQ",
+    "q": "The diaphragm separates the liver from the:",
+    "o": [
+      "Stomach and spleen",
+      "Pleura, lungs, pericardium and heart",
+      "Right kidney and colon",
+      "Duodenum"
+    ],
+    "a": 1,
+    "e": "The diaphragm separates the liver from the pleura, lungs, pericardium and heart."
+  },
+  {
+    "t": "MCQ",
+    "q": "The postero-inferior surface of the liver is called the:",
+    "o": [
+      "Diaphragmatic surface",
+      "Superior surface",
+      "Anterior surface",
+      "Visceral surface"
+    ],
+    "a": 3,
+    "e": "The postero-inferior surface is the visceral surface; the superior surface is the diaphragmatic surface."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior surface of the liver is called the:",
+    "o": [
+      "Visceral surface",
+      "Diaphragmatic surface",
+      "Inferior surface",
+      "Posterior surface"
+    ],
+    "a": 1,
+    "e": "The superior surface is the diaphragmatic surface, related to the diaphragm, pleura and lung, pericardium and heart."
+  },
+  {
+    "t": "MCQ",
+    "q": "The visceral (postero-inferior) surface of the liver is related to all of the following EXCEPT the:",
+    "o": [
+      "Inferior vena cava",
+      "Esophagus and stomach",
+      "Spleen",
+      "Right kidney and right suprarenal gland"
+    ],
+    "a": 2,
+    "e": "The visceral surface is related to the IVC, esophagus, stomach, duodenum, right colic flexure, right kidney, right suprarenal gland and gallbladder, and shows the porta hepatis and the fissure for the ligamentum venosum and lesser omentum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The porta hepatis transmits the:",
+    "o": [
+      "Hepatic veins only",
+      "Cystic artery only",
+      "Bile duct, hepatic artery and portal vein",
+      "Esophagus"
+    ],
+    "a": 2,
+    "e": "The transverse fissure (porta hepatis) contains the bile ducts, portal vein and hepatic arteries."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior surface of the liver is related to:",
+    "o": [
+      "The diaphragm, pleura and lung, and pericardium and heart",
+      "The transverse colon",
+      "The duodenum",
+      "The right kidney"
+    ],
+    "a": 0,
+    "e": "The superior (diaphragmatic) surface is related to the diaphragm, pleura and lung, and pericardium and heart."
+  },
+  {
+    "t": "MCQ",
+    "q": "Anterior relations of the liver include all of the following EXCEPT the:",
+    "o": [
+      "Diaphragm",
+      "Right and left pleura and lung",
+      "Left kidney",
+      "Costal cartilage and xiphoid process"
+    ],
+    "a": 2,
+    "e": "Anteriorly the liver is related to the diaphragm, right and left pleura and lung, costal cartilage, xiphoid process and anterior abdominal wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "Posterior relations of the liver include all of the following EXCEPT the:",
+    "o": [
+      "Right kidney",
+      "Inferior vena cava",
+      "Spleen",
+      "Esophagus"
+    ],
+    "a": 2,
+    "e": "Posteriorly the liver is related to the diaphragm, right kidney, suprarenal gland, transverse colon (hepatic flexure), duodenum, gallbladder, IVC, esophagus and fundus of stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "On the superior surface of the liver, the caudate lobe:",
+    "o": [
+      "Lies inside the porta hepatis",
+      "Is part of the left lobe",
+      "Is the same as the quadrate lobe",
+      "Wraps more or less around the groove of the inferior vena cava"
+    ],
+    "a": 3,
+    "e": "The caudate lobe more or less wraps around the groove of the inferior vena cava, where the hepatic veins also run."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fissure for the ligamentum venosum and the lesser omentum are found on the:",
+    "o": [
+      "Superior surface",
+      "Visceral (postero-inferior) surface of the liver",
+      "Anterior surface",
+      "Right lateral surface"
+    ],
+    "a": 1,
+    "e": "The fissure for the ligamentum venosum with the attached lesser omentum lies on the postero-inferior (visceral) surface, together with the ligamentum teres."
+  },
+  {
+    "t": "MCQ",
+    "q": "Anatomically, the liver is divided into how many lobes?",
+    "o": [
+      "Two",
+      "Four",
+      "Three",
+      "Eight"
+    ],
+    "a": 1,
+    "e": "The four anatomical lobes are: right, left, quadrate and caudate."
+  },
+  {
+    "t": "MCQ",
+    "q": "The four lobes of the liver are separated by:",
+    "o": [
+      "The falciform ligament only",
+      "The right sagittal fossa, the left sagittal fissure and the transverse fissure (porta hepatis)",
+      "The coronary ligament",
+      "The hepatic veins"
+    ],
+    "a": 1,
+    "e": "The right sagittal fossa (groove for IVC and gallbladder), the left sagittal fissure (ligamentum venosum and round ligament) and the transverse fissure (porta hepatis) separate the four lobes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right sagittal fossa of the liver contains:",
+    "o": [
+      "The ligamentum teres and ligamentum venosum",
+      "The groove for the inferior vena cava and the gallbladder",
+      "The bile ducts only",
+      "The portal vein only"
+    ],
+    "a": 1,
+    "e": "The right sagittal fossa contains the groove for the inferior vena cava and the gallbladder."
+  },
+  {
+    "t": "MCQ",
+    "q": "The left sagittal fissure of the liver contains:",
+    "o": [
+      "The gallbladder",
+      "The inferior vena cava",
+      "The caudate lobe",
+      "The ligamentum venosum and the round ligament of the liver"
+    ],
+    "a": 3,
+    "e": "The left sagittal fissure contains the ligamentum venosum and the round ligament (ligamentum teres) of the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "The largest lobe of the liver is the:",
+    "o": [
+      "Left lobe",
+      "Right lobe",
+      "Quadrate lobe",
+      "Caudate lobe"
+    ],
+    "a": 1,
+    "e": "The right lobe is the largest, occupies the right hypochondrium, and is divided into anterior and posterior sections by the right hepatic vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right lobe of the liver is divided into anterior and posterior sections by the:",
+    "o": [
+      "Left hepatic vein",
+      "Portal vein",
+      "Falciform ligament",
+      "Right hepatic vein"
+    ],
+    "a": 3,
+    "e": "The right hepatic vein divides the right lobe into anterior and posterior sections."
+  },
+  {
+    "t": "MCQ",
+    "q": "Riedel's lobe:",
+    "o": [
+      "Is a true accessory lobe",
+      "Is part of the left lobe",
+      "Is a congenital cyst of the liver",
+      "Is a tongue-like inferior projection of the right lobe, not considered a true accessory lobe"
+    ],
+    "a": 3,
+    "e": "Riedel's lobe is a tongue-like inferior projection of the right lobe of the liver beyond the level of the most inferior costal cartilage; it may extend as far caudally as the iliac crest and is an anatomical variant of the right lobe."
+  },
+  {
+    "t": "MCQ",
+    "q": "The left lobe of the liver:",
+    "o": [
+      "Is the largest lobe",
+      "Occupies the right hypochondrium",
+      "Has no subdivisions",
+      "Lies in the epigastric and left hypochondriac regions and is divided into lateral and medial segments by the left hepatic vein"
+    ],
+    "a": 3,
+    "e": "The left lobe is varied in size, lies in the epigastric and left hypochondriac regions, and is divided into lateral and medial segments by the left hepatic vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right and left lobes of the liver are separated by the:",
+    "o": [
+      "Coronary ligament",
+      "Porta hepatis",
+      "Right triangular ligament",
+      "Falciform ligament, ligamentum venosum and ligamentum teres"
+    ],
+    "a": 3,
+    "e": "The anatomical right and left lobes are separated by the falciform ligament, the ligamentum venosum and the ligamentum teres."
+  },
+  {
+    "t": "MCQ",
+    "q": "The caudate lobe presents two processes named:",
+    "o": [
+      "The uncinate and coronal processes",
+      "The xiphoid and pubic processes",
+      "The a-process and b-process",
+      "The caudate process and the papillary process"
+    ],
+    "a": 3,
+    "e": "The caudate lobe, present on the posterior surface from the right lobe, has two processes: the caudate process and the papillary process."
+  },
+  {
+    "t": "MCQ",
+    "q": "The caudate lobe is related inferiorly to the:",
+    "o": [
+      "Fossa for the gallbladder",
+      "Anterior margin of the liver",
+      "Left lobe",
+      "Porta hepatis"
+    ],
+    "a": 3,
+    "e": "The caudate lobe is related inferiorly to the porta hepatis, on the right to the fossa for the inferior vena cava, and on the left to the fossa for the ligamentum venosum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The quadrate lobe:",
+    "o": [
+      "Is part of the left lobe",
+      "Is present on the inferior surface from the right lobe, related superiorly to the porta hepatis, on the right to the fossa for the gallbladder and on the left to the fossa for the ligamentum teres",
+      "Lies within the porta hepatis",
+      "Lies posterior to the caudate lobe"
+    ],
+    "a": 1,
+    "e": "The quadrate lobe is on the inferior surface; anteriorly it reaches the anterior margin of the liver, superiorly the porta hepatis, on the right the fossa for the gallbladder and on the left the fossa for the ligamentum teres."
+  },
+  {
+    "t": "MCQ",
+    "q": "The porta hepatis:",
+    "o": [
+      "Lies on the superior surface",
+      "Is the groove for the IVC",
+      "Is the hilum of the liver, found on the posteroinferior surface between the caudate and quadrate lobes, with the lesser omentum attached to its margin",
+      "Is the bare area of the liver"
+    ],
+    "a": 2,
+    "e": "The porta hepatis is the hilum of the liver on the posteroinferior surface between the caudate and quadrate lobes; the lesser omentum attaches to its margin."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the porta hepatis, the portal vein lies:",
+    "o": [
+      "Anterior",
+      "Superficial to the bile duct",
+      "Posterior",
+      "Outside the liver"
+    ],
+    "a": 2,
+    "e": "In the porta hepatis, the contents from anterior to posterior are: the right and left hepatic ducts (anterior), the hepatic artery with nerves and lymphatics (middle), and the portal vein (posterior)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver is covered by peritoneum (an intraperitoneal organ) except at the:",
+    "o": [
+      "Falciform ligament",
+      "Porta hepatis only",
+      "Left lobe",
+      "Bare area"
+    ],
+    "a": 3,
+    "e": "The liver is covered by peritoneum except at the bare area, which originates from the septum transversum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The bare area of the liver originates from the:",
+    "o": [
+      "Mesentery of the stomach",
+      "Septum transversum",
+      "Neural crest",
+      "Umbilical vein"
+    ],
+    "a": 1,
+    "e": "The bare area owes its origin to the septum transversum of the embryo."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many ligaments are related to the liver as listed in the lecture?",
+    "o": [
+      "Eight",
+      "Five",
+      "Three",
+      "Ten"
+    ],
+    "a": 0,
+    "e": "The eight ligaments are: falciform, ligamentum teres hepatis, coronary, right triangular, left triangular, hepatogastric, hepatoduodenal and ligamentum venosum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament:",
+    "o": [
+      "Is a sickle-shaped double peritoneal layer extending from the anterior abdominal wall (umbilicus) to the liver",
+      "Is a single layer of peritoneum",
+      "Attaches the liver to the right kidney",
+      "Contains the inferior vena cava"
+    ],
+    "a": 0,
+    "e": "It is a double peritoneal layer of sickle shape extending from the anterior abdominal wall at the umbilicus to the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligamentum teres hepatis is the:",
+    "o": [
+      "Obliterated umbilical vein of the fetus",
+      "Remains of the ductus venosus",
+      "Remains of the vitelline duct",
+      "A branch of the portal vein"
+    ],
+    "a": 0,
+    "e": "The ligamentum teres is the obliterated umbilical vein of the fetus, lying in the free border of the falciform ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The left and right triangular ligaments of the liver are formed by:",
+    "o": [
+      "The two layers of the falciform ligament",
+      "The lesser omentum",
+      "The left and right extremities of the coronary ligament",
+      "The ligamentum teres"
+    ],
+    "a": 2,
+    "e": "The left and right triangular ligaments are formed by the left and right extremities of the coronary ligament respectively."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligamentum venosum:",
+    "o": [
+      "Is the obliterated umbilical vein",
+      "Connects the liver to the stomach",
+      "Is a fibrous band, the remains of the ductus venosus, attached to the left branch of the portal vein and ascending to the inferior vena cava",
+      "Is an artery of the liver"
+    ],
+    "a": 2,
+    "e": "It is the remains of the ductus venosus, attached to the left branch of the portal vein and ascending in a fissure on the visceral surface to be attached above to the IVC."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inferior surface of the liver is covered with peritoneum of the greater sac except at the:",
+    "o": [
+      "Bare area",
+      "Porta hepatis, the gallbladder and the ligamentum teres fissure",
+      "Falciform ligament",
+      "Coronary ligament"
+    ],
+    "a": 1,
+    "e": "The inferior surface is covered with peritoneum of the greater sac except at the porta hepatis, the gallbladder and the ligamentum teres fissure."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right lateral surface of the liver, covered by peritoneum, is related to the diaphragm, which separates it from the:",
+    "o": [
+      "Left lung",
+      "Right pleura, lung and ribs 6-11",
+      "Stomach",
+      "Left kidney"
+    ],
+    "a": 1,
+    "e": "The right lateral surface is related to the diaphragm, which separates it from the right pleura, lung and ribs 6-11."
+  },
+  {
+    "t": "MCQ",
+    "q": "A liver lobule is:",
+    "o": [
+      "A spherical structure around the portal vein",
+      "A triangular structure at the porta hepatis",
+      "A roughly hexagonal structure of hepatocytes radiating outward from a central vein",
+      "Composed of renal pyramids"
+    ],
+    "a": 2,
+    "e": "Lobules are roughly hexagonal structures consisting of hepatocytes that radiate outward from a central vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal triad, found at each of the six corners of a liver lobule, consists of:",
+    "o": [
+      "Hepatic artery, hepatic vein and bile duct",
+      "Portal arteriole, portal venule and bile duct",
+      "Central vein, sinusoid and artery",
+      "Portal vein, IVC and lymph vessel"
+    ],
+    "a": 1,
+    "e": "At each of the six corners of a lobule is a portal triad: portal arteriole, portal venule and bile duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver sinusoids:",
+    "o": [
+      "Lie only around the periphery of the lobule",
+      "Lie between the hepatocytes and are where the two blood supplies mix",
+      "Carry bile to the duodenum",
+      "Are lymph vessels"
+    ],
+    "a": 1,
+    "e": "Between the hepatocytes are the liver sinusoids, where the two blood supplies mix, conducting blood to the central vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Glisson's capsule:",
+    "o": [
+      "Invests the liver, is thick at the porta hepatis, and sends septa into the liver that subdivide the parenchyma into lobules",
+      "Covers only the bare area",
+      "Is part of the diaphragm",
+      "Is the fibrous capsule of the kidney"
+    ],
+    "a": 0,
+    "e": "The liver is surrounded by a thin capsule that is thick at the porta hepatis - Glisson's capsule - which invests the liver and sends septa subdividing the parenchyma into lobules."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anatomical right and left lobes of the liver:",
+    "o": [
+      "Represent the true functional division of the liver",
+      "Are separated by the porta hepatis",
+      "Have free anastomosis between their blood supplies",
+      "Have no morphological significance, being separated only by ligaments"
+    ],
+    "a": 3,
+    "e": "The anatomical right and left lobes (separated by falciform ligament, ligamentum venosum and ligamentum teres) have no morphological significance."
+  },
+  {
+    "t": "MCQ",
+    "q": "The true morphological and physiological division of the liver is by a line extending from the:",
+    "o": [
+      "Umbilicus to the porta hepatis",
+      "Left triangular ligament to the right triangular ligament",
+      "Fossa of the gallbladder to the fossa of the inferior vena cava",
+      "Falciform ligament to the bare area"
+    ],
+    "a": 2,
+    "e": "The true division is by a line from the fossa of the gallbladder to the fossa of the IVC; each division has its own arterial blood supply, venous drainage and biliary drainage, with no anastomosis between divisions."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture, the 3 major hepatic veins are the:",
+    "o": [
+      "Right, left and central",
+      "Right, left and middle",
+      "Superior, middle and inferior",
+      "Portal, hepatic and central"
+    ],
+    "a": 0,
+    "e": "The three major hepatic veins are the right, left and central (middle) hepatic veins, as stated in the lecture."
+  },
+  {
+    "t": "MCQ",
+    "q": "Based on the hepatic and portal venous segments, the liver is divided into how many segments?",
+    "o": [
+      "Four",
+      "Six",
+      "Eight",
+      "Twelve"
+    ],
+    "a": 2,
+    "e": "Liver segments are based on the portal and hepatic venous segments and number eight."
+  },
+  {
+    "t": "MCQ",
+    "q": "The blood vessels conveying blood to the liver are:",
+    "o": [
+      "The hepatic artery (30%) and the portal vein (70%)",
+      "The hepatic artery only",
+      "The portal vein only",
+      "The hepatic veins"
+    ],
+    "a": 0,
+    "e": "The hepatic artery brings 30% of the blood and the portal vein brings 70%."
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein brings to the liver:",
+    "o": [
+      "Oxygenated blood from the lungs",
+      "Blood from the kidneys",
+      "Venous blood rich in the products of digestion absorbed from the gastrointestinal tract",
+      "Blood from the heart"
+    ],
+    "a": 2,
+    "e": "The portal vein brings venous blood rich in products of digestion absorbed from the GIT."
+  },
+  {
+    "t": "MCQ",
+    "q": "The arterial and venous blood in the liver lobule is conducted to the central vein by the:",
+    "o": [
+      "Portal triads",
+      "Bile ducts",
+      "Hepatic veins",
+      "Liver sinusoids"
+    ],
+    "a": 3,
+    "e": "The arterial and venous blood is conducted to the central vein of each liver lobule by the liver sinusoids."
+  },
+  {
+    "t": "MCQ",
+    "q": "The central veins of the liver lobules drain into:",
+    "o": [
+      "The right and left hepatic veins, which leave the posterior surface and open directly into the IVC",
+      "The portal vein",
+      "The celiac trunk",
+      "The renal veins"
+    ],
+    "a": 0,
+    "e": "The central veins drain into the right and left hepatic veins, which leave the posterior surface of the liver and open directly into the inferior vena cava."
+  },
+  {
+    "t": "MCQ",
+    "q": "The portal vein divides into right and left terminal branches that enter the porta hepatis:",
+    "o": [
+      "In front of the arteries",
+      "Together with the bile ducts anteriorly",
+      "Behind the arteries",
+      "Outside the liver substance"
+    ],
+    "a": 2,
+    "e": "The portal vein divides into right and left terminal branches that enter the porta hepatis behind the arteries."
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatic veins:",
+    "o": [
+      "Enter the porta hepatis",
+      "Drain into the portal vein",
+      "Are always two in number",
+      "Are three or more, emerge from the posterior surface of the liver and drain into the inferior vena cava"
+    ],
+    "a": 3,
+    "e": "The hepatic veins (three or more) emerge from the posterior surface of the liver and drain into the IVC."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver produces lymph amounting to about:",
+    "o": [
+      "One third to one half of total body lymph",
+      "All of the body lymph",
+      "One tenth of body lymph",
+      "No lymph at all"
+    ],
+    "a": 0,
+    "e": "The liver produces a large amount of lymph - about one third to one half of total body lymph; it drains to nodes at the porta hepatis and then to the celiac nodes, with a few vessels from the bare area passing through the diaphragm to posterior mediastinal nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The nerve supply of the liver includes:",
+    "o": [
+      "Only sympathetic fibers",
+      "Only parasympathetic fibers",
+      "The lumbar plexus only",
+      "Sympathetic fibers from the hepatic plexus (through the celiac plexuses, T1-T12) and parasympathetic fibers from the vagus"
+    ],
+    "a": 3,
+    "e": "Sympathetic fibers travel through the hepatic plexus and celiac plexuses to the thoracic ganglion chain (T1-T12); parasympathetic fibers come from the vagus nerve, and the anterior vagal trunk gives a large hepatic branch that passes directly to the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cirrhosis of the liver:",
+    "o": [
+      "Is always a reversible condition",
+      "Is a tumor of the liver",
+      "Affects only the gallbladder",
+      "Involves loss of liver cells and formation of irreversible scarring that blocks the flow of blood through the liver"
+    ],
+    "a": 3,
+    "e": "Cirrhosis involves loss of liver cells and irreversible scarring; the scar tissue blocks the flow of blood through the liver and slows the processing of nutrients, hormones, drugs and naturally produced toxins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Common causes of cirrhosis include:",
+    "o": [
+      "Vitamin excess",
+      "Bacterial tonsillitis",
+      "Alcohol and viral hepatitis B and C",
+      "Hiatal hernia"
+    ],
+    "a": 2,
+    "e": "Alcohol and viral hepatitis B and C are common causes of cirrhosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder is situated in the:",
+    "o": [
+      "Left hypochondrium",
+      "Epigastric and right hypochondrium regions",
+      "Umbilical region",
+      "Right iliac fossa"
+    ],
+    "a": 1,
+    "e": "The gallbladder lies in the epigastric and right hypochondrium regions."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder lies at the tip of the:",
+    "o": [
+      "7th left costal cartilage",
+      "11th rib",
+      "Xiphoid process",
+      "9th right costal cartilage"
+    ],
+    "a": 3,
+    "e": "The gallbladder is situated at the tip of the 9th right costal cartilage."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder is:",
+    "o": [
+      "A yellow, solid organ",
+      "A white fibrous sac",
+      "A green, pear-shaped, hollow muscular organ",
+      "Part of the small intestine"
+    ],
+    "a": 2,
+    "e": "It is a green muscular organ, pear-shaped and hollow, lying on the inferior surface of the liver between the quadrate and right lobes, with a short mesentery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder lies:",
+    "o": [
+      "On the inferior surface of the liver between the quadrate and right lobes",
+      "On the superior surface of the liver",
+      "Behind the inferior vena cava",
+      "Inside the porta hepatis"
+    ],
+    "a": 0,
+    "e": "It lies on the inferior surface of the liver between the quadrate and right lobes and has a short mesentery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The capacity of the gallbladder is:",
+    "o": [
+      "100-150 cc",
+      "40-60 cc",
+      "10-20 cc",
+      "200 cc"
+    ],
+    "a": 1,
+    "e": "The capacity of the gallbladder is 40 to 60 cc."
+  },
+  {
+    "t": "MCQ",
+    "q": "The parts of the gallbladder are the:",
+    "o": [
+      "Head, neck and body",
+      "Fundus, head and tail",
+      "Fundus, body and neck",
+      "Body and duct only"
+    ],
+    "a": 2,
+    "e": "The gallbladder has a fundus, body and neck, with the neck directed toward the porta hepatis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fundus of the gallbladder is related anteriorly to the:",
+    "o": [
+      "Liver",
+      "Anterior abdominal wall",
+      "Duodenum",
+      "Right kidney"
+    ],
+    "a": 1,
+    "e": "Anteriorly the fundus is related to the anterior abdominal wall and postero-inferiorly to the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "The body of the gallbladder is related superiorly to the:",
+    "o": [
+      "Transverse colon",
+      "Liver",
+      "Duodenum",
+      "Stomach"
+    ],
+    "a": 1,
+    "e": "Superiorly the body is related to the liver; postero-inferiorly it is related to the transverse colon, the end of the first part of the duodenum and the beginning of the second part."
+  },
+  {
+    "t": "MCQ",
+    "q": "The postero-inferior relations of the body of the gallbladder include the:",
+    "o": [
+      "Transverse colon, the end of the first part and the beginning of the second part of the duodenum",
+      "Left kidney and spleen",
+      "Stomach and pancreas",
+      "Right lung"
+    ],
+    "a": 0,
+    "e": "Postero-inferiorly the body lies on the transverse colon, the end of the 1st part of the duodenum and the beginning of the 2nd part."
+  },
+  {
+    "t": "MCQ",
+    "q": "The neck of the gallbladder:",
+    "o": [
+      "Forms the common bile duct",
+      "Is devoid of muscle",
+      "Lies in the bare area of the liver",
+      "Forms the cystic duct"
+    ],
+    "a": 3,
+    "e": "The neck forms the cystic duct, which then joins the common hepatic duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "Hartmann's pouch:",
+    "o": [
+      "Is a pathological inflammatory pouch",
+      "Is part of the common bile duct",
+      "Lies between the body and neck of the gallbladder, is a normal variation, and may obscure the cystic duct",
+      "Lies inside the liver substance"
+    ],
+    "a": 2,
+    "e": "Hartmann's pouch lies between the body and neck; it is a normal variation that may obscure the cystic duct, and if very large the cystic duct may appear to arise from the pouch."
+  },
+  {
+    "t": "MCQ",
+    "q": "The cystic duct:",
+    "o": [
+      "Joins the main pancreatic duct",
+      "Drains directly into the duodenum",
+      "Is about 15 cm long",
+      "Joins the common hepatic duct"
+    ],
+    "a": 3,
+    "e": "The cystic duct joins the common hepatic duct to form the common bile duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the extrahepatic biliary system, the right and left hepatic ducts unite to form the:",
+    "o": [
+      "Common hepatic duct",
+      "Common bile duct",
+      "Cystic duct",
+      "Ampulla of Vater"
+    ],
+    "a": 0,
+    "e": "The right and left hepatic ducts join to form the common hepatic duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "The common hepatic duct is joined by the cystic duct to form the:",
+    "o": [
+      "Hepatic artery",
+      "Ampulla of Vater",
+      "Common bile duct",
+      "Pancreatic duct"
+    ],
+    "a": 2,
+    "e": "Common hepatic duct + cystic duct = common bile duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "The common bile duct descends in the:",
+    "o": [
+      "Greater omentum",
+      "Free edge of the lesser omentum",
+      "Transverse mesocolon",
+      "Root of the mesentery"
+    ],
+    "a": 1,
+    "e": "The common bile duct (about 4 cm in this part) descends in the free edge of the lesser omentum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The parts of the common bile duct are the:",
+    "o": [
+      "Cystic, hepatic and duodenal parts",
+      "Supraduodenal, retroduodenal and retropancreatic parts",
+      "Fundus, body and neck",
+      "Ascending, transverse and descending parts"
+    ],
+    "a": 1,
+    "e": "The bile duct has a supraduodenal part, a retroduodenal part and a retropancreatic part, and is about 3 inches long."
+  },
+  {
+    "t": "MCQ",
+    "q": "The first (supraduodenal) part of the bile duct:",
+    "o": [
+      "Lies behind the pancreas",
+      "Lies in the greater omentum",
+      "Lies in the right free margin of the lesser omentum, in front of the opening into the lesser sac, to the right of the hepatic artery and portal vein",
+      "Opens into the stomach"
+    ],
+    "a": 2,
+    "e": "The first part is located in the right free margin of the lesser omentum, in front of the epiploic opening, to the right of the hepatic artery and portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The second (retroduodenal) part of the bile duct lies:",
+    "o": [
+      "In front of the first part of the duodenum",
+      "Inside the lesser omentum",
+      "Behind the first part of the duodenum, to the right of the gastroduodenal artery",
+      "Behind the right kidney"
+    ],
+    "a": 2,
+    "e": "The second part lies behind the 1st part of the duodenum, to the right of the gastroduodenal artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The third (retropancreatic) part of the bile duct:",
+    "o": [
+      "Lies in the greater omentum",
+      "Lies on the posterior surface of the head of the pancreas, related to the IVC, gastroduodenal artery and portal vein",
+      "Is intraperitoneal",
+      "Opens into the third part of the duodenum"
+    ],
+    "a": 1,
+    "e": "The third part lies on the posterior surface of the head of the pancreas and is related to the IVC, gastroduodenal artery and portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The bile duct comes into contact with the main pancreatic duct:",
+    "o": [
+      "On the posterior surface of the head of the pancreas, and ends in the second part of the duodenum at the ampulla of Vater",
+      "At the pylorus",
+      "In the lesser omentum",
+      "At the minor duodenal papilla"
+    ],
+    "a": 0,
+    "e": "Here the bile duct comes into contact with the main pancreatic duct and ends in the half (middle) of the second part of the duodenum at the ampulla of Vater."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ampulla of Vater opens into the duodenum at the:",
+    "o": [
+      "Minor duodenal papilla",
+      "Pylorus",
+      "Third part of the duodenum",
+      "Major duodenal papilla, surrounded by the sphincter of Oddi"
+    ],
+    "a": 3,
+    "e": "The ampulla opens into the duodenum at the major duodenal papilla, surrounded by circular muscle - the sphincter of Oddi."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ampulla of Vater is formed by the union of the:",
+    "o": [
+      "Cystic duct and common hepatic duct",
+      "Common bile duct and the main pancreatic duct",
+      "Right and left hepatic ducts",
+      "Common hepatic and pancreatic veins"
+    ],
+    "a": 1,
+    "e": "The ampulla of Vater (hepaticopancreatic ampulla) is formed where the CBD and main pancreatic duct join."
+  },
+  {
+    "t": "MCQ",
+    "q": "ERCP is a technique that combines the use of:",
+    "o": [
+      "CT and MRI",
+      "Ultrasound and X-ray",
+      "Endoscopy and fluoroscopy",
+      "MRI and radiotherapy"
+    ],
+    "a": 2,
+    "e": "ERCP (endoscopic retrograde cholangiopancreatography) combines endoscopy and fluoroscopy to diagnose and treat problems of the biliary or pancreatic ductal systems; through the endoscope the physician sees inside the stomach and duodenum and injects dyes into the ducts so they can be seen on X-rays."
+  },
+  {
+    "t": "MCQ",
+    "q": "ERCP is used primarily to diagnose and treat conditions of the:",
+    "o": [
+      "Stomach only",
+      "Bile ducts, including gallstones, inflammatory strictures, leaks and cancer",
+      "Liver parenchyma only",
+      "Kidneys"
+    ],
+    "a": 1,
+    "e": "ERCP is used for conditions of the bile ducts including gallstones, inflammatory strictures (scars), leaks (from trauma and surgery) and cancer."
+  },
+  {
+    "t": "MCQ",
+    "q": "The blood supply of the common bile duct comes from small arteries arising from the:",
+    "o": [
+      "Left gastric artery",
+      "Renal arteries",
+      "Cystic artery and the posterior branch of the superior pancreaticoduodenal artery",
+      "Inferior mesenteric artery"
+    ],
+    "a": 2,
+    "e": "Small arteries supplying the CBD arise from the cystic artery and the posterior branch of the superior pancreaticoduodenal artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The arterial supply of the gallbladder reaches it through the chain:",
+    "o": [
+      "Aorta, celiac trunk, splenic artery, then the cystic artery",
+      "SMA, ileocolic artery, then the cystic artery",
+      "Common hepatic artery, proper hepatic artery, right hepatic artery, then the cystic artery",
+      "Aorta, renal artery, then the cystic artery"
+    ],
+    "a": 2,
+    "e": "The cystic artery is a branch of the right hepatic artery, which comes from the proper hepatic artery, from the common hepatic artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The cystic vein ends in the:",
+    "o": [
+      "Inferior vena cava",
+      "Superior mesenteric vein",
+      "Portal vein",
+      "Left renal vein"
+    ],
+    "a": 2,
+    "e": "The cystic vein ends in the portal vein; small arterial and venous branches also run between the liver and the gallbladder."
+  },
+  {
+    "t": "MCQ",
+    "q": "The cystic node, which is actually a hepatic node, lies at the:",
+    "o": [
+      "Hilum of the spleen",
+      "Junction of the cystic and common hepatic ducts, at the neck of the gallbladder",
+      "Root of the mesentery",
+      "Neck of the pancreas"
+    ],
+    "a": 1,
+    "e": "The cystic node lies at the neck of the gallbladder at the junction of the cystic and common hepatic ducts; gallbladder lymph ultimately terminates at the celiac nodes, with other vessels draining into hepatic nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gallbladder receives sympathetic and parasympathetic fibers from the celiac plexus, the parasympathetic coming from the:",
+    "o": [
+      "Phrenic nerve",
+      "Splanchnic nerves",
+      "Glossopharyngeal nerve",
+      "Vagus nerve"
+    ],
+    "a": 3,
+    "e": "Its nerve supply is sympathetic and parasympathetic from the celiac plexus, with the parasympathetic from the vagus nerve."
+  },
+  {
+    "t": "MCQ",
+    "q": "The hormone that causes gallbladder contraction, released from the duodenum, is:",
+    "o": [
+      "Gastrin",
+      "Secretin",
+      "Cholecystokinin",
+      "Insulin"
+    ],
+    "a": 2,
+    "e": "Cholecystokinin, released from the duodenum, is the hormone acting on the gallbladder."
+  },
+  {
+    "t": "MCQ",
+    "q": "Bile is composed of all of the following EXCEPT:",
+    "o": [
+      "Water and ions",
+      "Bile acids",
+      "Red blood cells",
+      "Cholesterol, phospholipids and bilirubin"
+    ],
+    "a": 2,
+    "e": "Bile is composed of water, ions, bile acids and organic molecules including cholesterol, phospholipids and bilirubin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Gallstones are mostly made of:",
+    "o": [
+      "Cholesterol",
+      "Calcium oxalate",
+      "Uric acid",
+      "Bile pigments only"
+    ],
+    "a": 0,
+    "e": "Gallstones are mostly cholesterol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Bile acids and salts:",
+    "o": [
+      "Digest proteins directly",
+      "Emulsify fats for absorption across the wall of the small intestine into lacteal lymph capillaries",
+      "Absorb carbohydrates directly",
+      "Produce red blood cells"
+    ],
+    "a": 1,
+    "e": "Bile acids and salts emulsify fats so they can be absorbed across the wall of the small intestine into the lacteal lymph capillaries; bile ions also buffer chyme from the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "A stone in the common bile duct causes:",
+    "o": [
+      "Diarrhea only",
+      "Obstructive jaundice and pancreatitis",
+      "Peptic ulcer",
+      "Renal failure"
+    ],
+    "a": 1,
+    "e": "A stone in the CBD obstructs flow causing obstructive jaundice and pancreatitis; gangrene of the gallbladder is rare."
+  },
+  {
+    "t": "MCQ",
+    "q": "Inflammation of the gallbladder is called:",
+    "o": [
+      "Cholelithiasis",
+      "Cholecystitis",
+      "Pancreatitis",
+      "Hepatitis"
+    ],
+    "a": 1,
+    "e": "Cholecystitis = inflammation of the gallbladder; cholelithiasis = stone(s) in the gallbladder. Other diseases include obstructive jaundice, rare gangrene and congenital defects."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pancreas is situated in the:",
+    "o": [
+      "Epigastric and left upper hypochondrium regions",
+      "Right iliac fossa",
+      "Pelvic cavity",
+      "Thoracic cavity"
+    ],
+    "a": 0,
+    "e": "The pancreas lies in the epigastric and left upper hypochondrium regions, at about the level of L3."
+  },
+  {
+    "t": "MCQ",
+    "q": "The parts of the pancreas are the:",
+    "o": [
+      "Fundus, body and neck",
+      "Head, neck, body and tail",
+      "Head, isthmus and tail",
+      "Duodenal and splenic parts only"
+    ],
+    "a": 1,
+    "e": "The pancreas has a head, neck, body and tail."
+  },
+  {
+    "t": "MCQ",
+    "q": "Anterior relations of the pancreas include all of the following EXCEPT the:",
+    "o": [
+      "Transverse colon",
+      "Left kidney",
+      "Transverse mesocolon",
+      "Lesser sac and stomach"
+    ],
+    "a": 1,
+    "e": "Anteriorly the pancreas is related to the transverse colon, transverse mesocolon, lesser sac and stomach; the left kidney is a posterior relation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Posterior relations of the pancreas include all of the following EXCEPT the:",
+    "o": [
+      "Bile duct",
+      "Portal vein",
+      "Splenic vein",
+      "Gallbladder"
+    ],
+    "a": 3,
+    "e": "Posteriorly the pancreas is related to the bile duct, portal vein, splenic vein, IVC, aorta, origin of the superior mesenteric artery, left psoas, left suprarenal gland, left kidney and hilum of the spleen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The head of the pancreas:",
+    "o": [
+      "Is the narrowest part of the gland",
+      "Lies in the splenorenal (lienorenal) ligament",
+      "Is disc-shaped and lies within the concavity of the duodenum",
+      "Is attached to the spleen"
+    ],
+    "a": 2,
+    "e": "The head is disc-shaped and lies within the concavity of the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The uncinate process:",
+    "o": [
+      "Is a part of the head of the pancreas that extends to the left behind the superior mesenteric vessels",
+      "Is part of the tail",
+      "Is a congenital anomaly",
+      "Lies inside the lesser sac"
+    ],
+    "a": 0,
+    "e": "The uncinate process is the part of the head that extends to the left behind the superior mesenteric vessels."
+  },
+  {
+    "t": "MCQ",
+    "q": "The neck of the pancreas:",
+    "o": [
+      "Is the constricted portion connecting the head to the body and lies in front of the beginning of the portal vein",
+      "Is the widest part",
+      "Lies within the duodenum",
+      "Forms the uncinate process"
+    ],
+    "a": 0,
+    "e": "The neck is the constricted portion connecting head and body, lying in front of the beginning of the portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The body of the pancreas:",
+    "o": [
+      "Runs downward and to the right",
+      "Is cylindrical in shape",
+      "Runs upward and to the left across the midline and is somewhat triangular in cross-section",
+      "Lies in the pelvic cavity"
+    ],
+    "a": 2,
+    "e": "The body runs upward and to the left across the midline and is somewhat triangular in cross-section."
+  },
+  {
+    "t": "MCQ",
+    "q": "The body of the pancreas has:",
+    "o": [
+      "Two surfaces and one border",
+      "Four surfaces and two borders",
+      "One surface and three borders",
+      "Three surfaces and three borders"
+    ],
+    "a": 3,
+    "e": "The body has three surfaces (anterior, posterior, inferior) and three borders (superior, anterior, inferior)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior surface of the body of the pancreas:",
+    "o": [
+      "Is devoid of peritoneum",
+      "Is in direct contact with the left kidney",
+      "Is covered by pleura",
+      "Is covered by the peritoneum of the posterior wall of the lesser sac"
+    ],
+    "a": 3,
+    "e": "The anterior surface is covered by the peritoneum of the posterior wall of the lesser sac."
+  },
+  {
+    "t": "MCQ",
+    "q": "The tuber omentale (omental tuberosity):",
+    "o": [
+      "Is a tumor of the greater omentum",
+      "Is a part of the spleen",
+      "Lies inside the duodenum",
+      "Is a bulge on the anterior surface of the body of the pancreas to the left of the superior mesenteric vessels, where the anterior surface joins the neck"
+    ],
+    "a": 3,
+    "e": "The tuber omentale is a bulge on the anterior surface to the left of the superior mesenteric vessels, at the junction of the anterior surface with the neck."
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior surface of the body of the pancreas:",
+    "o": [
+      "Is covered by peritoneum of the lesser sac",
+      "Is in direct contact with the stomach",
+      "Is covered by the transverse mesocolon",
+      "Is devoid of peritoneum and is in contact with the aorta, splenic vein, left kidney and its vessels, left suprarenal gland, origin of the superior mesenteric artery and the crura of the diaphragm"
+    ],
+    "a": 3,
+    "e": "The posterior surface is devoid of peritoneum and contacts the aorta, splenic vein, left kidney and its vessels, left suprarenal gland, origin of the SMA and the crura of the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inferior surface of the body of the pancreas:",
+    "o": [
+      "Is devoid of peritoneum",
+      "Is in contact with the spleen",
+      "Is covered by pleura",
+      "Is covered by peritoneum of the greater omentum, lies upon the duodenojejunal flexure and some coils of jejunum, and its left extremity rests on the left colic flexure"
+    ],
+    "a": 3,
+    "e": "The inferior surface is narrow on the right but broader on the left, covered by peritoneum of the greater omentum, lying on the duodenojejunal flexure and jejunal coils."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of the body of the pancreas:",
+    "o": [
+      "Is blunt and flat to the right and is related to the celiac artery, hepatic artery and the splenic artery, which runs in a groove along this border",
+      "Is sharp throughout its length",
+      "Gives attachment to the falciform ligament",
+      "Has no arterial relations"
+    ],
+    "a": 0,
+    "e": "The superior border commences on the right in the omental tuberosity and is related to the celiac artery, hepatic artery and splenic artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "Along the anterior border of the body of the pancreas:",
+    "o": [
+      "The two layers of the transverse mesocolon diverge from one another",
+      "The lesser omentum attaches",
+      "The cystic artery runs",
+      "The renal vessels cross"
+    ],
+    "a": 0,
+    "e": "Along the anterior border, one mesocolon layer passes upward over the anterior surface and the other backward over the inferior surface."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior mesenteric vessels emerge:",
+    "o": [
+      "From the tail of the pancreas",
+      "Under the right extremity of the inferior border of the body of the pancreas",
+      "From the head anteriorly",
+      "From the splenic hilum"
+    ],
+    "a": 1,
+    "e": "The superior mesenteric vessels emerge under the right extremity of the inferior border."
+  },
+  {
+    "t": "MCQ",
+    "q": "The tail of the pancreas:",
+    "o": [
+      "Is retroperitoneal throughout",
+      "Passes forward in the splenorenal (lienorenal) ligament and comes in contact with the hilum of the spleen",
+      "Lies in the gastrosplenic ligament",
+      "Is attached to the duodenum"
+    ],
+    "a": 1,
+    "e": "The tail passes forward in the splenorenal (lienorenal) ligament and comes in contact with the hilum of the spleen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The main pancreatic duct:",
+    "o": [
+      "Begins in the head and runs to the tail",
+      "Begins in the tail and runs the length of the gland, receiving numerous tributaries",
+      "Is absent in the adult",
+      "Runs inside the splenic artery"
+    ],
+    "a": 1,
+    "e": "The main duct begins in the tail, runs the length of the gland and receives numerous tributaries on the way."
+  },
+  {
+    "t": "MCQ",
+    "q": "The main pancreatic duct opens into the:",
+    "o": [
+      "Second part of the duodenum at about its middle, with the bile duct, on the major duodenal papilla",
+      "First part of the duodenum",
+      "Minor duodenal papilla only",
+      "Stomach"
+    ],
+    "a": 0,
+    "e": "It opens with the bile duct on the major duodenal papilla at about the middle of the second part of the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The accessory pancreatic duct:",
+    "o": [
+      "When present, drains the upper part of the head and opens into the duodenum a short distance above the main duct on the minor duodenal papilla",
+      "Drains the tail of the pancreas",
+      "Opens into the ampulla of Vater",
+      "Is the main drainage route of the gland"
+    ],
+    "a": 0,
+    "e": "The accessory duct drains the upper part of the head, opens on the minor duodenal papilla, and frequently communicates with the main duct."
+  },
+  {
+    "t": "MCQ",
+    "q": "The blood supply of the pancreas comes from the:",
+    "o": [
+      "Celiac trunk alone",
+      "Splenic artery and the superior and inferior pancreaticoduodenal arteries",
+      "Renal arteries",
+      "Left gastric artery alone"
+    ],
+    "a": 1,
+    "e": "The pancreas is supplied by the splenic artery and the superior and inferior pancreaticoduodenal arteries; the corresponding veins drain into the portal system."
+  },
+  {
+    "t": "MCQ",
+    "q": "The veins of the pancreas drain into the:",
+    "o": [
+      "Inferior vena cava directly",
+      "Portal system",
+      "Renal veins",
+      "Azygos system"
+    ],
+    "a": 1,
+    "e": "The pancreatic veins correspond to the arteries and drain into the portal system."
+  },
+  {
+    "t": "MCQ",
+    "q": "Lymph from the pancreas ultimately drains into the:",
+    "o": [
+      "Inguinal nodes",
+      "Axillary nodes",
+      "Celiac and superior mesenteric lymph nodes",
+      "Internal iliac nodes"
+    ],
+    "a": 2,
+    "e": "Pancreatic lymph nodes lie along the arteries supplying the gland; the efferent vessels ultimately drain into the celiac and superior mesenteric nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Histologically, the pancreas has:",
+    "o": [
+      "Only exocrine tissue",
+      "Only endocrine tissue",
+      "An exocrine part producing pancreatic juice and an endocrine part producing insulin, glucagon and somatostatin",
+      "Only duct tissue"
+    ],
+    "a": 2,
+    "e": "The exocrine part secretes pancreatic juice and the endocrine part secretes insulin, glucagon and somatostatin; its parasympathetic nerve supply is from the vagus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Annular pancreas is:",
+    "o": [
+      "A common tumor of the pancreas",
+      "Inflammation of the pancreas",
+      "An acquired disease of adults",
+      "A rare congenital defect in which the pancreas encircles the duodenum"
+    ],
+    "a": 3,
+    "e": "Annular pancreas (pancreas encircling the duodenum) is rare; ectopic pancreas (pancreatic tissue outside the gastrointestinal tract) is very common."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cancer of the head of the pancreas causes:",
+    "o": [
+      "Diabetes mellitus only",
+      "Obstructive jaundice",
+      "Peptic ulcer",
+      "Renal failure"
+    ],
+    "a": 1,
+    "e": "Cancer of the head causes obstructive jaundice, while cancer of the body causes pressure effects on the IVC and portal vein; acute pancreatitis is inflammation of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cancer of the body of the pancreas causes pressure effects on the:",
+    "o": [
+      "Ureter and bladder",
+      "Spinal cord",
+      "Trachea",
+      "Inferior vena cava and portal vein"
+    ],
+    "a": 3,
+    "e": "Cancer of the body of the pancreas presses on the IVC and portal vein; cancer of the head causes obstructive jaundice."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is:",
+    "o": [
+      "The largest gland in the body",
+      "A purely muscular organ",
+      "Part of the urinary system",
+      "The largest single mass of lymphoid tissue in the body"
+    ],
+    "a": 3,
+    "e": "The spleen is reddish, oval-shaped, the largest single mass of lymphoid tissue in the body, and has a notched anterior border."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is located in the:",
+    "o": [
+      "Left hypochondrium",
+      "Right hypochondrium",
+      "Epigastrium",
+      "Right iliac fossa"
+    ],
+    "a": 0,
+    "e": "It lies in the left hypochondrium, just beneath the left half of the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen lies under the cover of the:",
+    "o": [
+      "5th and 6th ribs",
+      "9th, 10th and 11th ribs",
+      "1st and 2nd ribs",
+      "12th rib only"
+    ],
+    "a": 1,
+    "e": "It lies beneath the left half of the diaphragm under the 9th, 10th and 11th ribs, with its medial end 4 cm away from the midline posteriorly and its lateral end in the left midaxillary line."
+  },
+  {
+    "t": "MCQ",
+    "q": "The long axis of the spleen is parallel to the:",
+    "o": [
+      "10th rib",
+      "7th rib",
+      "12th thoracic vertebra",
+      "Midline of the body"
+    ],
+    "a": 0,
+    "e": "Its long axis is parallel to the 10th rib."
+  },
+  {
+    "t": "MCQ",
+    "q": "The dimensions of the spleen are:",
+    "o": [
+      "3 x 3 x 3 inches",
+      "5 x 5 x 5 inches",
+      "1 inch thick, 3 inches broad and 5 inches long",
+      "2 x 4 x 6 inches"
+    ],
+    "a": 2,
+    "e": "The spleen is 1 inch thick, 3 inches broad and 5 inches long - remembered as 1, 3, 5."
+  },
+  {
+    "t": "MCQ",
+    "q": "The weight of the spleen is about:",
+    "o": [
+      "70 grams",
+      "7 ounces (200 grams)",
+      "700 grams",
+      "2 kilograms"
+    ],
+    "a": 1,
+    "e": "The spleen weighs 7 ounces (about 200 grams); with the dimensions 1x3x5 inches and ribs 9-11, this gives the mnemonic 1, 3, 5, 7, 9, 11."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spleen is completely covered by peritoneum, making it:",
+    "o": [
+      "A retroperitoneal organ",
+      "An interperitoneal organ",
+      "An extraperitoneal organ",
+      "An intraperitoneal organ"
+    ],
+    "a": 3,
+    "e": "The spleen is completely covered with peritoneum and is therefore an intraperitoneal organ."
+  },
+  {
+    "t": "MCQ",
+    "q": "The notches on the spleen are due to:",
+    "o": [
+      "Old trauma",
+      "Chronic infection",
+      "Pressure from the ribs",
+      "Lobulation in the embryo"
+    ],
+    "a": 3,
+    "e": "The notched borders are due to lobulation of the spleen in the embryo."
+  },
+  {
+    "t": "MCQ",
+    "q": "The diaphragmatic surface of the spleen:",
+    "o": [
+      "Is convex and smooth, and is separated by the diaphragm from the pleura and lung and ribs 9, 10 and 11",
+      "Is concave",
+      "Is related to the stomach",
+      "Is flat and triangular"
+    ],
+    "a": 0,
+    "e": "The diaphragmatic surface is convex and smooth with postero-lateral relations, separated by the diaphragm from the pleura, lung and ribs 9-11."
+  },
+  {
+    "t": "MCQ",
+    "q": "The visceral surface of the spleen is divided by a ridge into:",
+    "o": [
+      "An anterior (gastric) portion and a posterior (renal) portion",
+      "Two equal lobes",
+      "Upper and lower poles",
+      "Medial and lateral surfaces"
+    ],
+    "a": 0,
+    "e": "The visceral surface has antero-medial relations and is divided by a ridge into a gastric portion (broad and concave, related to the stomach) and a renal portion (directed medially and downward, flattened, related to the left kidney)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lower extremity (colic surface) of the spleen:",
+    "o": [
+      "Is related to the diaphragm",
+      "Is flat and triangular, rests upon the left flexure of the colon and the phrenicocolic ligament, and is generally in contact with the tail of the pancreas",
+      "Is sharp and notched",
+      "Is concave and gastric"
+    ],
+    "a": 1,
+    "e": "The colic surface is flat and triangular, resting on the left colic flexure and phrenicocolic ligament, with a pancreatic surface in contact with the tail of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "At the hilum of the spleen:",
+    "o": [
+      "The vein lies anterior to the artery",
+      "The splenic artery lies anterior, the splenic vein posterior, along with the tail of the pancreas",
+      "The kidney is attached",
+      "The stomach is attached"
+    ],
+    "a": 1,
+    "e": "At the hilum, the splenic artery lies anteriorly, the splenic vein posteriorly, together with the tail of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior border of the spleen:",
+    "o": [
+      "Is rounded and blunt",
+      "Is free, sharp and thin, often notched, and separates the diaphragmatic surface from the gastric surface",
+      "Separates the renal from the diaphragmatic surface",
+      "Corresponds to the 10th rib"
+    ],
+    "a": 1,
+    "e": "The superior border is free, sharp and thin, often notched (especially below); the inferior border is more rounded and blunt, separates the renal from the diaphragmatic surface, and corresponds to the lower border of the 11th rib."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gastrosplenic ligament of the spleen extends between the spleen and the:",
+    "o": [
+      "Left kidney, carrying the splenic vessels",
+      "Greater curvature of the stomach, carrying the short gastric and left gastroepiploic vessels",
+      "Diaphragm, carrying the phrenic vessels",
+      "Left lobe of the liver, carrying the cystic vein"
+    ],
+    "a": 1,
+    "e": "The gastrosplenic ligament runs between the spleen and the greater curvature of the stomach and carries the short gastric and left gastroepiploic vessels."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lienorenal (splenorenal) ligament extends between the hilum of the spleen and the:",
+    "o": [
+      "Greater curvature of the stomach",
+      "Left lobe of the liver",
+      "Diaphragm",
+      "Anterior aspect of the left kidney"
+    ],
+    "a": 3,
+    "e": "It extends between the hilum of the spleen and the anterior aspect of the left kidney, carrying the splenic vessels and the tail of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "The splenic artery:",
+    "o": [
+      "Is the largest branch of the celiac artery, has a tortuous course and runs along the upper border of the pancreas",
+      "Is a branch of the superior mesenteric artery",
+      "Runs in the gastrosplenic ligament only",
+      "Is short and straight"
+    ],
+    "a": 0,
+    "e": "The splenic artery is the largest branch of the celiac artery; it is tortuous and runs along the upper border of the pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "The splenic artery divides into about how many branches that enter the spleen at the hilum?",
+    "o": [
+      "Two",
+      "Six",
+      "Twelve",
+      "Twenty"
+    ],
+    "a": 1,
+    "e": "The splenic artery divides into about six branches which enter the spleen at the hilum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The splenic vein:",
+    "o": [
+      "Drains directly into the IVC",
+      "Leaves the hilum, runs behind the tail and body of the pancreas, and joins the superior mesenteric vein behind the neck of the pancreas to form the portal vein",
+      "Runs inside the gastrosplenic ligament",
+      "Is the largest vein of the body"
+    ],
+    "a": 1,
+    "e": "Behind the neck of the pancreas, the splenic vein joins the superior mesenteric vein to form the portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lymphatic drainage and nerve supply of the spleen:",
+    "o": [
+      "Lymph drains to the axillary nodes, nerves from the vagus",
+      "Lymph passes through nodes along the splenic artery to the celiac nodes, and nerves come from the celiac plexus",
+      "Lymph drains to the superior mesenteric nodes, nerves from the lumbar plexus",
+      "The spleen has no lymphatics or nerves"
+    ],
+    "a": 1,
+    "e": "Lymph vessels emerge from the hilum, pass through a few nodes along the splenic artery, then drain into the celiac nodes; the nerves accompany the splenic artery and are derived from the celiac plexus."
+  }
+]

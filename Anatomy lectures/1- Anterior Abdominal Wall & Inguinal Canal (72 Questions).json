@@ -1,0 +1,866 @@
+[
+  {
+    "t": "MCQ",
+    "q": "From outside to inside, the layers of the anterior abdominal wall are:",
+    "o": [
+      "Skin, deep fascia, superficial fascia, muscles, parietal peritoneum, transversalis fascia, extraperitoneal fascia",
+      "Skin, superficial fascia, deep fascia, muscles, transversalis fascia, extraperitoneal fascia, parietal peritoneum",
+      "Skin, superficial fascia, muscles, deep fascia, transversalis fascia, extraperitoneal fascia, parietal peritoneum",
+      "Skin, superficial fascia, deep fascia, transversalis fascia, muscles, extraperitoneal fascia, parietal peritoneum"
+    ],
+    "a": 1,
+    "e": "The seven layers from outside to inside are: skin, superficial fascia, deep fascia, muscles, transversalis fascia, extraperitoneal fascia and parietal peritoneum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The umbilicus is:",
+    "o": [
+      "An opening in the linea alba",
+      "A fibrous band connecting the xiphoid to the pubis",
+      "A condensation of the deep fascia",
+      "A scar representing the site of attachment of the umbilical cord in the fetus"
+    ],
+    "a": 3,
+    "e": "The umbilicus is a scar at the site of attachment of the umbilical cord in the fetus; it is situated in the linea alba."
+  },
+  {
+    "t": "MCQ",
+    "q": "The skin of the abdomen is thin and loosely attached to the underlying structures except at the:",
+    "o": [
+      "Linea alba",
+      "Pubic symphysis",
+      "Xiphoid process",
+      "Umbilicus"
+    ],
+    "a": 3,
+    "e": "The skin of the abdominal wall is thin and loosely attached to underlying structures except at the umbilicus, where it is firmly attached."
+  },
+  {
+    "t": "MCQ",
+    "q": "Camper's fascia is the:",
+    "o": [
+      "Deep membranous layer of the superficial fascia",
+      "Thin deep fascia covering the muscles",
+      "Fascia between the muscles and the parietal peritoneum",
+      "Superficial fatty layer of the superficial fascia"
+    ],
+    "a": 3,
+    "e": "The superficial fascia is divided into two layers: a superficial fatty layer (Camper's fascia), continuous with the fascia over the thorax and thigh, and a deeper membranous layer (Scarpa's fascia)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the scrotum, the fatty layer of the superficial fascia exists as a thin layer of smooth muscle called the:",
+    "o": [
+      "Dartos muscle",
+      "Cremaster muscle",
+      "Conjoint tendon",
+      "Colles muscle"
+    ],
+    "a": 0,
+    "e": "In the scrotum the fatty layer of the superficial fascia exists as a thin layer of smooth muscle, the dartos muscle."
+  },
+  {
+    "t": "MCQ",
+    "q": "Scarpa's fascia (the membranous layer of superficial fascia) continues in the perineum as the:",
+    "o": [
+      "Fascia lata",
+      "Superficial perineal fascia (Colles fascia)",
+      "Transversalis fascia",
+      "Renal fascia"
+    ],
+    "a": 1,
+    "e": "The membranous layer continues in the perineum as the superficial perineal fascia (Colles fascia) and continues inferiorly to the lower limbs as the fascia lata."
+  },
+  {
+    "t": "MCQ",
+    "q": "The deep fascia of the anterior abdominal wall is:",
+    "o": [
+      "A thick aponeurosis forming the rectus sheath",
+      "A double layer of peritoneum",
+      "The fatty layer of the superficial fascia",
+      "A thin layer of connective tissue covering the muscles, lying immediately deep to the membranous layer of superficial fascia"
+    ],
+    "a": 3,
+    "e": "The deep fascia is a thin layer of connective tissue covering the muscles; it lies immediately deep to the membranous layer of the superficial fascia."
+  },
+  {
+    "t": "MCQ",
+    "q": "The transversalis fascia:",
+    "o": [
+      "Lies between the muscle layer of the abdominal wall and the parietal peritoneum, lining the inner surface of transversus abdominis",
+      "Is the fatty layer of the superficial fascia",
+      "Covers the outer surface of the external oblique",
+      "Forms the cremasteric fascia"
+    ],
+    "a": 0,
+    "e": "The spermatic cord pierces the transversalis fascia at the midpoint between the anterior superior iliac spine and the symphysis pubis to form the deep inguinal ring."
+  },
+  {
+    "t": "MCQ",
+    "q": "The extraperitoneal fascia:",
+    "o": [
+      "Is the same as Scarpa's fascia",
+      "Covers the skin of the abdomen",
+      "Is a thin layer of connective tissue containing a variable amount of fat, lying between the transversalis fascia and the parietal peritoneum",
+      "Forms the posterior wall of the rectus sheath below the arcuate line"
+    ],
+    "a": 2,
+    "e": "It lies between the transversalis fascia and the parietal peritoneum and contains a variable amount of fat."
+  },
+  {
+    "t": "MCQ",
+    "q": "Superiorly, the abdominal cavity is formed by the:",
+    "o": [
+      "Pelvic inlet",
+      "Liver",
+      "Costal margin",
+      "Diaphragm"
+    ],
+    "a": 3,
+    "e": "Superiorly the abdominal cavity is formed by the diaphragm, which separates it from the thoracic cavity; inferiorly it is continuous with the pelvic cavity through the pelvic inlet."
+  },
+  {
+    "t": "MCQ",
+    "q": "The muscular layer of the anterior abdominal wall is made up of how many bilaterally paired muscles?",
+    "o": [
+      "Five",
+      "Three",
+      "Four",
+      "Seven"
+    ],
+    "a": 0,
+    "e": "Five bilaterally paired muscles: three anterolateral (external oblique, internal oblique, transversus abdominis) and two anterior paramedian (rectus abdominis, pyramidalis)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The external oblique muscle originates from the:",
+    "o": [
+      "Iliac crest and lumbar fascia only",
+      "Outer surface and inferior border of the lower eight ribs (5-12)",
+      "Lower six costal cartilages",
+      "Pubic crest and symphysis pubis"
+    ],
+    "a": 1,
+    "e": "Its fibers run downward, forward and medially to insert into the xiphoid process, linea alba, pubic crest, pubic tubercle and iliac crest."
+  },
+  {
+    "t": "MCQ",
+    "q": "The external oblique muscle inserts into all of the following EXCEPT the:",
+    "o": [
+      "Xiphoid process",
+      "Lesser trochanter of the femur",
+      "Linea alba",
+      "Iliac crest"
+    ],
+    "a": 1,
+    "e": "Insertion of external oblique: xiphoid process, linea alba, pubic crest, pubic tubercle and iliac crest."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superficial inguinal ring is:",
+    "o": [
+      "An oval opening in the transversalis fascia",
+      "An opening in the conjoint tendon",
+      "A triangular-shaped defect in the external oblique aponeurosis lying immediately above and medial to the pubic tubercle",
+      "A gap between the lacunar and pectineal ligaments"
+    ],
+    "a": 2,
+    "e": "The spermatic cord (or the round ligament of the uterus) passes through this opening."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inguinal ligament is formed by:",
+    "o": [
+      "The lower border of the external oblique aponeurosis folded backward on itself between the anterior superior iliac spine and the pubic tubercle",
+      "The internal oblique aponeurosis folded on itself",
+      "The conjoint tendon",
+      "The lowest fibers of the rectus abdominis"
+    ],
+    "a": 0,
+    "e": "The lower border of the aponeurosis is folded backward on itself between the ASIS and the pubic tubercle, forming the inguinal ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lacunar ligament:",
+    "o": [
+      "Extends backward and upward from the medial end of the inguinal ligament to the pectineal line, its sharp free edge forming the medial margin of the femoral ring",
+      "Connects the anterior superior iliac spine to the pubic tubercle",
+      "Forms the anterior wall of the inguinal canal",
+      "Is part of the superficial inguinal ring"
+    ],
+    "a": 0,
+    "e": "It extends to the pectineal line on the superior ramus of the pubis; its sharp free edge forms the medial margin of the femoral ring."
+  },
+  {
+    "t": "MCQ",
+    "q": "The internal oblique muscle arises from all of the following EXCEPT the:",
+    "o": [
+      "Lumbar fascia",
+      "Lateral third of the inguinal ligament",
+      "Iliac crest",
+      "Lateral two thirds of the inguinal ligament"
+    ],
+    "a": 1,
+    "e": "Internal oblique arises from the lumbar fascia, iliac crest and lateral TWO THIRDS of the inguinal ligament; the lateral THIRD belongs to transversus abdominis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The internal oblique muscle is inserted into the:",
+    "o": [
+      "Lower eight ribs",
+      "Lower three ribs and costal cartilages, xiphoid process, linea alba and symphysis pubis",
+      "Lesser trochanter of the femur",
+      "5th, 6th and 7th costal cartilages"
+    ],
+    "a": 1,
+    "e": "Its fibers are directed upward and forward; it supports and compresses the abdominal contents and assists in flexion and rotation of the trunk."
+  },
+  {
+    "t": "MCQ",
+    "q": "The conjoint tendon is formed by:",
+    "o": [
+      "Fibers from the external and internal oblique muscles",
+      "Fibers from the rectus abdominis and pyramidalis",
+      "The cremasteric fascia",
+      "The lowest tendinous fibers of the internal oblique joined by similar fibers from the transversus abdominis"
+    ],
+    "a": 3,
+    "e": "It attaches medially to the linea alba and has a free lateral border; it reinforces the medial part of the posterior wall of the inguinal canal."
+  },
+  {
+    "t": "MCQ",
+    "q": "The cremaster muscle is derived from the:",
+    "o": [
+      "Internal oblique muscle",
+      "External oblique muscle",
+      "Transversus abdominis muscle",
+      "Rectus abdominis muscle"
+    ],
+    "a": 0,
+    "e": "As the spermatic cord passes under the lower border of the internal oblique, it carries muscle fibers derived from it; these fibers surround the cord and constitute the cremaster muscle."
+  },
+  {
+    "t": "MCQ",
+    "q": "The transversus abdominis muscle originates from all of the following EXCEPT the:",
+    "o": [
+      "Lower six costal cartilages",
+      "Lateral two thirds of the inguinal ligament",
+      "Lumbar fascia and iliac crest",
+      "Lateral third of the inguinal ligament"
+    ],
+    "a": 1,
+    "e": "Transversus abdominis originates from the lower six costal cartilages, lumbar fascia, iliac crest and the lateral THIRD of the inguinal ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The fibers of the transversus abdominis muscle run:",
+    "o": [
+      "Horizontally and forward",
+      "Downward, forward and medially",
+      "Upward and forward",
+      "Vertically downward"
+    ],
+    "a": 0,
+    "e": "Its action is compression of the abdominal contents; it is inserted into the xiphoid process, linea alba and symphysis pubis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rectus abdominis muscle arises by two heads from the:",
+    "o": [
+      "Pubic tubercle and the iliac crest",
+      "Symphysis pubis (medial head) and the pubic crest (lateral head)",
+      "Anterior surface of the pubis only",
+      "5th costal cartilage and the xiphoid process"
+    ],
+    "a": 1,
+    "e": "It is a longitudinal paramedian muscle inserted into the front of the 5th, 6th and 7th costal cartilages and the xiphoid process."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rectus abdominis muscle is inserted into the:",
+    "o": [
+      "Lower three ribs",
+      "Lesser trochanter of the femur",
+      "Front of the 5th, 6th and 7th costal cartilages and the xiphoid process",
+      "9th costal cartilage and the pubic tubercle"
+    ],
+    "a": 2,
+    "e": "At its upper end it is attached to the front of the 5th, 6th and 7th costal cartilages and the xiphoid process."
+  },
+  {
+    "t": "MCQ",
+    "q": "The tendinous intersections of the rectus abdominis:",
+    "o": [
+      "Are longitudinal fibrous bands",
+      "Attach the rectus to the pubic crest",
+      "Are 3-4 transverse bands situated at the xiphoid, the umbilicus, midway between them and below the umbilicus",
+      "Form the arcuate line"
+    ],
+    "a": 2,
+    "e": "They are 3-4 transverse bands crossing the muscle at the levels of the xiphoid process, the umbilicus, midway between the two, and below the umbilicus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Actions of the rectus abdominis include all of the following EXCEPT:",
+    "o": [
+      "Lateral flexion of the trunk",
+      "Compression of the abdominal contents",
+      "Flexion of the vertebral column",
+      "Acting as an accessory muscle of expiration"
+    ],
+    "a": 0,
+    "e": "Rectus abdominis compresses the abdominal contents, flexes the vertebral column and acts as an accessory muscle of expiration; lateral flexion is not among its actions."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pyramidalis muscle:",
+    "o": [
+      "Is always present",
+      "Is supplied by the ilioinguinal nerve",
+      "Extends from the umbilicus to the pubic crest",
+      "Is a small triangular muscle at the lower end of the rectus that tenses the linea alba"
+    ],
+    "a": 3,
+    "e": "It originates from the anterior surface of the pubis, is inserted into the lower part of the linea alba, is supplied by the 12th thoracic nerve and is sometimes absent."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior epigastric and musculophrenic arteries, supplying the upper central part of the anterior abdominal wall, are branches of the:",
+    "o": [
+      "External iliac artery",
+      "Femoral artery",
+      "Thoracic aorta",
+      "Internal thoracic artery"
+    ],
+    "a": 3,
+    "e": "From above, the central part is supplied by the superior epigastric and musculophrenic arteries (branches of the internal thoracic / internal mammary artery); the 10th and 11th posterior intercostal and subcostal arteries supply it from above and laterally."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inferior epigastric artery, supplying the central lower part of the anterior abdominal wall, is a branch of the:",
+    "o": [
+      "Internal iliac artery",
+      "External iliac artery",
+      "Femoral artery",
+      "Internal thoracic artery"
+    ],
+    "a": 1,
+    "e": "From below, the central part is supplied by the inferior epigastric artery (from the external iliac) and the lateral part by the deep circumflex iliac artery (also from the external iliac)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inguinal region of the abdominal wall is supplied by the superficial circumflex iliac and superficial epigastric arteries, which are branches of the:",
+    "o": [
+      "External iliac artery",
+      "Internal iliac artery",
+      "Femoral artery",
+      "Inferior epigastric artery"
+    ],
+    "a": 2,
+    "e": "These two small branches of the femoral artery supply the inguinal region just below the inguinal ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superficial veins of the anterior abdominal wall:",
+    "o": [
+      "All drain into the portal vein",
+      "Run vertically along the linea alba",
+      "Drain only into the femoral vein",
+      "Form a network that radiates out from the umbilicus"
+    ],
+    "a": 3,
+    "e": "The superficial veins form a network radiating out from the umbilicus; above it they drain upward and below it downward."
+  },
+  {
+    "t": "MCQ",
+    "q": "Above the umbilicus, the superficial veins of the anterior abdominal wall drain to the axillary vein via the:",
+    "o": [
+      "Great saphenous vein",
+      "Azygos vein",
+      "Lateral thoracic vein",
+      "Superior epigastric vein"
+    ],
+    "a": 2,
+    "e": "Above the umbilicus the superficial veins drain to the axillary vein through the lateral thoracic vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Below the umbilicus, the superficial veins drain to the femoral vein by the:",
+    "o": [
+      "Lateral thoracic veins",
+      "Internal thoracic veins",
+      "Superficial epigastric and great saphenous veins",
+      "Posterior intercostal veins"
+    ],
+    "a": 2,
+    "e": "Below the umbilicus the superficial veins drain to the femoral vein by the superficial epigastric vein and the great saphenous vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The deep veins of the anterior abdominal wall include the superior epigastric veins, which drain into the:",
+    "o": [
+      "Axillary veins",
+      "Great saphenous veins",
+      "Portal vein",
+      "Internal thoracic veins"
+    ],
+    "a": 3,
+    "e": "Deep veins follow the arteries: superior epigastric veins drain into the internal thoracic veins; inferior epigastric and deep circumflex iliac veins drain into the external iliac veins; posterior intercostal veins drain into the azygos veins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Superficial lymphatic vessels of the anterior abdominal wall above the umbilicus drain into the:",
+    "o": [
+      "Superficial inguinal lymph nodes",
+      "Para-aortic lymph nodes",
+      "Axillary lymph nodes",
+      "External iliac lymph nodes"
+    ],
+    "a": 2,
+    "e": "Above the umbilicus they drain to the axillary nodes; below the umbilicus to the superficial inguinal nodes. Deep lymph vessels follow the arteries to thoracic, external iliac, posterior mediastinal and para-aortic nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "The dermatome supplying the skin around the umbilicus is:",
+    "o": [
+      "T7",
+      "T10",
+      "T12",
+      "L1"
+    ],
+    "a": 1,
+    "e": "Useful landmarks: T7 - xiphoid process, T10 - umbilicus, L1 - pubis. Superior to the umbilicus are T7, T8 and T9; inferior to it are T11, T12 and L1."
+  },
+  {
+    "t": "MCQ",
+    "q": "The nerve supply of the anterior abdominal wall is derived from the:",
+    "o": [
+      "Ventral rami of T7 to L1",
+      "Dorsal rami of T1 to T12",
+      "Ventral rami of L2 to L5",
+      "Cranial nerves only"
+    ],
+    "a": 0,
+    "e": "It comes from the lower intercostal nerves (T7-T11), the subcostal nerve (T12), and the iliohypogastric and ilioinguinal nerves (L1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rectus sheath is a long fibrous sheath formed by the aponeuroses of the:",
+    "o": [
+      "External oblique and rectus abdominis only",
+      "Internal oblique and transversus abdominis only",
+      "External oblique, internal oblique and transversus abdominis muscles",
+      "Five abdominal muscles"
+    ],
+    "a": 2,
+    "e": "It is formed by the aponeuroses of the three anterolateral muscles; it encloses the rectus abdominis and pyramidalis and is an important component of the anterior abdominal wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "The contents of the rectus sheath include all of the following EXCEPT the:",
+    "o": [
+      "Inferior mesenteric artery",
+      "Rectus abdominis and pyramidalis muscles",
+      "Superior and inferior epigastric arteries and veins",
+      "Five lower intercostal nerves (T7-T11) and the subcostal nerve (T12)"
+    ],
+    "a": 0,
+    "e": "Contents: 2 muscles (rectus abdominis, pyramidalis), 4 vessels (superior and inferior epigastric arteries and veins), 6 nerves (T7-T11 and the subcostal T12) and lymphatic vessels."
+  },
+  {
+    "t": "MCQ",
+    "q": "Above the costal margin, the anterior wall of the rectus sheath is formed by the:",
+    "o": [
+      "Aponeurosis of the external oblique only",
+      "Aponeuroses of all three muscles",
+      "Internal oblique aponeurosis only",
+      "Transversalis fascia"
+    ],
+    "a": 0,
+    "e": "At this level the posterior wall is formed by the thoracic wall and the 5th, 6th and 7th costal cartilages."
+  },
+  {
+    "t": "MCQ",
+    "q": "Between the costal margin and the arcuate line, the posterior wall of the rectus sheath is formed by the:",
+    "o": [
+      "Aponeurosis of the external oblique only",
+      "Transversalis fascia only",
+      "All three aponeuroses",
+      "Aponeurosis of the internal oblique (posterior lamella) and the transversus abdominis"
+    ],
+    "a": 3,
+    "e": "Here the internal oblique aponeurosis splits to enclose the rectus muscle; the anterior wall is formed by the external oblique aponeurosis and the anterior lamella of the internal oblique."
+  },
+  {
+    "t": "MCQ",
+    "q": "Below the arcuate line:",
+    "o": [
+      "The posterior wall is formed by the internal oblique and transversus abdominis",
+      "All three aponeuroses pass in front of the rectus abdominis, leaving only the transversalis fascia posteriorly",
+      "The rectus sheath is absent",
+      "The rectus rests directly on the parietal peritoneum"
+    ],
+    "a": 1,
+    "e": "The lower quarter of the rectus is covered by the sheath anteriorly only; posteriorly it is in direct contact with the transversalis fascia."
+  },
+  {
+    "t": "MCQ",
+    "q": "The arcuate line is located:",
+    "o": [
+      "At the level of the umbilicus",
+      "Halfway between the xiphoid and the umbilicus",
+      "One third of the distance from the pubic crest to the umbilicus",
+      "At the pubic tubercle"
+    ],
+    "a": 2,
+    "e": "It is the demarcation where the internal oblique and transversus aponeuroses of the rectus sheath start to pass anterior to the rectus, leaving only the transversalis fascia posteriorly."
+  },
+  {
+    "t": "MCQ",
+    "q": "The linea alba:",
+    "o": [
+      "Is a tendinous fibrous raphe extending from the xiphoid process to the pubic symphysis",
+      "Is richly supplied with blood vessels and nerves",
+      "Lies lateral to the rectus muscles",
+      "Is formed by the transversalis fascia"
+    ],
+    "a": 0,
+    "e": "It is a thickening of the anterior wall of the rectus sheath formed by the aponeuroses of the three muscles; it generally lacks blood supply and innervation, making it a common site for incision and suprapubic bladder catheterization."
+  },
+  {
+    "t": "MCQ",
+    "q": "A hernia at the linea semilunaris is called a:",
+    "o": [
+      "Epigastric hernia",
+      "Umbilical hernia",
+      "Spigelian hernia",
+      "Femoral hernia"
+    ],
+    "a": 2,
+    "e": "The linea semilunaris (spigelian line) is a curved fibrous structure along the lateral edge of the rectus abdominis, running between the 9th costal cartilage and the pubic tubercle; it is the site of union of the aponeuroses of the three lateral muscles with the lateral aspect of the rectus sheath."
+  },
+  {
+    "t": "MCQ",
+    "q": "The inguinal canal is:",
+    "o": [
+      "A vertical canal about 15 cm long, present in males only",
+      "A passage running below the inguinal ligament",
+      "An oblique intramuscular passage about 4 cm (1 and 1/2 inches) long, present in both sexes",
+      "A canal connecting the abdomen to the thorax"
+    ],
+    "a": 2,
+    "e": "It extends from the deep inguinal ring downward and medially to the superficial inguinal ring, lying parallel to and immediately above the inguinal ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The deep inguinal ring is:",
+    "o": [
+      "A triangular defect in the external oblique aponeurosis",
+      "An opening in the conjoint tendon",
+      "An opening in the internal oblique muscle",
+      "An oval opening in the transversalis fascia lying above the inguinal ligament between the anterior superior iliac spine and the pubic tubercle"
+    ],
+    "a": 3,
+    "e": "The spermatic cord pierces the transversalis fascia at the midpoint between the ASIS and the symphysis pubis to form the deep inguinal ring."
+  },
+  {
+    "t": "MCQ",
+    "q": "The margin of the deep inguinal ring gives origin to the:",
+    "o": [
+      "External spermatic fascia",
+      "Cremasteric fascia",
+      "Conjoint tendon",
+      "Internal spermatic fascia"
+    ],
+    "a": 3,
+    "e": "The margin of the superficial ring gives attachment to the external spermatic fascia, while the internal oblique contributes the cremasteric fascia and muscle."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior wall of the inguinal canal is formed by the:",
+    "o": [
+      "Transversalis fascia reinforced by the conjoint tendon",
+      "Inguinal and lacunar ligaments",
+      "Internal oblique and transversus abdominis muscles throughout",
+      "Aponeurosis of the external oblique, reinforced at its lateral third by the fleshy part of the internal oblique"
+    ],
+    "a": 3,
+    "e": "The anterior wall is mainly the external oblique aponeurosis with reinforcement from the internal oblique at its lateral third."
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior wall of the inguinal canal is formed by the:",
+    "o": [
+      "External oblique aponeurosis",
+      "Inguinal ligament",
+      "Internal oblique muscle",
+      "Transversalis fascia, reinforced at its medial part by the conjoint tendon"
+    ],
+    "a": 3,
+    "e": "The posterior wall is the transversalis fascia, reinforced medially by the conjoint tendon."
+  },
+  {
+    "t": "MCQ",
+    "q": "The floor (inferior wall) of the inguinal canal is formed by the:",
+    "o": [
+      "Inguinal and lacunar ligaments",
+      "Conjoint tendon",
+      "Transversalis fascia",
+      "External oblique aponeurosis"
+    ],
+    "a": 0,
+    "e": "The inferior wall is formed by the inguinal ligament and the lacunar ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The roof (superior wall) of the inguinal canal is formed by the:",
+    "o": [
+      "External oblique and internal oblique muscles",
+      "Inguinal ligament",
+      "Conjoint tendon and lacunar ligament",
+      "Internal oblique and transversus abdominis muscles"
+    ],
+    "a": 3,
+    "e": "The superior wall (roof) is formed by the arching internal oblique and transversus abdominis muscles."
+  },
+  {
+    "t": "MCQ",
+    "q": "The contents of the inguinal canal in the male include all of the following EXCEPT the:",
+    "o": [
+      "Spermatic cord and its contents",
+      "Iliohypogastric nerve",
+      "Genital branch of the genitofemoral nerve",
+      "Ilioinguinal nerve"
+    ],
+    "a": 1,
+    "e": "The contents in the male are the spermatic cord, the genital branch of the genitofemoral nerve and the ilioinguinal nerve."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the female, the inguinal canal transmits the:",
+    "o": [
+      "Spermatic cord",
+      "Round ligament of the uterus, the genital branch of the genitofemoral nerve and the ilioinguinal nerve",
+      "Obturator nerve",
+      "Inferior epigastric vessels"
+    ],
+    "a": 1,
+    "e": "The round ligament is a rope-like fibromuscular band that extends from the anterolateral aspect of the uterus just below the origin of the fallopian tube, through the deep and superficial inguinal rings, to the labia majora."
+  },
+  {
+    "t": "MCQ",
+    "q": "The function of the inguinal canal in the male is to allow the structures of the spermatic cord:",
+    "o": [
+      "To reach the prostate",
+      "To cross to the other side of the body",
+      "To pass to and from the testis from the abdomen",
+      "To exit into the thorax"
+    ],
+    "a": 2,
+    "e": "In the female it allows the passage of the round ligament of the uterus from the uterus to the labia majora."
+  },
+  {
+    "t": "MCQ",
+    "q": "The spermatic cord begins at the:",
+    "o": [
+      "Superficial inguinal ring, medial to the inferior epigastric artery",
+      "Lower pole of the testis",
+      "Head of the epididymis",
+      "Deep inguinal ring, lateral to the inferior epigastric artery"
+    ],
+    "a": 3,
+    "e": "It is a cord-like collection of structures that pass through the inguinal canal to and from the testis, and it ends at the testis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The external spermatic fascia of the spermatic cord is derived from the:",
+    "o": [
+      "Internal oblique muscle",
+      "External oblique aponeurosis",
+      "Transversalis fascia",
+      "Scarpa's fascia"
+    ],
+    "a": 1,
+    "e": "It is attached to the margin of the superficial inguinal ring."
+  },
+  {
+    "t": "MCQ",
+    "q": "The coverings of the spermatic cord, from superficial to deep, are the:",
+    "o": [
+      "Internal spermatic fascia, cremasteric fascia, external spermatic fascia",
+      "Dartos, cremaster and tunica albuginea",
+      "External spermatic fascia, cremasteric fascia and muscle, internal spermatic fascia",
+      "External spermatic fascia, conjoint tendon and peritoneum"
+    ],
+    "a": 2,
+    "e": "The three concentric coverings develop from the layers of the anterior abdominal wall: external oblique aponeurosis, internal oblique (cremasteric) and transversalis fascia."
+  },
+  {
+    "t": "MCQ",
+    "q": "The three arteries contained in the spermatic cord are the:",
+    "o": [
+      "Testicular, inferior epigastric and femoral",
+      "Renal, testicular and cremasteric",
+      "Superior vesical, obturator and testicular",
+      "Testicular, cremasteric and the artery to the vas deferens"
+    ],
+    "a": 3,
+    "e": "The testicular artery is a branch of the aorta, the cremasteric artery comes from the inferior epigastric artery, and the artery to the vas deferens comes from the vesical branch of the internal iliac artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pampiniform plexus of the spermatic cord:",
+    "o": [
+      "Is an arterial plexus arising from the aorta",
+      "Carries lymph from the testis to the inguinal nodes",
+      "Drains venous blood from the testis into the testicular vein",
+      "Drains into the internal iliac vein"
+    ],
+    "a": 2,
+    "e": "It is a plexus of testicular veins that drains venous blood from the testis into the testicular vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The three other structures (besides arteries and nerves) contained in the spermatic cord are the:",
+    "o": [
+      "Testicular artery, cremasteric artery and artery to the vas",
+      "Genital branch, cremasteric nerve and sympathetic fibers",
+      "Pampiniform plexus, vas deferens and lymphatic vessels",
+      "Ureter, bladder and rectum"
+    ],
+    "a": 2,
+    "e": "The cord contains 3 arteries, 3 nerves (genital branch of genitofemoral, cremasteric nerve and sympathetic fibers) and 3 other structures: the pampiniform plexus, the vas deferens and lymphatic vessels."
+  },
+  {
+    "t": "MCQ",
+    "q": "The innermost layer of the scrotum is the:",
+    "o": [
+      "Internal spermatic fascia",
+      "Dartos muscle",
+      "Parietal layer of the tunica vaginalis",
+      "Cremasteric fascia"
+    ],
+    "a": 2,
+    "e": "The layers from superficial to deep are: skin, dartos muscle, membranous layer of superficial fascia, external spermatic fascia, cremasteric muscle and fascia, internal spermatic fascia, and the parietal layer of the tunica vaginalis."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior scrotal artery is a branch of the:",
+    "o": [
+      "External pudendal artery",
+      "Internal pudendal artery",
+      "Femoral artery",
+      "Inferior epigastric artery"
+    ],
+    "a": 0,
+    "e": "The anterior scrotal artery comes from the external pudendal artery, while the posterior scrotal artery is a branch of the internal pudendal artery; scrotal veins drain to the external pudendal vein and then to the great saphenous vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Lymphatic drainage of the scrotum is to the:",
+    "o": [
+      "Internal iliac nodes",
+      "Superficial inguinal lymph nodes",
+      "Para-aortic nodes",
+      "External iliac nodes"
+    ],
+    "a": 1,
+    "e": "The scrotal lymph drains to the superficial inguinal lymph nodes; its anterior aspect is supplied by the genital branch of the genitofemoral and ilioinguinal nerves, and its posterior aspect by perineal branches of the pudendal nerve."
+  },
+  {
+    "t": "MCQ",
+    "q": "The testis is covered by three special coats; from inner to outer these are the:",
+    "o": [
+      "Parietal tunica vaginalis, visceral tunica vaginalis, tunica albuginea",
+      "Tunica albuginea, visceral layer of the tunica vaginalis, parietal layer of the tunica vaginalis",
+      "Dartos, cremaster and tunica albuginea",
+      "Tunica albuginea, parietal tunica vaginalis, visceral tunica vaginalis"
+    ],
+    "a": 1,
+    "e": "The testis is the male primary organ; its functions are spermatogenesis and hormonal production (testosterone), and the spermatic cord is attached to its upper pole."
+  },
+  {
+    "t": "MCQ",
+    "q": "A hernia is defined as:",
+    "o": [
+      "An abnormal protrusion of a viscus out of the wall of its containing cavity as a result of weakness in these walls",
+      "A tear in a muscle",
+      "An infection of the peritoneum",
+      "A congenital absence of a muscle"
+    ],
+    "a": 0,
+    "e": "Anterior abdominal wall hernias include epigastric, umbilical, spigelian, paraumbilical and supraumbilical hernias; the groin region has inguinal and femoral hernias."
+  },
+  {
+    "t": "MCQ",
+    "q": "A direct inguinal hernia:",
+    "o": [
+      "Traverses the deep and superficial inguinal rings",
+      "Is more common in boys and young men",
+      "Lies lateral to the inferior epigastric artery",
+      "Protrudes through the inguinal triangle (Hesselbach triangle) and does not extend to the scrotum"
+    ],
+    "a": 3,
+    "e": "It is due to weakness in the abdominal wall behind or lateral to the superficial inguinal ring, passes directly through the abdominal wall, is more common in old men and lies medial to the inferior epigastric artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "A direct inguinal hernia lies:",
+    "o": [
+      "Lateral to the inferior epigastric artery",
+      "Below the inguinal ligament",
+      "Lateral to the femoral vein",
+      "Medial to the inferior epigastric artery"
+    ],
+    "a": 3,
+    "e": "The direct hernia is located medial to the inferior epigastric artery, while the indirect hernia is located lateral to it."
+  },
+  {
+    "t": "MCQ",
+    "q": "An indirect inguinal hernia:",
+    "o": [
+      "Protrudes through Hesselbach triangle",
+      "Is more common in old men",
+      "Never reaches the scrotum",
+      "Traverses the deep and superficial inguinal rings and the inguinal canal, and may descend into the scrotum"
+    ],
+    "a": 3,
+    "e": "It is more common than the direct type, is more common in boys and young men, may be congenital and lies lateral to the inferior epigastric artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "The boundaries of the Hesselbach triangle (inguinal triangle) are:",
+    "o": [
+      "Medially the linea alba, laterally the rectus abdominis, inferiorly the arcuate line",
+      "Medially the pubis, laterally the femoral vein, inferiorly the lacunar ligament",
+      "Medially the conjoint tendon, laterally the inguinal ligament, inferiorly the pubic crest",
+      "Medially the rectus abdominis, laterally the inferior epigastric artery, inferiorly the inguinal ligament"
+    ],
+    "a": 3,
+    "e": "The Hesselbach triangle is a region of the lower anterior abdominal wall representing a potential area of weakness through which a direct inguinal hernia protrudes."
+  },
+  {
+    "t": "MCQ",
+    "q": "A femoral hernia:",
+    "o": [
+      "Is more common in males",
+      "Lies above the inguinal ligament",
+      "Protrudes through the Hesselbach triangle",
+      "Is a herniation through the femoral canal and is more common in females"
+    ],
+    "a": 3,
+    "e": "It lies lateral and inferior to the pubic tubercle; the femoral canal is the smallest and most medial part of the femoral sheath."
+  },
+  {
+    "t": "MCQ",
+    "q": "The boundaries of the femoral canal include all of the following EXCEPT the:",
+    "o": [
+      "Femoral nerve",
+      "Lacunar ligament medially",
+      "Femoral vein laterally",
+      "Inguinal ligament anteriorly and the pectineal ligament with the superior ramus of the pubis posteriorly"
+    ],
+    "a": 0,
+    "e": "The femoral canal is bounded medially by the lacunar ligament, laterally by the femoral vein, anteriorly by the inguinal ligament and posteriorly by the pectineal ligament and the superior ramus of the pubis."
+  }
+]

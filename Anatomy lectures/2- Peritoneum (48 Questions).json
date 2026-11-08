@@ -1,0 +1,578 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The peritoneum is:",
+    "o": [
+      "A fibrous capsule that surrounds the kidney",
+      "A thin serous membrane that lines the walls of the abdominal and pelvic cavities and covers the organs within these cavities",
+      "A muscle layer of the abdominal wall",
+      "A thick adipose layer of the flank"
+    ],
+    "a": 1,
+    "e": "Parietal peritoneum lines the walls of the cavities, while visceral peritoneum covers the organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "The peritoneal cavity in the male is:",
+    "o": [
+      "In communication with the exterior through the urethra",
+      "A closed sac",
+      "Open into the pleural cavity",
+      "Continuous with the scrotum directly"
+    ],
+    "a": 1,
+    "e": "In the male the peritoneal cavity is a closed sac; in the female there is a communication with the exterior through the uterine tubes, the uterus and the vagina."
+  },
+  {
+    "t": "MCQ",
+    "q": "Functions of the peritoneum include all of the following EXCEPT:",
+    "o": [
+      "Secretion of a lubricating serous fluid that continuously moistens the organs",
+      "Absorption",
+      "Support of the viscera",
+      "Production of red blood cells"
+    ],
+    "a": 3,
+    "e": "The peritoneum secretes a lubricating serous fluid, absorbs and supports the viscera."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following viscera is completely surrounded by peritoneum (intraperitoneal)?",
+    "o": [
+      "Kidney",
+      "Urinary bladder",
+      "Ascending colon",
+      "Spleen"
+    ],
+    "a": 3,
+    "e": "Intraperitoneal viscera include the stomach, superior part of the duodenum, jejunum, ileum, cecum, vermiform appendix, transverse and sigmoid colons, spleen and ovary."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are intraperitoneal viscera EXCEPT the:",
+    "o": [
+      "Jejunum",
+      "Cecum",
+      "Spleen",
+      "Kidney"
+    ],
+    "a": 3,
+    "e": "The kidney is retroperitoneal, covered by peritoneum on its anterior surface only; the jejunum, cecum and spleen are intraperitoneal."
+  },
+  {
+    "t": "MCQ",
+    "q": "The liver, gallbladder, ascending and descending colon, upper part of the rectum, urinary bladder and uterus are examples of:",
+    "o": [
+      "Interperitoneal viscera",
+      "Intraperitoneal viscera",
+      "Retroperitoneal viscera",
+      "Extraperitoneal viscera"
+    ],
+    "a": 0,
+    "e": "Interperitoneal viscera have most of their surface surrounded by peritoneum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Retroperitoneal viscera include all of the following EXCEPT the:",
+    "o": [
+      "Kidney",
+      "Ureter",
+      "Pancreas",
+      "Ovary"
+    ],
+    "a": 3,
+    "e": "Retroperitoneal viscera (covered by peritoneum on their anterior surfaces only) include the kidney, suprarenal gland, pancreas, descending and horizontal parts of the duodenum, middle and lower parts of the rectum, and the ureter; the ovary is intraperitoneal."
+  },
+  {
+    "t": "MCQ",
+    "q": "The omentum is a:",
+    "o": [
+      "Four-layered fold extending from the liver to the diaphragm",
+      "Two-layered fold of peritoneum that extends from the stomach to adjacent organs",
+      "Fold that attaches the intestine to the posterior abdominal wall",
+      "Ligament connecting two solid organs"
+    ],
+    "a": 1,
+    "e": "By definition the omentum is a two-layered fold of peritoneum extending from the stomach to adjacent organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lesser omentum extends from the:",
+    "o": [
+      "Greater curvature of the stomach to the transverse colon",
+      "Umbilicus to the liver",
+      "Stomach to the spleen",
+      "Porta hepatis to the lesser curvature of the stomach and the superior part of the duodenum"
+    ],
+    "a": 3,
+    "e": "It is a two-layered fold of peritoneum extending from the porta hepatis to the lesser curvature of the stomach and the superior part of the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatoduodenal ligament extends from the porta hepatis to the:",
+    "o": [
+      "Lesser curvature of the stomach",
+      "Superior part of the duodenum",
+      "Fundus of the stomach",
+      "Transverse colon"
+    ],
+    "a": 1,
+    "e": "The hepatogastric ligament is the part extending to the lesser curvature of the stomach, while the hepatoduodenal ligament extends to the superior part of the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatoduodenal ligament contains all of the following EXCEPT the:",
+    "o": [
+      "Common bile duct",
+      "Proper hepatic artery",
+      "Hepatic portal vein",
+      "Left gastric artery"
+    ],
+    "a": 3,
+    "e": "The hepatoduodenal ligament contains the common bile duct, the proper hepatic artery and the hepatic portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental (epiploic) foramen lies:",
+    "o": [
+      "Inside the greater omentum",
+      "Between the stomach and the spleen",
+      "Behind the right border of the hepatoduodenal ligament",
+      "Below the transverse mesocolon"
+    ],
+    "a": 2,
+    "e": "The omental foramen is situated behind the right border of the hepatoduodenal ligament and connects the greater and lesser sacs."
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior boundary of the omental foramen is:",
+    "o": [
+      "The peritoneum covering the inferior vena cava",
+      "The caudate lobe of the liver",
+      "The superior part of the duodenum",
+      "The hepatoduodenal ligament"
+    ],
+    "a": 0,
+    "e": "Posteriorly the foramen is bounded by the peritoneum covering the IVC; superiorly by the caudate lobe, inferiorly by the superior part of the duodenum and anteriorly by the hepatoduodenal ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior boundary of the omental foramen is the:",
+    "o": [
+      "First part of the duodenum",
+      "Inferior vena cava",
+      "Caudate lobe of the liver",
+      "Right kidney"
+    ],
+    "a": 2,
+    "e": "Superiorly lies the caudate lobe of the liver; inferiorly the superior part of the duodenum; anteriorly the hepatoduodenal ligament and posteriorly the peritoneum covering the IVC."
+  },
+  {
+    "t": "MCQ",
+    "q": "The greater omentum:",
+    "o": [
+      "Is a two-layered fold from the porta hepatis",
+      "Attaches the liver to the diaphragm",
+      "Contains the common bile duct",
+      "Is a four-layered fold of peritoneum that hangs down like an apron in front of the coils of small intestine"
+    ],
+    "a": 3,
+    "e": "Its anterior two layers descend from the greater curvature of the stomach and the superior part of the duodenum, hang down like an apron, then turn upward and attach to the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "If an infection occurs in the intestine, plasma cells formed in the lymph nodes of the greater omentum:",
+    "o": [
+      "Immediately cause generalized peritonitis",
+      "Drain directly into the thoracic duct",
+      "Combat the infection and help prevent it from spreading to the peritoneum",
+      "Produce bile"
+    ],
+    "a": 2,
+    "e": "The greater omentum helps limit the spread of intestinal infection to the rest of the peritoneum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa (lesser sac) is situated:",
+    "o": [
+      "In front of the stomach",
+      "Between the diaphragm and the liver",
+      "Behind the lesser omentum and the stomach",
+      "Below the transverse colon"
+    ],
+    "a": 2,
+    "e": "The lesser sac lies behind the lesser omentum and the stomach, and communicates with the greater sac through the omental foramen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The superior wall of the omental bursa is formed by:",
+    "o": [
+      "The peritoneum which covers the caudate lobe of the liver and the diaphragm",
+      "The lesser omentum only",
+      "The transverse mesocolon",
+      "The spleen"
+    ],
+    "a": 0,
+    "e": "Superiorly the lesser sac is bounded by peritoneum covering the caudate lobe of the liver and the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The anterior wall of the omental bursa is formed by all of the following EXCEPT the:",
+    "o": [
+      "Transverse colon",
+      "Lesser omentum",
+      "Peritoneum of the posterior wall of the stomach",
+      "Anterior two layers of the greater omentum"
+    ],
+    "a": 0,
+    "e": "The anterior wall is formed by the lesser omentum, the peritoneum of the posterior wall of the stomach and the anterior two layers of the greater omentum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The posterior wall of the omental bursa is formed by all of the following EXCEPT the:",
+    "o": [
+      "Posterior two layers of the greater omentum",
+      "Transverse colon and transverse mesocolon",
+      "Peritoneum covering the pancreas, left kidney and suprarenal gland",
+      "Left lobe of the liver"
+    ],
+    "a": 3,
+    "e": "The posterior wall is formed by the posterior two layers of the greater omentum, the transverse colon and transverse mesocolon, and the peritoneum covering the pancreas, left kidney and left suprarenal gland."
+  },
+  {
+    "t": "MCQ",
+    "q": "The left wall of the omental bursa is formed by:",
+    "o": [
+      "The omental foramen",
+      "The spleen, the gastrosplenic ligament and the splenorenal ligament",
+      "The caudate lobe of the liver",
+      "The diaphragm only"
+    ],
+    "a": 1,
+    "e": "The left wall is formed by the spleen and the gastrosplenic and splenorenal ligaments; the right wall is formed by the omental foramen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The omental bursa (lesser sac) communicates with the greater sac through the:",
+    "o": [
+      "Falciform ligament",
+      "Lesser omentum",
+      "Omental foramen",
+      "Duodenal recess"
+    ],
+    "a": 2,
+    "e": "The lesser sac communicates with the greater sac through the omental foramen (epiploic foramen), which forms its right wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "Mesenteries and mesocolons are defined as:",
+    "o": [
+      "Two-layered folds of peritoneum that attach part of the intestines to the posterior abdominal wall",
+      "Two-layered folds attaching the solid viscera to the abdominal wall",
+      "Four-layered folds that extend from the stomach",
+      "Folds that contain the inferior vena cava"
+    ],
+    "a": 0,
+    "e": "They suspend parts of the intestines from the posterior abdominal wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "The mesentery of the small intestine:",
+    "o": [
+      "Is a single layer of peritoneum",
+      "Is broad and fan-shaped and consists of two peritoneal layers",
+      "Attaches the colon to the diaphragm",
+      "Has an intestinal border only 15 cm long"
+    ],
+    "a": 1,
+    "e": "The mesentery suspends the small intestine from the posterior abdominal wall; it is broad and fan-shaped."
+  },
+  {
+    "t": "MCQ",
+    "q": "The intestinal border of the mesentery is folded and about:",
+    "o": [
+      "7 m long",
+      "15 cm long",
+      "25 cm long",
+      "6 m long"
+    ],
+    "a": 0,
+    "e": "The intestinal (free) border is folded and about 7 m long, matching the length of the jejunum and ileum."
+  },
+  {
+    "t": "MCQ",
+    "q": "The radix (base) of the mesentery:",
+    "o": [
+      "Is 15 cm long and directed obliquely from the left side of L2 to in front of the right sacroiliac joint",
+      "Is 7 m long",
+      "Runs from the esophagus to the anus",
+      "Lies in the right iliac fossa only"
+    ],
+    "a": 0,
+    "e": "The root of the mesentery is only 15 cm long and runs obliquely from the left side of the second lumbar vertebra to the front of the right sacroiliac joint."
+  },
+  {
+    "t": "MCQ",
+    "q": "The mesoappendix:",
+    "o": [
+      "Is a four-layered fold of peritoneum",
+      "Attaches the transverse colon to the posterior abdominal wall",
+      "Is part of the greater omentum",
+      "Is a triangular mesentery extending from the terminal part of the ileum to the appendix"
+    ],
+    "a": 3,
+    "e": "It is a triangular mesentery extending from the terminal part of the ileum to the appendix."
+  },
+  {
+    "t": "MCQ",
+    "q": "The appendicular artery runs in the:",
+    "o": [
+      "Free margin of the mesoappendix",
+      "Root of the mesentery",
+      "Transverse mesocolon",
+      "Sigmoid mesocolon"
+    ],
+    "a": 0,
+    "e": "The appendicular artery runs in the free margin of the mesoappendix."
+  },
+  {
+    "t": "MCQ",
+    "q": "The transverse mesocolon:",
+    "o": [
+      "Attaches the sigmoid colon to the sacrum",
+      "Contains the appendix within its layers",
+      "Is part of the lesser omentum",
+      "Is a double fold of peritoneum connecting the transverse colon to the posterior abdominal wall"
+    ],
+    "a": 3,
+    "e": "It is a double fold of peritoneum connecting the transverse colon to the posterior abdominal wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sigmoid mesocolon is:",
+    "o": [
+      "Triangular in shape",
+      "Fan-shaped with a 15 cm radix",
+      "Inverted V-shaped, with its apex located in front of the left ureter and the division of the common iliac artery",
+      "A fold extending from the liver to the duodenum"
+    ],
+    "a": 2,
+    "e": "The sigmoid mesocolon is inverted V-shaped; its apex lies in front of the left ureter and the division (bifurcation) of the common iliac artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "Peritoneal ligaments are defined as:",
+    "o": [
+      "Folds that attach the intestines to the posterior abdominal wall",
+      "Four-layered folds that extend from the stomach",
+      "Two-layered folds of peritoneum that attach the lesser mobile solid viscera to the abdominal wall",
+      "Folds of muscle fascia"
+    ],
+    "a": 2,
+    "e": "Ligaments attach the lesser mobile solid viscera (like the liver and spleen) to the abdominal wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "The falciform ligament of the liver:",
+    "o": [
+      "Is a single layer of peritoneum",
+      "Attaches the spleen to the left kidney",
+      "Consists of a double peritoneal layer extending from the anterior abdominal wall (umbilicus) to the liver",
+      "Contains the common bile duct"
+    ],
+    "a": 2,
+    "e": "It extends from the anterior abdominal wall at the umbilicus to the liver and consists of two peritoneal layers."
+  },
+  {
+    "t": "MCQ",
+    "q": "The free border of the falciform ligament contains the:",
+    "o": [
+      "Ligamentum venosum",
+      "Coronary ligament",
+      "Ligamentum teres (the obliterated umbilical vein)",
+      "Left gastric artery"
+    ],
+    "a": 2,
+    "e": "The ligamentum teres hepatis is the obliterated umbilical vein of the fetus and lies in the free border of the falciform ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The coronary ligament of the liver:",
+    "o": [
+      "Refers to the parts of the peritoneal reflections that hold the liver to the inferior surface of the diaphragm",
+      "Attaches the stomach to the spleen",
+      "Connects the two kidneys",
+      "Forms the mesentery of the small intestine"
+    ],
+    "a": 0,
+    "e": "The coronary ligament is made of the peritoneal reflections that hold the liver to the inferior surface of the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The bare area of the liver:",
+    "o": [
+      "Is covered by visceral peritoneum",
+      "Lies in the left hypochondrium",
+      "Contains the gallbladder",
+      "Is the area between the upper and lower parts of the coronary ligament, devoid of peritoneum and lying in contact with the diaphragm"
+    ],
+    "a": 3,
+    "e": "The bare area is devoid of peritoneum and lies in contact with the diaphragm; it lies between the upper and lower parts of the coronary ligament."
+  },
+  {
+    "t": "MCQ",
+    "q": "The gastrosplenic ligament:",
+    "o": [
+      "Connects the spleen to the left kidney",
+      "Is a double layer of peritoneum connecting the fundus of the stomach to the hilum of the spleen and contains the short gastric and left gastroepiploic vessels",
+      "Connects the liver to the duodenum",
+      "Contains the splenic vessels and the tail of the pancreas"
+    ],
+    "a": 1,
+    "e": "It connects the fundus of the stomach to the hilum of the spleen, and the short gastric and left gastroepiploic vessels run within it."
+  },
+  {
+    "t": "MCQ",
+    "q": "The splenorenal ligament:",
+    "o": [
+      "Extends between the hilum of the spleen and the anterior aspect of the left kidney, containing the splenic vessels and the tail of the pancreas",
+      "Connects the stomach to the spleen",
+      "Contains the short gastric vessels",
+      "Attaches the liver to the right kidney"
+    ],
+    "a": 0,
+    "e": "It extends between the hilum of the spleen and the anterior aspect of the left kidney; the splenic vessels and the tail of the pancreas lie within it."
+  },
+  {
+    "t": "MCQ",
+    "q": "The ligaments of the stomach include all of the following EXCEPT the:",
+    "o": [
+      "Hepatogastric ligament",
+      "Gastrosplenic ligament",
+      "Gastrocolic ligament",
+      "Hepatorenal ligament"
+    ],
+    "a": 3,
+    "e": "The stomach ligaments are: hepatogastric, gastrosplenic, gastrophrenic, gastrocolic and gastropancreatic."
+  },
+  {
+    "t": "MCQ",
+    "q": "The hepatorenal recess:",
+    "o": [
+      "Lies in the left hypochondrium",
+      "Lies between the right lobe of the liver, the right kidney and the right colic flexure, and is the lowest part of the peritoneal cavity in the supine position",
+      "Contains the spleen",
+      "Is formed by the sigmoid mesocolon"
+    ],
+    "a": 1,
+    "e": "The hepatorenal recess is the lowest part of the peritoneal cavity when the subject is supine, so fluid tends to collect there."
+  },
+  {
+    "t": "MCQ",
+    "q": "The retrocecal recess is one in which the:",
+    "o": [
+      "Appendix frequently lies",
+      "Left kidney lies",
+      "Spleen lies",
+      "Stomach lies"
+    ],
+    "a": 0,
+    "e": "The retrocecal recess lies behind the cecum and is where the appendix frequently lies."
+  },
+  {
+    "t": "MCQ",
+    "q": "The intersigmoid recess is formed by:",
+    "o": [
+      "The mesoappendix",
+      "The greater omentum",
+      "The falciform ligament",
+      "The inverted V attachment of the sigmoid mesocolon"
+    ],
+    "a": 3,
+    "e": "The intersigmoid recess is formed by the inverted V-shaped attachment of the sigmoid mesocolon."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the male, the peritoneal pouch between the rectum and the urinary bladder is the:",
+    "o": [
+      "Rectouterine pouch",
+      "Rectovesical pouch",
+      "Vesicouterine pouch",
+      "Hepatorenal recess"
+    ],
+    "a": 1,
+    "e": "In the male the only peritoneal pouch is the rectovesical pouch, between the rectum and the bladder."
+  },
+  {
+    "t": "MCQ",
+    "q": "The rectouterine pouch (pouch of Douglas) lies between the:",
+    "o": [
+      "Bladder and uterus",
+      "Rectum and uterus",
+      "Uterus and ovary",
+      "Liver and right kidney"
+    ],
+    "a": 1,
+    "e": "The rectouterine pouch lies between the rectum and the uterus; the vesicouterine pouch lies between the bladder and the uterus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The vesicouterine pouch lies between the:",
+    "o": [
+      "Rectum and uterus",
+      "Bladder and uterus",
+      "Ureter and bladder",
+      "Spleen and stomach"
+    ],
+    "a": 1,
+    "e": "The vesicouterine pouch lies between the urinary bladder and the uterus."
+  },
+  {
+    "t": "MCQ",
+    "q": "The transverse colon and transverse mesocolon divide the greater sac into:",
+    "o": [
+      "The greater and lesser sacs",
+      "Supracolic and infracolic compartments",
+      "Right and left halves",
+      "Intrahepatic and extrahepatic spaces"
+    ],
+    "a": 1,
+    "e": "The transverse colon and its mesocolon divide the greater sac into supracolic and infracolic compartments."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right paracolic sulcus (gutter):",
+    "o": [
+      "Lies lateral to the descending colon",
+      "Lies lateral to the ascending colon and provides a route for the spread of infection between the pelvic and upper abdominal regions",
+      "Is separated from the spleen by the phrenicocolic ligament",
+      "Is part of the lesser sac"
+    ],
+    "a": 1,
+    "e": "It lies lateral to the ascending colon, communicates with the hepatorenal recess and the pelvic cavity, and provides a route for spread of infection between the pelvis and the upper abdomen."
+  },
+  {
+    "t": "MCQ",
+    "q": "The left paracolic gutter is separated from the area around the spleen by the:",
+    "o": [
+      "Lacunar ligament",
+      "Phrenicocolic ligament",
+      "Gastrosplenic ligament",
+      "Coronary ligament"
+    ],
+    "a": 1,
+    "e": "The phrenicocolic ligament is a fold of peritoneum passing from the left colic flexure to the diaphragm."
+  },
+  {
+    "t": "MCQ",
+    "q": "The right mesenteric sinus is a triangular space lying between:",
+    "o": [
+      "The spleen, the stomach and the diaphragm",
+      "The root of the mesentery, the ascending colon, the right two thirds of the transverse colon and the transverse mesocolon",
+      "The two kidneys",
+      "The liver and the right kidney"
+    ],
+    "a": 1,
+    "e": "The right mesenteric sinus is a triangular space between the root of the mesentery, the ascending colon, the right two thirds of the transverse colon and the transverse mesocolon; the left mesenteric sinus widens below where it is continuous with the cavity of the pelvis."
+  }
+]
