@@ -3,13 +3,13 @@
     "t": "MCQ",
     "q": "The following portion(s) of the gut normally has/have a mesentery and therefore is/are intraperitoneal:",
     "o": [
-      "ascending colon",
-      "appendix",
-      "rectum",
-      "transverse colon"
+      "Ascending colon",
+      "Appendix and transverse colon",
+      "Middle and lower rectum",
+      "Descending colon"
     ],
     "a": 1,
-    "e": "Wait, the original options included 'both B and D'. In standard MCQs: the appendix (mesoappendix) and transverse colon (transverse mesocolon) are intraperitoneal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q6)"
+    "e": "The appendix (via the mesoappendix) and the transverse colon (via the transverse mesocolon) have a mesentery and are intraperitoneal, whereas the ascending colon, descending colon, and lower rectum are retroperitoneal/subperitoneal. (File: اسئلة تشريح نظري الكورس الاول.pdf, Q6)"
   },
   {
     "t": "MCQ",
@@ -312,8 +312,7 @@
       "Upper third only",
       "Middle third only",
       "Lower third only",
-      "Upper and middle thirds",
-      "None of the above"
+      "Upper and middle thirds"
     ],
     "a": 3,
     "e": "The upper third of the rectum is covered by peritoneum anteriorly and laterally, and the middle third only anteriorly. The lower third is subperitoneal. (File: فاينل تشريح كورس 1.pdf, Q8)"
@@ -324,12 +323,11 @@
     "o": [
       "Free margin of the lesser omentum",
       "Inferior vena cava (IVC)",
-      "Quadrate lobe",
-      "First part of the duodenum",
-      "None of the above"
+      "Quadrate lobe of the liver",
+      "First (superior) part of the duodenum"
     ],
-    "a": 4,
-    "e": "Wait, the superior boundary is the caudate lobe, not the quadrate lobe. So option C (Quadrate lobe) is the correct answer for what is NOT a boundary. (Assuming text answer choice was E or C depending on typo, C is anatomically correct for NOT a boundary). (File: فاينل تشريح كورس 1.pdf, Q17)"
+    "a": 2,
+    "e": "The superior boundary of the omental (epiploic) foramen is the caudate lobe of the liver, not the quadrate lobe. Anteriorly it is bounded by the free margin of the lesser omentum, posteriorly by the IVC, and inferiorly by the first part of the duodenum. (File: فاينل تشريح كورس 1.pdf, Q17)"
   },
   {
     "t": "MCQ",

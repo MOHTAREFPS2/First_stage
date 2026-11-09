@@ -291,11 +291,10 @@
     "t": "MCQ",
     "q": "The transpyloric plane's clinical significance is:",
     "o": [
-      "divided the abdomen into egual halves",
-      "markes the level the liver",
-      "crossponding the level the pyloric sphincter",
-      "abdomanal grith",
-      "indicates the level kidney"
+      "Divides the abdomen into equal halves",
+      "Marks the superior border of the liver",
+      "Corresponds to the level of the pyloric sphincter (L1)",
+      "Indicates the bifurcation of the abdominal aorta"
     ],
     "a": 2,
     "e": "The transpyloric plane (L1 level) corresponds clinically to the level of the pylorus of the stomach. (File: مد تشريح كورس 1.pdf, Q14)"
@@ -371,8 +370,7 @@
       "Left gastric artery",
       "Splenic artery",
       "Common hepatic artery",
-      "Right gastric artery",
-      "Left gastric artery"
+      "Right gastric artery"
     ],
     "a": 3,
     "e": "The right gastric artery is typically a branch of the proper hepatic artery, not a direct branch of the celiac trunk. (File: مد تشريح 2 كورس 1.pdf, Q19)"
@@ -475,24 +473,24 @@
     "t": "MCQ",
     "q": "Which of the following organs drains into para-aortic lymph nodes?",
     "o": [
-      "Ovaries",
-      "Uterus",
-      "Testes",
-      "Both A and C"
+      "Ovaries and Testes",
+      "Fundus of the urinary bladder",
+      "Lower anal canal",
+      "Scrotal skin"
     ],
-    "a": 3,
-    "e": "Gonads (both ovaries and testes) follow their arterial supply origins and drain superiorly into the para-aortic (lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
+    "a": 0,
+    "e": "The gonads (both ovaries and testes) follow their arterial supply origins from the abdominal aorta and drain directly into the lateral aortic (para-aortic/lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
   },
   {
     "t": "MCQ",
     "q": "Which organ(s) drains its lymph primarily to the lumbar para-aortic nodes?",
     "o": [
-      "Uterus",
+      "Cervix of the uterus",
       "Ovary",
-      "Both",
-      "Neither"
+      "Urinary bladder",
+      "Lower vagina"
     ],
     "a": 1,
-    "e": "The ovaries drain superiorly along the gonadal vessels to the lumbar (para-aortic) nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
+    "e": "The ovaries drain superiorly along the ovarian vessels to the lumbar (para-aortic) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
   }
 ]

@@ -327,16 +327,15 @@
   },
   {
     "t": "MCQ",
-    "q": "The medial umbilical ligament (referred to in the text typo as 'inferior mestrning artery') is:",
+    "q": "The medial umbilical ligament is:",
     "o": [
-      "obtlireated umblical vein",
-      "obtlireated umblical artery",
-      "attached anterior abdomen wall to liver",
-      "Lateral umbilical ligament",
-      "The remmant of the urachus"
+      "Obliterated umbilical vein",
+      "Obliterated umbilical artery",
+      "Attached from the anterior abdominal wall to the liver",
+      "The remnant of the urachus"
     ],
     "a": 1,
-    "e": "The medial umbilical ligament (corrected from the typo in the source options) is the obliterated remnant of the distal umbilical artery. (File: مد تشريح كورس 1.pdf, Q30)"
+    "e": "The medial umbilical ligament is the obliterated remnant of the fetal umbilical artery. (File: مد تشريح كورس 1.pdf, Q30)"
   },
   {
     "t": "MCQ",
@@ -390,8 +389,7 @@
       "Sperm production",
       "Hormone secretion",
       "Maintains the structure and shape of the testis",
-      "Regulates the temperature of the testis",
-      "All of the above"
+      "Regulates the temperature of the testis"
     ],
     "a": 2,
     "e": "The tunica albuginea is a tough, unyielding fibrous covering that protects and maintains the structural integrity and shape of the testis. (File: فاينل تشريح كورس 1.pdf, Q6)"

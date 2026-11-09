@@ -143,16 +143,15 @@
   },
   {
     "t": "MCQ",
-    "q": "The medial umbilical ligament (referred to in the text typo as 'inferior mestrning artery') is:",
+    "q": "The medial umbilical ligament is:",
     "o": [
-      "obtlireated umblical vein",
-      "obtlireated umblical artery",
-      "attached anterior abdomen wall to liver",
-      "Lateral umbilical ligament",
-      "The remmant of the urachus"
+      "Obliterated umbilical vein",
+      "Obliterated umbilical artery",
+      "Attached from the anterior abdominal wall to the liver",
+      "The remnant of the urachus"
     ],
     "a": 1,
-    "e": "The medial umbilical ligament (corrected from the typo in the source options) is the obliterated remnant of the distal umbilical artery. (File: مد تشريح كورس 1.pdf, Q30)"
+    "e": "The medial umbilical ligament is the obliterated remnant of the fetal umbilical artery. (File: مد تشريح كورس 1.pdf, Q30)"
   },
   {
     "t": "MCQ",
@@ -196,10 +195,10 @@
     "t": "MCQ",
     "q": "The renal pelvis is located within the:",
     "o": [
-      "Hilum of the kidney",
-      "Renal pelvis",
-      "Capsule of the kidney",
-      "Answer forgotten"
+      "Hilum (renal sinus) of the kidney",
+      "Cortex of the kidney",
+      "Fibrous capsule of the kidney",
+      "Renal pyramid"
     ],
     "a": 0,
     "e": "The renal pelvis occupies most of the renal sinus and passes out through the hilum of the kidney. (File: مد تشريح 2 كورس 1.pdf, Q10)"
@@ -258,24 +257,24 @@
     "t": "MCQ",
     "q": "Which of the following organs drains into para-aortic lymph nodes?",
     "o": [
-      "Ovaries",
-      "Uterus",
-      "Testes",
-      "Both A and C"
+      "Ovaries and Testes",
+      "Fundus of the urinary bladder",
+      "Lower anal canal",
+      "Scrotal skin"
     ],
-    "a": 3,
-    "e": "Gonads (both ovaries and testes) follow their arterial supply origins and drain superiorly into the para-aortic (lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
+    "a": 0,
+    "e": "The gonads (both ovaries and testes) follow their arterial supply origins from the abdominal aorta and drain directly into the lateral aortic (para-aortic/lumbar) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q32)"
   },
   {
     "t": "MCQ",
     "q": "Which organ(s) drains its lymph primarily to the lumbar para-aortic nodes?",
     "o": [
-      "Uterus",
+      "Cervix of the uterus",
       "Ovary",
-      "Both",
-      "Neither"
+      "Urinary bladder",
+      "Lower vagina"
     ],
     "a": 1,
-    "e": "The ovaries drain superiorly along the gonadal vessels to the lumbar (para-aortic) nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
+    "e": "The ovaries drain superiorly along the ovarian vessels to the lumbar (para-aortic) lymph nodes. (File: فاينل تشريح كورس 1.pdf, Q47)"
   }
 ]
