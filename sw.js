@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mcq-cache-v4'; // تحديث رقم الكاش لمسح النسخة القديمة العالقة
+const CACHE_NAME = 'mcq-cache-v5'; // تحديث رقم الكاش لمسح النسخة القديمة العالقة
 
 const STATIC_ASSETS = [
     '/',
