@@ -1,0 +1,254 @@
+[
+  {
+    "t": "MCQ",
+    "q": "HDL cholesterol (HDL-C) is a type of lipid measured on a lipid panel alongside all of the following EXCEPT:",
+    "o": [
+      "LDL cholesterol",
+      "VLDL cholesterol",
+      "Triglycerides",
+      "Serum creatinine"
+    ],
+    "a": 3,
+    "e": "HDL cholesterol (also called HDL-C) appears on lipid panel results alongside LDL cholesterol, VLDL cholesterol, and triglycerides to help understand cardiovascular disease risk. (HDL Test, Slide 3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In general, an HDL cholesterol level on the higher end of normal suggests that your risk for heart disease is:",
+    "o": [
+      "Lower (unlike LDL cholesterol, which you should keep low)",
+      "Higher (just like LDL cholesterol)",
+      "Completely unaffected by lipid levels",
+      "Associated with acute renal failure"
+    ],
+    "a": 0,
+    "e": "An HDL cholesterol level on the higher end of normal suggests your risk for heart disease is lower, which makes HDL different from LDL cholesterol (which should be kept low). (HDL Test, Slide 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Abnormally high levels of HDL cholesterol (above 80 mg/dL) are undesirable because they may suggest:",
+    "o": [
+      "An underlying dyslipidemia (an abnormal balance between good and bad cholesterol)",
+      "Complete protection against all metabolic diseases",
+      "A genetic deficiency of Apolipoprotein A1",
+      "Acute pancreatitis"
+    ],
+    "a": 0,
+    "e": "You don't want your HDL cholesterol to be too high; abnormally high levels (>80 mg/dL) may suggest an underlying dyslipidemia (abnormal balance between good and bad cholesterol). (HDL Test, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "HDL stands for __________, and a lipoprotein is a particle made of __________:",
+    "o": [
+      "High-density lipoprotein; lipids and proteins",
+      "Heavy-density lipase; carbohydrates and nucleic acids",
+      "Hepatic-derived lipid; free fatty acids and bilirubin",
+      "High-diffusion lipid; cholesterol and calcium"
+    ],
+    "a": 0,
+    "e": "HDL stands for high-density lipoprotein, and a lipoprotein is a particle made of lipids and proteins. (HDL Test, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why are lipoproteins compared to 'buses' circulating in the blood?",
+    "o": [
+      "Because their main job is to transport cholesterol throughout the body to cells that need it, since cholesterol's chemical structure keeps it from traveling solo through blood",
+      "Because they transport oxygen and carbon dioxide inside red blood cells",
+      "Because they carry digestive enzymes from the pancreas to the duodenum",
+      "Because they filter urea and creatinine out of the glomerulus"
+    ],
+    "a": 0,
+    "e": "Lipoproteins circulate in blood like buses: their main job is to transport cholesterol throughout the body to cells that need it, because cholesterol's chemical structure prevents it from traveling solo through blood. (HDL Test, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is HDL called 'good' cholesterol?",
+    "o": [
+      "Because it picks up extra cholesterol in the blood and delivers it to the liver, which breaks it down and sends it out of the body through poop (reducing plaque buildup in artery walls)",
+      "Because it carries cholesterol from the liver and deposits it into coronary artery walls",
+      "Because it converts dietary sugar into adipose triglycerides",
+      "Because it increases blood clotting and arterial wall thickness"
+    ],
+    "a": 0,
+    "e": "HDL particles pick up extra cholesterol in the blood and deliver it to the liver, which breaks down this cholesterol and sends it out of the body through poop, preventing plaque buildup in artery walls. (HDL Test, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In addition to transporting excess cholesterol to the liver, HDLs are also helpful because they:",
+    "o": [
+      "Combat inflammation and play a role in preventing blood clots",
+      "Promote platelet aggregation and clot formation",
+      "Stimulate pro-inflammatory cytokines in blood vessels",
+      "Increase blood pressure by constricting arteries"
+    ],
+    "a": 0,
+    "e": "HDLs are also helpful because they combat inflammation and play a role in preventing blood clots. (HDL Test, Slide 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the threshold values for LOW HDL cholesterol in adult males and adult females?",
+    "o": [
+      "Below 40 mg/dL in males, or below 50 mg/dL in females",
+      "Below 50 mg/dL in males, or below 40 mg/dL in females",
+      "Below 80 mg/dL in both males and females",
+      "Below 150 mg/dL in males, or below 200 mg/dL in females"
+    ],
+    "a": 0,
+    "e": "Low HDL is defined as below 40 mg/dL for adult males or below 50 mg/dL for adult females. (HDL Test, Slides 4 & 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the NORMAL reference ranges for HDL cholesterol in adult males, adult females, and kids/teens?",
+    "o": [
+      "40 to 80 mg/dL (adult males), 50 to 80 mg/dL (adult females), and 45 to 80 mg/dL (kids and teens)",
+      "50 to 80 mg/dL (adult males), 40 to 80 mg/dL (adult females), and 100 to 150 mg/dL (kids and teens)",
+      "15 to 50 mg/dL (adult males) and 7 to 23.5 mg/dL (adult females)",
+      "Less than 200 mg/dL for everyone"
+    ],
+    "a": 0,
+    "e": "Normal HDL is 40 to 80 mg/dL for males, 50 to 80 mg/dL for females, and 45 to 80 mg/dL for kids and teens; High HDL is above 80 mg/dL for everyone. (HDL Test, Slides 4 & 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "A Body Mass Index (BMI) greater than __________ (having overweight or obesity) and smoking/tobacco use (including e-cigarettes, due to __________) are common causes of low HDL:",
+    "o": [
+      "25; nicotine",
+      "18.5; tar",
+      "40; carbon monoxide",
+      "15; caffeine"
+    ],
+    "a": 0,
+    "e": "A BMI greater than 25 (overweight or obesity) and smoking/tobacco use (all tobacco products, including e-cigarettes, contain nicotine which lowers HDL) are common causes of low HDL. (HDL Test, Slide 10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which genetic condition causes your HDL cholesterol to be too low AND your LDL cholesterol to be too high?",
+    "o": [
+      "Familial combined hyperlipidemia",
+      "Primary biliary cholangitis",
+      "Graves' disease",
+      "Cystic fibrosis"
+    ],
+    "a": 0,
+    "e": "Familial combined hyperlipidemia is a genetic condition that causes HDL cholesterol to be too low and LDL cholesterol to be too high. (HDL Test, Slide 11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are causes of LOW HDL cholesterol EXCEPT:",
+    "o": [
+      "Metabolic syndrome, BMI greater than 25, smoking/e-cigarettes, and insulin resistance",
+      "Familial combined hyperlipidemia, ApoA1 deficiency, and Tangier disease",
+      "Medications such as beta-blockers, certain hormones, or some diuretics",
+      "Alcohol use disorder, Hyperthyroidism, and Primary biliary cholangitis"
+    ],
+    "a": 3,
+    "e": "Alcohol use disorder, hyperthyroidism, and primary biliary cholangitis are causes of HIGH HDL (>80 mg/dL), whereas all other listed factors cause low HDL. (HDL Test, Slides 10, 11, 12 & 13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "People with ApoA1 deficiency have low HDL cholesterol because they lack enough __________, which is a key component of HDL:",
+    "o": [
+      "Apolipoprotein A1",
+      "Lipoprotein lipase",
+      "Cholesterol esterase",
+      "Glycerol kinase"
+    ],
+    "a": 0,
+    "e": "People with ApoA1 deficiency (a genetic condition) do not have enough Apolipoprotein A1, which is a key structural and functional component of HDL. (HDL Test, Slide 12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which medications can lower your HDL cholesterol level temporarily?",
+    "o": [
+      "Beta-blockers, certain hormones, or some diuretics",
+      "Salicylates and cimetidine",
+      "Penicillin and cephalosporins",
+      "Vitamin D and calcium supplements"
+    ],
+    "a": 0,
+    "e": "Some drugs, like beta-blockers, certain hormones, or some diuretics, can lower HDL cholesterol levels temporarily. (HDL Test, Slide 12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Your HDL cholesterol level may be abnormally high (above 80 mg/dL) due to all of the following EXCEPT:",
+    "o": [
+      "Alcohol use disorder",
+      "Hyperthyroidism",
+      "Primary biliary cholangitis and gene changes",
+      "Tangier disease and insulin resistance"
+    ],
+    "a": 3,
+    "e": "HDL > 80 mg/dL may occur due to alcohol use disorder, hyperthyroidism, primary biliary cholangitis, gene changes, and side effects from medications; Tangier disease and insulin resistance cause low HDL. (HDL Test, Slides 11, 12 & 13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the calculation formula for HDL concentration (mg/dL) and the conversion factor from mg/dL to mmol/L?",
+    "o": [
+      "HDL conc (mg/dL) = (A sample / A standard) × 50 (standard conc); Conversion factor: mg/dL × 0.0259 = mmol/L",
+      "HDL conc (mg/dL) = (A sample / A standard) × 200; Conversion factor: mg/dL × 0.1665 = mmol/L",
+      "HDL conc (mg/dL) = [(A2 - A1)sample / (A2 - A1)standard] × 2; Conversion factor: mg/dL × 0.467 = mmol/L",
+      "HDL conc (mg/dL) = (A standard / A sample) × 50; Conversion factor: mg/dL × 1.73 = mmol/L"
+    ],
+    "a": 0,
+    "e": "HDL conc (mg/dL) = (A sample / A standard) × 50 (standard conc). Conversion factor: mg/dL × 0.0259 = mmol/L. (HDL Test, Slide 15)"
+  },
+  {
+    "t": "TF",
+    "q": "HDL stands for high-density lipoprotein, a particle made of lipids and proteins that transports cholesterol in the blood.",
+    "a": true,
+    "e": "True. HDL is high-density lipoprotein, composed of lipids and proteins, acting like a bus to transport cholesterol in the blood. (HDL Test, Slide 6)"
+  },
+  {
+    "t": "TF",
+    "q": "HDL particles pick up extra cholesterol in the blood and deliver it to the liver to be broken down and excreted through poop, which lowers the risk of arterial plaque buildup.",
+    "a": true,
+    "e": "True. This reverse cholesterol transport to the liver for fecal excretion is why HDL is called 'good' cholesterol. (HDL Test, Slide 7)"
+  },
+  {
+    "t": "TF",
+    "q": "In addition to removing excess cholesterol, HDL particles combat inflammation and help prevent blood clots.",
+    "a": true,
+    "e": "True. HDLs combat inflammation and play a role in preventing blood clots. (HDL Test, Slide 8)"
+  },
+  {
+    "t": "TF",
+    "q": "Low HDL is defined as below 50 mg/dL in adult males and below 40 mg/dL in adult females.",
+    "a": false,
+    "e": "False. Low HDL is below 40 mg/dL in adult males and below 50 mg/dL in adult females. (HDL Test, Slides 4 & 9)"
+  },
+  {
+    "t": "TF",
+    "q": "For kids and teens, a normal HDL cholesterol level is 45 to 80 mg/dL, and for everyone, High HDL is above 80 mg/dL.",
+    "a": true,
+    "e": "True. Kids and teens have a normal HDL range of 45–80 mg/dL, and >80 mg/dL is classified as High HDL for everyone. (HDL Test, Slide 9)"
+  },
+  {
+    "t": "TF",
+    "q": "Electronic cigarettes (e-cigarettes) do not lower HDL cholesterol levels because they do not contain tobacco leaf.",
+    "a": false,
+    "e": "False. Tobacco contains nicotine, which lowers HDL levels, and all tobacco products—including e-cigarettes—have this harmful effect. (HDL Test, Slide 10)"
+  },
+  {
+    "t": "TF",
+    "q": "Metabolic syndrome, a BMI greater than 25, insulin resistance, Familial combined hyperlipidemia, ApoA1 deficiency, and Tangier disease are all causes of low HDL cholesterol.",
+    "a": true,
+    "e": "True. All six conditions are documented causes of low HDL cholesterol. (HDL Test, Slides 10, 11 & 12)"
+  },
+  {
+    "t": "TF",
+    "q": "Beta-blockers, certain hormones, and some diuretics cause a permanent, irreversible elevation of HDL cholesterol above 80 mg/dL.",
+    "a": false,
+    "e": "False. Beta-blockers, certain hormones, and some diuretics can LOWER your HDL cholesterol level temporarily. (HDL Test, Slide 12)"
+  },
+  {
+    "t": "TF",
+    "q": "Alcohol use disorder, hyperthyroidism, and primary biliary cholangitis can cause HDL cholesterol levels to rise above 80 mg/dL.",
+    "a": true,
+    "e": "True. Causes of high HDL (>80 mg/dL) include alcohol use disorder, hyperthyroidism, primary biliary cholangitis, gene changes, and medication side effects. (HDL Test, Slide 13)"
+  },
+  {
+    "t": "TF",
+    "q": "In the HDL cholesterol test calculation, the standard concentration is 50 mg/dL and the conversion factor from mg/dL to mmol/L is 0.0259.",
+    "a": true,
+    "e": "True. HDL conc (mg/dL) = (A sample / A standard) × 50, and mg/dL × 0.0259 = mmol/L. (HDL Test, Slide 15)"
+  }
+]

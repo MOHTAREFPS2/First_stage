@@ -1,0 +1,674 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Blood as a biological sample is divided into:",
+    "o": [
+      "Whole blood, serum, and plasma",
+      "Whole blood, urine, and saliva",
+      "Serum, lymph, and synovial fluid",
+      "Plasma, spinal fluid, and peritoneal fluid"
+    ],
+    "a": 0,
+    "e": "Blood is divided into three main specimen types: whole blood, serum, and plasma. (Collection and handling of blood and urine samples, Slide 3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are classified under 'other body fluids' used as biological samples EXCEPT:",
+    "o": [
+      "Saliva and spinal fluid",
+      "Synovial fluid",
+      "Pericardial and peritoneal fluids",
+      "Feces (stool)"
+    ],
+    "a": 3,
+    "e": "Biological samples are categorized into: Blood, Urine, Feces (stool), and Other body fluids (saliva, spinal fluid, synovial fluid, pericardial and peritoneal fluids). (Collection and handling of blood and urine samples, Slide 3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood is the red fluid in the body that performs which of the following functions?",
+    "o": [
+      "Delivers nutrients and oxygen to cells and transports metabolic waste products away from cells",
+      "Synthesizes urea from free ammonia and excretes bile pigments",
+      "Filters metabolic toxins directly into the renal pelvis",
+      "Stores triglycerides as the primary adipose reserve"
+    ],
+    "a": 0,
+    "e": "Blood delivers necessary substances such as nutrients and oxygen to the cells and transports metabolic waste products away from those cells. (Collection and handling of blood and urine samples, Slide 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Whole blood consists of __________ fluid (plasma) and __________ blood cells:",
+    "o": [
+      "55% fluid and 45% blood cells",
+      "45% fluid and 55% blood cells",
+      "70% fluid and 30% blood cells",
+      "60% fluid and 40% blood cells"
+    ],
+    "a": 0,
+    "e": "Blood consists of 55% fluid (plasma) and 45% blood cells. (Collection and handling of blood and urine samples, Slide 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the 'Components of Blood' tube diagram, what are the exact percentages of Plasma, Buffy coat (platelets and white blood cells), and Red blood cells?",
+    "o": [
+      "55% Plasma, 1% Platelets and white blood cells, and 44% Red blood cells",
+      "55% Plasma, 5% Platelets and white blood cells, and 40% Red blood cells",
+      "45% Plasma, 1% Platelets and white blood cells, and 54% Red blood cells",
+      "50% Plasma, 2% Platelets and white blood cells, and 48% Red blood cells"
+    ],
+    "a": 0,
+    "e": "Centrifuged blood consists of 55% Plasma, 1% Platelets and white blood cells, and 44% Red blood cells. (Collection and handling of blood and urine samples, Slide 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following substances are main components of the 55% plasma layer EXCEPT:",
+    "o": [
+      "Water, ions, and proteins",
+      "Nutrients and wastes",
+      "Dissolved gases",
+      "Erythrocytes and leukocytes"
+    ],
+    "a": 3,
+    "e": "Plasma contains water, ions, proteins, nutrients, wastes, and gases, whereas erythrocytes and leukocytes are cellular components. (Collection and handling of blood and urine samples, Slide 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Red blood cells (Erythrocytes) primarily function in:",
+    "o": [
+      "Helping in O2 and CO2 exchange",
+      "Fighting against bacterial and viral infections",
+      "Helping in blood clotting and thrombosis",
+      "Producing antibodies and immunoglobulins"
+    ],
+    "a": 0,
+    "e": "Red blood cells (Erythrocytes) help in O2 and CO2 exchange. (Collection and handling of blood and urine samples, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "White blood cells (Leukocytes) primarily function in:",
+    "o": [
+      "Fighting against infections",
+      "Helping in O2 and CO2 exchange",
+      "Helping in blood clotting",
+      "Chelating calcium molecules in plasma"
+    ],
+    "a": 0,
+    "e": "White blood cells (Leukocytes) fight against infections. (Collection and handling of blood and urine samples, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Platelets (Thrombocytes) primarily function in:",
+    "o": [
+      "Helping in blood clotting",
+      "Fighting against parasitic infections",
+      "Transporting oxygen and carbon dioxide",
+      "Synthesizing fibrinogen in the liver"
+    ],
+    "a": 0,
+    "e": "Platelets (Thrombocytes) help in blood clotting. (Collection and handling of blood and urine samples, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are types of White Blood Cells (Leukocytes) EXCEPT:",
+    "o": [
+      "Neutrophil and Eosinophil",
+      "Basophil",
+      "Lymphocyte and Monocyte",
+      "Thrombocyte"
+    ],
+    "a": 3,
+    "e": "The five types of white blood cells (leukocytes) are Neutrophil, Eosinophil, Basophil, Lymphocyte, and Monocyte; Thrombocytes are platelets. (Collection and handling of blood and urine samples, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "A venous, arterial, or capillary blood sample collected in an anticoagulant tube without removing cells is defined as:",
+    "o": [
+      "Whole blood",
+      "Serum",
+      "Plasma",
+      "Defibrinated supernatant"
+    ],
+    "a": 0,
+    "e": "Whole blood is a venous, arterial, or capillary blood sample collected in an anticoagulant tube. (Collection and handling of blood and urine samples, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood collected WITHOUT any anticoagulant and centrifuged to yield a clear supernatant fluid devoid of any fibrin products (clotting factor) is:",
+    "o": [
+      "Serum",
+      "Plasma",
+      "Whole blood",
+      "Buffy coat"
+    ],
+    "a": 0,
+    "e": "Serum is blood collected without any anticoagulant and centrifuged; it is a clear supernatant fluid devoid of any fibrin products (clotting factor). (Collection and handling of blood and urine samples, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood collected and mixed WITH an anticoagulant and centrifuged to yield a clear supernatant fluid with thrombosis inhibited is:",
+    "o": [
+      "Plasma",
+      "Serum",
+      "Whole blood",
+      "Hemolysate"
+    ],
+    "a": 0,
+    "e": "Plasma is blood collected and mixed with an anticoagulant and centrifuged; it is a clear supernatant fluid with thrombosis inhibited. (Collection and handling of blood and urine samples, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following equations correctly represents the difference between Serum and Plasma?",
+    "o": [
+      "Serum = Plasma - Fibrinogen",
+      "Plasma = Serum - Fibrinogen",
+      "Serum = Whole blood - Plasma",
+      "Plasma = Serum + Erythrocytes"
+    ],
+    "a": 0,
+    "e": "Serum = plasma - fibrinogen (clotting factor). (Collection and handling of blood and urine samples, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Capillary blood is a mixture of blood originating from:",
+    "o": [
+      "Artery, vein, and capillary",
+      "Veins and venules only",
+      "Arteries and arterioles only",
+      "Lymphatic vessels and capillaries"
+    ],
+    "a": 0,
+    "e": "Capillary blood is a mixture of blood originating from artery, vein, and capillary. (Collection and handling of blood and urine samples, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Capillary blood collection is obtained from all of the following anatomical sites EXCEPT:",
+    "o": [
+      "Fingertip",
+      "Earlobe",
+      "Heel",
+      "Median cubital vein"
+    ],
+    "a": 3,
+    "e": "Capillary blood is collected from the fingertip, earlobe, or heel, whereas the median cubital vein is used for venous blood collection. (Collection and handling of blood and urine samples, Slides 7 & 10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Capillary blood collection is primarily used for:",
+    "o": [
+      "Pediatric and geriatric patients, and to obtain blood for rapid analysis",
+      "Blood gas analysis by a skilled physician",
+      "Large-volume clinical chemistry and serology panels",
+      "24-hour clearance determinations"
+    ],
+    "a": 0,
+    "e": "Capillary blood collection is used for pediatric and geriatric patients, and to obtain blood for rapid analysis. (Collection and handling of blood and urine samples, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Blood is obtained from arteries (arterial blood collection) for:",
+    "o": [
+      "Blood gas analysis",
+      "Blood glucose analysis",
+      "Blood protein analysis",
+      "Rapid lysis and serology"
+    ],
+    "a": 0,
+    "e": "Arterial blood collection is used for blood gas analysis, requires special training, and must be performed by a skilled physician. (Collection and handling of blood and urine samples, Slide 8; Past paper Page 16, Q5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood collection technique requires special training and must be performed by a skilled physician?",
+    "o": [
+      "Arterial blood collection",
+      "Capillary blood collection from the fingertip",
+      "Heel-stick blood collection",
+      "Routine urine collection"
+    ],
+    "a": 0,
+    "e": "Arterial blood collection requires special training and must be performed by a skilled physician. (Collection and handling of blood and urine samples, Slide 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood collection technique is the most commonly used and is standard for clinical chemistry and serology?",
+    "o": [
+      "Venous blood collection",
+      "Arterial blood collection",
+      "Capillary blood collection",
+      "Pericardial fluid aspiration"
+    ],
+    "a": 0,
+    "e": "Venous blood collection is the most commonly used technique and is used for clinical chemistry and serology. (Collection and handling of blood and urine samples, Slide 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The rupturing (lysis) of red blood cells and release of their cytoplasmic contents into the surrounding fluid is defined as:",
+    "o": [
+      "Hemolysis",
+      "Thrombosis",
+      "Coagulation",
+      "Agglutination"
+    ],
+    "a": 0,
+    "e": "Hemolysis is the rupturing (lysis) of red blood cells and release of their contents (cytoplasm) into surrounding fluid. (Collection and handling of blood and urine samples, Slide 13; Past paper Page 26, Q1-A)"
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are causes of sample hemolysis EXCEPT:",
+    "o": [
+      "Moisture in the collecting tube or syringe during blood collection",
+      "Strong mixing of blood or rapid expansion of blood in the tube or centrifuge",
+      "Incorrect needle size (too small or too large) or bad separation process",
+      "Using heparin as an anticoagulant and gently separating plasma"
+    ],
+    "a": 3,
+    "e": "Causes of hemolysis are: (1) Moisture in the collecting tube, syringe, or during blood collection, (2) Strong mixing or rapid expansion of blood in the tube or centrifuge, (3) Incorrect needle size (small or large), and (4) During a bad separation process. (Collection and handling of blood and urine samples, Slide 13; Past paper Page 26, Q1-B)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How does EDTA (Ethylene Diamine Tetra Acetic Acid) act as an anticoagulant?",
+    "o": [
+      "It works by chelating the calcium molecules in the blood",
+      "It forms an insoluble precipitate with potassium ions",
+      "It inhibits glycolysis without affecting calcium",
+      "It activates antithrombin III to inhibit clotting factors"
+    ],
+    "a": 0,
+    "e": "EDTA (Ethylene Diamine Tetra Acetic Acid) works by chelating the calcium molecules in the blood. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Using EDTA (Ethylene Diamine Tetra Acetic Acid) as an anticoagulant makes the blood sample unsuitable to measure:",
+    "o": [
+      "Calcium",
+      "Glucose",
+      "Cortisol",
+      "Cholesterol"
+    ],
+    "a": 0,
+    "e": "Because EDTA chelates calcium molecules in the blood, it interferes with and is unsuitable for calcium tests. (Collection and handling of blood and urine samples, Slide 14; Past paper Page 3 Q15, Page 17 Q10, Page 21 Q6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which anticoagulant is the most commonly used in clinical chemistry because it has the least interference?",
+    "o": [
+      "Heparin",
+      "Citrate",
+      "Oxalate",
+      "Sodium fluoride"
+    ],
+    "a": 0,
+    "e": "Heparin is the most commonly used anticoagulant because it has the least interference. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Citrate works by chelating calcium and interferes with which of the following enzyme assays?",
+    "o": [
+      "AST, ALT, and ALP",
+      "Urease and Cholesterol oxidase",
+      "Lipoprotein lipase and Glycerol kinase",
+      "Peroxidase and Catalase"
+    ],
+    "a": 0,
+    "e": "Citrate works by chelating calcium and interferes with some enzyme assays like AST, ALT, and ALP. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which anticoagulant forms an insoluble complex with calcium ions and may interfere with enzyme assays like ALP, amylase, and LDH?",
+    "o": [
+      "Oxalate",
+      "Heparin",
+      "EDTA",
+      "Sodium fluoride"
+    ],
+    "a": 0,
+    "e": "Oxalate forms an insoluble complex with calcium ions and may interfere with some enzyme assays like ALP, amylase, and LDH. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The best anticoagulant used mainly as a preservative for blood glucose analysis is:",
+    "o": [
+      "Sodium fluoride",
+      "EDTA",
+      "Heparin",
+      "Citrate"
+    ],
+    "a": 0,
+    "e": "Sodium fluoride is a weak anticoagulant but is used mainly as a preservative for blood glucose samples. (Collection and handling of blood and urine samples, Slide 14; Past paper Page 1 Q6, Page 23 Q20)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal 24-hour urinary output volume in adults?",
+    "o": [
+      "750–2500 ml/24 hours",
+      "400–750 ml/24 hours",
+      "2500–4000 ml/24 hours",
+      "100–400 ml/24 hours"
+    ],
+    "a": 0,
+    "e": "Normal urinary output is 750–2500 ml/24 hours. (Collection and handling of blood and urine samples, Slide 15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Urinalysis (UA) is one of the commonest investigations used in medical diagnosis because it is an easily obtained specimen and gives a quick indication of:",
+    "o": [
+      "Glucose status, hepatobiliary function, and kidney function",
+      "Arterial blood gas tensions and blood pH only",
+      "Platelet count and coagulation time",
+      "Thyroid hormone and prolactin levels"
+    ],
+    "a": 0,
+    "e": "Urinalysis is an easily obtained specimen that gives a quick indication of glucose status, hepatobiliary function, and kidney function. (Collection and handling of blood and urine samples, Slide 15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "A freshly collected urine specimen must be analyzed within __________ to avoid bacterial contamination that can change urine pH and result in cast degeneration and cellular lysis:",
+    "o": [
+      "One hour",
+      "12 hours",
+      "24 hours",
+      "7 days"
+    ],
+    "a": 0,
+    "e": "Urine should be freshly collected into a clean, dry container and analyzed within one hour to avoid bacterial contamination that can change the pH of urine and result in cast degeneration and cellular lysis. (Collection and handling of blood and urine samples, Slide 15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the physical examination of urine, the normal light yellow color of urine is due to the presence of:",
+    "o": [
+      "Urochromes",
+      "Bile pigments",
+      "Red blood cells (Hematuria)",
+      "Volatile aromatic acids"
+    ],
+    "a": 0,
+    "e": "Normal urine color is light yellow due to urochromes. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the physical examination of urine color, bile pigments produce a __________ color, whereas RBCs (hematuria) produce a __________ color:",
+    "o": [
+      "Yellowish-brown; red or reddish-brown",
+      "Light yellow; colorless",
+      "Reddish-brown; milky white",
+      "Greenish-blue; light yellow"
+    ],
+    "a": 0,
+    "e": "Bile pigments give urine a yellowish-brown color, while RBCs (hematuria) give a red or reddish-brown color. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "The characteristic pungent odor of normal urine is due to __________, whereas a fruity odor in Diabetes Mellitus (DM) is due to __________:",
+    "o": [
+      "Volatile aromatic acids; ketones",
+      "Ketones; urochromes",
+      "Urobilinogen; bile pigments",
+      "Ammonia; albumin"
+    ],
+    "a": 0,
+    "e": "The characteristic pungent odor of urine is due to the presence of volatile aromatic acids, while in DM a fruity odor is due to ketones. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Polyuria is defined as a daily urine output of __________, and it occurs in __________:",
+    "o": [
+      "More than 2500 ml/day; Diabetes Mellitus (DM) and Diabetes Insipidus (DI)",
+      "Less than 400 ml/day; dehydration, shock, or heart failure",
+      "750–2500 ml/day; healthy individuals",
+      "No urine output/day; end-stage renal failure"
+    ],
+    "a": 0,
+    "e": "Polyuria is when urine output is >2500 ml/day, and it occurs in DM and DI. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Oliguria is defined as a urine output of:",
+    "o": [
+      "More than 2500 ml/day",
+      "Less than 400 ml/day",
+      "More than 300 ml/day",
+      "Less than 250 ml/day"
+    ],
+    "a": 1,
+    "e": "Oliguria is when urine output is <400 ml/day, and it occurs in dehydration, shock, or heart failure. (Collection and handling of blood and urine samples, Slide 16; Past paper Page 1, Q1)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Oliguria (urine output less than 400 ml/day) commonly occurs in all of the following conditions EXCEPT:",
+    "o": [
+      "Dehydration",
+      "Shock",
+      "Heart failure",
+      "Diabetes Insipidus (DI)"
+    ],
+    "a": 3,
+    "e": "Oliguria (<400 ml/day) occurs in dehydration, shock, or heart failure, whereas Diabetes Insipidus (DI) and DM cause polyuria (>2500 ml/day). (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Anuria (no urine output/day) occurs in:",
+    "o": [
+      "End-stage renal failure or complete urinary tract obstruction by stones",
+      "Early normal pregnancy and high water intake",
+      "Diabetes mellitus and diabetes insipidus",
+      "Mild diet changes"
+    ],
+    "a": 0,
+    "e": "Anuria is when there is no urine output/day, and it occurs in end-stage renal failure or complete urinary tract obstruction by stones. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal pH range of fresh urine?",
+    "o": [
+      "5–7",
+      "7.35–7.45",
+      "2–4",
+      "8–10"
+    ],
+    "a": 0,
+    "e": "Urine pH must be performed on fresh samples; normally it is 5–7 and might change due to diet or drugs. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the chemical examination of urine, glucose is normally absent in urine (completely reabsorbed in the proximal tubules), but it increases in:",
+    "o": [
+      "Diabetes Mellitus (DM) and some cases of pregnancy",
+      "Biliary obstruction and viral hepatitis",
+      "RBC hemolysis and renal stones",
+      "Dehydration and heart failure"
+    ],
+    "a": 0,
+    "e": "Glucose is normally absent in urine but increases in DM and some cases of pregnancy. (Collection and handling of blood and urine samples, Slide 17; Past paper Page 13, Q28)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Normally, urine contains less than __________ of protein, whereas Proteinuria is defined as a significant amount of protein greater than __________, mostly __________:",
+    "o": [
+      "Less than 30 mg/24 hours; greater than 300 mg/24 hours; albumin",
+      "Less than 300 mg/24 hours; greater than 3000 mg/24 hours; fibrinogen",
+      "Less than 3 mg/24 hours; greater than 30 mg/24 hours; globulin",
+      "Less than 150 mg/24 hours; greater than 500 mg/24 hours; urobilinogen"
+    ],
+    "a": 0,
+    "e": "Normally urine contains <30 mg/24 hours of protein. Proteinuria is the presence of >300 mg/24 hours of protein, mostly albumin. (Collection and handling of blood and urine samples, Slide 17; Past paper Page 14, Q35)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Proteinuria (appearance of plasma macromolecules like albumin in urine) is caused by:",
+    "o": [
+      "Increased glomerular permeability (glomerular failure), as seen in DM, hypertension, UTI, and nephrotic syndrome",
+      "Decreased hepatic synthesis of albumin in liver cirrhosis",
+      "Complete reabsorption of proteins in the loop of Henle",
+      "Low dietary protein intake"
+    ],
+    "a": 0,
+    "e": "Proteinuria occurs when macromolecules appear in urine due to increased glomerular permeability (glomerular failure), with examples including DM, hypertension, UTI, and nephrotic syndrome. (Collection and handling of blood and urine samples, Slide 17; Past paper Page 13, Q30)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Presence of bilirubin in urine (bilirubinuria) suggests that the type of bilirubin is __________, and it occurs in __________:",
+    "o": [
+      "Direct (conjugated, H2O-soluble) bilirubin; hepatitis or biliary obstruction",
+      "Indirect (unconjugated, water-insoluble) bilirubin; RBC hemolysis",
+      "Albumin-bound bilirubin; renal stones",
+      "Urochrome pigment; diabetes insipidus"
+    ],
+    "a": 0,
+    "e": "Normal urine contains no bilirubin. Bilirubinuria (direct, H2O-soluble conjugated bilirubin) occurs in hepatitis or biliary obstruction. (Collection and handling of blood and urine samples, Slide 17; Past paper Page 5, Q16)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Increased urobilinogen in urine occurs in:",
+    "o": [
+      "Hepatitis or RBCs hemolysis",
+      "Complete biliary obstruction only",
+      "Renal stones and bladder tumors",
+      "Diabetes insipidus and dehydration"
+    ],
+    "a": 0,
+    "e": "Normal urine contains a small amount of urobilinogen; increased urobilinogen in urine occurs in hepatitis or RBCs hemolysis. (Collection and handling of blood and urine samples, Slide 17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Hematuria (the presence of blood/Hb in urine due to lysed RBCs) is caused by all of the following EXCEPT:",
+    "o": [
+      "Renal stone and UTI",
+      "Renal tract injury",
+      "Renal tract tumor",
+      "Uncomplicated early pregnancy"
+    ],
+    "a": 3,
+    "e": "Causes of hematuria are: renal stone, UTI, renal tract injury, and renal tract tumor. (Collection and handling of blood and urine samples, Slide 17)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the microscopical examination of urine sediment, which three main categories of elements are examined?",
+    "o": [
+      "(1) Cells (RBCs, WBCs, epithelial cells), (2) Crystals (calcium oxalate, amorphous urate, uric acid, cholesterol, calcium carbonate, triple phosphate), and (3) Miscellaneous elements (bacteria, pinworms, sperms in male urine)",
+      "(1) Dissolved glucose, (2) Soluble albumin, and (3) Volatile aromatic acids",
+      "(1) Platelets, (2) Fibrinogen, and (3) Chylomicrons",
+      "(1) AST, (2) ALT, and (3) Alkaline phosphatase"
+    ],
+    "a": 0,
+    "e": "In microscopical exam of centrifuged urine sediment, we look for: 1-Cells (RBCs, WBCs, Epithelial cell), 2-Crystals (Calcium oxalate, Amorphous urate, Uric acid, Cholesterol, Calcium carbonate, Triple phosphate), and 3-Miscellaneous elements (Bacteria, Pinworms, Sperms in male urine). (Collection and handling of blood and urine samples, Slide 19)"
+  },
+  {
+    "t": "TF",
+    "q": "Whole blood consists of 45% fluid (plasma) and 55% blood cells.",
+    "a": false,
+    "e": "False. Whole blood consists of 55% fluid (plasma) and 45% blood cells (44% red blood cells and 1% platelets and white blood cells). (Collection and handling of blood and urine samples, Slide 4)"
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells (erythrocytes) help in oxygen and carbon dioxide exchange, while platelets (thrombocytes) help in blood clotting.",
+    "a": true,
+    "e": "True. Erythrocytes mediate O2 and CO2 exchange, leukocytes fight infections, and thrombocytes (platelets) help in blood clotting. (Collection and handling of blood and urine samples, Slide 5)"
+  },
+  {
+    "t": "TF",
+    "q": "Serum is obtained by collecting blood with an anticoagulant and centrifuging it, so it still contains fibrinogen.",
+    "a": false,
+    "e": "False. Serum is collected WITHOUT any anticoagulant and is devoid of fibrin products (Serum = Plasma - Fibrinogen); Plasma is collected with an anticoagulant. (Collection and handling of blood and urine samples, Slide 6)"
+  },
+  {
+    "t": "TF",
+    "q": "Capillary blood is a mixture of blood originating from arteries, veins, and capillaries, and is commonly collected from the fingertip, earlobe, or heel in pediatric and geriatric patients.",
+    "a": true,
+    "e": "True. Capillary blood originates from arteries, veins, and capillaries and is collected from the fingertip, earlobe, or heel for pediatric/geriatric patients and rapid analysis. (Collection and handling of blood and urine samples, Slide 7)"
+  },
+  {
+    "t": "TF",
+    "q": "Arterial blood collection is the most commonly used blood collection technique for routine clinical chemistry and serology.",
+    "a": false,
+    "e": "False. Venous blood collection is the most commonly used technique for clinical chemistry and serology, whereas arterial blood collection is used for blood gas analysis and must be performed by a skilled physician. (Collection and handling of blood and urine samples, Slide 8)"
+  },
+  {
+    "t": "TF",
+    "q": "Hemolysis is the rupturing (lysis) of red blood cells and release of their cytoplasmic contents into the surrounding fluid.",
+    "a": true,
+    "e": "True. Hemolysis is the lysis of RBCs releasing their cytoplasm into the surrounding serum or plasma. (Collection and handling of blood and urine samples, Slide 13)"
+  },
+  {
+    "t": "TF",
+    "q": "Moisture in the collecting tube, strong mixing of blood, and using an incorrect needle size (too small or too large) can all cause sample hemolysis.",
+    "a": true,
+    "e": "True. Moisture in the tube/syringe, strong mixing/centrifugation, incorrect needle size, and bad separation process are the four main causes of hemolysis. (Collection and handling of blood and urine samples, Slide 13)"
+  },
+  {
+    "t": "TF",
+    "q": "EDTA works as an anticoagulant by chelating calcium molecules in the blood, whereas Heparin is the most commonly used anticoagulant because it has the least interference.",
+    "a": true,
+    "e": "True. EDTA chelates blood calcium, and Heparin is the most widely used anticoagulant in clinical chemistry due to minimal assay interference. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "TF",
+    "q": "Citrate forms an insoluble complex with calcium ions, whereas Oxalate chelates calcium in a soluble form.",
+    "a": false,
+    "e": "False. Citrate works by chelating calcium (interfering with AST, ALT, and ALP), whereas Oxalate forms an insoluble complex with calcium ions (interfering with ALP, amylase, and LDH). (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "TF",
+    "q": "Sodium fluoride is a potent calcium-chelating anticoagulant used primarily for coagulation factor assays.",
+    "a": false,
+    "e": "False. Sodium fluoride is a weak anticoagulant used mainly as a preservative for blood glucose samples. (Collection and handling of blood and urine samples, Slide 14)"
+  },
+  {
+    "t": "TF",
+    "q": "Normal 24-hour urinary output in adults is 750–2500 ml/24 hours.",
+    "a": true,
+    "e": "True. Normal urinary output is 750–2500 ml/24 hours. (Collection and handling of blood and urine samples, Slide 15)"
+  },
+  {
+    "t": "TF",
+    "q": "A freshly collected urine sample must be analyzed within one hour to avoid bacterial contamination that can alter urine pH and cause cast degeneration and cellular lysis.",
+    "a": true,
+    "e": "True. Delayed analysis beyond one hour allows bacterial growth, which changes urine pH and leads to cast degeneration and lysis of cells. (Collection and handling of blood and urine samples, Slide 15)"
+  },
+  {
+    "t": "TF",
+    "q": "The normal light yellow color of urine is caused by volatile aromatic acids, whereas its pungent odor is caused by urochromes.",
+    "a": false,
+    "e": "False. The normal light yellow color of urine is due to urochromes, whereas the pungent odor is due to volatile aromatic acids. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "TF",
+    "q": "In Diabetes Mellitus (DM), urine may have a fruity odor due to the presence of ketones.",
+    "a": true,
+    "e": "True. Ketones in the urine of patients with Diabetes Mellitus produce a characteristic fruity odor. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "TF",
+    "q": "Polyuria is defined as urine output less than 400 ml/day, whereas Oliguria is urine output greater than 2500 ml/day.",
+    "a": false,
+    "e": "False. Polyuria is urine output >2500 ml/day (in DM and DI), whereas Oliguria is urine output <400 ml/day (in dehydration, shock, or heart failure). (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "TF",
+    "q": "Anuria is the complete absence of urine output per day and occurs in end-stage renal failure or complete urinary tract obstruction by stones.",
+    "a": true,
+    "e": "True. Anuria (no urine output/day) occurs in end-stage renal failure or complete urinary tract obstruction by stones. (Collection and handling of blood and urine samples, Slide 16)"
+  },
+  {
+    "t": "TF",
+    "q": "Normal fresh urine pH is 5–7, and normal urinary protein excretion is less than 30 mg/24 hours.",
+    "a": true,
+    "e": "True. Normal fresh urine pH is 5–7, and normal urine protein is <30 mg/24 hours (proteinuria is >300 mg/24 hours, mostly albumin). (Collection and handling of blood and urine samples, Slides 16 & 17)"
+  },
+  {
+    "t": "TF",
+    "q": "Normal urine contains a large amount of bilirubin and no urobilinogen.",
+    "a": false,
+    "e": "False. Normal urine contains NO bilirubin and a small amount of urobilinogen. (Collection and handling of blood and urine samples, Slide 17)"
+  },
+  {
+    "t": "TF",
+    "q": "Bilirubinuria (direct, water-soluble bilirubin in urine) occurs in hepatitis or biliary obstruction, whereas increased urinary urobilinogen occurs in hepatitis or RBC hemolysis.",
+    "a": true,
+    "e": "True. Direct water-soluble bilirubin appears in urine during hepatitis or biliary obstruction, while urobilinogen increases in hepatitis or RBC hemolysis. (Collection and handling of blood and urine samples, Slide 17)"
+  },
+  {
+    "t": "TF",
+    "q": "Pinworms, bacteria, and sperms (in male urine) are classified as miscellaneous elements in the microscopical examination of urine.",
+    "a": true,
+    "e": "True. Miscellaneous elements in urine microscopy include bacteria, pinworms, and sperms in male urine. (Collection and handling of blood and urine samples, Slide 19)"
+  }
+]
