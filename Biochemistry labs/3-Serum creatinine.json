@@ -1,0 +1,146 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is Creatinine, where is it formed, and what is its chemical relationship to creatine?",
+    "o": [
+      "A nitrogenous waste product (and anhydride of creatine) formed in skeletal muscle from the metabolism of creatine phosphate, which muscles use to make energy",
+      "A sterol lipid synthesized in the liver and small intestine to form bile acids",
+      "An enzymatic catalyst produced by the renal cortex to reabsorb glucose",
+      "A plasma clotting protein synthesized by hepatocytes"
+    ],
+    "a": 0,
+    "e": "Creatinine is a nitrogenous waste product (an anhydride of creatine) formed from the metabolism of creatine (as creatine phosphate) in skeletal muscle, which the muscles use to make energy. (Serum creatinine, Slides 3 & 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How is creatinine eliminated from the body once it enters the bloodstream?",
+    "o": [
+      "It travels in the blood to the kidneys for excretion in urine, where 90–95% is filtered at the glomerulus and 5–10% is secreted by the tubules",
+      "40–70% is passively reabsorbed into the plasma while the rest is degraded by intestinal bacteria",
+      "It is conjugated with glucuronic acid in the liver and excreted in bile",
+      "It is completely reabsorbed in the proximal convoluted tubules like glucose"
+    ],
+    "a": 0,
+    "e": "Creatinine travels in the blood to the kidneys for excretion in urine, of which 90–95% is filtered and 5–10% is secreted. (Serum creatinine, Slides 3 & 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary clinical purpose and importance of the serum creatinine blood test?",
+    "o": [
+      "It measures creatinine levels in the blood as an important marker of how well the kidneys are filtering waste products, helping doctors diagnose kidney disease when poorly functioning kidneys cause blood levels to rise",
+      "It measures hepatic protein synthesis capacity in patients with acute viral hepatitis",
+      "It evaluates pancreatic exocrine function in patients with cystic fibrosis",
+      "It assesses the risk of atherosclerosis and coronary artery thrombosis"
+    ],
+    "a": 0,
+    "e": "The creatinine blood test measures the level of creatinine in the blood and is an important marker of how well the kidneys are performing their job of filtering waste products; poorly functioning kidneys cannot filter creatinine normally, causing blood levels to rise. (Serum creatinine, Slides 6 & 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Before performing a creatinine test, what four factors might a doctor or healthcare professional ask the patient about?",
+    "o": [
+      "Diet, physical activity, any supplements, and current medications",
+      "Smoking history, visual acuity, blood type, and vaccination status",
+      "Sleeping hours, sunlight exposure, calcium intake, and allergies",
+      "Bilirubin levels, gallstone history, and fiber intake"
+    ],
+    "a": 0,
+    "e": "Before doing a creatinine test, a doctor or healthcare professional might ask the patient questions related to: diet, physical activity, any supplements, and current medications. (Serum creatinine, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following clinical conditions cause increased blood creatinine levels (hypercreatininemia)?",
+    "o": [
+      "High blood pressure, diabetes, hyperthyroidism, dehydration, kidney infection, urinary tract obstruction, acromegaly, gigantism, and muscle conditions (muscular dystrophy, myasthenia gravis)",
+      "Pregnancy and debilitation due to increased age or decreased muscle mass",
+      "Low-protein diet and early normal pregnancy",
+      "After hemodialysis and acute hepatic necrosis"
+    ],
+    "a": 0,
+    "e": "Conditions causing increased blood creatinine include: High Blood Pressure, Diabetes, Hyperthyroidism, Dehydration, Kidney infection, Urinary tract obstruction, Acromegaly and Gigantism, and Muscle conditions like muscular dystrophy and myasthenia gravis. (Serum creatinine, Slide 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do endocrine disorders such as Acromegaly and Gigantism or muscle disorders like Muscular Dystrophy and Myasthenia Gravis affect serum creatinine?",
+    "o": [
+      "They are listed among the clinical conditions causing increased blood creatinine due to altered muscle mass or active muscle breakdown/turnover",
+      "They cause complete absence of creatinine in both blood and urine",
+      "They inhibit picric acid in the laboratory assay",
+      "They convert serum creatinine into cholesterol esters"
+    ],
+    "a": 0,
+    "e": "Acromegaly, gigantism, and muscle conditions such as muscular dystrophy and myasthenia gravis are clinical causes of increased blood creatinine. (Serum creatinine, Slide 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following conditions cause decreased blood creatinine levels (hypocreatininemia)?",
+    "o": [
+      "Debilitation due to increased age or decreased muscle mass, and pregnancy",
+      "Dehydration, kidney infection, and urinary tract obstruction",
+      "High blood pressure, diabetes, and acromegaly",
+      "Gigantism and hyperthyroidism"
+    ],
+    "a": 0,
+    "e": "Conditions causing decreased blood creatinine are: (1) Debilitation due to increased age or decreased muscle mass, and (2) Pregnancy. (Serum creatinine, Slide 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the biochemical principle of the modified Jaffe (picrate) reaction used to measure serum creatinine?",
+    "o": [
+      "It is a kinetic modification of the picrate reaction that does not require deproteinization: creatinine under alkaline conditions reacts with picrate ions to form a yellow-red complex whose formation rate in a prefixed time interval is photometrically measured at 492 nm",
+      "Creatinine is hydrolyzed by urease into ammonia, which reacts with salicylate and hypochlorite to form a green indophenol at 578 nm",
+      "Creatinine is oxidized by peroxidase and 4-aminophenazone to form a red quinonimine dye at 505 nm",
+      "Creatinine chelates calcium ions in an acidic buffer to form a white precipitate"
+    ],
+    "a": 0,
+    "e": "Principle of the method: Based on a modification of the original picrate reaction which does not require deproteinization. Creatinine under alkaline conditions reacts with picrate ions forming a yellow-red complex. The formation rate of the complex in a prefixed interval of time is proportional to the creatinine concentration and is photometrically measured at 492 nm. (Serum creatinine, Slide 10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "For serum or plasma creatinine specimen collection, which anticoagulants are acceptable, how should the specimen be handled, and what is its stability?",
+    "o": [
+      "Promptly separate specimen from cells after collection; the only acceptable anticoagulants are heparin and EDTA; biological half-life in blood is a few minutes, and stability is 7 days at 2–8°C and more than 1 year at -20°C",
+      "Leave whole blood unseparated at room temperature for 48 hours; use citrate or oxalate only",
+      "Only sodium fluoride tubes are acceptable; stability is 1 hour at -20°C",
+      "Anticoagulants cannot be used; creatinine is unstable and degrades within 5 minutes even at -20°C"
+    ],
+    "a": 0,
+    "e": "Specimen collection: Serum or plasma should be promptly separated from cells after blood collection. The only acceptable anticoagulants are heparin and EDTA. The biological half-life of creatinine in blood is a few minutes, and its stability is 7 days at 2–8°C and >1 year at -20°C. (Serum creatinine, Slide 12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the correct formulas for calculating creatinine concentration in Serum/Plasma versus Urine (when standard concentration = 2 mg/dL)?",
+    "o": [
+      "Serum/plasma (mg/dL) = [(A2 - A1)sample / (A2 - A1)standard] × 2; Urine (mg/dL) = [(A2 - A1)sample / (A2 - A1)standard] × 2 × 50",
+      "Serum/plasma (mg/dL) = (A sample / A standard) × 50; Urine (mg/dL) = (A sample / A standard) × 200",
+      "Serum/plasma (mg/dL) = [(A2 + A1)sample / (A2 + A1)standard] × 50",
+      "Serum/plasma (mg/dL) = [(A2 - A1)standard / (A2 - A1)sample] × 1440"
+    ],
+    "a": 0,
+    "e": "Calculations: In Serum or plasma: creatinine concentration (mg/dL) = [(A2 - A1)sample / (A2 - A1)standard] × 2. In Urine (diluted 1:50): creatinine concentration (mg/dL) = [(A2 - A1)sample / (A2 - A1)standard] × 2 × 50. (Serum creatinine, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the formulas for GFR by Creatinine Clearance and Corrected Creatinine Clearance (normalized for body surface area), and what do UCr, SCr, V, BSA, and 1.73 represent?",
+    "o": [
+      "Creatinine clearance = (UCr × V) / SCr; Corrected clearance = (UCr × V × 1.73) / (SCr × BSA), where UCr = urine creatinine (mg/dL), SCr = serum creatinine (mg/dL), V = urine flow volume (ml/min, or 24h volume / 1440), BSA = body surface area (m²), and 1.73 = average body surface area normalization factor",
+      "Creatinine clearance = (SCr × V) / UCr; where 1.73 is the molecular weight of creatinine",
+      "Creatinine clearance = UCr × SCr × V × BSA; where 1440 is the normal serum value",
+      "Corrected clearance = (SCr × BSA) / (UCr × V × 1.73)"
+    ],
+    "a": 0,
+    "e": "GFR by creatinine clearance determination: Creatinine clearance = (UCr × V) / SCr (with 1440 used to convert 24-hour urine volume to ml/min). Corrected Creatinine clearance = (UCr × V × 1.73) / (SCr × BSA), where UCr = urine creatinine (mg/dL), SCr = serum creatinine (mg/dL), V = urine flow in ml/min, BSA = body surface area in m², and 1.73 = normalization factor for average body surface. (Serum creatinine, Slides 14 & 15)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the normal serum creatinine reference values for adult males and females?",
+    "o": [
+      "Male: 0.9–1.5 mg/dL; Female: 0.7–1.3 mg/dL",
+      "Male: 15–50 mg/dL; Female: 7–23.5 mg/dL",
+      "Male: 40–80 mg/dL; Female: 50–80 mg/dL",
+      "Male: less than 150 mg/dL; Female: less than 200 mg/dL"
+    ],
+    "a": 0,
+    "e": "Normal Serum Creatinine Values: Male = 0.9–1.5 mg/dL; Female = 0.7–1.3 mg/dL. (Serum creatinine, Slide 16)"
+  }
+]

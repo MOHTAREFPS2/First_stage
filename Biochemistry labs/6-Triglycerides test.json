@@ -1,0 +1,122 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is a Lipid Profile test, what components does it include, and what is its clinical purpose?",
+    "o": [
+      "A blood test that measures fat molecules (lipids), including Total Cholesterol, Triglycerides, and Lipoproteins (HDL, LDL, VLDL), to determine the risk of heart disease",
+      "A urine test that measures urea, creatinine, uric acid, and protein to diagnose renal calculi",
+      "A coagulation panel that measures fibrinogen, prothrombin, and platelets",
+      "An enzymatic assay that measures liver transaminases (AST, ALT, ALP) and bilirubin"
+    ],
+    "a": 0,
+    "e": "A lipid profile test measures the amount of certain fat molecules (lipids) in the blood—specifically Total cholesterol, Triglycerides, and Lipoproteins (HDL, LDL, VLDL)—to determine the risks of heart disease. (Triglycerides test, Slide 3)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are Triglycerides (TG), where are they mainly stored, and what is their physiological role?",
+    "o": [
+      "The body's storage form of fat and energy, found mostly in adipose tissue to provide energy in the absence of carbohydrates; some circulate in blood to fuel working muscles, and extra TGs appear in blood after meals",
+      "The primary structural sterol of brain myelin and precursor of steroid hormones",
+      "A nitrogenous waste product of muscle creatine metabolism excreted in urine",
+      "A water-soluble bile pigment formed from hemoglobin breakdown"
+    ],
+    "a": 0,
+    "e": "Triglyceride (TG) is the body's storage form of fat and energy. Most TG is found in adipose tissue and provides energy in the absence of carbohydrates; some triglycerides circulate in the blood to provide fuel for muscles to work, while extra triglycerides are found in the blood after meals. (Triglycerides test, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the chemical structure of a Triglyceride molecule?",
+    "o": [
+      "One glycerol molecule esterified to three fatty acid chains",
+      "Four fused hydrocarbon rings (A, B, C, D) with a hydroxyl group",
+      "Two amino groups attached to a single carbonyl group",
+      "A polypeptide chain of apolipoproteins bound to calcium"
+    ],
+    "a": 0,
+    "e": "As shown in the Structure of a Triglyceride diagram, a triglyceride consists of a 3-carbon Glycerol backbone attached via ester bonds to three Fatty Acid chains. (Triglycerides test, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What dietary and lifestyle factors cause high blood triglyceride levels?",
+    "o": [
+      "Excess calorie consumption, sugar, or alcohol, obesity, lack of physical activity, smoking, high-carbohydrate diets, and uncontrolled type 2 diabetes",
+      "High water intake, regular aerobic exercise, garlic consumption, and adequate sleep",
+      "Low-protein diet, early pregnancy, and hemodialysis",
+      "ApoA1 deficiency and beta-blocker avoidance"
+    ],
+    "a": 0,
+    "e": "High triglyceride levels are often caused by excess calorie consumption, sugar, or alcohol; common factors include obesity, lack of physical activity, smoking, excessive alcohol consumption, high-carb diets, and uncontrolled type 2 diabetes. (Triglycerides test, Slides 6 & 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the three key clinical aspects and complications associated with elevated triglycerides?",
+    "o": [
+      "(1) Cardiovascular Risk Factor (plaque buildup causing carotid, coronary, and peripheral artery disease and stroke), (2) Metabolic Syndrome Marker (elevated TGs with low HDL indicate insulin resistance, obesity, and type 2 diabetes), and (3) Pancreatitis Risk (TG levels above 500 mg/dL significantly increase the risk of life-threatening acute pancreatitis)",
+      "(1) End-stage renal disease, (2) Uremic fetor, and (3) Hepatic encephalopathy",
+      "(1) Hemolytic anemia, (2) Bilirubinuria, and (3) Hypocalcemia",
+      "(1) Graves' disease, (2) Acromegaly, and (3) Muscular dystrophy"
+    ],
+    "a": 0,
+    "e": "Key Clinical Aspects of High TGs: (1) Cardiovascular Risk Factor: plaque buildup in arteries causing carotid, coronary, and peripheral artery disease and stroke; (2) Metabolic Syndrome Marker: elevated TGs combined with low HDL indicate insulin resistance, obesity, and type 2 diabetes; (3) Pancreatitis Risk: TG levels >500 mg/dL significantly increase the risk of acute pancreatitis (life-threatening inflammation of the pancreas). (Triglycerides test, Slides 6 & 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Above which specific serum triglyceride concentration does the risk of life-threatening acute pancreatitis increase significantly?",
+    "o": [
+      "Above 500 mg/dL (Very High category)",
+      "Above 150 mg/dL (Borderline High category)",
+      "Above 80 mg/dL",
+      "Above 50 mg/dL"
+    ],
+    "a": 0,
+    "e": "Triglyceride levels above 500 mg/dL (classified as Very High) significantly increase the risk of acute pancreatitis, a life-threatening inflammation of the pancreas. (Triglycerides test, Slides 8 & 12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which ten lifestyle and dietary measures are recommended to lower blood triglycerides?",
+    "o": [
+      "Reducing sugar, losing weight, opting for healthy fats, saying no to refined carbs, exercising regularly, limiting alcohol, drinking more water, introducing garlic in your diet, managing stress properly, and getting enough sleep",
+      "Increasing refined carbohydrates, fasting for 1 hour, consuming saturated fats, and avoiding exercise",
+      "Taking diuretics, beta-blockers, and high-protein meals 12 hours before testing",
+      "Restricting water intake and increasing dietary cholesterol"
+    ],
+    "a": 0,
+    "e": "Ways to lower triglycerides: (1) Reducing Sugar, (2) Losing Weight, (3) Opt for Healthy Fats, (4) Say No to Refined Carbs, (5) Exercise Regularly, (6) Limit Alcohol, (7) Drink More Water, (8) Introduce Garlic in Your Diet, (9) Manage Stress Properly, and (10) Get Enough Sleep. (Triglycerides test, Slide 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the 4-step enzymatic reaction principle (LPL, GK, GPO, POD - Trinder Reaction) used to measure Triglycerides?",
+    "o": [
+      "(1) Hydrolysis: Triglycerides + H2O --(Lipoprotein Lipase, LPL)--> Glycerol + Fatty Acids; (2) Phosphorylation: Glycerol + ATP --(Glycerol Kinase, GK)--> Glycerol-3-Phosphate + ADP; (3) Oxidation: Glycerol-3-Phosphate + O2 --(Glycerolphosphate oxidase, GPO)--> Dihydroxyacetone + H2O2; (4) Trinder Color Reaction: H2O2 + 4-aminoantipyrine + 4-chlorophenol --(Peroxidase, POD)--> Quinoneimine Dye + 2H2O",
+      "(1) Triglycerides + H2O --(Cholesterol Esterase)--> Cholesterol + Fatty Acids; (2) Cholesterol + O2 --(CHOD)--> 4-Cholestenone + H2O2",
+      "(1) Triglycerides + H2O --(Urease)--> Ammonia + CO2; (2) Ammonia + Salicylate + NaClO --> Indophenol",
+      "(1) Triglycerides + Picric acid --(Alkaline NaOH)--> Yellow-red complex measured at 492 nm"
+    ],
+    "a": 0,
+    "e": "Principle of the Triglycerides method: (1) Hydrolysis: Triglycerides + H2O --(Lipoprotein Lipase [LPL])--> Glycerol + Fatty Acids. (2) Phosphorylation: Glycerol + ATP --(Glycerol Kinase [GK])--> Glycerol-3-Phosphate + ADP. (3) Oxidation: Glycerol-3-Phosphate + O2 --(Glycerolphosphate oxidase [GPO])--> Dihydroxyacetone + H2O2. (4) Color Formulation (Trinder Reaction): H2O2 + 4-aminoantipyrine + 4-chlorophenol --(Peroxidase [POD])--> Quinoneimine Dye + 2H2O (measured at 505 nm). (Triglycerides test, Slides 10 & 13)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the Triglycerides (TG) test require 12 hours of fasting before blood collection?",
+    "o": [
+      "Because blood triglyceride levels are directly affected by meals (specifically fatty meals and high-carbohydrate meals)",
+      "Because fasting activates lipoprotein lipase in the test tube",
+      "Because glucose chelates the peroxidase enzyme if the patient has eaten",
+      "Because non-fasting samples undergo immediate hemolysis"
+    ],
+    "a": 0,
+    "e": "The TG test requires 12 hours of fasting because its level in the blood is affected by meals (fatty meals and high-carbohydrate meals), as extra triglycerides circulate in the blood after meals. (Triglycerides test, Slides 5 & 12)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the reference value categories (Normal, Borderline High, High, Very High) and calculation formula for Serum Triglycerides?",
+    "o": [
+      "Normal: less than 150 mg/dL; Borderline High: 150–199 mg/dL; High: 200–499 mg/dL; Very High: 500 mg/dL or above; Formula: TG conc (mg/dL) = (A sample / A standard) × standard conc",
+      "Normal: less than 200 mg/dL; Borderline High: 200–239 mg/dL; High: greater than 240 mg/dL",
+      "Normal: 40–80 mg/dL (males) and 50–80 mg/dL (females)",
+      "Normal: 15–50 mg/dL; Formula: TG conc = [(A2 - A1)sample / (A2 - A1)standard] × 2"
+    ],
+    "a": 0,
+    "e": "Reference values for Triglycerides (12 hrs fasting): Normal: <150 mg/dL; Borderline High: 150–199 mg/dL; High: 200–499 mg/dL; Very High: 500 mg/dL. Calculation: TG conc (mg/dL) = (A sample / A standard) × standard conc. (Triglycerides test, Slides 12 & 14)"
+  }
+]

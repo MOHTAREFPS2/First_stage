@@ -1,0 +1,194 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is the alternative chemical name for Urea, and what is its chemical structure?",
+    "o": [
+      "Carbamide; a carbonyl group attached to two amino groups (H2N-CO-NH2)",
+      "Creatinine anhydride; a cyclic methylated guanidine ring",
+      "Sterol lipid; a four-ring hydrocarbon structure (C27H46O)",
+      "Indophenol; a phosphorylated glycerol ester"
+    ],
+    "a": 0,
+    "e": "Urea, also known as carbamide, has the chemical structure H2N-C(=O)-NH2 (two amino groups attached to a carbonyl carbon). (Urea lecture, Slides 3 & 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is urea synthesized in the body, and from which precursors is it formed?",
+    "o": [
+      "In the liver via the urea cycle, from amino groups (-NH2) and free ammonia (NH3) + CO2 generated during protein catabolism (proteolysis and oxidative deamination)",
+      "In the skeletal muscles, from the spontaneous dehydration of creatine phosphate",
+      "In the kidneys, from the beta-oxidation of free fatty acids",
+      "In the small intestine, from the esterification of exogenous cholesterol"
+    ],
+    "a": 0,
+    "e": "Urea is the major excretory product of protein metabolism. It is formed in the liver via the enzymatically catalyzed urea cycle from amino groups (-NH2) and free ammonia (NH3) + CO2 generated during proteolysis and oxidative deamination of amino acids. (Urea lecture, Slides 3 & 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the urea formation and excretion pathway, what happens to urea after it is synthesized in the liver?",
+    "o": [
+      "It is released into the bloodstream; 90% is excreted in urine by the kidneys (though 40% to 70% of filtered urea re-enters plasma), and a small amount goes into the intestine where bacteria convert it back to NH3 + CO2",
+      "100% is excreted in bile through the feces without entering the bloodstream",
+      "It is completely reabsorbed (100%) in the renal tubules so none appears in urine",
+      "It is stored in adipose tissue as an energy reserve during fasting"
+    ],
+    "a": 0,
+    "e": "After synthesis in the liver, urea enters the bloodstream: about 90% is excreted in urine via the kidneys (with 40% to 70% re-entering plasma via tubular reabsorption), and a small amount enters the intestine where bacterial urease degrades it to NH3 + CO2. (Urea lecture, Slides 3 & 4)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the Urea Cycle diagram, which intermediates participate in the conversion of ammonia + CO2 into urea?",
+    "o": [
+      "Carbamoyl phosphate, Citrulline, Aspartate, Argininosuccinate, Fumarate, Arginine, and Ornithine",
+      "Chylomicrons, VLDL, IDL, LDL, and HDL",
+      "Glycerol, Glycerol-3-phosphate, Dihydroxyacetone, and H2O2",
+      "Picric acid, Creatine, Creatine phosphate, and Bilirubin"
+    ],
+    "a": 0,
+    "e": "In the liver mitochondria and cytosol, Ammonia + CO2 form Carbamoyl phosphate, which combines with Ornithine to form Citrulline, then condenses with Aspartate to form Argininosuccinate, which cleaves into Fumarate and Arginine; Arginine is hydrolyzed by H2O to release Urea and regenerate Ornithine. (Urea lecture, Slide 5)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is serum urea concentration normally lower in children and women compared to adult men?",
+    "o": [
+      "Because children and women have lower muscular mass than men",
+      "Because children and women lack the liver enzymes of the urea cycle",
+      "Because men excrete all their urea through the intestine instead of the kidneys",
+      "Because women consume no dietary carbohydrates"
+    ],
+    "a": 0,
+    "e": "Urea concentration depends on diet and muscle mass; it is normally lower in children and women because of their lower muscular mass compared to men. (Urea lecture, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following are normal physiologic conditions that cause increased blood urea levels?",
+    "o": [
+      "High dietary protein intake in healthy individuals, advancing age, and late pregnancy (due to increased protein intake)",
+      "Early normal pregnancy, childhood growth period, and low-protein diet",
+      "Acute liver necrosis and hemodialysis",
+      "Severe hepatic failure and liver cirrhosis"
+    ],
+    "a": 0,
+    "e": "Physiologic increases in blood urea occur with high dietary protein intake in healthy individuals, increasing age, and late pregnancy (because of increased protein intake). (Urea lecture, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following are normal physiologic conditions that cause decreased blood urea levels?",
+    "o": [
+      "Children during growth, early normal pregnancy, and individuals on a low-protein diet",
+      "Late pregnancy, old age, and high-protein meal 12 hours before sampling",
+      "Starvation and gastrointestinal hemorrhage",
+      "Urinary tract obstruction and acute nephritis"
+    ],
+    "a": 0,
+    "e": "Physiologic decreases in blood urea occur in children during growth (lower than in adults), in early normal pregnancy, and in individuals on a low-protein diet. (Urea lecture, Slide 6)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which conditions cause pathologic hyperuremia (increased urea levels) due to excessive urea production?",
+    "o": [
+      "Intake of a high-protein diet 12 hours before blood sampling, increased catabolism of body protein, and starvation (where muscle protein breakdown provides the major fuel source)",
+      "Liver cirrhosis, toxic hepatitis, and acute hepatic necrosis",
+      "Cystic fibrosis and post-hemodialysis state",
+      "Early normal pregnancy and low dietary protein intake"
+    ],
+    "a": 0,
+    "e": "Pathologic hyperuremia due to excessive urea production occurs with intake of a high-protein diet 12 hours before sampling, increased body protein catabolism, and starvation (where increased muscle protein breakdown provides the major source of fuel). (Urea lecture, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the causes of incomplete urea clearance classified into Prerenal, Renal, and Postrenal failure?",
+    "o": [
+      "Prerenal: mild dehydration, high-protein diet, reabsorption of blood protein after GI hemorrhage, vomiting; Renal: glomerulonephritis, acute or chronic nephritis; Postrenal: obstruction of the urinary tract",
+      "Prerenal: urinary tract stones; Renal: vomiting and dehydration; Postrenal: glomerulonephritis",
+      "Prerenal: liver cirrhosis; Renal: cystic fibrosis; Postrenal: toxic hepatitis",
+      "Prerenal: hemodialysis; Renal: early pregnancy; Postrenal: starvation"
+    ],
+    "a": 0,
+    "e": "Incomplete urea clearance is divided into: Prerenal failure (mild dehydration, high protein diet, reabsorption of blood protein after GI hemorrhage, vomiting), Renal failure (glomerulonephritis, acute or chronic nephritis), and Postrenal failure (obstruction of urinary tract). (Urea lecture, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does gastrointestinal (GI) hemorrhage cause prerenal hyperuremia?",
+    "o": [
+      "Because of the digestion and reabsorption of blood protein in the gastrointestinal tract",
+      "Because GI bleeding completely blocks the ureters (postrenal obstruction)",
+      "Because blood loss inhibits urease in the kidney tubules",
+      "Because GI hemorrhage causes acute liver necrosis"
+    ],
+    "a": 0,
+    "e": "Gastrointestinal hemorrhage causes prerenal elevation of blood urea due to the reabsorption of digested blood proteins from the gut (combined with hypovolemia/dehydration). (Urea lecture, Slide 7)"
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following conditions cause pathologic Hypouremia (decreased blood urea levels)?",
+    "o": [
+      "Acute and subacute liver necrosis, after hemodialysis, cystic fibrosis, hepatic failure, liver cirrhosis, and toxic hepatitis",
+      "Glomerulonephritis, acute nephritis, and chronic kidney disease",
+      "Urinary tract obstruction, dehydration, and vomiting",
+      "Starvation, high-protein diet, and gastrointestinal hemorrhage"
+    ],
+    "a": 0,
+    "e": "Pathologic hypouremia occurs in acute and subacute necrosis of the liver, after hemodialysis, cystic fibrosis, hepatic failure, liver cirrhosis and liver disease, and toxic hepatitis because severe liver disease impairs urea synthesis. (Urea lecture, Slide 8)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What is 'Uremia', what does it signify, and what are its main causes?",
+    "o": [
+      "A dangerous clinical syndrome where urea and toxins accumulate in the blood when kidneys stop filtering due to severe impairment; it is a sign of end-stage renal disease caused by chronic kidney disease, acute kidney injury, or diabetic nephropathy",
+      "An inherited deficiency of liver urease that causes low blood urea; caused by toxic hepatitis",
+      "A benign physiologic increase in urine output during early pregnancy",
+      "The precipitation of uric acid crystals in the joints due to high purine intake"
+    ],
+    "a": 0,
+    "e": "Uremia is a dangerous clinical syndrome causing urea to accumulate in the blood when kidneys stop filtering toxins through urine due to severe impairment. It is a sign of end-stage renal disease, caused by chronic kidney disease, acute kidney injury, or diabetic nephropathy. (Urea lecture, Slide 9)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the clinical signs and symptoms of Uremia, and what are its primary treatments?",
+    "o": [
+      "Signs/symptoms: vomiting, loss of appetite, fatigue and weakness, edema, and uremic fetor; Treatments: medication, dialysis, and kidney transplant surgery",
+      "Signs/symptoms: polyuria, weight gain, and fruity breath; Treatments: antibiotics and cholecystectomy",
+      "Signs/symptoms: jaundice and hepatomegaly; Treatments: phlebotomy and vitamin D supplementation",
+      "Signs/symptoms: bradycardia and menorrhagia; Treatments: thyroxine replacement"
+    ],
+    "a": 0,
+    "e": "Signs and symptoms of uremia include vomiting, loss of appetite, fatigue and weakness, edema, and uremic fetor. Treatments include medication, dialysis, and kidney transplant surgery. (Urea lecture, Slide 10)"
+  },
+  {
+    "t": "MCQ",
+    "q": "In the enzymatic method for serum urea determination (Berthelot/salicylate reaction), what is the chemical principle of the test?",
+    "o": [
+      "Urea is hydrolyzed by urease into ammonia (NH4+) and CO2; ammonia then reacts with salicylate and hypochlorite (NaClO) in the presence of the catalyst nitroprusside to form a green indophenol complex",
+      "Urea reacts with picric acid in an alkaline medium to form a yellow-red Janovsky complex",
+      "Urea is oxidized by oxidase to release H2O2, which reacts with phenol and 4-aminophenazone to form red quinonimine",
+      "Urea is phosphorylated by ATP and glycerol kinase to form glycerol-3-phosphate"
+    ],
+    "a": 0,
+    "e": "Principle of urea method: Urea + H2O --(urease)--> NH4+ + CO2. Then NH4+ + Salicylate + NaClO --(Nitroprusside catalyst)--> Green Indophenol. (Urea lecture, Slide 11)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the correct formulas for calculating Serum Urea, Blood Urea Nitrogen (BUN), and converting Urea from mg/dL to mmol/L?",
+    "o": [
+      "Urea (mg/dL) = (A Sample / A Standard) × 50; BUN (mg/dL) = Urea (mg/dL) × 0.467; Conversion: mg/dL × 0.1665 = mmol/L",
+      "Urea (mg/dL) = (A Sample / A Standard) × 2; BUN (mg/dL) = Urea × 2.14; Conversion: mg/dL × 0.0258 = mmol/L",
+      "Urea (mg/dL) = (A2 - A1 Sample / A2 - A1 Standard) × 200; BUN = Urea × 0.1665",
+      "Urea (mg/dL) = (A Standard / A Sample) × 50; BUN = Urea / 0.467"
+    ],
+    "a": 0,
+    "e": "Calculations: Urea in sample = (A Sample / A Standard) × 50 mg/dL (standard conc.); BUN (mg/dL) = mg/dL Urea × 0.467; Conversion factor: mg/dL × 0.1665 = mmol/L. (Urea lecture, Slide 14)"
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the normal reference values for Urea and BUN in both Serum and 24-hour Urine?",
+    "o": [
+      "In Serum: Urea = 15–50 mg/dL (2.5–8.33 mmol/L), BUN = 7–23.5 mg/dL (1.16–3.89 mmol/L); In Urine: Urea = 20–35 g/24h (330–580 mmol/24h), BUN = 9.3–16.4 g/24h (154–271 mmol/24h)",
+      "In Serum: Urea = 0.7–1.5 mg/dL, BUN = 0.3–0.7 mg/dL; In Urine: Urea = 1–2 g/24h",
+      "In Serum: Urea = 150–200 mg/dL, BUN = 70–100 mg/dL; In Urine: Urea = 200–350 g/24h",
+      "In Serum: Urea = 40–80 mg/dL, BUN = 20–40 mg/dL; In Urine: Urea is completely absent"
+    ],
+    "a": 0,
+    "e": "Reference values: In Serum: Urea 15–50 mg/dL (2.5–8.33 mmol/L), BUN 7–23.5 mg/dL (1.16–3.89 mmol/L). In Urine: Urea 20–35 g/24h (330–580 mmol/24h), BUN 9.3–16.4 g/24h (154–271 mmol/24h). (Urea lecture, Slide 14)"
+  }
+]
