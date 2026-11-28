@@ -1,0 +1,2762 @@
+[
+  {
+    "t": "MCQ",
+    "q": "A patient with normal quiet breathing begins inspiration. Which muscle is primarily responsible for increasing thoracic volume?",
+    "o": [
+      "External intercostals",
+      "Diaphragm",
+      "Internal intercostals",
+      "Rectus abdominis"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During forced expiration, which muscle group provides the additional force by pushing abdominal contents upward?",
+    "o": [
+      "Scalene muscles",
+      "Sternocleidomastoid muscles",
+      "Abdominal muscles",
+      "External intercostals"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has paralysis of the diaphragm. Which respiratory phase is most directly impaired?",
+    "o": [
+      "Quiet inspiration",
+      "Quiet expiration",
+      "Passive lung recoil",
+      "Pulmonary diffusion"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "At the beginning of inspiration, normal pleural pressure is approximately:",
+    "o": [
+      "+5 cm H2O",
+      "0 cm H2O",
+      "−5 cm H2O",
+      "−15 cm H2O"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During inspiration, alveolar pressure normally falls to approximately:",
+    "o": [
+      "−1 cm H2O",
+      "−7.5 cm H2O",
+      "+1 cm H2O",
+      "+5 cm H2O"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient’s alveolar pressure is +1 cm H2O while the glottis is open. This pressure is most consistent with:",
+    "o": [
+      "Inspiration",
+      "Expiration",
+      "No airflow",
+      "The start of inspiration only"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best defines lung compliance?",
+    "o": [
+      "Airflow per minute",
+      "Change in lung volume per unit change in transpulmonary pressure",
+      "Pressure difference between atmosphere and alveoli",
+      "Residual air after forced expiration"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pulmonary fibrosis has stiff lungs. Which change is expected?",
+    "o": [
+      "Increased compliance",
+      "Decreased compliance",
+      "Increased tidal volume at the same effort",
+      "Reduced elastic recoil"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substance reduces alveolar surface tension and increases lung compliance?",
+    "o": [
+      "Hemoglobin",
+      "Surfactant",
+      "Bicarbonate",
+      "Mucus"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Surfactant is secreted mainly by which cells?",
+    "o": [
+      "Type I alveolar cells",
+      "Type II alveolar epithelial cells",
+      "Pulmonary endothelial cells",
+      "Goblet cells"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the law of Laplace, an alveolus with a smaller radius has:",
+    "o": [
+      "Lower collapse pressure",
+      "Higher collapse pressure",
+      "No surface tension",
+      "The same collapse pressure as a larger alveolus"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A premature infant has inadequate surfactant. Which problem is most likely?",
+    "o": [
+      "Alveolar overdistension",
+      "Increased tendency of alveoli to collapse",
+      "Reduced surface tension",
+      "Increased lung compliance"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pulmonary volume is the amount of air inspired or expired during a normal breath?",
+    "o": [
+      "Residual volume",
+      "Tidal volume",
+      "Inspiratory reserve volume",
+      "Expiratory reserve volume"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A healthy adult has a tidal volume of 500 mL and a respiratory rate of 12/min. What is the minute respiratory volume?",
+    "o": [
+      "1.5 L/min",
+      "4.2 L/min",
+      "6.0 L/min",
+      "7.2 L/min"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a tidal volume of 500 mL, dead space of 150 mL, and respiratory rate of 12/min. What is alveolar ventilation?",
+    "o": [
+      "1.8 L/min",
+      "3.0 L/min",
+      "4.2 L/min",
+      "6.0 L/min"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which volume remains in the lungs after the most forceful expiration?",
+    "o": [
+      "ERV",
+      "IRV",
+      "Tidal volume",
+      "Residual volume"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which capacity equals expiratory reserve volume plus residual volume?",
+    "o": [
+      "Inspiratory capacity",
+      "Functional residual capacity",
+      "Vital capacity",
+      "Total lung capacity"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which capacity is calculated as tidal volume plus inspiratory reserve volume?",
+    "o": [
+      "Inspiratory capacity",
+      "Functional residual capacity",
+      "Vital capacity",
+      "Total lung capacity"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following cannot be measured directly by simple spirometry?",
+    "o": [
+      "Tidal volume",
+      "Inspiratory reserve volume",
+      "Residual volume",
+      "Expiratory reserve volume"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a vital capacity of 4.6 L and a residual volume of 1.2 L. The approximate total lung capacity is:",
+    "o": [
+      "3.4 L",
+      "4.6 L",
+      "5.8 L",
+      "6.8 L"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which component is included in anatomical dead space?",
+    "o": [
+      "Alveoli with normal perfusion",
+      "Conducting airways where gas exchange does not occur",
+      "Perfused alveoli with low ventilation",
+      "Pulmonary capillaries"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Physiological dead space is the sum of:",
+    "o": [
+      "Tidal volume and residual volume",
+      "Anatomical and alveolar dead space",
+      "Inspiratory and expiratory reserve volumes",
+      "Vital capacity and residual volume"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "In a healthy person, alveolar dead space is normally:",
+    "o": [
+      "Very large",
+      "Nearly zero",
+      "Equal to tidal volume",
+      "Equal to anatomical dead space"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with asthma develops bronchoconstriction. Which autonomic transmitter is most directly responsible for parasympathetic bronchoconstriction?",
+    "o": [
+      "Norepinephrine",
+      "Epinephrine",
+      "Acetylcholine",
+      "Dopamine"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which circulating hormone causes bronchodilation mainly through beta-adrenergic receptors?",
+    "o": [
+      "Aldosterone",
+      "Epinephrine",
+      "Insulin",
+      "Thyroxine"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with airway obstruction receives a drug that blocks acetylcholine effects. The expected effect is:",
+    "o": [
+      "Bronchoconstriction",
+      "Bronchodilation",
+      "Increased mucus viscosity only",
+      "Reduced surfactant secretion"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The mucociliary escalator normally moves mucus toward the:",
+    "o": [
+      "Alveoli",
+      "Pleural cavity",
+      "Pharynx",
+      "Pulmonary capillaries"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The normal ciliary beat frequency described in the source is approximately:",
+    "o": [
+      "1–2 times/second",
+      "10–20 times/second",
+      "50–60 times/second",
+      "100–200 times/second"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which circulation supplies oxygenated blood to connective tissue, septa, and bronchi?",
+    "o": [
+      "Pulmonary circulation",
+      "Bronchial circulation",
+      "Portal circulation",
+      "Coronary circulation"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Pulmonary circulation is characterized by:",
+    "o": [
+      "High pressure and low flow",
+      "Low pressure and high flow",
+      "High pressure and high flow",
+      "Low pressure and low flow"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Bronchial blood flow accounts for approximately what percentage of cardiac output?",
+    "o": [
+      "0.01–0.1%",
+      "1–2%",
+      "10–15%",
+      "25–30%"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is left ventricular output normally slightly greater than right ventricular output?",
+    "o": [
+      "The pulmonary arteries have higher resistance",
+      "Bronchial venous blood drains into pulmonary veins",
+      "The right ventricle ejects less blood into the aorta",
+      "The lymphatic system returns blood to the left heart"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal mean pulmonary arterial pressure stated in the source?",
+    "o": [
+      "5 mm Hg",
+      "8 mm Hg",
+      "15 mm Hg",
+      "25 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The mean pulmonary capillary pressure is approximately:",
+    "o": [
+      "2 mm Hg",
+      "7 mm Hg",
+      "15 mm Hg",
+      "28 mm Hg"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Pulmonary wedge pressure is clinically useful because it estimates:",
+    "o": [
+      "Right ventricular pressure",
+      "Left atrial pressure",
+      "Alveolar pressure",
+      "Systemic arterial pressure"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with left-sided heart failure develops pulmonary vascular congestion. Which mechanism explains this finding?",
+    "o": [
+      "Reduced pulmonary venous pressure",
+      "Blood backs up into the pulmonary circulation",
+      "Increased lymphatic drainage",
+      "Pulmonary arteriolar dilation due to hypoxia"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "When alveolar oxygen concentration falls, nearby pulmonary arterioles normally:",
+    "o": [
+      "Dilate",
+      "Constrict",
+      "Remain unchanged",
+      "Become completely nonfunctional"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the physiological purpose of hypoxic pulmonary vasoconstriction?",
+    "o": [
+      "Increase blood flow to poorly ventilated alveoli",
+      "Divert blood away from poorly ventilated lung regions",
+      "Increase systemic vascular resistance",
+      "Reduce ventilation to normal alveoli"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "In West zone 1, which pressure relationship is present?",
+    "o": [
+      "Arterial greater than venous greater than alveolar",
+      "Alveolar greater than arterial greater than venous",
+      "Venous greater than arterial greater than alveolar",
+      "Arterial = alveolar = venous"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Zone 2 pulmonary blood flow occurs mainly when:",
+    "o": [
+      "Alveolar pressure exceeds arterial pressure throughout the cycle",
+      "Arterial pressure exceeds alveolar pressure during systole",
+      "Venous pressure exceeds alveolar pressure during diastole",
+      "Capillary pressure is always below alveolar pressure"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which lung region normally has continuous, high blood flow in the upright person?",
+    "o": [
+      "Apex",
+      "Middle region only",
+      "Base",
+      "All regions have identical flow"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During heavy exercise, pulmonary vascular resistance decreases mainly because:",
+    "o": [
+      "Pulmonary capillaries close",
+      "More capillaries open and existing capillaries distend",
+      "Alveolar pressure rises markedly",
+      "Pulmonary blood flow decreases"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient develops pulmonary edema after acute left ventricular failure. The primary initiating change is usually:",
+    "o": [
+      "Reduced pulmonary capillary hydrostatic pressure",
+      "Increased pulmonary capillary pressure",
+      "Increased plasma colloid osmotic pressure",
+      "Reduced pulmonary blood volume"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The normal plasma colloid osmotic pressure used in the source is approximately:",
+    "o": [
+      "7 mm Hg",
+      "14 mm Hg",
+      "21 mm Hg",
+      "28 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The acute safety factor against pulmonary edema is approximately:",
+    "o": [
+      "5 mm Hg",
+      "10 mm Hg",
+      "21 mm Hg",
+      "40 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Pulmonary interstitial fluid volume increases by more than 50%. What is likely to happen?",
+    "o": [
+      "Fluid enters the alveoli",
+      "Alveoli become dry",
+      "Pulmonary capillary pressure falls to zero",
+      "Pleural fluid disappears"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which mechanism helps protect against pulmonary edema by removing fluid and proteins from lung interstitium?",
+    "o": [
+      "Bronchoconstriction",
+      "Lymphatic pumping",
+      "Reduced surfactant production",
+      "Hypoxic vasodilation"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has pleural effusion. The fluid is accumulating in which space?",
+    "o": [
+      "Inside the alveoli",
+      "Between visceral and parietal pleura",
+      "Inside pulmonary arteries",
+      "Within the bronchioles"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which condition can cause pleural effusion by reducing lymphatic drainage?",
+    "o": [
+      "Lymphatic obstruction",
+      "Increased surfactant",
+      "Increased alveolar ventilation",
+      "Reduced airway resistance"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Gas diffusion across the respiratory membrane occurs from:",
+    "o": [
+      "Low partial pressure to high partial pressure",
+      "High partial pressure to low partial pressure",
+      "High concentration only, regardless of pressure",
+      "Low solubility to high solubility"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "At sea level, the partial pressure of oxygen in dry atmospheric air is approximately:",
+    "o": [
+      "40 mm Hg",
+      "104 mm Hg",
+      "149 mm Hg",
+      "160 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The vapor pressure of water at body temperature is approximately:",
+    "o": [
+      "3.7 mm Hg",
+      "21 mm Hg",
+      "47 mm Hg",
+      "76 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "After humidification, inspired oxygen partial pressure decreases mainly because:",
+    "o": [
+      "Oxygen is chemically consumed",
+      "Water vapor dilutes the other gases",
+      "Nitrogen is removed",
+      "Carbon dioxide replaces oxygen"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Normal alveolar PO2 is approximately:",
+    "o": [
+      "40 mm Hg",
+      "60 mm Hg",
+      "104 mm Hg",
+      "149 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Normal alveolar PCO2 is approximately:",
+    "o": [
+      "0 mm Hg",
+      "20 mm Hg",
+      "40 mm Hg",
+      "60 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "When VA is zero but perfusion continues, alveolar gas approaches values of:",
+    "o": [
+      "Humidified inspired air",
+      "Mixed venous blood",
+      "Dry atmospheric air",
+      "Expired dead-space air"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "When VA/Q approaches infinity, alveolar gas approaches:",
+    "o": [
+      "Mixed venous blood",
+      "Humidified inspired air",
+      "Systemic arterial blood",
+      "Tissue gas values"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which condition reduces respiratory membrane surface area by destruction of alveolar walls?",
+    "o": [
+      "Pulmonary edema",
+      "Emphysema",
+      "Pleural effusion",
+      "Asthma without alveolar destruction"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The average thickness of the respiratory membrane is approximately:",
+    "o": [
+      "0.06 μm",
+      "0.6 μm",
+      "6 μm",
+      "60 μm"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The total surface area of the respiratory membrane in a healthy adult is approximately:",
+    "o": [
+      "7 m²",
+      "20 m²",
+      "70 m²",
+      "700 m²"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the source, the diffusing capacity for carbon dioxide is approximately how many times that for oxygen?",
+    "o": [
+      "2 times",
+      "5 times",
+      "20 times",
+      "100 times"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During strenuous exercise, oxygen diffusing capacity can increase to approximately:",
+    "o": [
+      "21 ml/min/mm Hg",
+      "40 ml/min/mm Hg",
+      "65 ml/min/mm Hg",
+      "440 ml/min/mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A low VA/Q ratio in a lung region produces a physiological:",
+    "o": [
+      "Dead space",
+      "Shunt",
+      "Normal gas exchange unit",
+      "Diffusion reserve"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A high VA/Q ratio with low perfusion contributes to:",
+    "o": [
+      "Physiological dead space",
+      "Physiological shunt",
+      "Pulmonary edema",
+      "Increased venous admixture only"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which gas diffuses approximately 20 times faster than oxygen for a given partial-pressure difference?",
+    "o": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Helium",
+      "Carbon monoxide"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what percentage of oxygen is transported in chemical combination with hemoglobin?",
+    "o": [
+      "3%",
+      "25%",
+      "70%",
+      "97%"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "At a PO2 of about 95 mm Hg, arterial hemoglobin saturation is approximately:",
+    "o": [
+      "50%",
+      "75%",
+      "90%",
+      "97%"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "At a PO2 of about 40 mm Hg, mixed venous hemoglobin saturation is approximately:",
+    "o": [
+      "25%",
+      "50%",
+      "75%",
+      "97%"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A rightward shift of the oxygen–hemoglobin dissociation curve indicates:",
+    "o": [
+      "Increased hemoglobin affinity for oxygen",
+      "Reduced hemoglobin affinity and enhanced oxygen unloading",
+      "Complete loss of oxygen binding",
+      "Increased oxygen saturation at every PO2"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which combination favors a rightward shift of the oxygen–hemoglobin dissociation curve in active tissues?",
+    "o": [
+      "Lower temperature, lower PCO2, higher pH",
+      "Higher temperature, higher PCO2, higher H+ concentration",
+      "Lower 2,3-DPG and lower temperature",
+      "Reduced tissue metabolism"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Carbon monoxide is dangerous because its affinity for hemoglobin is approximately:",
+    "o": [
+      "2 times that of oxygen",
+      "20 times that of oxygen",
+      "250 times that of oxygen",
+      "Equal to that of oxygen"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with carbon monoxide poisoning may benefit from high-concentration oxygen because it:",
+    "o": [
+      "Increases carbon monoxide production",
+      "Promotes displacement of carbon monoxide from hemoglobin",
+      "Prevents oxygen from binding hemoglobin",
+      "Converts hemoglobin into myoglobin"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Most carbon dioxide is transported in blood in which form?",
+    "o": [
+      "Dissolved CO2",
+      "Carbaminohemoglobin",
+      "Bicarbonate ions",
+      "Carbonic acid only"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what percentage of transported CO2 is carried as bicarbonate?",
+    "o": [
+      "7%",
+      "23%",
+      "50%",
+      "70%"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme catalyzes the reaction of CO2 with water in red blood cells?",
+    "o": [
+      "Carbonic anhydrase",
+      "Carbonic oxidase",
+      "Catalase",
+      "Hemoglobin reductase"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The chloride shift refers to:",
+    "o": [
+      "Chloride leaving red cells as bicarbonate enters",
+      "Bicarbonate leaving red cells while chloride enters",
+      "Sodium entering red cells with oxygen",
+      "Chloride binding directly to hemoglobin"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which respiratory center generates the basic inspiratory rhythm?",
+    "o": [
+      "Pneumotaxic center",
+      "Dorsal respiratory group",
+      "Ventral respiratory group only",
+      "Cerebral cortex"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The pneumotaxic center is located primarily in the:",
+    "o": [
+      "Medulla",
+      "Superior pons",
+      "Spinal cord",
+      "Hypothalamus"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During quiet breathing, which group is usually inactive but can recruit expiratory muscles during increased ventilation?",
+    "o": [
+      "Dorsal respiratory group",
+      "Ventral respiratory group",
+      "Carotid bodies",
+      "Aortic bodies"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The Hering–Breuer inflation reflex is initiated by:",
+    "o": [
+      "Central chemoreceptors",
+      "Stretch receptors in bronchi and bronchioles",
+      "Pulmonary capillary baroreceptors",
+      "Alveolar macrophages"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The Hering–Breuer inflation reflex helps prevent:",
+    "o": [
+      "Hypoxemia",
+      "Overinflation of the lungs",
+      "Pulmonary edema",
+      "Carbon monoxide binding"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Central chemosensitive neurons are stimulated mainly by increased:",
+    "o": [
+      "Arterial oxygen",
+      "Hydrogen ion concentration in brain extracellular fluid",
+      "Plasma sodium",
+      "Hemoglobin concentration"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "CO2 stimulates central chemosensitive neurons largely because it:",
+    "o": [
+      "Cannot cross the blood–brain barrier",
+      "Diffuses into the brain and generates H+ via carbonic acid",
+      "Directly binds to carotid bodies only",
+      "Raises blood oxygen content"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The strongest acute chemical stimulus for increasing ventilation under usual conditions is:",
+    "o": [
+      "A rise in PCO2",
+      "A mild rise in PO2",
+      "A fall in hemoglobin",
+      "A rise in plasma albumin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Peripheral chemoreceptors respond strongly to arterial hypoxemia when PO2 falls to approximately:",
+    "o": [
+      "90–100 mm Hg",
+      "75–80 mm Hg",
+      "60–70 mm Hg",
+      "20–30 mm Hg"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The carotid bodies are located at the:",
+    "o": [
+      "Aortic arch",
+      "Bifurcation of common carotid arteries",
+      "Pulmonary artery bifurcation",
+      "Left atrium"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "The aortic bodies are located along the:",
+    "o": [
+      "Aortic arch",
+      "Carotid sinus",
+      "Pulmonary veins",
+      "Coronary sinus"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During strenuous exercise, ventilation rises in response to neural input from:",
+    "o": [
+      "Only central chemoreceptors",
+      "Collateral impulses from the brain and proprioceptors",
+      "Only pulmonary stretch receptors",
+      "Only aortic baroreceptors"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with severe opioid-induced hypoventilation develops hypoxia. Which primary mechanism is responsible?",
+    "o": [
+      "Reduced atmospheric oxygen",
+      "Inadequate alveolar ventilation",
+      "Increased hemoglobin affinity",
+      "Increased pulmonary diffusion surface area"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with anemia has tissue hypoxia despite relatively normal pulmonary gas exchange. The principal defect is:",
+    "o": [
+      "Reduced oxygen transport capacity of blood",
+      "Increased alveolar dead space",
+      "Increased surfactant",
+      "Increased diffusion coefficient"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with cyanide poisoning develops tissue hypoxia despite oxygen delivery. This is best classified as:",
+    "o": [
+      "Atmospheric hypoxia",
+      "Hypoventilation hypoxia",
+      "Circulatory hypoxia",
+      "Histotoxic hypoxia"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A right-to-left cardiac shunt causes hypoxemia primarily by:",
+    "o": [
+      "Increasing alveolar ventilation",
+      "Allowing venous blood to bypass pulmonary gas exchange",
+      "Increasing hemoglobin concentration",
+      "Increasing diffusion surface area"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "In emphysema, destruction of alveolar walls causes which combined effects?",
+    "o": [
+      "Increased diffusion capacity and reduced dead space",
+      "Reduced diffusion capacity and increased physiological dead space",
+      "Increased compliance only with normal gas exchange",
+      "Reduced airway resistance and increased capillary number"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with bacterial pneumonia develops alveolar consolidation. The alveoli are progressively filled with:",
+    "o": [
+      "Air only",
+      "Protein-rich fluid and cells",
+      "Surfactant only",
+      "Pleural fluid"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which condition can reduce lung expansion through increased parenchymal stiffness?",
+    "o": [
+      "Pulmonary fibrosis",
+      "Simple anemia",
+      "Carbon monoxide exposure alone",
+      "Isolated metabolic alkalosis"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a pleural disorder that can restrict lung expansion?",
+    "o": [
+      "Pneumothorax",
+      "Anemia",
+      "Cyanide toxicity",
+      "Carboxyhemoglobinemia"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which mechanism is responsible for hypoxia caused by high altitude?",
+    "o": [
+      "Reduced oxygen partial pressure in the atmosphere",
+      "Reduced hemoglobin affinity only",
+      "Increased pulmonary capillary pressure",
+      "Increased tissue oxygen utilization"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Oxygen therapy is expected to be highly effective in atmospheric hypoxia because it:",
+    "o": [
+      "Corrects the low inspired oxygen level",
+      "Directly repairs alveolar fibrosis",
+      "Restores destroyed alveolar walls",
+      "Corrects cyanide poisoning"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Oxygen therapy improves diffusion-related hypoxia mainly by:",
+    "o": [
+      "Reducing the alveolar–capillary PO2 gradient",
+      "Increasing alveolar PO2 and the diffusion gradient",
+      "Reducing hemoglobin concentration",
+      "Increasing pleural fluid"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cause of hypoxia is least likely to be corrected by oxygen therapy alone?",
+    "o": [
+      "Atmospheric oxygen deficiency",
+      "Hypoventilation",
+      "Impaired diffusion",
+      "Cellular inability to use oxygen due to cyanide"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with severe bronchial narrowing has markedly reduced airflow. If the pressure gradient remains constant, which change best explains the reduction?",
+    "o": [
+      "A decrease in airway resistance",
+      "An increase in airway resistance",
+      "An increase in lung compliance",
+      "A decrease in pleural fluid"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with chronic obstructive airway disease must generate greater pressure to move the same airflow. The main mechanical problem is:",
+    "o": [
+      "Reduced airway resistance",
+      "Increased airway resistance",
+      "Increased pulmonary capillary recruitment",
+      "Reduced blood viscosity"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A clinician compares laminar and turbulent airflow in the airways. Which statement is most accurate?",
+    "o": [
+      "Turbulent flow requires less driving pressure",
+      "Laminar flow is more likely at high velocity and irregular branching",
+      "Turbulent flow increases the pressure required to produce a given flow",
+      "Airway flow is always turbulent during quiet breathing"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a large increase in respiratory rate but very shallow breaths. Why may alveolar ventilation remain inadequate?",
+    "o": [
+      "A greater fraction of each breath ventilates dead space",
+      "Residual volume is eliminated",
+      "The respiratory membrane becomes thicker immediately",
+      "Pulmonary blood flow stops"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient takes a deep breath after normal expiration. Which volume represents the additional air that can still be inspired beyond that breath?",
+    "o": [
+      "Expiratory reserve volume",
+      "Inspiratory reserve volume",
+      "Residual volume",
+      "Functional residual capacity"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "After a maximal inspiration, a patient exhales as much air as possible. The volume exhaled is termed:",
+    "o": [
+      "Vital capacity",
+      "Residual volume",
+      "Functional residual capacity",
+      "Inspiratory capacity"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with severe air trapping has an increased residual volume. Which lung capacity is also likely to increase if other volumes are unchanged?",
+    "o": [
+      "Functional residual capacity",
+      "Inspiratory capacity",
+      "Vital capacity",
+      "Tidal volume"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a reduced vital capacity. Which combination could account for this finding?",
+    "o": [
+      "Increased residual volume and reduced inspiratory reserve",
+      "Increased tidal volume alone",
+      "Reduced anatomical dead space",
+      "Increased airway humidification"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with neuromuscular weakness cannot generate a normal inspiratory effort. Which measurement is likely to be reduced?",
+    "o": [
+      "Inspiratory capacity",
+      "Atmospheric pressure",
+      "Water vapor pressure",
+      "Pulmonary capillary oncotic pressure"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "During quiet breathing, the lungs return toward their resting volume after inspiratory muscles relax mainly because of:",
+    "o": [
+      "Active contraction of abdominal muscles",
+      "Elastic recoil of the lungs and chest wall",
+      "Pulmonary arterial constriction",
+      "Ciliary movement"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with emphysema has loss of elastic tissue. Which mechanical consequence is expected?",
+    "o": [
+      "Increased elastic recoil",
+      "Reduced elastic recoil",
+      "Reduced lung compliance",
+      "Increased inward recoil of the chest wall only"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pulmonary fibrosis has difficulty expanding the lungs. Which change in the pressure-volume relationship is expected?",
+    "o": [
+      "A larger volume change for a small pressure change",
+      "A smaller volume change for a given pressure change",
+      "No relation between pressure and volume",
+      "Negative airway resistance"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with a large pleural effusion has reduced expansion of the adjacent lung. The immediate mechanical explanation is:",
+    "o": [
+      "Loss of surfactant from all alveoli",
+      "Restriction of lung expansion by fluid in the pleural space",
+      "Increased oxygen affinity of hemoglobin",
+      "Increased bronchial circulation"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient sustains a penetrating chest injury and develops pneumothorax. Which normal mechanical feature is disrupted?",
+    "o": [
+      "The pressure difference across the lung that keeps it expanded",
+      "The chloride shift in erythrocytes",
+      "The oxygen-binding capacity of hemoglobin",
+      "The diffusion coefficient of carbon dioxide"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with obstructive lung disease has prolonged expiration. Which feature contributes most directly?",
+    "o": [
+      "Airway narrowing and dynamic compression during expiration",
+      "Increased alveolar surface area",
+      "Increased pulmonary capillary pressure",
+      "Reduced blood carbon dioxide"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient inhales irritant particles. Which airway defense first traps many of these particles before they reach the alveoli?",
+    "o": [
+      "Mucus layer",
+      "Pleural fluid",
+      "Pulmonary venous blood",
+      "Surfactant alone"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with impaired ciliary function is at increased risk of respiratory infection because:",
+    "o": [
+      "Particles and mucus are cleared less effectively",
+      "Alveolar capillary pressure becomes zero",
+      "Hemoglobin cannot bind oxygen",
+      "The pleural space fills with air"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with chronic bronchitis produces excess mucus. Which effect is most likely?",
+    "o": [
+      "Reduced airway resistance",
+      "Airway obstruction and impaired ventilation",
+      "Increased alveolar diffusion area",
+      "Increased pulmonary capillary compliance"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with an inhaled foreign body has obstruction of a lobar bronchus. The affected alveoli may become poorly ventilated while perfusion persists. This creates:",
+    "o": [
+      "A high ventilation-perfusion ratio",
+      "A low ventilation-perfusion ratio",
+      "A complete absence of perfusion",
+      "An increased anatomical dead space only"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient is ventilated mechanically with excessive airway pressure. Which pulmonary vascular effect may occur in regions where alveolar pressure becomes high?",
+    "o": [
+      "Compression of alveolar capillaries",
+      "Increased capillary recruitment in every region",
+      "A fall in alveolar pressure",
+      "Increased left atrial pressure directly"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with acute blood loss has a low pulmonary arterial pressure. Which West zone may appear in the lung apex?",
+    "o": [
+      "Zone 1",
+      "Zone 2 only",
+      "Zone 3 only",
+      "No zone can occur"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A clinician measures pulmonary blood volume. Which statement best describes its clinical significance?",
+    "o": [
+      "It represents blood contained within pulmonary vessels and capillaries",
+      "It equals residual lung volume",
+      "It is the volume of air in anatomical dead space",
+      "It is the amount of oxygen bound to hemoglobin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with increased pulmonary vascular pressure develops vascular engorgement. Which cardiac condition commonly produces this change?",
+    "o": [
+      "Left-sided heart failure",
+      "Isolated anemia",
+      "Cyanide poisoning",
+      "Primary ciliary dyskinesia"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with mitral valve disease develops breathlessness due to pulmonary congestion. The pressure is transmitted backward from the:",
+    "o": [
+      "Left atrium to pulmonary veins and capillaries",
+      "Right atrium to systemic veins only",
+      "Aorta to bronchial arteries only",
+      "Pulmonary artery to right ventricle only"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has pulmonary edema due to capillary membrane injury. Compared with a purely hydrostatic cause, the injury is likely to increase:",
+    "o": [
+      "Capillary permeability to proteins and fluid",
+      "Plasma colloid osmotic pressure",
+      "Alveolar surfactant production",
+      "Pleural lymphatic drainage"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with low plasma protein concentration develops pleural fluid accumulation. Which Starling force is reduced?",
+    "o": [
+      "Plasma colloid osmotic pressure",
+      "Alveolar oxygen pressure",
+      "Pleural surface tension",
+      "Pulmonary arterial systolic pressure"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with impaired pleural lymphatic drainage develops an effusion. Which process is primarily responsible?",
+    "o": [
+      "Reduced removal of fluid from pleural space",
+      "Increased removal of fluid from pleural space",
+      "Increased oxygen diffusion into blood",
+      "Reduced airway mucus secretion"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pulmonary edema has fluid in the interstitial tissue and alveoli. Which gas-exchange property is most directly impaired?",
+    "o": [
+      "Diffusion across the respiratory membrane",
+      "Hemoglobin synthesis",
+      "Ciliary beat frequency",
+      "Bronchial arterial oxygen content"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with thickening of the respiratory membrane has reduced oxygen transfer. According to diffusion principles, which change would further reduce diffusion?",
+    "o": [
+      "Decreased membrane surface area",
+      "Increased partial-pressure gradient",
+      "Increased gas solubility",
+      "Reduced membrane thickness"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has extensive alveolar destruction. Which factor in the diffusion equation is reduced?",
+    "o": [
+      "Available membrane surface area",
+      "Gas partial-pressure gradient only",
+      "Gas solubility of carbon dioxide",
+      "Molecular weight of oxygen"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient develops interstitial fibrosis. Which change directly limits gas transfer?",
+    "o": [
+      "Increased diffusion distance",
+      "Increased membrane surface area",
+      "Increased capillary blood flow in all regions",
+      "Increased oxygen content of inspired air"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient is exposed to a low-oxygen environment at high altitude. The reduced alveolar oxygen pressure is primarily caused by:",
+    "o": [
+      "Reduced barometric pressure",
+      "Increased water vapor pressure",
+      "Increased carbon dioxide production",
+      "Increased hemoglobin concentration immediately"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient breathes through a humidifier. Why is the inspired partial pressure of oxygen lower than that of dry atmospheric air at the same total pressure?",
+    "o": [
+      "Water vapor occupies part of the total gas pressure",
+      "Nitrogen is completely removed",
+      "Oxygen is converted to carbon dioxide",
+      "Water vapor increases oxygen solubility in air"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an alveolar PCO2 higher than normal. Which change in alveolar ventilation is most likely if CO2 production is stable?",
+    "o": [
+      "Alveolar ventilation has decreased",
+      "Alveolar ventilation has increased",
+      "Pulmonary perfusion has ceased",
+      "Respiratory membrane surface area has increased"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient increases alveolar ventilation while carbon dioxide production remains constant. What happens to alveolar PCO2?",
+    "o": [
+      "It increases",
+      "It decreases",
+      "It remains fixed at atmospheric PCO2",
+      "It becomes equal to water vapor pressure"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a region of lung that is perfused but receives no ventilation. What is the regional VA/Q ratio?",
+    "o": [
+      "Zero",
+      "One",
+      "Greater than one",
+      "Infinite"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a ventilated alveolar region with no blood flow. What is the regional VA/Q ratio?",
+    "o": [
+      "Zero",
+      "0.5",
+      "One",
+      "Infinite"
+    ],
+    "a": 3,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has uneven ventilation and perfusion. Why can overall arterial oxygenation fall even when some alveoli are well ventilated?",
+    "o": [
+      "Blood from poorly ventilated regions mixes with oxygenated blood",
+      "Well-ventilated alveoli stop receiving oxygen",
+      "Hemoglobin is unable to bind oxygen in all regions",
+      "Carbon dioxide cannot diffuse through the membrane"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a pulmonary shunt. Which intervention may be less effective than in simple hypoventilation?",
+    "o": [
+      "Increasing inspired oxygen concentration",
+      "Treating airway obstruction",
+      "Improving alveolar ventilation",
+      "Correcting low inspired oxygen"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with a large right-to-left shunt has persistent hypoxemia. The main reason supplemental oxygen may have limited effect is:",
+    "o": [
+      "Shunted blood does not contact ventilated alveoli",
+      "Oxygen cannot dissolve in plasma",
+      "Hemoglobin is absent from pulmonary capillaries",
+      "Carbon dioxide blocks all oxygen binding sites"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with reduced pulmonary capillary transit time during exercise still maintains gas exchange in healthy lungs because:",
+    "o": [
+      "The respiratory membrane has substantial diffusion reserve",
+      "Oxygen becomes more soluble at high heart rates",
+      "The alveoli stop ventilating",
+      "Hemoglobin releases all oxygen in the lungs"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pulmonary disease has a markedly reduced diffusion capacity. Which test principle is most relevant to assessing transfer across the respiratory membrane?",
+    "o": [
+      "Measurement of gas uptake across the alveolar-capillary barrier",
+      "Measurement of ciliary beat frequency",
+      "Measurement of pleural fluid volume",
+      "Measurement of airway mucus viscosity"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with low tissue oxygen tension has normal arterial oxygen tension but reduced blood flow to a limb. The primary defect is:",
+    "o": [
+      "Localized circulatory deficiency",
+      "Atmospheric hypoxia",
+      "Impaired alveolar diffusion",
+      "Hypoventilation"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with severe anemia has normal arterial PO2. Why can tissue oxygen delivery still be reduced?",
+    "o": [
+      "Arterial PO2 does not measure the total oxygen-carrying capacity of blood",
+      "Anemia increases dissolved oxygen markedly",
+      "Anemia increases pulmonary diffusion area",
+      "Arterial PO2 is determined only by plasma hemoglobin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a normal hemoglobin concentration but reduced cardiac output. Which determinant of tissue oxygen delivery is impaired?",
+    "o": [
+      "Blood flow to tissues",
+      "Alveolar surface tension",
+      "Inspired nitrogen fraction",
+      "Pleural pressure"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with high metabolic activity in skeletal muscle develops a lower local tissue PO2. Which explanation is most appropriate?",
+    "o": [
+      "Oxygen utilization has increased relative to delivery",
+      "Oxygen diffusion has stopped in the lungs",
+      "Hemoglobin concentration has necessarily increased",
+      "Pulmonary artery pressure has fallen to zero"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient is at rest and extracts oxygen from each 100 mL of blood as it passes through systemic tissues. Which approximate amount is used under basal conditions according to the source?",
+    "o": [
+      "1 mL",
+      "2 mL",
+      "5 mL",
+      "15 mL"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient begins strenuous exercise. Which feature of the oxygen–hemoglobin curve helps meet increased tissue oxygen demand?",
+    "o": [
+      "Its steep portion allows substantial unloading with a modest fall in PO2",
+      "Its flat portion prevents oxygen unloading",
+      "It becomes a straight line at all PO2 values",
+      "It prevents hemoglobin from binding oxygen in the lungs"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has increased 2,3-DPG after prolonged residence at high altitude. What is the expected effect on hemoglobin?",
+    "o": [
+      "Reduced oxygen affinity",
+      "Increased oxygen affinity",
+      "Loss of all oxygen-binding sites",
+      "Conversion of hemoglobin to myoglobin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with fever and increased tissue metabolism has enhanced oxygen unloading. Which factor contributes to this response?",
+    "o": [
+      "Increased temperature",
+      "Reduced hydrogen ion concentration",
+      "Reduced tissue PCO2",
+      "Reduced 2,3-DPG"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an oxygen content of 19.4 mL/100 mL in arterial blood and 14.4 mL/100 mL in mixed venous blood. The approximate tissue extraction is:",
+    "o": [
+      "1 mL/100 mL",
+      "3 mL/100 mL",
+      "5 mL/100 mL",
+      "10 mL/100 mL"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with carbon monoxide exposure has impaired oxygen delivery despite a seemingly adequate inspired oxygen level. Which hemoglobin property explains this?",
+    "o": [
+      "CO occupies oxygen-binding sites with high affinity",
+      "CO increases the number of hemoglobin molecules",
+      "CO converts bicarbonate into oxygen",
+      "CO increases alveolar surface area"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient receives high-concentration oxygen after carbon monoxide exposure. The treatment helps primarily by:",
+    "o": [
+      "Increasing alveolar PO2 to favor CO dissociation from hemoglobin",
+      "Increasing CO affinity for hemoglobin",
+      "Reducing dissolved oxygen in plasma",
+      "Blocking pulmonary ventilation"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has increased CO2 in tissues. CO2 combines with terminal amino groups of hemoglobin to form:",
+    "o": [
+      "Carbaminohemoglobin",
+      "Oxyhemoglobin",
+      "Methemoglobin",
+      "Carboxyhemoglobin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has increased CO2 production in tissues. Within red cells, carbonic acid dissociates into:",
+    "o": [
+      "Bicarbonate and hydrogen ions",
+      "Oxygen and water",
+      "Carbon monoxide and hydroxide",
+      "Chloride and sodium"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has impaired carbonic anhydrase activity in erythrocytes. Which process is slowed?",
+    "o": [
+      "Conversion of CO2 and water to carbonic acid",
+      "Binding of oxygen to heme iron",
+      "Diffusion of nitrogen into alveoli",
+      "Synthesis of pulmonary surfactant"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with increased tissue CO2 has hydrogen ions buffered by hemoglobin. This buffering helps limit:",
+    "o": [
+      "A large change in red-cell pH",
+      "Oxygen diffusion into the alveoli",
+      "Pulmonary capillary recruitment",
+      "The formation of pleural fluid"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient exhales CO2 in the lungs. Which direction does the bicarbonate-related chloride shift reverse?",
+    "o": [
+      "Bicarbonate enters red cells as chloride leaves",
+      "Chloride enters red cells as bicarbonate leaves",
+      "Sodium enters red cells as oxygen leaves",
+      "Potassium enters plasma as CO2 binds hemoglobin"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a rise in arterial PCO2. Which response is expected from the respiratory control system?",
+    "o": [
+      "Increased alveolar ventilation",
+      "Decreased respiratory drive",
+      "Complete inhibition of inspiratory neurons",
+      "Reduced chemoreceptor activity"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has acute metabolic acidosis. Which respiratory response helps compensate?",
+    "o": [
+      "Increased ventilation to reduce PCO2",
+      "Reduced ventilation to retain CO2",
+      "Reduced tidal volume to retain bicarbonate",
+      "Apnea until pH normalizes"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with chronic hypercapnia has a blunted ventilatory response to CO2. Which adaptation can contribute?",
+    "o": [
+      "Reduced central chemoreceptor responsiveness over time",
+      "Increased sensitivity to every small CO2 change",
+      "Loss of all peripheral chemoreceptors",
+      "Increased hemoglobin affinity for CO"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a sudden decrease in arterial PO2. Which receptors detect this change and increase respiratory drive?",
+    "o": [
+      "Peripheral chemoreceptors",
+      "Pulmonary stretch receptors",
+      "Joint proprioceptors only",
+      "Airway irritant receptors only"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient undergoes bilateral carotid body impairment. Which response is most directly reduced?",
+    "o": [
+      "Ventilatory response to low arterial oxygen",
+      "Ventilatory response to lung inflation",
+      "Voluntary breath holding",
+      "Cough reflex"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with brainstem injury has impaired automatic breathing. Which region is essential for generating respiratory rhythm?",
+    "o": [
+      "Medullary respiratory centers",
+      "Cerebellar cortex",
+      "Occipital cortex",
+      "Basal ganglia"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an abnormally prolonged inspiration. Which pontine influence normally helps limit inspiratory duration?",
+    "o": [
+      "Pneumotaxic influence",
+      "Carotid sinus baroreceptor",
+      "Aortic chemoreceptor",
+      "Pulmonary lymphatic pump"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient takes a very deep breath and lung stretch receptors are activated. The resulting reflex tends to:",
+    "o": [
+      "Inhibit further inspiration",
+      "Increase inspiratory duration indefinitely",
+      "Stop pulmonary blood flow",
+      "Increase CO2 production"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient begins walking. Ventilation increases before major changes in arterial gases occur. Which mechanism best explains the early response?",
+    "o": [
+      "Neural signals associated with movement and motor command",
+      "A large rise in arterial CO2 must occur first",
+      "A fall in hemoglobin concentration",
+      "A sudden increase in pleural fluid"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary physiological consequence of pulmonary surfactant lowering surface tension in the alveoli?",
+    "o": [
+      "Increases lung compliance and prevents the collapse of small alveoli at low lung volumes",
+      "Decreases lung compliance to restrict excessive overinflation",
+      "Increases the elastic recoil pressure of lung parenchyma to force air out passively",
+      "Shortens the diffusion distance of oxygen across alveolar capillary membrane"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with severe pulmonary disease has low arterial PO2 but normal or elevated PCO2. Why can hypoxic stimulation of breathing become more important?",
+    "o": [
+      "The opposing depressant effect of low PCO2 is reduced",
+      "High PCO2 prevents peripheral chemoreceptor activation",
+      "The carotid bodies stop detecting oxygen",
+      "The respiratory membrane becomes thinner"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with opioid toxicity has a reduced respiratory rate and elevated PCO2. Which mechanism is most likely?",
+    "o": [
+      "Depression of central respiratory drive",
+      "Excessive stimulation of pulmonary stretch receptors",
+      "Increased carotid body activity",
+      "Increased respiratory muscle strength"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with a spinal cord lesion affecting respiratory motor pathways may develop respiratory failure because:",
+    "o": [
+      "Neural impulses cannot adequately activate respiratory muscles",
+      "The alveolar membrane becomes impermeable to all gases",
+      "Hemoglobin loses its heme groups",
+      "Pulmonary capillaries disappear immediately"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with a neuromuscular disorder has shallow breathing. Which category of respiratory problem is most likely?",
+    "o": [
+      "Ventilatory pump failure",
+      "Increased atmospheric oxygen",
+      "Excessive bronchial blood flow",
+      "Isolated carbon monoxide exposure"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has hypoxemia caused by reduced inspired oxygen at high altitude. Which category of hypoxia is present?",
+    "o": [
+      "Atmospheric hypoxia",
+      "Histotoxic hypoxia",
+      "Circulatory hypoxia",
+      "Anemic hypoxia"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has impaired oxygen diffusion due to pulmonary membrane disease. Which intervention can improve the diffusion gradient?",
+    "o": [
+      "Increasing inspired oxygen concentration",
+      "Reducing inspired oxygen concentration",
+      "Reducing alveolar ventilation",
+      "Increasing airway mucus"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has tissue hypoxia due to severe peripheral circulatory failure. Which oxygen-therapy limitation should be considered?",
+    "o": [
+      "Increasing blood oxygen content may not correct inadequate tissue blood flow",
+      "Oxygen therapy always restores local blood flow",
+      "Oxygen therapy directly reverses arterial obstruction",
+      "Oxygen therapy increases cardiac output in every patient"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has carbon monoxide poisoning. Which measurement may be misleading if only ordinary pulse oximetry is considered?",
+    "o": [
+      "Oxygen saturation",
+      "Respiratory rate",
+      "Body temperature",
+      "Blood pressure"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pneumonia has consolidated lung regions. Which gas-exchange abnormality is most likely in those regions?",
+    "o": [
+      "Low ventilation relative to perfusion",
+      "Infinite VA/Q ratio",
+      "No pulmonary blood flow in every affected area",
+      "Increased alveolar PO2"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with emphysema has areas with loss of alveolar walls and capillaries. These regions tend to have:",
+    "o": [
+      "High VA/Q and wasted ventilation",
+      "Low VA/Q due to excess perfusion",
+      "Normal diffusion capacity",
+      "No change in dead space"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with chronic lung disease has pulmonary hypertension. Which mechanism can contribute to the increased pulmonary vascular resistance?",
+    "o": [
+      "Loss of pulmonary capillary bed",
+      "Increased number of functioning alveolar capillaries",
+      "Reduced blood viscosity to zero",
+      "Increased pleural lubrication"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with advanced tuberculosis develops extensive pulmonary fibrosis. Which functional consequence is expected?",
+    "o": [
+      "Reduction in functional lung tissue and impaired gas exchange",
+      "Increased respiratory membrane area",
+      "Increased lung compliance",
+      "Increased surfactant synthesis"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pulmonary edema has worsening oxygenation. Which explanation best links edema to hypoxemia?",
+    "o": [
+      "Fluid increases diffusion distance and may interfere with alveolar ventilation",
+      "Fluid increases alveolar surface area",
+      "Fluid increases hemoglobin concentration",
+      "Fluid eliminates ventilation-perfusion inequality"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with acute respiratory insufficiency is evaluated. Which two broad pulmonary mechanisms are emphasized in the source?",
+    "o": [
+      "Inadequate ventilation and abnormal gas exchange",
+      "Excessive hemoglobin and excessive cardiac output",
+      "Increased ciliary movement and increased mucus clearance",
+      "Increased lung compliance and reduced airway resistance"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has hypoxia because tissues cannot use delivered oxygen due to enzyme poisoning. This is classified as:",
+    "o": [
+      "Histotoxic hypoxia",
+      "Anemic hypoxia",
+      "Atmospheric hypoxia",
+      "Hypoventilation hypoxia"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has generalized circulatory failure and low oxygen delivery to multiple organs. This is best classified as:",
+    "o": [
+      "Circulatory hypoxia",
+      "Atmospheric hypoxia",
+      "Diffusion hypoxia",
+      "Histotoxic hypoxia"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has edema of peripheral tissues. How can this contribute to local tissue hypoxia?",
+    "o": [
+      "It increases the diffusion distance from capillaries to cells",
+      "It increases the oxygen content of arterial blood",
+      "It reduces the distance oxygen must travel",
+      "It increases hemoglobin saturation"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with a right-to-left cardiac shunt has venous blood entering systemic arterial blood. This produces:",
+    "o": [
+      "Venous admixture and reduced arterial oxygenation",
+      "Increased arterial oxygen content",
+      "A higher alveolar PO2 in all lung regions",
+      "Increased oxygen binding capacity"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with low alveolar oxygen in one region has local pulmonary vasoconstriction. What happens to blood distribution?",
+    "o": [
+      "Flow is redirected toward better-ventilated regions",
+      "Flow is increased to the poorly ventilated region",
+      "All pulmonary blood flow ceases",
+      "Systemic arterial flow is diverted into the pleura"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a respiratory rate of 30/min and a tidal volume of 200 mL. Assuming 150 mL dead space, what is alveolar ventilation?",
+    "o": [
+      "1.5 L/min",
+      "3.0 L/min",
+      "4.5 L/min",
+      "6.0 L/min"
+    ],
+    "a": 1,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient increases tidal volume from 300 to 600 mL while respiratory rate remains 10/min and dead space is 150 mL. What is the increase in alveolar ventilation?",
+    "o": [
+      "1.5 L/min",
+      "3.0 L/min",
+      "4.5 L/min",
+      "6.0 L/min"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a tidal volume of 400 mL and a dead-space volume of 150 mL. What fraction of each breath reaches gas-exchanging alveoli?",
+    "o": [
+      "About 25%",
+      "About 37.5%",
+      "About 62.5%",
+      "About 90%"
+    ],
+    "a": 2,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has normal alveolar ventilation but increased CO2 production during exercise. What must happen to ventilation to maintain a stable alveolar PCO2?",
+    "o": [
+      "Ventilation must rise in proportion to CO2 production",
+      "Ventilation must fall",
+      "Ventilation must remain unchanged",
+      "Ventilation must stop during expiration"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has reduced pulmonary capillary perfusion in a ventilated region. What happens to gas in that alveolus?",
+    "o": [
+      "It approaches humidified inspired-air composition",
+      "It approaches mixed venous blood composition",
+      "Its PO2 falls to zero",
+      "Its PCO2 rises to mixed venous levels"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an unventilated but perfused alveolus. What happens to alveolar gas?",
+    "o": [
+      "It approaches mixed venous blood composition",
+      "It approaches dry atmospheric air",
+      "Its PO2 rises above inspired PO2",
+      "Its PCO2 falls to zero"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a pulmonary embolus obstructing perfusion to ventilated alveoli. The affected region behaves physiologically like:",
+    "o": [
+      "Dead space",
+      "A true shunt",
+      "Normal perfusion",
+      "A low VA/Q region"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has airway obstruction with preserved perfusion distal to the obstruction. The affected region behaves physiologically like:",
+    "o": [
+      "A shunt",
+      "Dead space",
+      "Infinite VA/Q",
+      "Normal ventilation"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has increased pulmonary capillary pressure. Which direction does this favor fluid movement?",
+    "o": [
+      "Out of capillaries into interstitial tissue",
+      "Into capillaries from alveoli",
+      "From pleural cavity into pulmonary arteries",
+      "From alveoli into bronchial arteries"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with chronic mitral stenosis develops adaptation to elevated pulmonary capillary pressure. Which protective response may develop over weeks to months?",
+    "o": [
+      "Expansion and proliferation of lymphatic vessels",
+      "Loss of all pulmonary lymphatics",
+      "Permanent closure of alveolar pores",
+      "Increased airway smooth-muscle tone"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a high concentration of plasma proteins. Which effect helps oppose pulmonary capillary fluid filtration?",
+    "o": [
+      "Higher plasma colloid osmotic pressure",
+      "Higher alveolar surface tension",
+      "Lower pulmonary lymphatic flow",
+      "Higher airway resistance"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an acute increase in pulmonary capillary permeability due to inhaled toxic gas. Which substances may leak into interstitial tissue?",
+    "o": [
+      "Plasma proteins and fluid",
+      "Only oxygen molecules",
+      "Only red blood cells under normal conditions",
+      "Only surfactant"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with pleural inflammation develops an effusion. Which change promotes fluid entry into the pleural space?",
+    "o": [
+      "Increased capillary permeability",
+      "Reduced capillary permeability",
+      "Increased plasma oncotic pressure",
+      "Increased ciliary activity"
+    ],
+    "a": 0,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Quiet inspiration is produced primarily by contraction of the diaphragm.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Normal quiet expiration usually requires active contraction of the abdominal muscles.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The normal pleural pressure at the beginning of inspiration is approximately −5 cm H2O.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Surfactant increases alveolar surface tension.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Smaller alveoli have a greater tendency to collapse according to the law of Laplace.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Residual volume can be measured directly by simple spirometry.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Alveolar ventilation equals respiratory rate multiplied by tidal volume minus dead-space volume.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Physiological dead space is the sum of anatomical and alveolar dead space.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Epinephrine causes bronchoconstriction through beta-adrenergic receptors.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Cilia move airway mucus toward the pharynx.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary circulation is normally a low-pressure, high-flow circulation.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Bronchial circulation supplies the connective tissue and bronchi of the lungs.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Hypoxia in an alveolus causes local pulmonary vasodilation.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Zone 1 pulmonary blood flow may occur when alveolar pressure exceeds arterial pressure.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Zone 3 has continuous blood flow during systole and diastole.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary edema may result from left-sided heart failure.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Lymphatic drainage helps protect the lungs against edema.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pleural effusion is an accumulation of excess fluid in the pleural space.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Gas moves across the respiratory membrane from lower to higher partial pressure.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Water vapor pressure at body temperature is approximately 47 mm Hg.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The normal alveolar PO2 is approximately 40 mm Hg.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Emphysema decreases respiratory membrane surface area.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Carbon dioxide diffuses approximately 20 times faster than oxygen for the same pressure difference.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "About 97% of oxygen is transported bound to hemoglobin.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A rightward shift of the oxygen–hemoglobin dissociation curve increases oxygen affinity.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Most carbon dioxide is transported as bicarbonate.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The chloride shift involves bicarbonate leaving red blood cells and chloride entering them.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The dorsal respiratory group contributes to the basic respiratory rhythm.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Peripheral chemoreceptors respond to marked decreases in arterial PO2.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Cyanide-induced tissue hypoxia is primarily caused by inadequate alveolar ventilation.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Airway resistance influences the pressure required to generate a given rate of airflow.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Turbulent airflow generally requires a greater pressure gradient than laminar airflow to maintain the same flow.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Rapid shallow breathing can waste a relatively large proportion of each breath in anatomical dead space.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The vital capacity includes residual volume.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Elastic recoil of the lungs contributes to passive expiration.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Loss of elastic tissue in emphysema can reduce the lung's elastic recoil.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pneumothorax disrupts the pressure relationship that normally keeps the lung expanded.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Mucus helps trap inhaled particles in the conducting airways.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Impaired ciliary activity can reduce clearance of mucus and trapped particles.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A pulmonary embolus can create ventilated alveoli with little or no perfusion.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A region with no ventilation but continued perfusion has a VA/Q ratio of zero.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A region with ventilation but no perfusion has a VA/Q ratio approaching infinity.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A large right-to-left shunt may respond incompletely to supplemental oxygen.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Increasing membrane thickness favors faster diffusion of oxygen.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "A reduction in respiratory membrane surface area can impair gas transfer.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "At a stable rate of CO2 production, increased alveolar ventilation lowers alveolar PCO2.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The following combination of physiological changes causes a rightward shift in the oxygen–hemoglobin dissociation curve: Increased temperature, decreased pH (increased H⁺ concentration), and increased 2,3-DPG",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary capillary recruitment and distension help accommodate increased blood flow during exercise.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pulmonary capillary membrane injury can increase leakage of plasma proteins and fluid.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Reduced plasma colloid osmotic pressure can favor fluid movement out of capillaries.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Pleural lymphatic obstruction can contribute to pleural effusion.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The oxygen content of blood depends only on arterial PO2 and is independent of hemoglobin concentration.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Under basal conditions, approximately 5 mL of oxygen is extracted from each 100 mL of blood passing through tissues.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Increased tissue temperature and PCO2 favor oxygen unloading from hemoglobin.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "An increase in 2,3-DPG reduces hemoglobin affinity for oxygen.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Carbon monoxide has a much greater affinity for hemoglobin than oxygen.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Most carbon dioxide is transported in dissolved form in plasma.",
+    "a": false,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "Carbaminohemoglobin is formed when carbon dioxide combines with amino groups of hemoglobin or plasma proteins.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "During oxygen loading in the lungs, bicarbonate movement across red-cell membranes reverses the tissue chloride shift.",
+    "a": true,
+    "e": ""
+  },
+  {
+    "t": "TF",
+    "q": "The early increase in ventilation during exercise can be driven by neural signals before major changes in arterial blood gases.",
+    "a": true,
+    "e": ""
+  }
+]
