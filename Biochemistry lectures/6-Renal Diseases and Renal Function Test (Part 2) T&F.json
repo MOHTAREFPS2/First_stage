@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Acute kidney injury is strictly restricted to acute renal failure and cannot co-exist with chronic kidney disease.",
+    "a": false,
+    "e": "False. Acute kidney injury includes, but is not restricted to, acute renal failure, and it can co-exist with other acute or chronic kidney diseases."
+  },
+  {
+    "t": "TF",
+    "q": "An increase in serum creatinine by 26.5 micromol/L or more within 48 hours satisfies one of the diagnostic criteria for acute kidney injury.",
+    "a": true,
+    "e": "True. Acute kidney injury is defined by an increase in serum creatinine by 26.5 micromol/L or more within 48 hours."
+  },
+  {
+    "t": "TF",
+    "q": "An increase in serum creatinine to 1.5 or more times baseline within the previous 7 days defines acute kidney injury.",
+    "a": true,
+    "e": "True. A 1.5-fold or greater rise in serum creatinine from baseline within the previous 7 days is a diagnostic criterion for AKI."
+  },
+  {
+    "t": "TF",
+    "q": "Urine output of less than 0.5 mL/kg/h for 6 hours is a diagnostic criterion for acute kidney injury.",
+    "a": true,
+    "e": "True. Reduced urine output of less than 0.5 mL/kg/h for 6 hours defines acute kidney injury."
+  },
+  {
+    "t": "TF",
+    "q": "Acute kidney failure is defined by a GFR less than 15 mL/min per 1.73 m2 body surface area or the need for renal replacement therapy.",
+    "a": true,
+    "e": "True. Acute kidney failure is a stage of AKI defined by GFR less than 15 mL/min per 1.73 m2 or the requirement for dialysis or transplantation."
+  },
+  {
+    "t": "TF",
+    "q": "Chemical investigations are highly effective at determining the exact underlying cause of acute kidney injury.",
+    "a": false,
+    "e": "False. Chemical investigations help determine the severity and follow the course of AKI, but do not help much in determining the cause."
+  },
+  {
+    "t": "TF",
+    "q": "eGFR calculations are reliable and valid during acute renal failure when serum creatinine is changing rapidly.",
+    "a": false,
+    "e": "False. eGFR calculations are not valid in acute renal failure or when serum creatinine is changing rapidly."
+  },
+  {
+    "t": "TF",
+    "q": "In acute kidney failure, haem pigments from the blood may cause the urine to appear dark.",
+    "a": true,
+    "e": "True. Proteinuria is present in acute kidney failure, and haem pigments from blood may make the urine dark."
+  },
+  {
+    "t": "TF",
+    "q": "During the oliguric phase of acute kidney injury, less than 400 mL of urine is produced each day.",
+    "a": true,
+    "e": "True. The oliguric phase is characterized by daily urine production of less than 400 mL."
+  },
+  {
+    "t": "TF",
+    "q": "Anuria may occur if acute renal failure is caused by urinary outflow obstruction.",
+    "a": true,
+    "e": "True. Outflow obstruction causing acute renal failure can result in complete anuria."
+  },
+  {
+    "t": "TF",
+    "q": "Oliguria in acute renal failure is caused mainly by increased tubular water reabsorption rather than a fall in GFR.",
+    "a": false,
+    "e": "False. Oliguria in acute renal failure is mainly due to a fall in GFR."
+  },
+  {
+    "t": "TF",
+    "q": "In the oliguric phase of acute renal failure, the urine typically has an osmolality similar to plasma and a relatively high Na+ concentration.",
+    "a": true,
+    "e": "True. Damaged tubules little alter the small volume of glomerular filtrate, leaving urine osmolality similar to plasma and urine Na+ relatively high."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma Na+ concentration is usually elevated during the oliguric phase of acute renal failure.",
+    "a": false,
+    "e": "False. Plasma Na+ is usually low due to excess water intake, increased metabolic water from tissue catabolism, and possible Na+ shift from ECF to ICF."
+  },
+  {
+    "t": "TF",
+    "q": "Metabolic acidosis in the oliguric phase aggravates hyperkalaemia by promoting the shift of K+ out of cells.",
+    "a": true,
+    "e": "True. Failure to excrete H+ and increased H+ from tissue catabolism cause metabolic acidosis, which shifts K+ out of cells and raises plasma K+."
+  },
+  {
+    "t": "TF",
+    "q": "In acute renal failure, urea, creatinine, phosphate, and sulphate are retained in the plasma.",
+    "a": true,
+    "e": "True. Impaired renal excretion causes retention of urea, creatinine, phosphate, sulphate, and other waste products."
+  },
+  {
+    "t": "TF",
+    "q": "In simple hypovolaemia, urine osmolality is usually less than 400 mmol/kg.",
+    "a": false,
+    "e": "False. In simple hypovolaemia, urine osmolality is usually greater than 500 mmol/kg, whereas in acute renal failure it is usually less than 400 mmol/kg."
+  },
+  {
+    "t": "TF",
+    "q": "A urine urea to plasma urea ratio greater than 10 supports simple hypovolaemia rather than acute renal failure.",
+    "a": true,
+    "e": "True. Simple hypovolaemia typically shows a urine urea to plasma urea ratio greater than 10, while acute renal failure shows a ratio less than 5."
+  },
+  {
+    "t": "TF",
+    "q": "A urine Na+ concentration less than 20 mmol/L is characteristic of acute renal failure.",
+    "a": false,
+    "e": "False. Urine Na+ is usually less than 20 mmol/L in simple hypovolaemia and usually greater than 40 mmol/L in acute renal failure."
+  },
+  {
+    "t": "TF",
+    "q": "During the oliguric phase, plasma creatinine and K+ should be measured at least once daily to help guide haemodialysis decisions.",
+    "a": true,
+    "e": "True. Plasma creatinine and K+ concentrations are measured at least once daily in the oliguric phase and partly guide decisions to use haemodialysis."
+  },
+  {
+    "t": "TF",
+    "q": "At the start of the diuretic phase, plasma urea and creatinine immediately return to normal as soon as urine volume increases.",
+    "a": false,
+    "e": "False. Waste clearance may not improve as quickly as urine volume, so plasma urea and creatinine may continue to rise at the start of the diuretic phase."
+  },
+  {
+    "t": "TF",
+    "q": "Large urinary electrolyte losses during the diuretic phase require urine collections for Na+ and K+ measurement to guide replacement therapy.",
+    "a": true,
+    "e": "True. Measuring urine Na+ and K+ outputs is needed to calculate daily losses and provide appropriate oral or parenteral replacement therapy."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma K+ tends to rise progressively throughout the diuretic phase of acute renal failure.",
+    "a": false,
+    "e": "False. Plasma K+ tends to fall as the diuretic phase continues due to K+ shifting back into cells and marked urinary losses from impaired tubular conservation."
+  },
+  {
+    "t": "TF",
+    "q": "Sodium deficiency commonly occurs during the diuretic phase due to failure of renal Na+ conservation.",
+    "a": true,
+    "e": "True. Failure of renal conservation during the diuretic phase usually leads to Na+ deficiency, requiring daily monitoring of plasma and urine Na+."
+  },
+  {
+    "t": "TF",
+    "q": "In chronic kidney disease, GFR is invariably reduced and associated with retention of urea, creatinine, urate, and phenolic and indolic acids.",
+    "a": true,
+    "e": "True. Reduced GFR in CKD leads to retention of urea, creatinine, urate, various phenolic and indolic acids, and other organic substances."
+  },
+  {
+    "t": "TF",
+    "q": "Chronic kidney disease is usually symptomatic from its earliest mild stage.",
+    "a": false,
+    "e": "False. CKD affects up to 10% of the population and is often asymptomatic until renal function is severely reduced."
+  },
+  {
+    "t": "TF",
+    "q": "Mild chronic kidney disease is a significant risk factor for cardiovascular disease.",
+    "a": true,
+    "e": "True. Even mild CKD significantly increases cardiovascular disease risk, so detecting asymptomatic progressive CKD allows protective treatment."
+  },
+  {
+    "t": "TF",
+    "q": "A small elderly woman with a substantial loss of GFR will always have a serum creatinine above the population reference range.",
+    "a": false,
+    "e": "False. Because creatinine is influenced by muscle mass, a small elderly woman can lose a large proportion of her GFR and still have a 'normal' creatinine within the population reference range."
+  },
+  {
+    "t": "TF",
+    "q": "Incorporating age and sex into the eGFR calculation helps overcome the muscle-mass limitations of serum creatinine, though eGFR is not always applicable.",
+    "a": true,
+    "e": "True. eGFR incorporates age and sex to circumvent muscle-mass effects on creatinine, although it is not universally applicable."
+  },
+  {
+    "t": "TF",
+    "q": "Metabolic acidosis in chronic kidney disease is mainly caused by a fall in the renal capacity to form NH4.",
+    "a": true,
+    "e": "True. Impaired total H+ excretion in CKD is mainly due to reduced renal capacity to form NH4."
+  },
+  {
+    "t": "TF",
+    "q": "Buffering of H+ by calcium salts in bone may act as an extrarenal mechanism in CKD and contribute to bone demineralisation.",
+    "a": true,
+    "e": "True. Extrarenal buffering of H+ by bone calcium salts helps stabilize metabolic acidosis severity while contributing to bone demineralisation."
+  },
+  {
+    "t": "TF",
+    "q": "In chronic kidney disease, plasma phosphate concentration is usually low due to decreased GFR.",
+    "a": false,
+    "e": "False. Plasma phosphate is high in CKD, mainly due to the reduction in GFR."
+  },
+  {
+    "t": "TF",
+    "q": "Low plasma calcium in chronic kidney disease is often due at least partly to reduced plasma albumin.",
+    "a": true,
+    "e": "True. Plasma calcium tends to be low in CKD, often at least partly because of reduced plasma albumin."
+  },
+  {
+    "t": "TF",
+    "q": "Tertiary hyperparathyroidism is much more common than secondary hyperparathyroidism in the later stages of CKD.",
+    "a": false,
+    "e": "False. Virtually all patients with later-stage CKD have secondary hyperparathyroidism, while tertiary hyperparathyroidism occurs much less often."
+  },
+  {
+    "t": "TF",
+    "q": "Osteitis fibrosa is a bone disorder associated with secondary or tertiary hyperparathyroidism in CKD.",
+    "a": true,
+    "e": "True. Patients with secondary or tertiary hyperparathyroidism in later-stage CKD may develop osteitis fibrosa."
+  },
+  {
+    "t": "TF",
+    "q": "Reduced activity of renal cholecalciferol 1-alpha-hydroxylase impairs synthesis of the most active form of vitamin D and can potentially cause osteomalacia or rickets.",
+    "a": true,
+    "e": "True. Reduced renal 1-alpha-hydroxylase lowers active vitamin D synthesis, potentially causing osteomalacia or rickets, though this is uncommon in adequately treated patients."
+  },
+  {
+    "t": "TF",
+    "q": "Osteosclerosis in chronic kidney disease refers to decreased bone density.",
+    "a": false,
+    "e": "False. Osteosclerosis is a type of renal osteodystrophy characterized by increased bone density."
+  },
+  {
+    "t": "TF",
+    "q": "Impaired glucose tolerance and raised plasma magnesium are specific diagnostic markers for chronic kidney disease.",
+    "a": false,
+    "e": "False. While IGT and raised plasma magnesium may occur in CKD and require treatment, they are of no particular diagnostic significance."
+  },
+  {
+    "t": "TF",
+    "q": "Anaemia in chronic kidney disease is contributed to by impaired renal erythropoietin synthesis and can be treated with biosynthetic erythropoietin.",
+    "a": true,
+    "e": "True. Impaired renal erythropoietin production contributes to CKD anaemia, which can be treated with biosynthetic erythropoietin."
+  },
+  {
+    "t": "TF",
+    "q": "Overflow proteinuria involves high molecular mass proteins greater than 100 kDa that leak through damaged glomeruli.",
+    "a": false,
+    "e": "False. Overflow proteinuria involves low molecular mass proteins (less than about 70 kDa) filtered at the glomerulus in excess of tubular reabsorption and catabolism."
+  },
+  {
+    "t": "TF",
+    "q": "Amylase (45 kDa) causes overflow proteinuria in acute pancreatitis, while Bence Jones protein (44 kDa) causes it in multiple myeloma.",
+    "a": true,
+    "e": "True. Amylase (45 kDa) in acute pancreatitis and Bence Jones protein (44 kDa) in multiple myeloma are principal examples of overflow proteinuria."
+  },
+  {
+    "t": "TF",
+    "q": "Myoglobin (17 kDa) causes overflow proteinuria in intravascular haemolysis, whereas haemoglobin (68 kDa) causes it in crush injuries.",
+    "a": false,
+    "e": "False. It is the reverse: haemoglobin (68 kDa) causes overflow proteinuria in intravascular haemolysis, and myoglobin (17 kDa) causes it in crush injuries."
+  },
+  {
+    "t": "TF",
+    "q": "Lysozyme (15 kDa) is an example of overflow proteinuria seen in myelomonocytic leukaemia.",
+    "a": true,
+    "e": "True. Lysozyme has a molecular mass of 15 kDa and causes overflow proteinuria in myelomonocytic leukaemia."
+  },
+  {
+    "t": "TF",
+    "q": "In nephrotic syndrome, the amount of proteinuria correlates very closely with the severity of the underlying renal disease.",
+    "a": false,
+    "e": "False. The amount of proteinuria does not correlate well with the severity of the renal disease."
+  },
+  {
+    "t": "TF",
+    "q": "In nephrotic syndrome, more protein is filtered at the glomerulus than actually appears in the urine because most is catabolised in the tubules.",
+    "a": true,
+    "e": "True. More than 5 g/24 h is filtered at the glomerulus, but most is catabolised in the tubules and lost from circulation without appearing in urine."
+  },
+  {
+    "t": "TF",
+    "q": "Glomerulonephritis, systemic lupus erythematosus, and diabetic nephropathy are recognized causes of nephrotic syndrome.",
+    "a": true,
+    "e": "True. Causes of nephrotic syndrome include glomerulonephritis, systemic lupus erythematosus, and diabetic nephropathy."
+  },
+  {
+    "t": "TF",
+    "q": "Patients with nephrotic syndrome may develop secondary hyperlipidaemia in addition to hypoproteinaemia and oedema.",
+    "a": true,
+    "e": "True. Secondary hyperlipidaemia is a recognized feature in patients with nephrotic syndrome."
+  },
+  {
+    "t": "TF",
+    "q": "In glomerulonephritis, severe proteinuria occurs when urinary protein loss exceeds the body's capacity to replace losses by synthesis, usually 5 to 10 g per 24 hours.",
+    "a": true,
+    "e": "True. Severe proteinuria exceeds synthetic replacement capacity (usually 5 to 10 g/24 h) and in nephrotic syndrome can sometimes exceed 30 g/24 h."
+  },
+  {
+    "t": "TF",
+    "q": "Tubular proteinuria typically results in heavy protein loss exceeding 10 g per 24 hours.",
+    "a": false,
+    "e": "False. Protein loss in tubular proteinuria is usually mild, rarely more than 2 g/24 h."
+  },
+  {
+    "t": "TF",
+    "q": "Proteins excreted in tubular proteinuria mostly have a low molecular mass, such as beta-2-microglobulin (11.8 kDa) and lysozyme (15 kDa).",
+    "a": true,
+    "e": "True. Tubular proteinuria predominantly excretes low molecular mass proteins like beta-2-microglobulin (11.8 kDa) and lysozyme (15 kDa)."
+  },
+  {
+    "t": "TF",
+    "q": "Urinary beta-2-microglobulin remains a highly reliable test of tubular damage even when plasma creatinine is elevated.",
+    "a": false,
+    "e": "False. Urinary beta-2-microglobulin is of limited value for assessing tubular damage if there is evidence of impaired renal function such as increased plasma creatinine."
+  }
+]

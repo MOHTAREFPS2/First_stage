@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which reaction represents the major endogenous source of free ammonia (NH4+) from amino acid nitrogen?",
+    "o": [
+      "Oxidative deamination of glutamate by mitochondrial glutamate dehydrogenase (GDH)",
+      "Hydrolysis of urea by hepatic urease",
+      "Transamination of alanine by ALT",
+      "Decarboxylation of tyrosine by aromatic L-amino acid decarboxylase"
+    ],
+    "a": 0,
+    "e": "Oxidative deamination of glutamate by mitochondrial GDH is the major endogenous source of NH4+, as glutamate collects amino nitrogen from many amino acids."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme uses ATP to combine glutamate with NH4+, incorporating potentially toxic ammonia into a circulating neutral amino acid?",
+    "o": [
+      "Glutaminase",
+      "Glutamine synthetase",
+      "Glutamate dehydrogenase",
+      "Asparaginase"
+    ],
+    "a": 1,
+    "e": "Glutamine synthetase uses ATP to combine glutamate with NH4+, forming glutamine to transport nitrogen safely in blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which two tissues does glutaminase notably hydrolyze glutamine to release glutamate and NH4+?",
+    "o": [
+      "Heart and skeletal muscle",
+      "Brain and adipose tissue",
+      "Kidney and intestine",
+      "Spleen and bone marrow"
+    ],
+    "a": 2,
+    "e": "Glutaminase releases ammonia from glutamine in the kidney and intestine, where the released nitrogen is handled differently."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary physiological role of glutamine catabolism in renal proximal tubular cells?",
+    "o": [
+      "Synthesis of urea for biliary excretion",
+      "Generation of ketone bodies during fasting",
+      "Conversion of ammonia into uric acid",
+      "Provision of NH4+ for urinary net acid excretion, especially during metabolic acidosis"
+    ],
+    "a": 3,
+    "e": "In proximal tubular cells, glutamine catabolism provides NH4+ for urinary excretion, which is especially important for net acid excretion during metabolic acidosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which products are formed when intestinal bacterial urease hydrolyzes urea entering the gut?",
+    "o": [
+      "Two molecules of NH3 and one molecule of CO2",
+      "Glutamate and alpha-ketoglutarate",
+      "Pyruvate and ammonium",
+      "Fumarate and acetoacetate"
+    ],
+    "a": 0,
+    "e": "Bacterial urease hydrolyzes urea entering the gut into 2 NH3 and CO2; bacterial metabolism of dietary amino acids also generates ammonia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which non-GDH enzymes contribute ammonia during the oxidative deamination of selected biogenic amines?",
+    "o": [
+      "Aminotransferases",
+      "Amine oxidases",
+      "Carboxypeptidases",
+      "Hydroxylases"
+    ],
+    "a": 1,
+    "e": "Amine oxidases contribute ammonia during oxidative deamination of selected biogenic amines, a reaction distinct from amino acid transamination."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which equilibrium form of ammonia predominates at normal physiological blood pH, and which form diffuses more readily across cell membranes?",
+    "o": [
+      "NH3 predominates at blood pH; NH4+ diffuses more readily",
+      "Both forms exist in equal concentrations at blood pH",
+      "NH4+ predominates at blood pH; uncharged NH3 diffuses more readily across membranes",
+      "Neither form crosses biological membranes"
+    ],
+    "a": 2,
+    "e": "At physiological blood pH, the NH3 + H+ ⇌ NH4+ equilibrium favors NH4+, while uncharged NH3 diffuses more readily across membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does a more alkaline environment affect the NH3/NH4+ equilibrium?",
+    "o": [
+      "It decreases the uncharged NH3 fraction",
+      "It converts all NH3 into urea",
+      "It has no effect on the equilibrium",
+      "It increases the uncharged NH3 fraction"
+    ],
+    "a": 3,
+    "e": "A more alkaline environment shifts the equilibrium toward uncharged NH3, increasing the fraction that can diffuse across membranes."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the sources of ammonia diagram, which pathway in brain and skeletal muscle contributes to NH4+ generation while producing aspartate and fumarate?",
+    "o": [
+      "Purine nucleotide cycle",
+      "Urea cycle",
+      "Cori cycle",
+      "Pentose phosphate pathway"
+    ],
+    "a": 0,
+    "e": "The diagram shows the purine nucleotide cycle in brain and skeletal muscle generating NH4+ alongside aspartate and fumarate."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the sources of ammonia diagram, PLP-dependent deamination converts serine to pyruvate and threonine to which product?",
+    "o": [
+      "Oxaloacetate",
+      "Alpha-ketobutyrate",
+      "Urocanate",
+      "Maleylacetoacetate"
+    ],
+    "a": 1,
+    "e": "The diagram illustrates PLP-dependent release of NH4+ converting serine to pyruvate and threonine to alpha-ketobutyrate, while histidine yields urocanate."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many major intermediary metabolic entry products receive the carbon skeletons of degraded amino acids in the standard overview diagram?",
+    "o": [
+      "3",
+      "5",
+      "7",
+      "11"
+    ],
+    "a": 2,
+    "e": "Numbers 1 through 7 identify the seven entry products: pyruvate, acetyl-CoA, acetoacetyl-CoA, alpha-ketoglutarate, succinyl-CoA, fumarate, and oxaloacetate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two standard amino acids are classified as exclusively ketogenic?",
+    "o": [
+      "Isoleucine and valine",
+      "Phenylalanine and tyrosine",
+      "Tryptophan and threonine",
+      "Leucine and lysine"
+    ],
+    "a": 3,
+    "e": "Leucine and lysine are the two standard amino acids classified as exclusively ketogenic, yielding acetyl-CoA or acetoacetate/acetoacetyl-CoA."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which group of four amino acids has both glucogenic and ketogenic catabolic routes?",
+    "o": [
+      "Isoleucine, phenylalanine, tyrosine, and tryptophan",
+      "Alanine, serine, glycine, and cysteine",
+      "Glutamate, glutamine, proline, and arginine",
+      "Valine, methionine, aspartate, and asparagine"
+    ],
+    "a": 0,
+    "e": "Isoleucine, phenylalanine, tyrosine, and tryptophan have both glucogenic and ketogenic routes (with threonine having alternative routes that differ among summaries)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can acetyl-CoA NOT yield net glucose production in humans?",
+    "o": [
+      "Acetyl-CoA cannot enter mitochondria",
+      "Because of irreversible carbon loss as CO2 in the TCA cycle",
+      "Because pyruvate dehydrogenase is inhibited by acetyl-CoA",
+      "Because hepatocytes lack citrate synthase"
+    ],
+    "a": 1,
+    "e": "Acetyl-CoA cannot yield net glucose in humans because the two carbons entering the TCA cycle are lost irreversibly as CO2 before oxaloacetate is regenerated."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which amino acid yields pyruvate directly through the action of alanine aminotransferase (ALT)?",
+    "o": [
+      "Aspartate",
+      "Glutamate",
+      "Alanine",
+      "Valine"
+    ],
+    "a": 2,
+    "e": "Alanine yields pyruvate directly via ALT; serine, glycine, and cysteine also contribute carbon to pyruvate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two amino acids enter the TCA cycle at oxaloacetate?",
+    "o": [
+      "Glutamate and glutamine",
+      "Phenylalanine and tyrosine",
+      "Leucine and lysine",
+      "Aspartate and asparagine"
+    ],
+    "a": 3,
+    "e": "Aspartate is transaminated to oxaloacetate by AST, and asparagine is first hydrolyzed to aspartate to enter at the same endpoint."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which five amino acids converge on alpha-ketoglutarate as their TCA cycle entry point?",
+    "o": [
+      "Glutamate, glutamine, proline, histidine, and arginine",
+      "Valine, isoleucine, methionine, threonine, and alanine",
+      "Serine, glycine, cysteine, tryptophan, and threonine",
+      "Phenylalanine, tyrosine, leucine, lysine, and aspartate"
+    ],
+    "a": 0,
+    "e": "Glutamate, glutamine, proline, histidine, and arginine all converge on alpha-ketoglutarate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which four amino acids can enter the TCA cycle at succinyl-CoA via propionyl-CoA and methylmalonyl-CoA?",
+    "o": [
+      "Alanine, serine, glycine, and cysteine",
+      "Valine, isoleucine, methionine, and threonine",
+      "Glutamate, glutamine, proline, and histidine",
+      "Leucine, lysine, phenylalanine, and tyrosine"
+    ],
+    "a": 1,
+    "e": "Valine, isoleucine, methionine, and threonine can enter the TCA cycle at succinyl-CoA via propionyl-CoA and methylmalonyl-CoA."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cofactors are required respectively by propionyl-CoA carboxylase and methylmalonyl-CoA mutase in the succinyl-CoA entry pathway?",
+    "o": [
+      "Vitamin B6 and vitamin C",
+      "Tetrahydrofolate and copper",
+      "Biotin and vitamin B12",
+      "NADPH and BH4"
+    ],
+    "a": 2,
+    "e": "Propionyl-CoA carboxylase requires biotin, and methylmalonyl-CoA mutase requires vitamin B12."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why are phenylalanine and tyrosine classified as mixed glucogenic-ketogenic amino acids?",
+    "o": [
+      "They yield pyruvate and acetyl-CoA",
+      "They yield oxaloacetate and HMG-CoA",
+      "They yield succinyl-CoA and acetone",
+      "They yield fumarate (glucogenic) as well as acetoacetate (ketogenic)"
+    ],
+    "a": 3,
+    "e": "Catabolism of phenylalanine and tyrosine yields both fumarate (glucogenic) and acetoacetate (ketogenic)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the essential interpretation of classifying an amino acid as 'ketogenic'?",
+    "o": [
+      "The classification describes what its carbon skeleton can produce, not a compulsory fate limited solely to ketone body synthesis",
+      "It means the amino acid can never be oxidized in the TCA cycle",
+      "It means the amino acid must always be converted into ketone bodies even in the fed state",
+      "It means the amino acid cannot be used for protein synthesis"
+    ],
+    "a": 0,
+    "e": "A ketogenic amino acid is not necessarily used only for ketone body production; acetyl-CoA can also support energy production or fatty-acid synthesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many standard amino acids are classified as nonessential (synthesizable by human tissues under ordinary conditions)?",
+    "o": [
+      "9",
+      "11",
+      "14",
+      "20"
+    ],
+    "a": 1,
+    "e": "Eleven standard amino acids are nonessential and can be synthesized by human tissues, mostly from glycolysis or TCA cycle intermediates."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which four nonessential amino acids derive their carbon skeletons from glycolytic intermediates?",
+    "o": [
+      "Glutamate, glutamine, proline, and arginine",
+      "Aspartate, asparagine, tyrosine, and arginine",
+      "Alanine, serine, glycine, and cysteine",
+      "Leucine, lysine, valine, and isoleucine"
+    ],
+    "a": 2,
+    "e": "Glycolytic intermediates (pyruvate and 3-phosphoglycerate) provide the carbon skeletons for alanine, serine, glycine, and cysteine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which six nonessential amino acids derive their carbon skeletons from TCA cycle intermediates?",
+    "o": [
+      "Alanine, serine, glycine, cysteine, tyrosine, and proline",
+      "Valine, leucine, isoleucine, methionine, threonine, and lysine",
+      "Phenylalanine, tyrosine, tryptophan, histidine, serine, and glycine",
+      "Glutamate, glutamine, proline, arginine, aspartate, and asparagine"
+    ],
+    "a": 3,
+    "e": "TCA cycle intermediates (alpha-ketoglutarate and oxaloacetate) support the synthesis of glutamate, glutamine, proline, arginine, aspartate, and asparagine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two nonessential amino acids require essential amino acid precursors for their synthesis in humans?",
+    "o": [
+      "Tyrosine (from phenylalanine) and cysteine (sulfur from methionine)",
+      "Alanine (from valine) and aspartate (from threonine)",
+      "Serine (from leucine) and glycine (from lysine)",
+      "Proline (from tryptophan) and glutamine (from histidine)"
+    ],
+    "a": 0,
+    "e": "Tyrosine requires phenylalanine, and cysteine requires sulfur donated from methionine (with its carbon skeleton from serine)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which nonessential amino acid can become conditionally essential during periods of rapid growth or illness?",
+    "o": [
+      "Alanine",
+      "Arginine",
+      "Aspartate",
+      "Glutamate"
+    ],
+    "a": 1,
+    "e": "Arginine can become conditionally essential during rapid growth or illness."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 8-1, what is the carbon skeleton precursor of both serine and glycine?",
+    "o": [
+      "Pyruvate",
+      "Oxaloacetate",
+      "3-Phosphoglycerate",
+      "Alpha-ketoglutarate"
+    ],
+    "a": 2,
+    "e": "Both serine and glycine derive their carbon skeletons from 3-phosphoglycerate; glycine is formed from serine by transferring a methylene group to tetrahydrofolate (THF)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 8-1, where does the amide nitrogen group of asparagine come from during its synthesis from aspartate?",
+    "o": [
+      "Free NH4+",
+      "Alanine",
+      "Urea",
+      "Glutamine"
+    ],
+    "a": 3,
+    "e": "Asparagine is synthesized from aspartate (derived from oxaloacetate) by receiving an amide group from glutamine, whereas glutamine receives its amide group from free NH4+."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 8-1, how is proline synthesized from glutamate?",
+    "o": [
+      "Cyclization of glutamate semialdehyde",
+      "Direct hydroxylation by a BH4-dependent enzyme",
+      "Transfer of a methyl group from SAM",
+      "Hydrolysis of arginine"
+    ],
+    "a": 0,
+    "e": "Proline is synthesized from glutamate via the cyclization of glutamate semialdehyde."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme catalyzes the effectively irreversible para-hydroxylation of phenylalanine to tyrosine?",
+    "o": [
+      "Tyrosine hydroxylase",
+      "Phenylalanine hydroxylase (PAH)",
+      "Tyrosinase",
+      "Homogentisate dioxygenase"
+    ],
+    "a": 1,
+    "e": "Phenylalanine hydroxylase (PAH) uses molecular oxygen and tetrahydrobiopterin (BH4) to convert phenylalanine to tyrosine in an effectively irreversible reaction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cofactor is required by phenylalanine hydroxylase (PAH), and how is it regenerated after oxidation?",
+    "o": [
+      "PLP; regenerated by vitamin B6 kinase",
+      "Biotin; regenerated by ATP hydrolysis",
+      "Tetrahydrobiopterin (BH4); regenerated by a recycling system including dihydropteridine reductase",
+      "SAM; regenerated by methionine synthase"
+    ],
+    "a": 2,
+    "e": "PAH uses BH4, which is oxidized during hydroxylation and regenerated by a recycling system involving dihydropteridine reductase (NADH/NADPH-dependent)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Classical phenylketonuria (PKU) is caused by a deficiency of which enzyme?",
+    "o": [
+      "Homogentisate dioxygenase",
+      "Fumarylacetoacetate hydrolase",
+      "Tyrosinase",
+      "Phenylalanine hydroxylase (PAH)"
+    ],
+    "a": 3,
+    "e": "PAH deficiency causes classical PKU with elevated phenylalanine and phenylketones; newborn screening allows early intervention to prevent major neurodevelopmental injury."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do disorders of BH4 biosynthesis or recycling cause broader neurological effects than classical PAH deficiency alone?",
+    "o": [
+      "They elevate phenylalanine and also impair monoamine neurotransmitter synthesis",
+      "They block the urea cycle directly",
+      "They prevent melanin degradation in hepatocytes",
+      "They cause isolated succinylacetone accumulation"
+    ],
+    "a": 0,
+    "e": "Disorders of BH4 biosynthesis or recycling elevate phenylalanine and also impair monoamine neurotransmitter synthesis (since tyrosine hydroxylase is also BH4-dependent)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the first intermediate formed from tyrosine by tyrosine aminotransferase (TAT) during tyrosine catabolism?",
+    "o": [
+      "Homogentisate",
+      "4-Hydroxyphenylpyruvate",
+      "Maleylacetoacetate",
+      "Fumarylacetoacetate"
+    ],
+    "a": 1,
+    "e": "Tyrosine aminotransferase (TAT) converts tyrosine to 4-hydroxyphenylpyruvate, which 4-hydroxyphenylpyruvate dioxygenase (HPD) then converts to homogentisate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme converts homogentisate to maleylacetoacetate in tyrosine catabolism?",
+    "o": [
+      "4-Hydroxyphenylpyruvate dioxygenase (HPD)",
+      "Maleylacetoacetate isomerase (GSTZ1)",
+      "Homogentisate dioxygenase",
+      "Fumarylacetoacetate hydrolase (FAH)"
+    ],
+    "a": 2,
+    "e": "Homogentisate dioxygenase converts homogentisate into maleylacetoacetate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme catalyzes the final cleavage of fumarylacetoacetate into fumarate and acetoacetate?",
+    "o": [
+      "Tyrosine aminotransferase (TAT)",
+      "Homogentisate dioxygenase",
+      "Maleylacetoacetate isomerase (GSTZ1)",
+      "Fumarylacetoacetate hydrolase (FAH)"
+    ],
+    "a": 3,
+    "e": "Fumarylacetoacetate hydrolase (FAH) cleaves fumarylacetoacetate to release fumarate and acetoacetate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Deficiency of homogentisate dioxygenase causes which inherited disorder characterized by darkening of urine on standing and later arthropathy?",
+    "o": [
+      "Alkaptonuria",
+      "Classical phenylketonuria",
+      "Tyrosinemia type I",
+      "Oculocutaneous albinism"
+    ],
+    "a": 0,
+    "e": "Homogentisate dioxygenase deficiency causes alkaptonuria, leading to homogentisic acid accumulation, urine darkening on standing, and later arthropathy."
+  },
+  {
+    "t": "MCQ",
+    "q": "Tyrosinemia type I is caused by deficiency of fumarylacetoacetate hydrolase (FAH) and is diagnosed using which elevated biomarker?",
+    "o": [
+      "Homogentisic acid",
+      "Succinylacetone",
+      "Phenylacetate",
+      "Orotic acid"
+    ],
+    "a": 1,
+    "e": "FAH deficiency causes tyrosinemia type I, producing fumarylacetoacetate-related toxicity and elevated succinylacetone, a valuable diagnostic biomarker."
+  },
+  {
+    "t": "MCQ",
+    "q": "Melanin biosynthesis in melanocytes is initiated by tyrosinase, which is a:",
+    "o": [
+      "BH4-dependent hydroxylase",
+      "Zinc-dependent metalloprotease",
+      "Copper-dependent oxidase",
+      "PLP-dependent decarboxylase"
+    ],
+    "a": 2,
+    "e": "Tyrosinase is a copper-dependent oxidase in melanocytes that converts tyrosine through L-DOPA to dopaquinone."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two pigment classes are formed from dopaquinone depending on melanosomal conditions and cysteine availability?",
+    "o": [
+      "Bilirubin and biliverdin",
+      "Metanephrine and normetanephrine",
+      "Heme and myoglobin",
+      "Eumelanin and pheomelanin"
+    ],
+    "a": 3,
+    "e": "Dopaquinone undergoes subsequent reactions to form eumelanin or pheomelanin, influenced by melanosomal conditions and cysteine availability."
+  },
+  {
+    "t": "MCQ",
+    "q": "Loss of tyrosinase function causes which clinical condition affecting skin, hair, and eyes?",
+    "o": [
+      "Albinism",
+      "Alkaptonuria",
+      "Tyrosinemia type I",
+      "Pheochromocytoma"
+    ],
+    "a": 0,
+    "e": "Loss of tyrosinase function causes a form of albinism with defective pigmentation of skin, hair, and eyes, visual dysfunction, and photosensitivity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme catalyzes the rate-limiting step of catecholamine synthesis, converting tyrosine to L-DOPA?",
+    "o": [
+      "Tyrosinase",
+      "Tyrosine hydroxylase (BH4-dependent)",
+      "Aromatic L-amino acid decarboxylase",
+      "Dopamine beta-hydroxylase"
+    ],
+    "a": 1,
+    "e": "Tyrosine hydroxylase (BH4-dependent) catalyzes the rate-limiting hydroxylation of tyrosine to L-DOPA in catecholamine synthesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme and cofactor convert L-DOPA into dopamine?",
+    "o": [
+      "Tyrosine hydroxylase using BH4",
+      "Dopamine beta-hydroxylase using copper and ascorbate",
+      "Aromatic L-amino acid decarboxylase using PLP",
+      "PNMT using SAM"
+    ],
+    "a": 2,
+    "e": "Aromatic L-amino acid decarboxylase uses pyridoxal 5'-phosphate (PLP) to decarboxylate L-DOPA to dopamine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cofactors are required by dopamine beta-hydroxylase to convert dopamine into norepinephrine?",
+    "o": [
+      "BH4 and NADH",
+      "PLP and zinc",
+      "Biotin and vitamin B12",
+      "Copper and ascorbate (vitamin C)"
+    ],
+    "a": 3,
+    "e": "Dopamine beta-hydroxylase uses copper and ascorbate to produce norepinephrine from dopamine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme transfers a methyl group from S-adenosylmethionine (SAM) to norepinephrine to form epinephrine?",
+    "o": [
+      "Phenylethanolamine N-methyltransferase (PNMT)",
+      "Catechol-O-methyltransferase (COMT)",
+      "Monoamine oxidase (MAO)",
+      "Tyrosine aminotransferase (TAT)"
+    ],
+    "a": 0,
+    "e": "Phenylethanolamine N-methyltransferase (PNMT) transfers a methyl group from SAM to norepinephrine to produce epinephrine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two enzymes are responsible for catecholamine degradation?",
+    "o": [
+      "PAH and FAH",
+      "COMT and MAO",
+      "GDH and ALT",
+      "CPS1 and OTC"
+    ],
+    "a": 1,
+    "e": "Catecholamine degradation involves catechol-O-methyltransferase (COMT) and monoamine oxidase (MAO)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which biochemical tests are key in investigating suspected pheochromocytoma or paraganglioma?",
+    "o": [
+      "Urinary homogentisic acid and orotic acid",
+      "Serum phenylalanine and succinylacetone",
+      "Plasma free metanephrines or urinary fractionated metanephrines",
+      "Plasma glutamine and urinary ammonium"
+    ],
+    "a": 2,
+    "e": "Plasma free metanephrines or urinary fractionated metanephrines are key biochemical tests for suspected pheochromocytoma/paraganglioma."
+  },
+  {
+    "t": "MCQ",
+    "q": "In addition to catecholamines, melanin, and fumarate/acetoacetate, which hormones are shown in the phenylalanine/tyrosine overview diagram as synthesized from tyrosine?",
+    "o": [
+      "Insulin and glucagon",
+      "Cortisol and aldosterone",
+      "Erythropoietin and renin",
+      "Thyroid hormones (T4 and T3)"
+    ],
+    "a": 3,
+    "e": "The overview diagram highlights the role of tyrosine in the synthesis of thyroid hormones (T4 and T3), melanin, and catecholamines."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the overview diagram of phenylalanine metabolism, when PAH is deficient, phenylalanine is diverted to form phenylpyruvate, phenyllactate, and which other metabolite?",
+    "o": [
+      "Phenylacetate",
+      "Homogentisate",
+      "Dopaquinone",
+      "Urocanate"
+    ],
+    "a": 0,
+    "e": "The diagram shows phenylalanine forming phenylpyruvate, which leads to phenyllactate and phenylacetate (phenylketones) when PAH is blocked."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme converts maleylacetoacetate into fumarylacetoacetate during the central rearrangement of tyrosine catabolism?",
+    "o": [
+      "Homogentisate dioxygenase",
+      "Maleylacetoacetate isomerase (GSTZ1)",
+      "Fumarylacetoacetate hydrolase (FAH)",
+      "4-Hydroxyphenylpyruvate dioxygenase (HPD)"
+    ],
+    "a": 1,
+    "e": "Maleylacetoacetate isomerase (GSTZ1) converts maleylacetoacetate to fumarylacetoacetate prior to final cleavage by FAH."
+  }
+]

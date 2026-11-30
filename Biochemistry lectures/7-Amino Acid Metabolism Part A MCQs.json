@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "In a 70-kg adult, approximately how much protein is synthesized and degraded daily during continuous protein turnover?",
+    "o": [
+      "50 to 75 g per day",
+      "600 to 800 g per day",
+      "300 to 400 g per day",
+      "100 to 150 g per day"
+    ],
+    "a": 2,
+    "e": "Protein turnover is continuous; in a 70-kg adult, approximately 300 to 400 g of protein may be synthesized and degraded daily."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which physiological state is classically associated with positive nitrogen balance?",
+    "o": [
+      "Major surgery",
+      "Severe malnutrition",
+      "Growth and pregnancy",
+      "Advanced cancer"
+    ],
+    "a": 2,
+    "e": "Positive nitrogen balance occurs during growth and pregnancy, whereas negative balance may accompany surgery, severe illness, malnutrition, or advanced cancer."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what is the size of the body's free amino acid pool according to the amino acid metabolism overview?",
+    "o": [
+      "100 g",
+      "50 to 75 g",
+      "300 to 400 g",
+      "15 to 30 g"
+    ],
+    "a": 0,
+    "e": "The overview diagram shows the body amino acid pool is approximately 100 g, fed by dietary proteins (50 to 75 g/day) and body protein breakdown (300 to 400 g/day)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does dietary protein digestion begin?",
+    "o": [
+      "Ileum via brush-border peptidases",
+      "Stomach via gastric acid and pepsin",
+      "Oral cavity via salivary proteases",
+      "Duodenum via enteropeptidase"
+    ],
+    "a": 1,
+    "e": "Protein digestion begins in the stomach and continues in the small intestine through gastric, pancreatic, and intestinal peptidases."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which group of enzymes hydrolyzes internal peptide bonds to produce shorter peptides?",
+    "o": [
+      "Aminopeptidases",
+      "Exopeptidases",
+      "Endopeptidases",
+      "Carboxypeptidases"
+    ],
+    "a": 2,
+    "e": "Endopeptidases (such as pepsin, trypsin, chymotrypsin, and elastase) hydrolyze internal peptide bonds, producing shorter peptides."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzymes release C-terminal amino acid residues from peptides?",
+    "o": [
+      "Pepsin and elastase",
+      "Carboxypeptidases",
+      "Aminopeptidases",
+      "Enteropeptidases"
+    ],
+    "a": 1,
+    "e": "Exopeptidases act at peptide ends: carboxypeptidases release C-terminal residues, whereas aminopeptidases release N-terminal residues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which gastric cells secrete HCl, and what is its role in protein digestion?",
+    "o": [
+      "G cells; neutralizes pancreatic bicarbonate",
+      "Parietal cells; denatures dietary proteins and provides the acidic environment for pepsinogen activation and pepsin activity",
+      "Mucous cells; activates trypsinogen",
+      "Chief cells; directly hydrolyzes all peptide bonds"
+    ],
+    "a": 1,
+    "e": "Parietal cells secrete HCl, which denatures dietary proteins and provides the acidic environment needed for pepsinogen activation and pepsin activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the role of chymosin (rennin) in human gastric protein digestion?",
+    "o": [
+      "It activates pancreatic zymogens in the duodenum",
+      "It is the primary adult human gastric protease",
+      "It converts pepsinogen into pepsin in human infants",
+      "It is important in suckling ruminants, while a major physiological role in human gastric digestion is not established"
+    ],
+    "a": 3,
+    "e": "Chymosin (rennin) is a milk-clotting protease important in suckling ruminants; human milk-protein digestion depends mainly on gastric acid and pepsin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Pepsin is secreted as inactive pepsinogen by chief cells and has an optimal pH of approximately:",
+    "o": [
+      "7.0 to 7.4",
+      "8.0 to 9.0",
+      "1.5 to 2",
+      "4.5 to 5.5"
+    ],
+    "a": 2,
+    "e": "Chief cells secrete inactive pepsinogen, which is activated in the acidic stomach where pepsin has an optimal pH of approximately 1.5 to 2."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which peptide bonds does pepsin preferentially cleave?",
+    "o": [
+      "N-terminal proline residues only",
+      "Bonds involving hydrophobic or aromatic amino acid residues",
+      "C-terminal glycine residues only",
+      "Bonds involving basic amino acids only"
+    ],
+    "a": 1,
+    "e": "Pepsin is an endopeptidase that preferentially cleaves peptide bonds involving hydrophobic or aromatic amino acid residues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pancreatic enzymes are classified as exopeptidases rather than endopeptidases?",
+    "o": [
+      "Elastase and trypsin",
+      "Carboxypeptidases A and B",
+      "Pepsin and chymotrypsin",
+      "Trypsin and chymotrypsin"
+    ],
+    "a": 1,
+    "e": "Pancreatic endopeptidases include trypsin, chymotrypsin, and elastase, whereas zinc-dependent carboxypeptidases A and B are exopeptidases."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which metal cofactor is required by pancreatic carboxypeptidases?",
+    "o": [
+      "Zinc",
+      "Iron",
+      "Selenium",
+      "Copper"
+    ],
+    "a": 0,
+    "e": "Pancreatic carboxypeptidases are zinc-dependent enzymes that remove C-terminal amino acids."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme in the duodenum initiates the activation cascade of pancreatic zymogens by converting trypsinogen to trypsin?",
+    "o": [
+      "Elastase",
+      "Enteropeptidase",
+      "Aminopeptidase",
+      "Pepsin"
+    ],
+    "a": 1,
+    "e": "In the duodenum, enteropeptidase activates trypsinogen to trypsin, and trypsin then activates other pancreatic zymogens."
+  },
+  {
+    "t": "MCQ",
+    "q": "What maintains the inward Na+ electrochemical gradient that drives apical Na+-amino acid cotransport into enterocytes?",
+    "o": [
+      "Apical H+/K+-ATPase",
+      "Facilitated GLUT transporters",
+      "Basolateral Na+/K+-ATPase pumping 3 Na+ out and 2 K+ in per ATP",
+      "Apical PepT1 transporter"
+    ],
+    "a": 2,
+    "e": "Basolateral Na+/K+-ATPase uses primary active transport (3 Na+ out / 2 K+ in per ATP) to maintain a low intracellular Na+ concentration."
+  },
+  {
+    "t": "MCQ",
+    "q": "Dipeptides and tripeptides enter intestinal enterocytes mainly through which transporter?",
+    "o": [
+      "Basolateral Na+/K+-ATPase",
+      "LAT1/LAT2 exchanger",
+      "SGLT1",
+      "PepT1 (SLC15A1), an H+-coupled transporter"
+    ],
+    "a": 3,
+    "e": "Dipeptides and tripeptides enter enterocytes mainly through the H+-coupled transporter PepT1 (SLC15A1) and are mostly hydrolyzed intracellularly before entering portal blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does glucose uptake in most tissues differ from intestinal and renal epithelia?",
+    "o": [
+      "Intestinal and renal epithelia prominently use SGLT-mediated Na+-coupled transport, whereas most other tissues use facilitated GLUT transporters",
+      "Glucose uptake is entirely Na+-independent in the kidney",
+      "Most tissues use SGLT, whereas intestinal epithelia use GLUT",
+      "Both intestinal epithelia and liver use PepT1 for glucose"
+    ],
+    "a": 0,
+    "e": "SGLT-mediated Na+-coupled transport is prominent in intestinal and renal epithelia, whereas most other tissues use facilitated GLUT transporters."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which amino acid transport system exchanges selected amino acids across cell membranes in an Na+-independent manner?",
+    "o": [
+      "SGLT1",
+      "Na+/K+-ATPase",
+      "LAT1/LAT2",
+      "PepT1"
+    ],
+    "a": 2,
+    "e": "Na+-independent systems such as LAT1/LAT2 exchange selected amino acids across membranes in tissues like liver and muscle."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which amino acid is particularly abundant in plasma at commonly about 5.8 to 10.5 mg/dL, whereas plasma glutamate is far lower?",
+    "o": [
+      "Alanine",
+      "Aspartate",
+      "Glutamine",
+      "Proline"
+    ],
+    "a": 2,
+    "e": "Plasma amino acid concentrations vary substantially; glutamine is abundant (about 5.8 to 10.5 mg/dL), while plasma glutamate is far lower."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the fasting state, skeletal muscle exports amino nitrogen prominently as which two amino acids?",
+    "o": [
+      "Glutamate and aspartate",
+      "Proline and glycine",
+      "Lysine and leucine",
+      "Alanine and glutamine"
+    ],
+    "a": 3,
+    "e": "In the fasting state, skeletal muscle releases amino acids during protein turnover, exporting amino nitrogen prominently as alanine and glutamine."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the kidney utilize muscle-derived glutamine during fasting, especially in acidosis?",
+    "o": [
+      "For ammoniagenesis, generating NH4+ for urinary excretion",
+      "For complete urea cycle synthesis",
+      "For VLDL triacylglycerol synthesis",
+      "For conversion into ketone bodies"
+    ],
+    "a": 0,
+    "e": "The kidney uses glutamine for ammoniagenesis, generating NH4+ for urinary excretion, particularly during acidosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do intestinal cells utilize glutamine during the fasting state?",
+    "o": [
+      "They store it as glycogen",
+      "They use it as a fuel and can form alanine and citrulline",
+      "They convert it directly into urea",
+      "They secrete it unchanged into the lumen"
+    ],
+    "a": 1,
+    "e": "Intestinal cells use glutamine as a fuel and can form alanine and citrulline."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the fasting state, what is the primary hepatic fate of alanine's carbon skeleton and nitrogen?",
+    "o": [
+      "Carbon skeleton to VLDL; nitrogen to glutamine",
+      "Carbon skeleton to ketone bodies; nitrogen to urinary ammonium",
+      "Carbon skeleton to pyruvate for gluconeogenesis; nitrogen toward urea synthesis",
+      "Carbon skeleton to cholesterol; nitrogen to creatine"
+    ],
+    "a": 2,
+    "e": "The liver converts alanine's carbon skeleton to pyruvate for gluconeogenesis and transfers its nitrogen toward urea synthesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the fed state, which class of amino acids notably escapes intestinal and hepatic first-pass utilization to enter systemic circulation for peripheral tissues?",
+    "o": [
+      "Branched-chain amino acids (BCAAs)",
+      "Sulfur-containing amino acids",
+      "Acidic amino acids",
+      "Aromatic amino acids"
+    ],
+    "a": 0,
+    "e": "Amino acids that escape intestinal and hepatic first-pass utilization, particularly branched-chain amino acids (BCAAs), enter systemic circulation to support peripheral tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the fed state, what happens to surplus amino acids exceeding metabolic requirements?",
+    "o": [
+      "They are catabolized, with nitrogen disposed of mainly as urea and carbon skeletons oxidized or converted to glucose or lipids such as VLDL triacylglycerols",
+      "They are stored in a dedicated hepatic protein reserve",
+      "They are excreted intact in urine",
+      "They are converted exclusively into muscle actin"
+    ],
+    "a": 0,
+    "e": "Amino acids cannot be stored in a specialized reserve; excess amino acids are catabolized, with nitrogen forming urea and carbon skeletons oxidized or converted into glucose or lipids (including triacylglycerols secreted in VLDL)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does meal composition affect hepatic gluconeogenesis from glucogenic amino acids in the fed state?",
+    "o": [
+      "Meal composition has no effect on amino acid fate",
+      "High-protein meals completely block urea synthesis",
+      "High-protein, low-carbohydrate meals may keep hepatic gluconeogenesis active, whereas carbohydrate-rich meals favor amino acid utilization for biosynthesis",
+      "Carbohydrate-rich meals stimulate hepatic gluconeogenesis from amino acids"
+    ],
+    "a": 2,
+    "e": "Hepatic gluconeogenesis may remain active after a high-protein, low-carbohydrate meal, whereas carbohydrate-rich meals favor amino acid utilization for biosynthesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following specialized nitrogen-containing compounds are synthesized from amino acids?",
+    "o": [
+      "Glycogen and triacylglycerols",
+      "Heme, creatine, purines, pyrimidines, and neurotransmitters",
+      "Ketone bodies and fatty acids",
+      "Cholesterol and bile salts"
+    ],
+    "a": 1,
+    "e": "Amino acids supply specialized compounds including heme, creatine, purines, pyrimidines, and neurotransmitters."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the amino acid metabolism overview diagram, approximately how much urea is excreted per day?",
+    "o": [
+      "1 to 5 g per day",
+      "50 to 75 g per day",
+      "15 to 30 g per day",
+      "100 to 150 g per day"
+    ],
+    "a": 2,
+    "e": "The overview diagram indicates urea production/excretion is approximately 15 to 30 g/day."
+  },
+  {
+    "t": "MCQ",
+    "q": "In transamination reactions, aminotransferases commonly transfer an alpha-amino group to which alpha-keto acid to form glutamate?",
+    "o": [
+      "Fumarate",
+      "Oxaloacetate",
+      "Pyruvate",
+      "Alpha-ketoglutarate"
+    ],
+    "a": 3,
+    "e": "Aminotransferases transfer an alpha-amino group from an amino acid to an alpha-keto acid, commonly alpha-ketoglutarate, forming glutamate and a new alpha-keto acid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three amino acids are notable exceptions to the classical generalization that amino acids undergo physiologically important transamination?",
+    "o": [
+      "Lysine, threonine, and proline",
+      "Serine, glycine, and cysteine",
+      "Valine, leucine, and isoleucine",
+      "Alanine, aspartate, and glutamate"
+    ],
+    "a": 0,
+    "e": "Most amino acids undergo transamination, but lysine, threonine, and proline are notable exceptions to the classical generalization."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which reversible reaction is catalyzed by aspartate aminotransferase (AST)?",
+    "o": [
+      "Citrulline + aspartate ⇌ argininosuccinate",
+      "Alanine + alpha-ketoglutarate ⇌ pyruvate + glutamate",
+      "Glutamate + NAD+ + H2O ⇌ alpha-ketoglutarate + NH4+ + NADH",
+      "Aspartate + alpha-ketoglutarate ⇌ oxaloacetate + glutamate"
+    ],
+    "a": 3,
+    "e": "AST catalyzes the reversible transfer of an amino group between aspartate and alpha-ketoglutarate to form oxaloacetate and glutamate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cofactor, derived from vitamin B6, is essential for conventional aminotransferases such as AST and ALT?",
+    "o": [
+      "Thiamine pyrophosphate (TPP)",
+      "Pyridoxal 5'-phosphate (PLP)",
+      "Biotin",
+      "Tetrahydrobiopterin (BH4)"
+    ],
+    "a": 1,
+    "e": "Pyridoxal 5'-phosphate (PLP), derived from vitamin B6, is the essential cofactor for conventional aminotransferases."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is glutamate dehydrogenase (GDH) located inside the cell?",
+    "o": [
+      "Endoplasmic reticulum",
+      "Mitochondrial matrix",
+      "Cytosol",
+      "Lysosomes"
+    ],
+    "a": 1,
+    "e": "Glutamate dehydrogenase (GDH) is located in the mitochondrial matrix."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which coenzymes can mitochondrial glutamate dehydrogenase (GDH) use in oxidative deamination?",
+    "o": [
+      "NAD+ or NADP+",
+      "PLP only",
+      "Biotin and ATP",
+      "FAD only"
+    ],
+    "a": 0,
+    "e": "GDH catalyzes the reversible reaction: glutamate + NAD(P)+ + H2O ⇌ alpha-ketoglutarate + NH4+ + NAD(P)H + H+."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is glutamate dehydrogenase (GDH) allosterically regulated by cellular energy status?",
+    "o": [
+      "N-acetylglutamate inhibits it; urea stimulates it",
+      "Citrate stimulates it; AMP inhibits it",
+      "GTP and ATP inhibit it; ADP and leucine stimulate it",
+      "ATP and GTP stimulate it; ADP and leucine inhibit it"
+    ],
+    "a": 2,
+    "e": "GTP and ATP inhibit GDH, whereas ADP (and GDP in the diagram) and leucine stimulate it, linking amino acid oxidation to energy demand."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the two direct nitrogen sources for the two nitrogen atoms in a urea molecule?",
+    "o": [
+      "Free ammonia (often from glutamate/glutamine metabolism) and aspartate",
+      "Ornithine and citrulline",
+      "Alanine and glycine",
+      "Two molecules of free ammonia"
+    ],
+    "a": 0,
+    "e": "The two nitrogen atoms in urea originate from free ammonia (often derived from glutamate/glutamine metabolism) and aspartate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the complete functional urea cycle occur predominantly?",
+    "o": [
+      "Renal proximal tubules",
+      "Hepatocytes",
+      "Intestinal enterocytes",
+      "Skeletal myocytes"
+    ],
+    "a": 1,
+    "e": "The complete functional urea cycle occurs predominantly in hepatocytes, not in the kidney."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the five enzymatic reactions of the urea cycle distributed across cellular compartments?",
+    "o": [
+      "First two reactions in the mitochondrial matrix and remaining three reactions in the cytosol",
+      "All five reactions occur in the mitochondrial matrix",
+      "First three reactions in the mitochondrial matrix and remaining two in the cytosol",
+      "All five reactions occur in the cytosol"
+    ],
+    "a": 0,
+    "e": "Urea cycle enzymes are distributed between the mitochondrial matrix (first two reactions: CPS1 and OTC) and cytosol (remaining three reactions: ASS1, ASL, ARG1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which compound is the essential allosteric activator of carbamoyl phosphate synthetase 1 (CPS1)?",
+    "o": [
+      "N-acetylglutamate",
+      "Fumarate",
+      "Ornithine",
+      "Pyridoxal 5'-phosphate"
+    ],
+    "a": 0,
+    "e": "CPS1 is the regulated entry step of the urea cycle, and N-acetylglutamate (AGA) is its essential allosteric activator."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substrates and energy molecules are used by CPS1 to synthesize carbamoyl phosphate?",
+    "o": [
+      "Ornithine, NH4+, and 2 GTP",
+      "Aspartate, CO2, and 1 ATP",
+      "Glutamine, HCO3-, and 1 ATP",
+      "NH4+, HCO3-, and 2 ATP"
+    ],
+    "a": 3,
+    "e": "CPS1 uses NH4+, HCO3-, and 2 ATP to produce carbamoyl phosphate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which mitochondrial urea cycle enzyme combines carbamoyl phosphate with ornithine to form citrulline?",
+    "o": [
+      "Argininosuccinate synthetase (ASS1)",
+      "Arginase 1 (ARG1)",
+      "Argininosuccinate lyase (ASL)",
+      "Ornithine transcarbamoylase (OTC)"
+    ],
+    "a": 3,
+    "e": "Ornithine transcarbamoylase (OTC) combines carbamoyl phosphate with ornithine to make citrulline, which then enters the cytosol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cytosolic enzyme joins citrulline with aspartate to incorporate the second urea nitrogen, consuming ATP to form AMP + PPi?",
+    "o": [
+      "CPS1",
+      "Arginase 1 (ARG1)",
+      "Argininosuccinate lyase (ASL)",
+      "Argininosuccinate synthetase (ASS1)"
+    ],
+    "a": 3,
+    "e": "Argininosuccinate synthetase (ASS1) joins citrulline with aspartate, consuming ATP to yield AMP + PPi."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which product released by argininosuccinate lyase (ASL) links the urea cycle to the tricarboxylic acid (TCA) cycle and aspartate formation?",
+    "o": [
+      "Pyruvate",
+      "Fumarate",
+      "Succinyl-CoA",
+      "Citrate"
+    ],
+    "a": 1,
+    "e": "ASL releases arginine and fumarate; fumarate links the urea cycle with the TCA cycle (via malate and oxaloacetate) and aspartate formation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hepatic enzyme hydrolyzes arginine to release urea and regenerate ornithine?",
+    "o": [
+      "Ornithine transcarbamoylase (OTC)",
+      "Glutaminase",
+      "Argininosuccinate lyase (ASL)",
+      "Arginase 1 (ARG1)"
+    ],
+    "a": 3,
+    "e": "Hepatic arginase 1 (ARG1) hydrolyzes arginine to urea and ornithine; an extrahepatic isoform, ARG2, also exists."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many ATP molecules and high-energy phosphate bonds are consumed per turn of the urea cycle?",
+    "o": [
+      "3 ATP molecules, equivalent to 4 high-energy phosphate bonds",
+      "1 ATP molecule, equivalent to 2 high-energy phosphate bonds",
+      "2 ATP molecules, equivalent to 2 high-energy phosphate bonds",
+      "4 ATP molecules, equivalent to 4 high-energy phosphate bonds"
+    ],
+    "a": 0,
+    "e": "Each turn of the urea cycle consumes 3 ATP molecules (2 at CPS1 and 1 to AMP + PPi at ASS1), equivalent to 4 high-energy phosphate bonds."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the fraction of urea that reaches the intestine?",
+    "o": [
+      "Enterocytes convert it directly into arginine",
+      "It is converted into uric acid by intestinal enzymes",
+      "It is eliminated unchanged in the feces",
+      "Microbial urease generates ammonia, much of which can be reabsorbed and returned to the liver"
+    ],
+    "a": 3,
+    "e": "Some urea reaches the intestine where microbial urease generates ammonia; much of this ammonia can be reabsorbed and returned to the liver."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the urea cycle regulated over the short term versus the longer term?",
+    "o": [
+      "Short-term: activation of CPS1 by N-acetylglutamate; Long-term: changes in enzyme expression with high-protein intake or sustained catabolic states",
+      "Short-term: enzyme expression; Long-term: N-acetylglutamate",
+      "Short-term: insulin phosphorylation; Long-term: vitamin B6 depletion",
+      "Short-term: fumarate inhibition; Long-term: kidney arginase induction"
+    ],
+    "a": 0,
+    "e": "Urea cycle regulation involves short-term allosteric activation of CPS1 by N-acetylglutamate and longer-term induction of enzyme expression with high-protein intake or sustained catabolic states."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which laboratory measurement helps distinguish ornithine transcarbamoylase (OTC) deficiency from CPS1 deficiency?",
+    "o": [
+      "Serum alanine",
+      "Urinary fumarate",
+      "Urine orotic acid",
+      "Plasma arginine"
+    ],
+    "a": 2,
+    "e": "Proximal defects (CPS1 or OTC deficiency) commonly produce low plasma citrulline and severe neonatal hyperammonemia, and urine orotic acid helps distinguish OTC from CPS1 deficiency."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which urea cycle enzyme deficiency often presents later in life with progressive spasticity and elevated plasma arginine?",
+    "o": [
+      "CPS1 deficiency",
+      "ARG1 (arginase 1) deficiency",
+      "OTC deficiency",
+      "ASS1 deficiency"
+    ],
+    "a": 1,
+    "e": "Unlike ASS1 and ASL deficiencies which can cause severe neonatal hyperammonemia, ARG1 deficiency often presents later with progressive spasticity and elevated arginine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which acid-base disturbance is listed among the clinical manifestations of hyperammonemia in urea cycle disorders?",
+    "o": [
+      "Respiratory acidosis",
+      "Metabolic acidosis",
+      "Metabolic alkalosis",
+      "Respiratory alkalosis"
+    ],
+    "a": 3,
+    "e": "Clinical manifestations of urea cycle disorders include vomiting, poor feeding, irritability, lethargy, respiratory alkalosis, seizures, encephalopathy, and developmental impairment."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement accurately describes the severity of distal urea cycle defects such as ASS1 and ASL deficiencies?",
+    "o": [
+      "They never elevate blood ammonia",
+      "They exclusively affect renal tubular cells",
+      "They are always mild and asymptomatic in neonates",
+      "They are not necessarily mild and can cause severe neonatal hyperammonemia"
+    ],
+    "a": 3,
+    "e": "Distal defects are not necessarily mild: ASS1 and ASL deficiencies can cause severe neonatal hyperammonemia."
+  }
+]
