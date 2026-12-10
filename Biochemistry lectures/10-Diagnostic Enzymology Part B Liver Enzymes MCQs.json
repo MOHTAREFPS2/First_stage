@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which pair of enzymes primarily enters the bloodstream following direct hepatocyte injury to produce a hepatocellular pattern?",
+    "o": [
+      "5'-Nucleotidase and ALP",
+      "ALT and AST",
+      "Pseudocholinesterase and GGT",
+      "ALP and GGT"
+    ],
+    "a": 1,
+    "e": "ALT and AST are intracellular enzymes that enter the blood during hepatocyte injury, and their relative elevations help identify a hepatocellular pattern."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which biochemical dimension of liver disease is primarily reflected by albumin, PT/INR, and serum cholinesterase?",
+    "o": [
+      "Canalicular membrane injury",
+      "Protein synthesis",
+      "Cholestasis",
+      "Excretory handling"
+    ],
+    "a": 1,
+    "e": "Albumin, PT/INR, and serum cholinesterase provide synthesis-related information reflecting hepatic protein production."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are alkaline phosphatase (ALP) and gamma-glutamyl transferase (GGT) primarily located in relation to hepatocytes?",
+    "o": [
+      "Inside the mitochondrial matrix",
+      "Inside hepatic Kupffer cells",
+      "On the membranes of bile canaliculi",
+      "Freely soluble in the hepatocyte cytosol"
+    ],
+    "a": 2,
+    "e": "ALP and GGT occur on the membranes of bile canaliculi (the bile-facing compartment between hepatocytes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is one International Unit (1 U) of enzyme activity defined in laboratory measurement?",
+    "o": [
+      "Conversion of 1 micromol of substrate per minute under specified assay conditions",
+      "Release of 1 mg of enzyme protein per liter of serum",
+      "Conversion of 1 mmol of substrate per hour under standard conditions",
+      "Conversion of 1 micromol of substrate per second at 37 degrees Celsius"
+    ],
+    "a": 0,
+    "e": "One U represents the conversion of 1 micromol of substrate per minute under specified assay conditions (defined pH, temperature, and cofactor)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which coenzyme is required by both alanine aminotransferase (ALT) and aspartate aminotransferase (AST)?",
+    "o": [
+      "Flavin adenine dinucleotide (FAD)",
+      "Pyridoxal 5'-phosphate (PLP)",
+      "Thiamine pyrophosphate (TPP)",
+      "Nicotinamide adenine dinucleotide (NAD+)"
+    ],
+    "a": 1,
+    "e": "Both ALT and AST are PLP-dependent aminotransferases requiring pyridoxal 5'-phosphate, which is derived from vitamin B6."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the products of the transamination reaction catalyzed by alanine aminotransferase (ALT) using L-alanine and alpha-ketoglutarate?",
+    "o": [
+      "Pyruvate and L-glutamate",
+      "Oxaloacetate and L-alanine",
+      "Pyruvate and L-aspartate",
+      "Oxaloacetate and L-glutamate"
+    ],
+    "a": 0,
+    "e": "ALT catalyzes the reversible transfer of an amino group from L-alanine to alpha-ketoglutarate, forming pyruvate and L-glutamate."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the ALT reaction connect amino acid metabolism to hepatic glucose metabolism?",
+    "o": [
+      "By directly phosphorylating glucose in hepatocytes",
+      "By converting alanine's carbon skeleton to pyruvate for gluconeogenesis",
+      "By generating oxaloacetate for glycogenolysis",
+      "By producing NADH for the electron transport chain"
+    ],
+    "a": 1,
+    "e": "ALT converts alanine's carbon skeleton to pyruvate, which supports hepatic glucose metabolism by feeding into gluconeogenesis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which metabolic pathway involves both cytosolic and mitochondrial AST to transfer reducing equivalents into mitochondria?",
+    "o": [
+      "Cori cycle",
+      "Pentose phosphate pathway",
+      "Urea cycle",
+      "Malate-aspartate shuttle"
+    ],
+    "a": 3,
+    "e": "Cytosolic and mitochondrial AST participate in the malate-aspartate shuttle, which transfers reducing equivalents into the mitochondria."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the products of the reaction catalyzed by aspartate aminotransferase (AST) when L-aspartate reacts with alpha-ketoglutarate?",
+    "o": [
+      "Pyruvate and L-glutamate",
+      "Malate and L-glutamine",
+      "Oxaloacetate and L-glutamate",
+      "Fumarate and L-glutamate"
+    ],
+    "a": 2,
+    "e": "AST catalyzes the reversible reaction: L-Aspartate + alpha-ketoglutarate to Oxaloacetate + L-glutamate."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the intracellular distribution of AST within a hepatocyte?",
+    "o": [
+      "Approximately one-third in the cytosol and two-thirds in mitochondria",
+      "Approximately two-thirds in the cytosol and one-third in mitochondria",
+      "Entirely located in the cytosol",
+      "Entirely bound inside mitochondria"
+    ],
+    "a": 0,
+    "e": "Within hepatocytes, only about one-third (~30%) of AST is located in the cytosol, while roughly two-thirds (~70%) is bound in mitochondria."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement accurately compares the approximate plasma half-lives of ALT and AST?",
+    "o": [
+      "Both ALT and AST have identical plasma half-lives of about 24 h",
+      "ALT has a longer half-life (about 47 h) than AST (about 17 h)",
+      "AST persists for about 7 days whereas ALT clears in 12 h",
+      "ALT has a shorter half-life (about 17 h) than AST (about 47 h)"
+    ],
+    "a": 1,
+    "e": "ALT has an approximate plasma half-life of about 47 hours, whereas AST has a shorter plasma half-life of about 17 hours."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is serum ALT considered more liver-specific than serum AST?",
+    "o": [
+      "AST is synthesized solely by cardiac muscle cells",
+      "ALT is not affected by any extrahepatic tissues at all",
+      "AST is widely distributed in heart, skeletal muscle, and erythrocytes in addition to liver",
+      "ALT is found exclusively in bile duct epithelium"
+    ],
+    "a": 2,
+    "e": "Although aminotransferase tissue specificity is generally low, ALT is relatively enriched in hepatocytes, whereas AST is widely distributed in liver, cardiac and skeletal muscle, and erythrocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pre-analytical specimen issue can falsely elevate serum AST activity due to release from red blood cells?",
+    "o": [
+      "Delayed centrifugation of urine",
+      "Hemolysis",
+      "Lipemia",
+      "Fasting prior to phlebotomy"
+    ],
+    "a": 1,
+    "e": "Erythrocytes contain significant AST, so hemolysis can add erythrocyte AST to the specimen and falsely elevate results."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a patient presenting with muscle pain after strenuous exercise and elevated AST and ALT, which test best helps confirm a skeletal muscle source?",
+    "o": [
+      "Gamma-glutamyl transferase (GGT)",
+      "Serum cholinesterase",
+      "Creatine kinase (CK)",
+      "5'-Nucleotidase"
+    ],
+    "a": 2,
+    "e": "Creatine kinase (CK), along with muscle and cardiac proteins such as myoglobin and troponins, helps confirm or exclude a muscle source for elevated aminotransferases."
+  },
+  {
+    "t": "MCQ",
+    "q": "In moderate hepatocellular injury where only the cytosolic fraction leaks from hepatocytes, which aminotransferase pattern is typically observed in blood?",
+    "o": [
+      "AST activity is higher than ALT",
+      "ALT activity is higher than AST",
+      "Neither ALT nor AST enters the circulation",
+      "ALP is markedly higher than both ALT and AST"
+    ],
+    "a": 1,
+    "e": "In moderate hepatocellular damage, only the cytosolic fraction leaks out, resulting in higher serum ALT activity than AST (AST:ALT ratio less than 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does serum AST become more dominant over ALT in severe hepatocellular necrosis?",
+    "o": [
+      "Severe necrosis selectively blocks ALT from crossing the sinusoidal membrane",
+      "ALT is rapidly inactivated by bile salts during necrosis",
+      "Necrotic hepatocytes synthesize new AST in the endoplasmic reticulum",
+      "Cell breakdown releases both cytosolic and mitochondrial AST fractions"
+    ],
+    "a": 3,
+    "e": "In severe hepatocellular injury with cell breakdown and necrosis, both cytosolic and mitochondrial fractions are released, causing AST (which is predominantly mitochondrial) to rise more than ALT."
+  },
+  {
+    "t": "MCQ",
+    "q": "In acute liver injury, what does a rapid fall in aminotransferases accompanied by a rising bilirubin and prolonged prothrombin time (INR) typically indicate?",
+    "o": [
+      "Resolution of biliary obstruction",
+      "Artifactual interference from vitamin B6 deficiency",
+      "Poor prognosis and possible acute liver failure",
+      "Rapid recovery of hepatocyte function"
+    ],
+    "a": 2,
+    "e": "A rapid fall in aminotransferases alongside rising bilirubin and prothrombin time signals a poor prognosis and worsening hepatic function rather than recovery."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the normal serum reference ranges for AST and ALT stated in the lecture?",
+    "o": [
+      "AST: 10-30 U/L; ALT: 23-92 IU/L",
+      "AST: 10-35 U/L; ALT: 4-45 IU/L",
+      "AST: 4-45 IU/L; ALT: 10-35 U/L",
+      "AST: 50-100 U/L; ALT: 2-17 IU/L"
+    ],
+    "a": 2,
+    "e": "The lecture lists the normal serum level of AST as 4-45 IU/L and the normal serum level of ALT as 10-35 U/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "Striking aminotransferase elevations greater than 1000 IU/L occur almost exclusively in which clinical setting?",
+    "o": [
+      "Non-alcoholic steatohepatitis (NASH)",
+      "Extensive hepatocellular injury such as acute viral hepatitis or ischemic liver injury",
+      "Extrahepatic obstructive jaundice",
+      "Uncomplicated chronic hepatitis C"
+    ],
+    "a": 1,
+    "e": "Striking aminotransferase elevations greater than 1000 IU/L occur almost exclusively in disorders with extensive hepatocellular injury, such as acute viral hepatitis or ischemic liver injury from prolonged hypotension."
+  },
+  {
+    "t": "MCQ",
+    "q": "In extrahepatic obstructive jaundice, serum aminotransferase elevations typically do not exceed which threshold?",
+    "o": [
+      "35 U/L",
+      "50 to 100 U/L",
+      "200 to 300 IU/L",
+      "1000 IU/L"
+    ],
+    "a": 2,
+    "e": "In extrahepatic obstructive jaundice, aminotransferase increases can occur but usually do not exceed 200 to 300 IU/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "An AST:ALT ratio greater than 2 is classically associated with which clinical condition, although it is not exclusive to it?",
+    "o": [
+      "Alcohol-associated liver injury",
+      "Extrahepatic gallstone obstruction",
+      "Hemolytic jaundice",
+      "Uncomplicated acute viral hepatitis"
+    ],
+    "a": 0,
+    "e": "Alcohol-associated liver injury often shows AST predominance, sometimes with an AST:ALT ratio greater than 2, though cirrhosis from other causes and muscle injury can also produce AST predominance."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three enzymes are the traditional biochemical markers of cholestasis?",
+    "o": [
+      "ALT, AST, and LDH",
+      "ALP, LDH, and creatine kinase",
+      "AST, GGT, and pseudocholinesterase",
+      "ALP, GGT, and 5'-nucleotidase"
+    ],
+    "a": 3,
+    "e": "The traditional enzymatic markers of cholestasis are alkaline phosphatase (ALP), gamma-glutamyl transferase (GGT), and 5'-nucleotidase (5NT)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which metal is an integral structural component of alkaline phosphatase (ALP), and which ion activates its laboratory assay reaction?",
+    "o": [
+      "Zinc-containing metalloenzyme activated by Mg2+",
+      "Magnesium-containing metalloenzyme activated by Zn2+",
+      "Copper-containing metalloenzyme activated by K+",
+      "Iron-containing metalloenzyme activated by Ca2+"
+    ],
+    "a": 0,
+    "e": "ALP is a zinc-containing metalloenzyme, and Mg2+ activates the laboratory assay reaction."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what laboratory assay pH optimum does alkaline phosphatase (ALP) catalyze the hydrolysis of phosphate monoesters?",
+    "o": [
+      "pH 9 to 10",
+      "pH 12 to 13",
+      "pH 4 to 6",
+      "pH 7.0 to 7.4"
+    ],
+    "a": 0,
+    "e": "ALP catalyzes phosphomonoester hydrolysis (phosphate monoester + H2O to alcohol + inorganic phosphate) at an alkaline laboratory assay pH optimum of 9 to 10."
+  },
+  {
+    "t": "MCQ",
+    "q": "In healthy children during periods of growth acceleration, bone ALP can constitute up to what percentage of total serum ALP?",
+    "o": [
+      "Up to 85%",
+      "Up to 25%",
+      "Up to 50%",
+      "Up to 10%"
+    ],
+    "a": 0,
+    "e": "While bone and liver ALP are present in roughly equal amounts in adults, the bone isoenzyme is significantly higher in children and constitutes up to 85% of total ALP during growth acceleration."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the third trimester of pregnancy, placental ALP accounts for approximately what proportion of total serum ALP activity?",
+    "o": [
+      "About 25%",
+      "About 90%",
+      "About 10%",
+      "About 50%"
+    ],
+    "a": 3,
+    "e": "In the third trimester of pregnancy, the placental isoenzyme of ALP accounts for about 50% of total serum ALP activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the most common cause of an isolated elevation of serum ALP (with normal GGT) in asymptomatic individuals?",
+    "o": [
+      "Alcohol abuse",
+      "Acute viral hepatitis",
+      "Vitamin D deficiency",
+      "Primary biliary cholangitis"
+    ],
+    "a": 2,
+    "e": "An isolated increase in ALP with a normal GGT points to a non-hepatic origin, and the most common cause in asymptomatic individuals is vitamin D deficiency."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal adult serum reference range for alkaline phosphatase (ALP) given in the lecture?",
+    "o": [
+      "23 to 92 IU/L (3 to 13 KA units/100 mL)",
+      "4 to 45 IU/L",
+      "10 to 30 U/L",
+      "2 to 17 IU/L"
+    ],
+    "a": 0,
+    "e": "The normal serum value of ALP is 3 to 13 KA units/100 mL, which corresponds to 23 to 92 IU/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which type of jaundice is serum alkaline phosphatase (ALP) typically found to be normal?",
+    "o": [
+      "Jaundice due to carcinoma of the head of the pancreas",
+      "Intrahepatic cholestatic jaundice",
+      "Extrahepatic obstructive jaundice",
+      "Hemolytic jaundice"
+    ],
+    "a": 3,
+    "e": "Serum ALP is found to be normal in hemolytic jaundice, whereas it is moderately raised in hepatic diseases and markedly raised in obstructive jaundice."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which magnitude of serum ALP elevation is characteristically seen in bone diseases with enhanced osteoblastic activity and hyperparathyroidism?",
+    "o": [
+      "Within the normal reference range",
+      "2 to 3 times the upper limit of normal",
+      "10 to 25 times the upper limit of normal",
+      "Less than 1.5 times the upper limit of normal"
+    ],
+    "a": 2,
+    "e": "Drastically high ALP levels (10 to 25 times the upper limit) are seen in bone diseases with enhanced osteoblastic activity and in hyperparathyroidism, while extrahepatic obstruction typically shows 10 to 12 times."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which molecular statement accurately describes liver, bone, and kidney ALP?",
+    "o": [
+      "They are identical to intestinal ALP in amino acid sequence",
+      "Each is encoded by a completely unrelated gene on different chromosomes",
+      "They are derived from proteolytic cleavage of placental ALP",
+      "They share the same tissue-nonspecific ALP gene and differ by post-translational modifications"
+    ],
+    "a": 3,
+    "e": "Liver, bone, and kidney ALP share a common gene origin (the tissue-nonspecific ALP gene), with post-translational differences generating the tissue-associated molecular forms."
+  },
+  {
+    "t": "MCQ",
+    "q": "A meal can increase the serum contribution of intestinal ALP particularly in individuals with which blood group secretor status?",
+    "o": [
+      "Group A or AB non-secretors",
+      "Group A secretors only",
+      "Group AB Rh-negative individuals",
+      "Group B or O secretors"
+    ],
+    "a": 3,
+    "e": "Intestinal ALP is a distinct molecular form whose postprandial serum contribution increases especially in blood group B or O secretors; a fasting repeat helps clarify this."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which laboratory finding best supports a hepatobiliary source in a patient presenting with an isolated elevation of total ALP?",
+    "o": [
+      "Elevated creatine kinase (CK)",
+      "Raised GGT or 5'-nucleotidase",
+      "Decreased serum cholinesterase",
+      "Elevated LD1 isoenzyme"
+    ],
+    "a": 1,
+    "e": "A raised GGT or 5'-nucleotidase accompanies hepatic ALP elevation and supports a hepatobiliary origin rather than a bone or placental source."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which substrate does gamma-glutamyl transferase (GGT) transfer a gamma-glutamyl group from in its physiological reaction?",
+    "o": [
+      "Glutathione",
+      "L-Aspartate",
+      "L-Alanine",
+      "5'-AMP"
+    ],
+    "a": 0,
+    "e": "GGT transfers a gamma-glutamyl group from glutathione to an amino acid acceptor, forming a gamma-glutamyl amino acid and cysteinylglycine."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal serum reference value for gamma-glutamyl transferase (GGT)?",
+    "o": [
+      "10 to 30 U/L",
+      "23 to 92 IU/L",
+      "2 to 17 IU/L",
+      "50 to 120 U/L"
+    ],
+    "a": 0,
+    "e": "The normal serum value of GGT is 10 to 30 U/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which group of conditions do serum GGT levels typically remain within the normal reference range?",
+    "o": [
+      "Bone disorders, pregnancy, and muscle disease",
+      "Chronic alcohol intake and barbiturate therapy",
+      "Infective hepatitis and prostate cancer",
+      "Extrahepatic biliary obstruction and cholestasis"
+    ],
+    "a": 0,
+    "e": "GGT levels remain within the reference range in bone disorders, pregnancy, and muscle disease, making GGT ideal for differentiating bone from hepatobiliary causes of raised ALP."
+  },
+  {
+    "t": "MCQ",
+    "q": "After cessation of chronic alcohol consumption, how long does it typically take for elevated serum GGT levels to normalize?",
+    "o": [
+      "From days up to 1 month",
+      "Within 6 to 12 hours",
+      "At least 6 to 12 months",
+      "GGT never normalizes after alcohol cessation"
+    ],
+    "a": 0,
+    "e": "GGT can be used to monitor abstinence; after cessation of alcohol consumption, normalization of GGT levels usually takes from days up to 1 month."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which drugs can cause an isolated increase in serum GGT via enzyme induction without cholestasis or demonstrable hepatocyte injury?",
+    "o": [
+      "Acetaminophen and aspirin",
+      "Chlorpromazine and penicillin",
+      "Phenytoin and barbiturates",
+      "Insulin and metformin"
+    ],
+    "a": 2,
+    "e": "Alcohol, phenytoin, and barbiturates can induce GGT, causing an isolated elevation without cholestasis or hepatocyte injury."
+  },
+  {
+    "t": "MCQ",
+    "q": "In one standard laboratory GGT activity assay using glycylglycine as acceptor, which chromogenic product is released and measured near 405-420 nm?",
+    "o": [
+      "p-Nitroaniline",
+      "NADH",
+      "Adenosine",
+      "Inorganic phosphate"
+    ],
+    "a": 0,
+    "e": "GGT assays transfer a gamma-glutamyl group to glycylglycine, and one common method releases p-nitroaniline for spectrophotometric measurement near 405 to 420 nm."
+  },
+  {
+    "t": "MCQ",
+    "q": "What reaction is catalyzed by 5'-nucleotidase (5NT)?",
+    "o": [
+      "Transfer of a gamma-glutamyl group from glutathione to an amino acid",
+      "Hydrolysis of 5'-AMP with water to adenosine and inorganic phosphate",
+      "Conversion of L-lactate and NAD+ to pyruvate and NADH",
+      "Hydrolysis of choline esters to choline and carboxylic acid"
+    ],
+    "a": 1,
+    "e": "5'-Nucleotidase (nucleotide phosphatase) hydrolyzes nucleotides with a phosphate group on carbon 5' of ribose, such as 5'-AMP + H2O to adenosine + inorganic phosphate."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal serum reference range for 5'-nucleotidase (5NT), and which anticoagulant can inhibit its activity?",
+    "o": [
+      "4 to 45 IU/L; inhibited by citrate",
+      "2 to 17 IU/L; inhibited by EDTA",
+      "10 to 30 U/L; inhibited by heparin",
+      "23 to 92 IU/L; inhibited by fluoride"
+    ],
+    "a": 1,
+    "e": "The normal serum range of 5'-nucleotidase is 2 to 17 IU/L, and EDTA can inhibit its activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main diagnostic advantage of measuring serum 5'-nucleotidase (5NT) alongside serum ALP?",
+    "o": [
+      "5NT is elevated exclusively in skeletal muscle injury",
+      "5NT identifies the specific virus causing acute hepatitis",
+      "5NT is unaffected by bone diseases and osteoblastic activity",
+      "5NT replaces albumin as a marker of hepatic protein synthesis"
+    ],
+    "a": 2,
+    "e": "Unlike ALP, 5'-nucleotidase is unrelated to osteoblastic activity and is unaffected by bone disease, helping confirm hepatobiliary origin (especially post-hepatic obstructive jaundice)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which lactate dehydrogenase (LDH) isoenzyme is enriched in both liver and skeletal muscle, and at what wavelength is NADH measured in LDH assays?",
+    "o": [
+      "LD3; measured at 540 nm",
+      "LD2; measured at 420 nm",
+      "LD5; measured at 340 nm",
+      "LD1; measured at 405 nm"
+    ],
+    "a": 2,
+    "e": "LD5 is enriched in liver and skeletal muscle, and LDH is an NAD-dependent oxidoreductase measured through NADH absorbance at 340 nm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Besides reduced hepatic protein synthesis, which two conditions can lower circulating serum cholinesterase (pseudocholinesterase) activity?",
+    "o": [
+      "Hemolysis and strenuous skeletal muscle exercise",
+      "Vitamin D deficiency and Paget's disease",
+      "Phenytoin induction and gallstone obstruction",
+      "Inherited variants and organophosphorus inhibition"
+    ],
+    "a": 3,
+    "e": "Reduced serum cholinesterase activity can result from reduced hepatic production, inherited variants, or organophosphorus inhibition; it is also assessed in prolonged suxamethonium effects."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the R ratio calculated to classify the biochemical pattern of liver injury?",
+    "o": [
+      "R = (ALT divided by ALT ULN) divided by (ALP divided by ALP ULN)",
+      "R = (AST divided by AST ULN) divided by (ALT divided by ALT ULN)",
+      "R = (ALT plus bilirubin) divided by ALP ULN",
+      "R = (ALP divided by ALP ULN) divided by (GGT divided by GGT ULN)"
+    ],
+    "a": 0,
+    "e": "The R ratio is calculated as (ALT / ALT ULN) / (ALP / ALP ULN) using results from the same clinical time point, and bilirubin does not enter the calculation."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has ALT 800 U/L (ULN 40 U/L) and ALP 180 U/L (ULN 120 U/L). What is the R ratio and the corresponding biochemical pattern?",
+    "o": [
+      "R = 13.3; Hepatocellular pattern",
+      "R = 0.8; Cholestatic pattern",
+      "R = 4.4; Mixed pattern",
+      "R = 3.3; Mixed pattern"
+    ],
+    "a": 0,
+    "e": "ALT/ULN = 800/40 = 20 and ALP/ULN = 180/120 = 1.5; R = 20 / 1.5 = 13.3. Since R is greater than or equal to 5, this represents a hepatocellular pattern."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has ALT 160 U/L (ULN 40 U/L) and ALP 600 U/L (ULN 120 U/L). How is this R ratio classified?",
+    "o": [
+      "Normal pattern (no biochemical injury)",
+      "Mixed pattern (R between 2 and 5)",
+      "Cholestatic pattern (R less than or equal to 2)",
+      "Hepatocellular pattern (R greater than or equal to 5)"
+    ],
+    "a": 2,
+    "e": "ALT/ULN = 160/40 = 4 and ALP/ULN = 600/120 = 5; R = 4 / 5 = 0.8. Since R is less than or equal to 2, this is a cholestatic pattern."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which drug exposure is classically associated with a cholestatic pattern of drug-induced liver injury?",
+    "o": [
+      "Chlorpromazine and related drugs",
+      "Phenytoin alone",
+      "Acetaminophen overdose",
+      "Suxamethonium"
+    ],
+    "a": 0,
+    "e": "Chlorpromazine and related drugs can produce a cholestatic pattern, whereas acetaminophen overdose causes marked hepatocellular elevation and phenytoin/barbiturates cause isolated GGT induction."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has ALP 425 U/L (ULN 120 U/L), elevated GGT, normal ALT (25 U/L), and normal total bilirubin (13 micromol/L). What does this presentation illustrate?",
+    "o": [
+      "Acute ischemic hepatitis with preserved bilirubin excretion",
+      "Hemolytic jaundice with normal hepatobiliary function",
+      "Partial or localized biliary obstruction can elevate ALP and GGT before jaundice develops",
+      "A bone fracture with secondary GGT induction"
+    ],
+    "a": 2,
+    "e": "Partial or localized biliary obstruction (such as a focal liver mass) can raise ALP and GGT while preserved bilirubin excretion elsewhere keeps total bilirubin within its reference interval."
+  },
+  {
+    "t": "MCQ",
+    "q": "An adult presents with persistent pruritus, raised serum ALP and GGT, and positive antimitochondrial antibodies (AMA). Which diagnosis is most strongly supported?",
+    "o": [
+      "Primary biliary cholangitis",
+      "Alcohol-associated hepatitis",
+      "Skeletal muscle rhabdomyolysis",
+      "Healing bone fracture"
+    ],
+    "a": 0,
+    "e": "Persistent pruritus with a hepatic cholestatic pattern (raised ALP and GGT) and positive antimitochondrial antibodies supports investigation for primary biliary cholangitis."
+  }
+]

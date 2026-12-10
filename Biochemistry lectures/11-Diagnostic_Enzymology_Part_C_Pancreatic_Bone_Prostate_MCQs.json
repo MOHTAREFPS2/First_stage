@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which serum enzyme remains the only useful enzyme assay for investigating bone diseases?",
+    "o": [
+      "Alanine aminotransferase (ALT)",
+      "Alkaline phosphatase (ALP)",
+      "Gamma-glutamyl transferase (GGT)",
+      "Serum amylase"
+    ],
+    "a": 1,
+    "e": "Serum alkaline phosphatase (ALP) remains the only useful enzyme assay for investigating bone disorders because it is a valuable index of osteoblastic activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cellular process is directly reflected by elevated bone alkaline phosphatase (ALP) activity?",
+    "o": [
+      "Osteoblastic synthesis and deposition of new bone tissue",
+      "Bone marrow erythropoiesis",
+      "Chondrocyte apoptosis in articular cartilage",
+      "Osteoclastic bone resorption alone"
+    ],
+    "a": 0,
+    "e": "ALP is a valuable index of osteoblastic activity, the process by which osteoblasts synthesize and deposit new bone tissue during growth, repair, and remodeling."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which chronic bone disorder is characterized by abnormal, accelerated bone breakdown and reformation leading to weakened, enlarged, and deformed bones with markedly raised ALP and often normal calcium and phosphate?",
+    "o": [
+      "Rickets",
+      "Gaucher's disease",
+      "Paget's disease of bone",
+      "Osteomalacia"
+    ],
+    "a": 2,
+    "e": "Paget's disease of bone features accelerated abnormal bone remodeling with weakened, enlarged, deformed bones; ALP is markedly raised while calcium and phosphate are often normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the underlying cause of rickets, which primarily affects children and leads to soft, weak bones?",
+    "o": [
+      "Excess parathyroid hormone secretion from an adenoma",
+      "Deficiency of the enzyme glucocerebrosidase",
+      "Bony metastasis of prostatic carcinoma",
+      "Deficiency in vitamin D, calcium, and/or phosphate"
+    ],
+    "a": 3,
+    "e": "Rickets primarily affects children and results from a deficiency in vitamin D, calcium, and/or phosphate, leading to soft, weak bones and elevated ALP."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is osteomalacia defined in relation to bone mineralization?",
+    "o": [
+      "Accumulation of fatty glucocerebroside in bone marrow",
+      "Accelerated bone remodeling producing enlarged, deformed bones",
+      "Malignant proliferation of osteoblasts in long bones",
+      "Softening of bones due to impaired mineralization of newly formed bone matrix"
+    ],
+    "a": 3,
+    "e": "Osteomalacia is softening of the bones caused by impaired mineralization of the bone matrix, primarily involving deficient mineralization of newly formed bone tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does elevated parathyroid hormone (PTH) lead to increased serum ALP levels in hyperparathyroidism?",
+    "o": [
+      "PTH directly synthesizes ALP in the parathyroid glands",
+      "PTH causes extrahepatic biliary obstruction",
+      "PTH stimulates bone turnover and osteoblast activity, causing osteoblasts to release ALP",
+      "PTH blocks renal clearance of ALP"
+    ],
+    "a": 2,
+    "e": "PTH stimulates bone turnover (both bone resorption and osteoblast activity); as osteoblasts become more active in bone matrix synthesis, they release more ALP."
+  },
+  {
+    "t": "MCQ",
+    "q": "In primary and secondary malignancies of bone, what determines the level of serum ALP elevation?",
+    "o": [
+      "The patient's fasting blood glucose concentration",
+      "The severity and degree of new bone formation",
+      "The rate of urinary creatinine clearance",
+      "The degree of salivary gland involvement"
+    ],
+    "a": 1,
+    "e": "In primary and secondary bone malignancies, the serum ALP level depends on the severity and degree of new bone formation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme is highly increased specifically in bony metastasis of carcinoma of the prostate?",
+    "o": [
+      "Acid phosphatase (ACP)",
+      "Faecal elastase",
+      "Salivary amylase",
+      "Pancreatic lipase"
+    ],
+    "a": 0,
+    "e": "Acid phosphatase (ACP) is increased in prostate cancer and is highly elevated in bony metastasis of prostatic carcinoma."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal physiological role of prostate-specific antigen (PSA) in seminal fluid?",
+    "o": [
+      "Hydrolyzing triglycerides into fatty acids",
+      "Activating pancreatic zymogens",
+      "Liquefaction of the seminal coagulum",
+      "Neutralizing acidic gastric secretions"
+    ],
+    "a": 2,
+    "e": "PSA is produced by the secretory epithelium of the prostate gland and secreted into seminal fluid, where it is necessary for the liquefaction of the seminal coagulum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Biochemically, what type of molecule is prostate-specific antigen (PSA)?",
+    "o": [
+      "A zinc-containing phosphomonoesterase",
+      "A 45 kDa alpha-1,4-glucosidase",
+      "A 270 kDa immunoglobulin-enzyme complex",
+      "A 32 kDa glycoprotein serine protease"
+    ],
+    "a": 3,
+    "e": "PSA is a serine protease and a 32 kD glycoprotein."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the bloodstream, PSA is predominantly bound to which two plasma proteins?",
+    "o": [
+      "Alpha-2-macroglobulin and alpha-1-antitrypsin",
+      "IgA and IgG",
+      "Fibrinogen and haptoglobin",
+      "Albumin and transferrin"
+    ],
+    "a": 0,
+    "e": "In blood, PSA is bound to alpha-2-macroglobulin and alpha-1-antitrypsin, while only a very small fraction circulates in the free form."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal serum reference range for PSA, and above what level is it indicative of prostate tumors?",
+    "o": [
+      "Normal: 50 to 120 microgram/L; indicative of tumors above 200 microgram/L",
+      "Normal: 10 to 30 microgram/L; indicative of tumors above 50 microgram/L",
+      "Normal: 0.6 to 3.1 microgram/L; indicative of tumors above 5 microgram/L",
+      "Normal: 1 to 5 microgram/L; indicative of tumors above 10 microgram/L"
+    ],
+    "a": 3,
+    "e": "The normal serum value for PSA is 1 to 5 microgram/L, and values above 10 microgram/L are indicative of prostate tumors."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best characterizes the diagnostic specificity of PSA?",
+    "o": [
+      "PSA indicates prostatic activity but is not cancer-specific, as BPH and inflammation can also raise it",
+      "PSA is unaffected by benign prostatic enlargement",
+      "PSA is strictly specific for malignant prostate cancer only",
+      "PSA is elevated only after bony metastasis occurs"
+    ],
+    "a": 0,
+    "e": "PSA indicates prostatic activity but is not cancer-specific; benign prostatic enlargement (BPH) and prostatitis/inflammation can also cause mild elevations."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what pH range does acid phosphatase (ACP) hydrolyze phosphoric acid esters?",
+    "o": [
+      "pH 1 to 2",
+      "pH 4 to 6",
+      "pH 9 to 10",
+      "pH 7.4 to 8.0"
+    ],
+    "a": 1,
+    "e": "Acid phosphatase (ACP) hydrolyzes phosphoric acid esters at an acidic pH between 4 and 6."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal serum reference range for acid phosphatase (ACP) stated in the lecture?",
+    "o": [
+      "0 to 160 U/L",
+      "0.6 to 3.1 K.A. units/100 mL (2.5 to 12 U/L)",
+      "50 to 120 U/L",
+      "3 to 13 K.A. units/100 mL (23 to 92 IU/L)"
+    ],
+    "a": 1,
+    "e": "The normal serum value for ACP is 0.6 to 3.1 K.A. units/100 mL (2.5 to 12 U/L)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do the two pH-dependent types of acid phosphatase (ACP) differ in tissue distribution?",
+    "o": [
+      "pH 6.0 type is in bone osteoblasts; pH 5.0 type is in salivary glands",
+      "pH 6.0 type is found in RBCs; pH 5.0 type is in prostate epithelium, spleen, kidney, liver, and pancreas",
+      "pH 6.0 type is in prostate epithelium; pH 5.0 type is in RBCs",
+      "pH 6.0 type is in platelets; pH 5.0 type is in skeletal muscle"
+    ],
+    "a": 1,
+    "e": "The pH 6.0 type of ACP is found in RBCs, whereas the pH 5.0 type is found in prostate epithelium, spleen, kidney, liver, and pancreas."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two pre-analytical precautions are essential when collecting blood for acid phosphatase (ACP) estimation?",
+    "o": [
+      "Prevent hemolysis and collect blood before rectal examination or prostate massage",
+      "Freeze the whole blood sample immediately and collect after prostate massage",
+      "Require a 24-hour fast and collect in EDTA tubes",
+      "Administer secretin and collect urine simultaneously"
+    ],
+    "a": 0,
+    "e": "Blood cells contain excess ACP (so hemolysis must be prevented), and prostate massage increases ACP (so blood must be collected before rectal examination)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which rare genetic lysosomal storage disorder is a marked rise in acid phosphatase (ACP) observed due to glucocerebrosidase deficiency?",
+    "o": [
+      "Macroamylasaemia",
+      "Gaucher's disease",
+      "Cystic fibrosis",
+      "Paget's disease"
+    ],
+    "a": 1,
+    "e": "Gaucher's disease is a rare genetic disorder caused by glucocerebrosidase deficiency leading to glucocerebroside accumulation in spleen, liver, and bone marrow, and it shows a marked rise in ACP."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary role of the alkaline pancreatic fluid secreted by the exocrine pancreas?",
+    "o": [
+      "Regulating plasma glucose via insulin release",
+      "Converting maltose into glycogen",
+      "Neutralizing gastric acid secretions to create an optimal environment for duodenal digestive enzymes",
+      "Emulsifying dietary fats with bile salts"
+    ],
+    "a": 2,
+    "e": "The alkaline pancreatic fluid (rich in bicarbonate) neutralizes gastric acid secretions, providing an optimal pH environment for duodenal digestive enzyme activity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how much exocrine pancreatic juice is secreted in 24 hours?",
+    "o": [
+      "1000 to 2500 mL",
+      "100 to 250 mL",
+      "4000 to 6000 mL",
+      "50 to 100 mL"
+    ],
+    "a": 0,
+    "e": "The exocrine pancreas secretes approximately 1000 to 2500 mL of alkaline juice containing bicarbonate and enzymes in 24 hours."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone is produced under stimulation by gastric HCl and triggers pancreatic secretion with a high bicarbonate content?",
+    "o": [
+      "Insulin",
+      "Secretin",
+      "Glucagon",
+      "Cholecystokinin (CCK)"
+    ],
+    "a": 1,
+    "e": "Secretin is produced under the stimulation of gastric HCl and stimulates a pancreatic secretion with high bicarbonate content."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone stimulates pancreatic acinar cells to produce a secretion rich in digestive enzymes?",
+    "o": [
+      "Cholecystokinin (CCK)",
+      "Glucagon",
+      "Secretin",
+      "Parathyroid hormone (PTH)"
+    ],
+    "a": 0,
+    "e": "Cholecystokinin (CCK) stimulates pancreatic acinar cells to produce an enzyme-rich secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is the measurement of enzymes and bicarbonate in duodenal aspirates after secretin and CCK stimulation not suitable for routine clinical use?",
+    "o": [
+      "Duodenal fluid contains no measurable bicarbonate",
+      "The test requires surgical biopsy of the pancreas",
+      "Secretin and CCK do not stimulate pancreatic secretion in humans",
+      "Difficulty in positioning the duodenal tube and in quantitative sampling of secretions"
+    ],
+    "a": 3,
+    "e": "Duodenal aspirate testing is unsuitable for routine use because of the difficulty in positioning the duodenal tube and accurately collecting quantitative samples."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the oral PABA (para-aminobenzoic acid) tubeless pancreatic function test, which pancreatic enzyme splits PABA from the synthetic peptide?",
+    "o": [
+      "Chymotrypsin",
+      "Amylase",
+      "Elastase",
+      "Lipase"
+    ],
+    "a": 0,
+    "e": "In the PABA test, chymotrypsin splits PABA from the orally administered synthetic peptide, after which PABA is absorbed and excreted in the urine."
+  },
+  {
+    "t": "MCQ",
+    "q": "In addition to chronic pancreatitis, which non-pancreatic conditions can produce an abnormal PABA test result despite normal pancreatic function?",
+    "o": [
+      "Benign prostatic hyperplasia and prostatitis",
+      "Salivary calculi and mumps",
+      "Renal glomerular dysfunction, liver disease, or malabsorption",
+      "Paget's disease and hyperparathyroidism"
+    ],
+    "a": 2,
+    "e": "Because the PABA test relies on intestinal absorption, hepatic metabolism, and urinary excretion, abnormal results can occur in renal glomerular dysfunction, liver disease, or malabsorption."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which faecal enzyme measurement on a small pea-sized stool sample is a useful screening test for pancreatic malabsorption and exocrine insufficiency?",
+    "o": [
+      "Faecal alkaline phosphatase",
+      "Faecal acid phosphatase",
+      "Faecal pancreatic elastase",
+      "Faecal amylase"
+    ],
+    "a": 2,
+    "e": "A low faecal pancreatic elastase determination on a small pea-sized faecal sample is a useful screening test for pancreatic malabsorption (faecal chymotrypsin can also be measured)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can serum calcium levels fall (hypocalcaemia) during acute pancreatitis?",
+    "o": [
+      "Fatty acids form insoluble calcium salts in areas of fat necrosis",
+      "Calcium binds to circulating IgA macroenzymes",
+      "Renal tubules excrete excess calcium bound to lipase",
+      "PTH secretion is permanently destroyed by pancreatic amylase"
+    ],
+    "a": 0,
+    "e": "In acute pancreatitis, fatty acids released during fat necrosis bind calcium to form insoluble calcium salts, causing serum calcium to fall."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following metabolic or systemic complications can be produced by acute pancreatitis?",
+    "o": [
+      "Severe hypoglycaemia and polycythaemia",
+      "Elevated PSA and bone softening",
+      "Glucocerebroside accumulation in the spleen",
+      "Hyperglycaemia and impaired renal function"
+    ],
+    "a": 3,
+    "e": "Acute pancreatitis can produce hyperglycaemia, impaired renal function, and hypocalcaemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which clinical triad most strongly suggests chronic pancreatitis with exocrine insufficiency?",
+    "o": [
+      "Bone deformities, normal calcium, and markedly elevated ALP",
+      "Painless hematuria, elevated PSA above 10 microgram/L, and high ACP",
+      "Chronic postprandial abdominal pain, weight loss, and greasy difficult-to-flush stools (steatorrhoea)",
+      "Symptomless hyperamylasaemia with normal urinary amylase"
+    ],
+    "a": 2,
+    "e": "Chronic abdominal pain (particularly after eating), weight loss, and greasy, difficult-to-flush stools (steatorrhoea) suggest maldigestion from chronic pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which tumour marker may be elevated in carcinoma of the pancreas?",
+    "o": [
+      "Acid phosphatase",
+      "PSA",
+      "Antimitochondrial antibody",
+      "CA19-9"
+    ],
+    "a": 3,
+    "e": "The concentration of the tumour marker CA19-9 may be raised in pancreatic carcinoma."
+  },
+  {
+    "t": "MCQ",
+    "q": "What clinical complications can result from a carcinoma located at the head of the pancreas versus extensive destruction of the pancreatic gland?",
+    "o": [
+      "Head lesions cause macroamylasaemia; extensive destruction causes mumps",
+      "Head lesions cause hemolytic jaundice; extensive destruction causes rickets",
+      "Head lesions cause hyperparathyroidism; extensive destruction causes osteomalacia",
+      "Head lesions cause obstructive jaundice; extensive destruction causes late-onset diabetes mellitus"
+    ],
+    "a": 3,
+    "e": "Lesions at the head of the pancreas may compress the bile duct causing obstructive jaundice, while extensive gland destruction may cause late-onset diabetes mellitus."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the enzymatic action and approximate molecular weight of serum amylase?",
+    "o": [
+      "Hydrolyzes triglycerides to monoglycerides; 32 kDa",
+      "Serine protease that liquefies seminal coagulum; 45 kDa",
+      "Alpha-1,4-glucosidase that breaks down starch and glycogen to maltose; 45 kDa",
+      "Hydrolyzes phosphoric acid esters at acidic pH; 270 kDa"
+    ],
+    "a": 2,
+    "e": "Amylase is an alpha-1,4-glucosidase with a molecular weight of about 45 kDa that breaks down starch and glycogen to maltose."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is serum amylase normally excreted in the urine?",
+    "o": [
+      "It is actively secreted by prostatic epithelium into the urinary tract",
+      "It is synthesized primarily by renal glomerular cells",
+      "It has a relatively low molecular weight (45 kDa) allowing glomerular filtration",
+      "It binds to albumin and is transported into renal tubules"
+    ],
+    "a": 2,
+    "e": "Because amylase has a relatively low molecular weight (45 kDa), it passes through the glomerulus and is excreted in the urine."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the pancreatic (P) and salivary (S) isoenzymes of serum amylase distinguished in the inhibition test?",
+    "o": [
+      "Heat treatment at 56 degrees Celsius destroys the P isoenzyme only",
+      "Bicarbonate selectively precipitates the S isoenzyme",
+      "EDTA selectively inhibits the P isoenzyme",
+      "A protein inhibitor selectively inhibits the S (salivary) isoenzyme"
+    ],
+    "a": 3,
+    "e": "In the inhibition test, a protein inhibitor selectively inhibits the S (salivary) isoenzyme, allowing distinction from the P (pancreatic) isoenzyme."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal serum amylase reference range stated in the lecture?",
+    "o": [
+      "1 to 5 microgram/L",
+      "2.5 to 12 U/L",
+      "0 to 160 U/L",
+      "50 to 120 units"
+    ],
+    "a": 3,
+    "e": "The normal serum amylase level is 50 to 120 units."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to urinary amylase levels as serum amylase levels begin to fall after an attack of acute pancreatitis?",
+    "o": [
+      "Urinary amylase level rises",
+      "Urinary amylase is converted into macroamylase",
+      "Urinary amylase falls to zero immediately",
+      "Urinary amylase remains completely unchanged"
+    ],
+    "a": 0,
+    "e": "Serum amylase returns to normal within 2 to 4 days (3 to 5 days), and as the serum amylase level starts falling, the urinary amylase level rises."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can serum amylase be misleadingly low if a blood sample is collected too late in the course of acute pancreatitis?",
+    "o": [
+      "Because of rapid clearance and necrosis of the pancreatic tissue",
+      "Amylase binds irreversibly to dietary starch",
+      "Because salivary glands stop secreting amylase",
+      "Because hyperglycaemia destroys serum amylase"
+    ],
+    "a": 0,
+    "e": "If collected too early, amylase may not have risen yet; if collected too late, serum amylase may be low due to rapid clearance or necrosis of pancreatic tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is listed as a cause of a marked increase (greater than 5 to 10 times normal) in plasma amylase activity?",
+    "o": [
+      "Salivary calculi",
+      "Macroamylasaemia",
+      "Diabetic ketoacidosis",
+      "Mumps"
+    ],
+    "a": 2,
+    "e": "Marked increases in plasma amylase (greater than 5 to 10 times) occur in acute pancreatitis, severe glomerular impairment, diabetic ketoacidosis, and peptic ulcer with perforation into the lesser sac."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair of salivary gland disorders can cause a moderate to slight increase (usually less than 5 times URL) in plasma amylase activity?",
+    "o": [
+      "Peptic ulcer and intestinal obstruction",
+      "Ruptured ectopic pregnancy and acute cholecystitis",
+      "Mumps and salivary calculi",
+      "Cystic fibrosis and chronic pancreatitis"
+    ],
+    "a": 2,
+    "e": "Salivary gland disorders such as mumps and salivary calculi produce moderate to slight elevations in plasma amylase."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which two forms of pancreatitis may plasma amylase activity be near normal?",
+    "o": [
+      "Alcohol-induced acute pancreatitis and traumatic pancreatitis",
+      "Early gallstone pancreatitis and mild edematous pancreatitis",
+      "Opiate-induced acute pancreatitis and hypertriglyceridaemic pancreatitis",
+      "Chronic pancreatitis and haemorrhagic pancreatitis"
+    ],
+    "a": 3,
+    "e": "Plasma amylase activity may be near normal in chronic pancreatitis or haemorrhagic pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the biochemical basis of macroamylasaemia?",
+    "o": [
+      "Polymerization of lipase with triglycerides in plasma",
+      "Excessive synthesis of salivary amylase by ectopic tumors",
+      "Severe glomerular failure preventing excretion of normal 45 kDa amylase",
+      "Binding of amylase to an immunoglobulin (thought to be IgA) forming a ~270 kDa complex with low renal excretion"
+    ],
+    "a": 3,
+    "e": "In macroamylasaemia, amylase binds to an immunoglobulin (thought to be IgA) to form a large ~270 kDa complex that undergoes reduced glomerular filtration despite normal renal function."
+  },
+  {
+    "t": "MCQ",
+    "q": "When amylase clearance to creatinine clearance ratio is multiplied by 100, what value is suggestive of macroamylasaemia?",
+    "o": [
+      "Greater than 2.0",
+      "Less than 0.02",
+      "Between 5 and 10",
+      "Greater than 10"
+    ],
+    "a": 1,
+    "e": "If the amylase clearance to creatinine clearance ratio is multiplied by 100, a value less than 0.02 is suggestive of macroamylasaemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What products are formed when serum lipase hydrolyzes triglycerides?",
+    "o": [
+      "Adenosine and inorganic phosphate",
+      "Beta-monoglyceride and fatty acid",
+      "Maltose and glucose",
+      "Choline and carboxylic acid"
+    ],
+    "a": 1,
+    "e": "Serum lipase hydrolyzes glycerol esters of long-chain fatty acids, breaking down triglycerides into beta-monoglyceride and fatty acids."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is serum lipase preferred over serum amylase when acute pancreatitis is suspected, especially in late-presenting patients?",
+    "o": [
+      "Lipase is excreted faster in urine than amylase",
+      "Lipase is also elevated in salivary gland diseases, increasing sensitivity",
+      "Lipase establishes a stand-alone diagnosis of pancreatic cancer",
+      "Lipase is more specific for pancreatic pathology and remains elevated longer (7 to 14 days)"
+    ],
+    "a": 3,
+    "e": "Serum lipase has greater specificity for pancreatic pathology (not raised in salivary diseases) and a longer half-life, remaining elevated for 7 to 14 days when amylase may have normalized."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical reference range for serum lipase stated in the lecture?",
+    "o": [
+      "50 to 120 U/L",
+      "10 to 30 U/L",
+      "23 to 92 IU/L",
+      "0 to 160 U/L"
+    ],
+    "a": 3,
+    "e": "The reference range for serum lipase is 0 to 160 U/L (SI units), although exact values depend on the laboratory method."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which extra-pancreatic gastrointestinal conditions can serum lipase also be elevated?",
+    "o": [
+      "Rickets and osteomalacia",
+      "Mumps and salivary calculi",
+      "Perforated duodenal or peptic ulcers and intestinal obstruction",
+      "Benign prostatic hyperplasia"
+    ],
+    "a": 2,
+    "e": "Elevated serum lipase levels have also been reported in perforated duodenal and peptic ulcers and in intestinal obstruction (and moderately in about one-third of patients with cirrhosis)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what fraction of patients with liver cirrhosis show moderate increases in serum lipase?",
+    "o": [
+      "About 9/10 of patients",
+      "None of the patients",
+      "About 1/3 of patients",
+      "About 1/10 of patients"
+    ],
+    "a": 2,
+    "e": "Moderate increases in serum lipase have been found in about one-third (1/3) of patients with cirrhosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement accurately compares the comparative time courses of serum amylase and serum lipase after onset of acute pancreatitis?",
+    "o": [
+      "Both begin rising within 4 to 8 hours, peak around 24 hours, and lipase persists for 8 to 14 days versus 3 to 5 days for amylase",
+      "Amylase peaks at day 10 while lipase peaks at 2 hours",
+      "Lipase does not begin rising until day 5 after symptom onset",
+      "Amylase remains elevated for 8 to 14 days while lipase normalizes in 3 to 5 days"
+    ],
+    "a": 0,
+    "e": "Initial rise occurs at 5 to 8 hours for amylase and 4 to 8 hours for lipase; both peak around 24 hours, with amylase elevated for 3 to 5 days and lipase persisting for 8 to 14 days."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following conditions is listed as a cause of reduced pancreatic exocrine capacity?",
+    "o": [
+      "Benign prostatic hyperplasia",
+      "Paget's disease of bone",
+      "Cystic fibrosis",
+      "Gaucher's disease"
+    ],
+    "a": 2,
+    "e": "Chronic pancreatitis, cystic fibrosis, pancreatic surgery, and pancreatic cancer can all reduce pancreatic exocrine capacity."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 49-year-old man presents with chronic abdominal pain, weight loss, and greasy stools. His serum amylase is 251 U/L (reference less than 100 U/L) and faecal elastase is 76 microgram/g (reference greater than 200 microgram/g). What is the most likely diagnosis?",
+    "o": [
+      "Salivary gland calculus",
+      "Chronic pancreatitis",
+      "Acute uncomplicated mumps",
+      "Macroamylasaemia"
+    ],
+    "a": 1,
+    "e": "Chronic pain, weight loss, steatorrhoea, a modestly raised amylase, and a low faecal elastase (76 microgram/g) indicate inadequate exocrine secretion typical of chronic pancreatitis."
+  }
+]
