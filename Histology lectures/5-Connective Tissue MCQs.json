@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "From which embryonic germ layer does connective tissue arise?",
+    "o": [
+      "Mesoderm",
+      "Ectoderm",
+      "Endoderm",
+      "Trophoblast"
+    ],
+    "a": 0,
+    "e": "Connective tissue is the most abundant and widely distributed primary tissue and arises from the mesoderm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which general characteristic distinguishes connective tissue from epithelial tissue?",
+    "o": [
+      "Presence of a free apical surface",
+      "Large non-living extracellular matrix separating widely spaced cells with no free surface",
+      "Complete absence of blood vessels in all subtypes",
+      "Origin exclusively from endoderm"
+    ],
+    "a": 1,
+    "e": "Connective tissue has a large non-living extracellular matrix separating its cells, a very good blood supply in general, and no free surface."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two structural components together constitute the extracellular matrix (ECM) of connective tissue?",
+    "o": [
+      "Cells and fibers",
+      "Cells and ground substance",
+      "Ground substance and fibers",
+      "Blood vessels and adipocytes"
+    ],
+    "a": 2,
+    "e": "Connective tissue has three main components (cells, fibers, and ground substance), and the extracellular matrix consists of ground substance plus fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "On which three matrix characteristics is the classification of connective tissue based?",
+    "o": [
+      "Cell number, vascularity, and innervation",
+      "Lipid content, nuclear shape, and mitotic rate",
+      "Age, embryonic origin, and staining affinity",
+      "Types of fibers, type of ground substance, and structural arrangement"
+    ],
+    "a": 3,
+    "e": "Connective tissues are classified based on types of fibers, type of ground substance, and structural arrangement."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified under loose connective tissue proper?",
+    "o": [
+      "Areolar, adipose, and reticular connective tissues",
+      "Dense regular connective tissue",
+      "Hyaline cartilage",
+      "Elastic dense connective tissue"
+    ],
+    "a": 0,
+    "e": "Connective tissue proper is divided into loose connective tissue (areolar, adipose, reticular) and dense connective tissue (regular, irregular, elastic)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the three components of connective tissue ground substance?",
+    "o": [
+      "Collagen, elastin, and reticular fibrils",
+      "Interstitial fluid, adhesive glycoproteins, and proteoglycans",
+      "Fibroblasts, macrophages, and mast cells",
+      "Hydroxyapatite, osteonectin, and osteocalcin"
+    ],
+    "a": 1,
+    "e": "Ground substance consists of interstitial fluid, adhesive glycoproteins, and proteoglycans."
+  },
+  {
+    "t": "MCQ",
+    "q": "By what mechanism does interstitial fluid normally escape from capillaries into the connective tissue ground substance?",
+    "o": [
+      "Active transport",
+      "Phagocytosis",
+      "Hydrostatic pressure",
+      "Exocytosis"
+    ],
+    "a": 2,
+    "e": "Interstitial fluid escapes across the capillary wall via hydrostatic pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What clinical condition is defined as an increase in tissue fluid resulting from loss of equilibrium between fluids entering and leaving the connective tissue matrix?",
+    "o": [
+      "Fibrosis",
+      "Metachromasia",
+      "Marfan syndrome",
+      "Edema"
+    ],
+    "a": 3,
+    "e": "Edema is an accumulation of tissue fluid caused by disruption of the normal balance between fluid entering and leaving the connective tissue matrix."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which adhesive glycoprotein acts as molecular glue linking collagen fibers to cell membrane integrins?",
+    "o": [
+      "Fibronectin",
+      "Fibrillin",
+      "Heparin",
+      "Hyaluronidase"
+    ],
+    "a": 0,
+    "e": "Fibronectin is an adhesive glycoprotein in ground substance that binds collagen fibers to integrin receptors on the cell membrane."
+  },
+  {
+    "t": "MCQ",
+    "q": "What makes proteoglycan aggregates capable of trapping water to form a viscous gel in ground substance?",
+    "o": [
+      "Their positively charged lipid tails",
+      "Negatively charged glycosaminoglycans (GAGs) linked to hyaluronic acid",
+      "Cross-linked elastin fibers",
+      "Calcium phosphate crystals"
+    ],
+    "a": 1,
+    "e": "Proteoglycans consist of a protein core with negatively charged GAGs (chondroitin sulfate, keratan sulfate) attached via linker proteins to hyaluronic acid, trapping water into a viscous gel."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme is secreted by certain invasive bacteria to hydrolyze connective tissue ground substance and facilitate their spread?",
+    "o": [
+      "Alkaline phosphatase",
+      "Carbonic anhydrase",
+      "Hyaluronidase",
+      "Elastase exclusively"
+    ],
+    "a": 2,
+    "e": "Although the viscous proteoglycan gel acts as a barrier to bacteria, some bacteria secrete hyaluronidase to hydrolyze ground substance and invade tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three cell types are classified as fixed (resident, long-lived) cells of connective tissue?",
+    "o": [
+      "Macrophages, plasma cells, and mast cells",
+      "Plasma cells, basophils, and monocytes",
+      "Lymphocytes, neutrophils, and eosinophils",
+      "Fibroblasts, mesenchymal cells, and adipocytes"
+    ],
+    "a": 3,
+    "e": "Fixed connective tissue cells develop within connective tissue, are stable and long-lived, and include fibroblasts, mesenchymal cells, and adipocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do free (wandering) connective tissue cells originate before migrating into connective tissue?",
+    "o": [
+      "Bone marrow",
+      "Local mesenchymal stem cells in dermis",
+      "Adipose tissue",
+      "Fibrocytes"
+    ],
+    "a": 0,
+    "e": "Free (wandering) cells—such as macrophages, plasma cells, mast cells, and lymphocytes—originate in the bone marrow, circulate in the blood, and migrate into connective tissue on stimulus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cell is the most commonly observed cell type in connective tissue proper?",
+    "o": [
+      "Mast cell",
+      "Fibroblast",
+      "Plasma cell",
+      "Eosinophil"
+    ],
+    "a": 1,
+    "e": "Fibroblasts are the most commonly seen cells in connective tissue and actively synthesize fibers and ground substance."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which microscopic appearance distinguishes an inactive fibrocyte from an active fibroblast?",
+    "o": [
+      "Larger size, pale oval nucleus, and deeply basophilic cytoplasm",
+      "Clock-face eccentric nucleus and purple granules",
+      "Smaller size, fewer processes, small dark elongated nucleus, and eosinophilic cytoplasm",
+      "Multilobed nucleus with azurophilic granules"
+    ],
+    "a": 2,
+    "e": "An old or inactive fibrocyte is smaller than an active fibroblast, has fewer processes, a small dark elongated nucleus, and eosinophilic (acidophilic) cytoplasm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which specialized contractile cell appears during wound repair with fibroblast morphology plus abundant actin and myosin filaments to close the wound?",
+    "o": [
+      "Adventitial cell",
+      "Langerhans cell",
+      "Epithelioid cell",
+      "Myofibroblast"
+    ],
+    "a": 3,
+    "e": "Myofibroblasts combine fibroblast morphology with smooth-muscle-like actin and myosin filaments to mediate wound contraction and closure."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why are fibroblasts essential for healing in organs with non-dividing parenchymal cells such as cardiac muscle?",
+    "o": [
+      "They fill tissue defects with scar tissue",
+      "They differentiate directly into cardiac myocytes",
+      "They secrete antibodies to neutralize toxins",
+      "They synthesize elastic laminae exclusively"
+    ],
+    "a": 0,
+    "e": "Healing of surgical incisions and filling defects in non-dividing tissues like cardiac muscle depend on fibroblasts producing connective tissue scar."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are undifferentiated stellate pluripotent mesenchymal cells located near blood vessels called?",
+    "o": [
+      "Histiocytes",
+      "Adventitial cells",
+      "Langerhans cells",
+      "Fibrocytes"
+    ],
+    "a": 1,
+    "e": "Undifferentiated, stellate, pluripotent mesenchymal cells situated near blood vessels are referred to as adventitial cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which circulating blood cells are connective tissue macrophages (histiocytes) derived?",
+    "o": [
+      "B lymphocytes",
+      "Basophils",
+      "Monocytes",
+      "Neutrophils"
+    ],
+    "a": 2,
+    "e": "Macrophages (histiocytes) derive from circulating blood monocytes that migrate into connective tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which morphological feature characterizes a fixed macrophage in connective tissue?",
+    "o": [
+      "Rounded shape with no filopodia",
+      "Eccentric clock-face nucleus with basophilic cytoplasm",
+      "Peripheral flattened nucleus surrounding a single lipid droplet",
+      "Irregular shape with filopodia, dark indented bean-shaped eccentric nucleus, and acidophilic cytoplasm"
+    ],
+    "a": 3,
+    "e": "Fixed macrophages have an irregular shape with filopodia, a dark indented bean-shaped eccentric nucleus, and acidophilic cytoplasm, whereas free macrophages are rounded without filopodia."
+  },
+  {
+    "t": "MCQ",
+    "q": "When stimulated by large foreign bodies or persistent antigens, macrophages can cluster as epithelioid cells or fuse to form which structures?",
+    "o": [
+      "Multinuclear giant cells",
+      "Myofibroblasts",
+      "Plasma cells",
+      "Mast cells"
+    ],
+    "a": 0,
+    "e": "Upon stimulation, macrophages can aggregate into epithelioid cells or fuse together to form multinuclear giant cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the name of the macrophage-lineage antigen-presenting cell located in the epidermis of the skin?",
+    "o": [
+      "Adventitial cell",
+      "Langerhans cell",
+      "Fibrocyte",
+      "Perivascular mast cell"
+    ],
+    "a": 1,
+    "e": "Langerhans cells are specialized antigen-presenting cells of the macrophage lineage situated in the skin epidermis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement accurately describes mature adipocytes in routine histological sections?",
+    "o": [
+      "They divide rapidly by mitosis to repair wounds",
+      "They contain basophilic granules that stain purple with toluidine blue",
+      "Stored lipid appears as an empty space with a peripheral nucleus and thin cytoplasmic rim, and they are incapable of division",
+      "They have a central round nucleus and abundant collagen fibers inside"
+    ],
+    "a": 2,
+    "e": "Adipocytes store lipid (dissolved during routine processing, leaving an empty space), have a peripheral nucleus and thin rim of cytoplasm, are incapable of division, and aggregate with reticular fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of fiber supports aggregates of adipocytes in adipose tissue?",
+    "o": [
+      "Elastic fibers",
+      "Fibrillin microfibrils",
+      "Type II collagen exclusively",
+      "Reticular fibers"
+    ],
+    "a": 3,
+    "e": "Adipocytes aggregate in adipose tissue supported by delicate reticular fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which cells are plasma cells derived?",
+    "o": [
+      "B lymphocytes",
+      "Monocytes",
+      "Mesenchymal cells",
+      "Neutrophils"
+    ],
+    "a": 0,
+    "e": "Plasma cells differentiate from B lymphocytes and specialize in producing antibodies (immunoglobulins)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which nuclear chromatin arrangement is a hallmark of plasma cells under the light microscope?",
+    "o": [
+      "Bilobed nucleus",
+      "Clock-face (cartwheel) heterochromatin pattern in an eccentric nucleus",
+      "Multilobed segmented nucleus",
+      "Flattened peripheral pyknotic nucleus"
+    ],
+    "a": 1,
+    "e": "Plasma cells are oval basophilic cells with an eccentric nucleus whose heterochromatin is arranged in a characteristic clock-face (cartwheel) pattern."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical lifespan of a plasma cell?",
+    "o": [
+      "1 to 2 days",
+      "6 months to 1 year",
+      "10 to 20 days",
+      "Several decades"
+    ],
+    "a": 2,
+    "e": "Plasma cells have a relatively short lifespan of 10 to 20 days and are abundant in the respiratory and gastrointestinal tracts."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary protective function of plasma cells?",
+    "o": [
+      "Phagocytosis of necrotic matrix",
+      "Synthesis of collagen bundles",
+      "Release of histamine and heparin during allergy",
+      "Production of immunoglobulins (antibodies) to neutralize antigens and toxins such as tetanus and diphtheria"
+    ],
+    "a": 3,
+    "e": "Plasma cells produce immunoglobulins (antibodies) that neutralize foreign antigens and bacterial toxins such as tetanus and diphtheria."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which staining phenomenon occurs when mast cell granules are stained with toluidine blue?",
+    "o": [
+      "Metachromatic granules turn toluidine blue to purple",
+      "They stain bright red with eosin",
+      "They remain completely unstained",
+      "They stain black only with silver salts"
+    ],
+    "a": 0,
+    "e": "Mast cells contain metachromatic granules that shift the color of toluidine blue dye to purple."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two bioactive substances are stored inside mast cell granules?",
+    "o": [
+      "Collagen and elastin",
+      "Histamine and heparin",
+      "Fibronectin and integrin",
+      "Antibodies and hyaluronidase"
+    ],
+    "a": 1,
+    "e": "Mast cell granules store histamine and heparin, and mast cells are also referred to as connective tissue basophils."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are smaller mucosal mast cells predominantly located compared with perivascular mast cells?",
+    "o": [
+      "Along skin blood vessels",
+      "Inside bone lacunae",
+      "In the lamina propria of the gastrointestinal and respiratory tracts",
+      "Inside elastic arteries"
+    ],
+    "a": 2,
+    "e": "Perivascular mast cells lie along blood vessels in the skin, whereas smaller mucosal mast cells reside in the lamina propria of the gastrointestinal and respiratory tracts."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the approximate diameter of a mast cell?",
+    "o": [
+      "5 to 8 micrometers",
+      "200 to 300 micrometers",
+      "80 to 150 micrometers",
+      "20 to 30 micrometers"
+    ],
+    "a": 3,
+    "e": "Mast cells are round to fusiform cells measuring approximately 20 to 30 micrometers in diameter."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which leukocyte is a granulocyte characterized by a multilobed nucleus and azurophilic granules?",
+    "o": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Lymphocyte"
+    ],
+    "a": 0,
+    "e": "Neutrophils are granulocytes distinguished by a multilobed nucleus and azurophilic granules."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which leukocyte has a bilobed nucleus and acidophilic granules?",
+    "o": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Monocyte"
+    ],
+    "a": 1,
+    "e": "Eosinophils are granulocytes with a bilobed nucleus and prominent acidophilic granules."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two leukocytes are classified as agranulocytes?",
+    "o": [
+      "Neutrophils and eosinophils",
+      "Basophils and neutrophils",
+      "Lymphocytes and monocytes",
+      "Eosinophils and basophils"
+    ],
+    "a": 2,
+    "e": "Leukocytes are divided into granulocytes (neutrophils, eosinophils, basophils) and agranulocytes (lymphocytes and monocytes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what percentage of total human body weight is represented by collagen fibers?",
+    "o": [
+      "5 percent",
+      "15 percent",
+      "60 percent",
+      "30 percent"
+    ],
+    "a": 3,
+    "e": "Collagen fibers represent approximately 30 percent of human body weight."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which macroscopic and structural feature applies to collagen fibers?",
+    "o": [
+      "White when fresh, do not branch, and occur in bundles composed of fibrils and microfibrils",
+      "Yellow when fresh, single, branched, and anastomosing",
+      "Stained exclusively by silver salts as thin single threads",
+      "Composed of the protein elastin"
+    ],
+    "a": 0,
+    "e": "Collagen fibers are white when fresh, do not branch, occur in bundles of fibrils and microfibrils, and are synthesized by fibroblasts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of collagen is found in bones, tendons, skin, and dentin, forming thick, highly picrosirius-birefringent, non-argyrophilic fibers that resist tension?",
+    "o": [
+      "Type II collagen",
+      "Type I collagen",
+      "Type III collagen",
+      "Type IV collagen"
+    ],
+    "a": 1,
+    "e": "Type I collagen forms thick, non-argyrophilic, highly picrosirius-birefringent fibers providing resistance to tension in bones, tendons, skin, and dentin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of collagen is found primarily in cartilage as loose aggregates of fibrils providing resistance to pressure?",
+    "o": [
+      "Type I collagen",
+      "Type III collagen",
+      "Type II collagen",
+      "Type IV collagen"
+    ],
+    "a": 2,
+    "e": "Type II collagen occurs in cartilage as loose aggregates of birefringent fibrils that provide resistance to pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of collagen is thin, weakly birefringent, argyrophilic, and provides structural maintenance in expansible organs?",
+    "o": [
+      "Type I collagen",
+      "Type II collagen",
+      "Type V collagen",
+      "Type III collagen"
+    ],
+    "a": 3,
+    "e": "Type III collagen forms thin, weakly birefringent, argyrophilic fibers found with Type I in skin, muscle, and blood vessels for structural maintenance in expansible organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which collagen type is specifically associated with basement membranes, fetal tissue, and placenta?",
+    "o": [
+      "Type IV collagen",
+      "Type II collagen",
+      "Type III collagen",
+      "Type I collagen"
+    ],
+    "a": 0,
+    "e": "Type IV collagen is located in basement membranes as well as fetal tissue, skin, bone, and placenta."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture's collagen classification table, which small collagen fiber is located in cartilage and participates in Type II collagen function?",
+    "o": [
+      "Type I collagen",
+      "Type V collagen",
+      "Type IV collagen",
+      "Type III collagen"
+    ],
+    "a": 1,
+    "e": "In the lecture classification, Type V collagen is a small fiber in cartilage that participates in Type II collagen function."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structural characteristic distinguishes elastic fibers from collagen fibers?",
+    "o": [
+      "Elastic fibers occur in unbranched bundles",
+      "Elastic fibers are synthesized exclusively by plasma cells",
+      "Elastic fibers occur singly, branch, and anastomose, and can be stretched",
+      "Elastic fibers are stained black by silver salts"
+    ],
+    "a": 2,
+    "e": "Elastic fibers are composed of elastin, occur singly, branch and anastomose, can be stretched, and are abundant in large arteries."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which protein provides the microfibrillar scaffolding required for elastin deposition during elastic fiber formation?",
+    "o": [
+      "Fibronectin",
+      "Osteonectin",
+      "Integrin",
+      "Fibrillin"
+    ],
+    "a": 3,
+    "e": "Fibrillin provides the scaffolding onto which elastin is deposited to form functional elastic fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "A mutation in the fibrillin gene causes which connective tissue disorder characterized by aortic swelling due to high aortic blood pressure?",
+    "o": [
+      "Marfan syndrome",
+      "Osteogenesis imperfecta",
+      "Rickets",
+      "Osteopetrosis"
+    ],
+    "a": 0,
+    "e": "Marfan syndrome results from a mutation in the fibrillin gene, weakening elastic-rich tissues and predisposing to aortic swelling under high blood pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "Of which collagen type are reticular fibers composed?",
+    "o": [
+      "Type I collagen",
+      "Immature Type III collagen",
+      "Type II collagen",
+      "Type IV collagen"
+    ],
+    "a": 1,
+    "e": "Reticular fibers are immature collagen fibers composed of Type III collagen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which stain specifically demonstrates reticular fibers, giving them the descriptive term argyrophilic?",
+    "o": [
+      "Toluidine blue",
+      "Sudan black",
+      "Silver salts",
+      "Hematoxylin alone"
+    ],
+    "a": 2,
+    "e": "Reticular fibers have a strong affinity for silver salts and are therefore called argyrophilic fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells synthesize reticular fibers in lymphoid organs?",
+    "o": [
+      "Plasma cells",
+      "Mast cells",
+      "Adipocytes",
+      "Reticular cells"
+    ],
+    "a": 3,
+    "e": "Reticular fibers are synthesized by reticular cells and form the supporting framework of lymphoid tissue as well as networks around liver and endocrine gland parenchymal cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which locations do reticular fibers form a delicate supporting network around parenchymal cells?",
+    "o": [
+      "Lymphoid tissue, liver, and endocrine glands",
+      "Tendons and ligaments",
+      "Large elastic arteries exclusively",
+      "Compact bone shafts"
+    ],
+    "a": 0,
+    "e": "Reticular fibers form the internal framework of lymphoid organs and a delicate network surrounding parenchymal cells of the liver and endocrine glands."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three primary functions are performed by the viscous proteoglycan gel of connective tissue ground substance?",
+    "o": [
+      "Phagocytosis, antibody secretion, and lipid storage",
+      "Nutrient diffusion medium, shock absorption against compression, and barrier to bacterial penetration",
+      "Tensile resistance, wound contraction, and blood clotting",
+      "Mineral deposition, bone resorption, and hematopoiesis"
+    ],
+    "a": 1,
+    "e": "The viscous ground substance gel serves as a diffusion medium for nutrients between capillaries and cells, resists compression as a shock absorber, and forms a barrier against bacterial invasion."
+  }
+]

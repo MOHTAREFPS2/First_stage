@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Neurons are the structural and functional units of the nervous system, highly adapted for irritability and conductivity.",
+    "a": true,
+    "e": "True. Neurons conduct nerve impulses, while neuroglia provide mechanical support, protection, and metabolic function."
+  },
+  {
+    "t": "TF",
+    "q": "In sympathetic ganglion cells, the neuronal nucleus is characteristically eccentric rather than central.",
+    "a": true,
+    "e": "True. Most neurons have a central vesicular nucleus, except sympathetic ganglion cells where the nucleus is eccentric."
+  },
+  {
+    "t": "TF",
+    "q": "Nissl bodies are abundant in the axon hillock and along the entire length of the axon.",
+    "a": false,
+    "e": "False. Nissl bodies are present in the soma and dendrites, and are absent from the axon and axon hillock."
+  },
+  {
+    "t": "TF",
+    "q": "Nissl bodies are larger and more prominent in motor neurons than in sensory neurons.",
+    "a": true,
+    "e": "True. Motor neurons show larger, more prominent basophilic Nissl bodies (chromatophilic substance)."
+  },
+  {
+    "t": "TF",
+    "q": "Centrioles are found in adult neurons even though mature neurons cannot divide.",
+    "a": true,
+    "e": "True. By EM, adult neurons still contain centrioles despite being unable to undergo mitotic division."
+  },
+  {
+    "t": "TF",
+    "q": "Lipofuscin is a golden-brown pigment of undigested lysosomal material that increases in neurons with aging.",
+    "a": true,
+    "e": "True. Lipofuscin accumulates in aging neurons, whereas dark brown/black melanin is found in the substantia nigra."
+  },
+  {
+    "t": "TF",
+    "q": "Axon collaterals typically branch off at an acute angle like tree branches, whereas dendrites branch at right angles.",
+    "a": false,
+    "e": "False. Dendrites branch like a tree at acute angles, whereas axon collaterals arise at right angles."
+  },
+  {
+    "t": "TF",
+    "q": "Dendrites have a rough surface due to dendritic spines specialized for synaptic contact, whereas axons have a smooth surface.",
+    "a": true,
+    "e": "True. Dendritic spines give dendrites a rough contour for synapses; axons lack spines and are smooth."
+  },
+  {
+    "t": "TF",
+    "q": "Axons conduct impulses centripetally (toward the cell body), whereas dendrites conduct impulses centrifugally (away from the cell body).",
+    "a": false,
+    "e": "False. Dendrites conduct centripetally (toward the soma), and axons conduct centrifugally (away from the soma)."
+  },
+  {
+    "t": "TF",
+    "q": "Retrograde axonal transport can carry rabies virus, herpes virus, and tetanus toxin from peripheral tissues to the CNS.",
+    "a": true,
+    "e": "True. Retrograde transport moves substances toward the cell body and can transport certain viruses and toxins to the CNS."
+  },
+  {
+    "t": "TF",
+    "q": "Anterograde axonal transport moves proteins, glycoproteins, and organelles away from the cell body along the axon.",
+    "a": true,
+    "e": "True. Anterograde flow carries macromolecules and organelles from soma toward axon terminals."
+  },
+  {
+    "t": "TF",
+    "q": "Pseudounipolar neurons are found in spinal (dorsal root) and trigeminal ganglia.",
+    "a": true,
+    "e": "True. They have a single process emerging from a globular soma that divides into an axon and dendrite."
+  },
+  {
+    "t": "TF",
+    "q": "Bipolar neurons are found in the cochlear and vestibular ganglia, the retina, and the olfactory mucosa.",
+    "a": true,
+    "e": "True. Spindle-shaped bipolar neurons are classic special sensory neurons in these locations."
+  },
+  {
+    "t": "TF",
+    "q": "Purkinje cells of the cerebellar cortex are examples of pyriform (pear-shaped) multipolar neurons.",
+    "a": true,
+    "e": "True. Multipolar neurons (the most common type) include stellate, pyramidal (cerebral cortex), and pyriform (Purkinje) neurons."
+  },
+  {
+    "t": "TF",
+    "q": "Anaxonic neurons produce high-speed action potentials along a long myelinated axon.",
+    "a": false,
+    "e": "False. Anaxonic neurons have many dendrites but no true axon, do not produce action potentials, and regulate local electrical changes of adjacent neurons."
+  },
+  {
+    "t": "TF",
+    "q": "Anterior horn cells of the spinal cord are examples of sensory (afferent) neurons.",
+    "a": false,
+    "e": "False. Anterior horn cells are motor (efferent) neurons; dorsal root ganglion cells are sensory (afferent) neurons."
+  },
+  {
+    "t": "TF",
+    "q": "In the CNS, nerve fibers may be sheathed only by a myelin sheath without a neurolemmal sheath.",
+    "a": true,
+    "e": "True. Neurolemma (Schwann cells) exists only in the PNS, not in the CNS."
+  },
+  {
+    "t": "TF",
+    "q": "The beginning and terminations of a myelinated axon are tightly covered by the thickest layer of myelin.",
+    "a": false,
+    "e": "False. The beginning and terminations of an axon are not covered by a myelin sheath."
+  },
+  {
+    "t": "TF",
+    "q": "In preparations stained by osmic acid, the lipid component of myelin is preserved and appears as a black ring around the axon.",
+    "a": true,
+    "e": "True. By contrast, H&E processing dissolves myelin lipids, leaving a clear space."
+  },
+  {
+    "t": "TF",
+    "q": "At the node of Ranvier, the peripheral axon is not covered by Schwann cells.",
+    "a": true,
+    "e": "True. Nodes of Ranvier are the constrictions between adjacent Schwann cell internodal segments."
+  },
+  {
+    "t": "TF",
+    "q": "Chromatolysis during retrograde degeneration refers to the breakdown of Nissl granules in the injured neuronal cell body.",
+    "a": true,
+    "e": "True. Alongside chromatolysis, the nucleus becomes eccentric and darker, and the cell swells."
+  },
+  {
+    "t": "TF",
+    "q": "Wallerian degeneration occurs exclusively in the cell body of an injured neuron.",
+    "a": false,
+    "e": "False. Wallerian degeneration occurs in the distal stump of the cut axon from the injury site to its termination."
+  },
+  {
+    "t": "TF",
+    "q": "During Wallerian degeneration, Schwann cells hypertrophy, divide by mitosis, and form a syncytial tube inside the endoneurial tube.",
+    "a": true,
+    "e": "True. Proliferating Schwann cells from both sides of the cut align into guiding cords for regeneration."
+  },
+  {
+    "t": "TF",
+    "q": "During peripheral nerve regeneration, nerve fibers grow at a rate of 1 to 4 mm per day.",
+    "a": true,
+    "e": "True. Sprouts from the proximal stump grow along the Schwann cell tube at 1 to 4 mm/day."
+  },
+  {
+    "t": "TF",
+    "q": "Regeneration occurs readily in the CNS because of the abundance of Schwann cells.",
+    "a": false,
+    "e": "False. Regeneration does not occur in the CNS due to the absence of Schwann cells."
+  },
+  {
+    "t": "TF",
+    "q": "If there is an extensive gap between the proximal and distal segments of an injured peripheral nerve, growing axons may form a swelling called a neuroma.",
+    "a": true,
+    "e": "True. Efficient regeneration requires axons to enter the aligned Schwann cell column; otherwise a neuroma may form."
+  },
+  {
+    "t": "TF",
+    "q": "White matter of the CNS consists of myelinated nerve fibers without neurolemma, whereas gray matter consists of unmyelinated fibers without neurolemma.",
+    "a": true,
+    "e": "True. Peripheral nerves contain myelinated fibers with neurolemma, while ANS and some peripheral fibers are unmyelinated with neurolemma."
+  },
+  {
+    "t": "TF",
+    "q": "The synaptic cleft is easily visible using a standard light microscope.",
+    "a": false,
+    "e": "False. The narrow synaptic cleft separating presynaptic and postsynaptic membranes is seen only with an electron microscope (EM)."
+  },
+  {
+    "t": "TF",
+    "q": "Electrical synapses are common throughout the human nervous system and rely on synaptic vesicles.",
+    "a": false,
+    "e": "False. Electrical synapses are rare and rely on gap junctions across a 2 to 4 nm cleft; chemical synapses rely on synaptic vesicles."
+  },
+  {
+    "t": "TF",
+    "q": "In H&E stained sections, only the nuclei of neuroglia can be seen, so silver or gold impregnation is used to detect the full cells.",
+    "a": true,
+    "e": "True. Metallic impregnation reveals glial cell bodies and processes."
+  },
+  {
+    "t": "TF",
+    "q": "Dark oligodendrocytes predominate in the CNS of the fetus and neonate, whereas light oligodendrocytes predominate in adults.",
+    "a": false,
+    "e": "False. Light oligodendrocytes predominate in the fetus and neonate, whereas dark oligodendrocytes predominate in the adult CNS."
+  },
+  {
+    "t": "TF",
+    "q": "Each oligodendrocyte can form myelin sheaths around several internodal segments on the same axon or on different axons.",
+    "a": true,
+    "e": "True. In contrast, a single Schwann cell myelinates only one internodal segment of a single axon."
+  },
+  {
+    "t": "TF",
+    "q": "Astrocytes are the most numerous glial cells in the CNS and are connected by gap junctions.",
+    "a": true,
+    "e": "True. Star-shaped astrocytes reside in both gray and white matter of the CNS."
+  },
+  {
+    "t": "TF",
+    "q": "Most brain tumors are astrocytomas derived from fibrous astrocytes and are distinguished pathologically by expression of GFAP.",
+    "a": true,
+    "e": "True. Glial fibrillary acidic protein (GFAP) forms astrocyte intermediate filaments and serves as a tumor marker."
+  },
+  {
+    "t": "TF",
+    "q": "Muller cells in the retina and pituicytes of the posterior pituitary are astrocytes with specialized morphology.",
+    "a": true,
+    "e": "True. They represent the third category of astrocytes alongside fibrous and protoplasmic astrocytes."
+  },
+  {
+    "t": "TF",
+    "q": "Microglia are derived from ectoderm just like astrocytes and oligodendrocytes.",
+    "a": false,
+    "e": "False. Microglia originate from blood monocytes and function as the phagocytes of the CNS."
+  },
+  {
+    "t": "TF",
+    "q": "Ependymal cells rest on a thick basement membrane lining the brain ventricles.",
+    "a": false,
+    "e": "False. Ependymal cells do NOT rest on a basement membrane."
+  },
+  {
+    "t": "TF",
+    "q": "Ependymal cilia play a role in CSF circulation, while ependymal microvilli serve an absorptive function.",
+    "a": true,
+    "e": "True. Some ependymal cells may also act as stem cells in the adult human brain."
+  },
+  {
+    "t": "TF",
+    "q": "Choroidal epithelium is a highly modified ependyma lying adjacent to the vascular layer of the choroid plexuses.",
+    "a": true,
+    "e": "True. It represents one of the two specialized types of ependymal lining."
+  },
+  {
+    "t": "TF",
+    "q": "Schwann cells and satellite cells are both ectodermal in origin, differentiating from neural crest precursors.",
+    "a": true,
+    "e": "True. Both peripheral glial cell types originate from the neural crest."
+  },
+  {
+    "t": "TF",
+    "q": "Perineurium is the outermost dense connective tissue sheet covering an entire peripheral nerve.",
+    "a": false,
+    "e": "False. Epineurium is the outermost sheet covering the entire nerve; perineurium surrounds each fascicle (bundle), and endoneurium surrounds each individual axon."
+  },
+  {
+    "t": "TF",
+    "q": "Cranio-spinal ganglia have a sensory function and contain no synapses between cells, whereas autonomic ganglia have a motor function and contain synapses.",
+    "a": true,
+    "e": "True. Autonomic ganglia serve as synaptic relay stations for motor impulses, whereas sensory ganglia contain pseudounipolar cells without synapses."
+  },
+  {
+    "t": "TF",
+    "q": "In autonomic ganglia, neurons are pseudounipolar and surrounded by a large number of satellite cells.",
+    "a": false,
+    "e": "False. Autonomic ganglion neurons are stellate multipolar with eccentric nuclei and few satellite cells; cranio-spinal ganglia have pseudounipolar neurons with many satellite cells."
+  },
+  {
+    "t": "TF",
+    "q": "Photoreceptors (rods and cones) respond to changes in light intensity and wavelength.",
+    "a": true,
+    "e": "True. They are classified among receptors according to function."
+  },
+  {
+    "t": "TF",
+    "q": "Merkel's discs and free nerve endings are encapsulated cutaneous receptors.",
+    "a": false,
+    "e": "False. Free nerve endings, peritrichial endings, and Merkel's discs are unencapsulated; Meissner's, Pacinian, Ruffini corpuscles, and Krause's end bulbs are encapsulated."
+  },
+  {
+    "t": "TF",
+    "q": "Proprioceptors detect position, movement, and tension in skeletal muscles, tendons, and joints.",
+    "a": true,
+    "e": "True. Examples include muscle spindles, Golgi tendon organs, Pacinian corpuscles, and free nerve endings in joint capsules."
+  },
+  {
+    "t": "TF",
+    "q": "Somatic effectors supply cardiac muscle, smooth muscle, and glands.",
+    "a": false,
+    "e": "False. Somatic effectors supply skeletal muscle fibers (motor end plate), whereas visceral (autonomic) effectors supply cardiac muscle, smooth muscle, and glands."
+  },
+  {
+    "t": "TF",
+    "q": "The wider the gap between two cut nerve ends, the easier and faster nerve regeneration becomes.",
+    "a": false,
+    "e": "False. The wider the gap between cut ends (and the closer the trauma to the cell body), the more difficult regeneration becomes."
+  },
+  {
+    "t": "TF",
+    "q": "Axosomatic synapses occur between the axon of one neuron and the cell body of a second neuron.",
+    "a": true,
+    "e": "True. Synapses by termination site include axodendritic, axosomatic, axoaxonic, dendrodendritic, and dendrosomatic."
+  },
+  {
+    "t": "TF",
+    "q": "Microglia express receptors for neurotransmitters and remove apoptotic cells during CNS development.",
+    "a": true,
+    "e": "True. Beyond phagocytosis, microglia express neurotransmitter receptors and clear apoptotic cells during development."
+  }
+]
