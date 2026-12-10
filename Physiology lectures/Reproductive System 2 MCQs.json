@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Approximately how much cooler than core body temperature must the testes remain to produce viable sperm?",
+    "o": [
+      "6 to 8 degrees Celsius below core body temperature",
+      "2 to 4 degrees Celsius below core body temperature",
+      "The same as core body temperature",
+      "0.5 degrees Celsius below core body temperature"
+    ],
+    "a": 1,
+    "e": "Viable sperm production requires the testes in the scrotum to stay about 2 to 4 degrees Celsius (around 96 degrees Fahrenheit) cooler than core body temperature."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells located inside the seminiferous tubules nourish and support developing germ cells?",
+    "o": [
+      "Sertoli (sustentacular) cells",
+      "Leydig (interstitial) cells",
+      "Granulosa cells",
+      "Theca interna cells"
+    ],
+    "a": 0,
+    "e": "Sertoli (sustentacular) cells reside within the seminiferous tubules and provide structural support and nourishment to developing germ cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone stimulates Leydig (interstitial) cells between the seminiferous tubules to secrete testosterone?",
+    "o": [
+      "Follicle-stimulating hormone (FSH)",
+      "Oxytocin",
+      "Luteinizing hormone (LH)",
+      "Prolactin"
+    ],
+    "a": 2,
+    "e": "Leydig cells located in the interstitial tissue between seminiferous tubules synthesize and secrete testosterone in response to LH."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of the acrosome located at the tip of the sperm head?",
+    "o": [
+      "Propels the sperm forward through the female reproductive tract",
+      "Contains enzymes that digest the outer membranes of the oocyte",
+      "Stores mitochondria for ATP production during motility",
+      "Houses the 23 haploid chromosomes"
+    ],
+    "a": 1,
+    "e": "The acrosome is a cap-like structure on the tip of the sperm head filled with hydrolytic enzymes needed to penetrate the egg's outer layers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the spermatozoon contains tightly packed mitochondria to supply energy for movement?",
+    "o": [
+      "Head",
+      "Middle piece",
+      "Acrosome",
+      "End piece of the flagellum"
+    ],
+    "a": 1,
+    "e": "The middle piece of the sperm contains mitochondria that generate ATP to power flagellar motility."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many chromosomes are normally carried inside the head of a mature human sperm cell?",
+    "o": [
+      "46 chromosomes",
+      "92 chromosomes",
+      "23 chromosomes",
+      "22 chromosomes"
+    ],
+    "a": 2,
+    "e": "A mature spermatozoon is a haploid cell containing 23 chromosomes in its head."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which structure of the male reproductive tract do sperm undergo maturation, gain progressive motility, and get stored?",
+    "o": [
+      "Rete testis",
+      "Seminal vesicle",
+      "Bulbourethral gland",
+      "Epididymis"
+    ],
+    "a": 3,
+    "e": "Sperm travel from the efferent ductules into the epididymis, where they mature, acquire progressive motility, and are stored."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which sequence accurately traces the pathway of sperm transport from the site of production to the exterior?",
+    "o": [
+      "Seminiferous tubules, rete testis, efferent ductules, epididymis, vas deferens, ejaculatory duct, urethra",
+      "Seminiferous tubules, epididymis, rete testis, vas deferens, ejaculatory duct, urethra",
+      "Rete testis, seminiferous tubules, efferent ductules, vas deferens, epididymis, urethra",
+      "Seminiferous tubules, efferent ductules, vas deferens, rete testis, ejaculatory duct, urethra"
+    ],
+    "a": 0,
+    "e": "Sperm move sequentially from seminiferous tubules to rete testis, efferent ductules, epididymis, vas deferens, ejaculatory duct, and finally the urethra."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the clinical term for failure of one or both testes to descend into the scrotum?",
+    "o": [
+      "Varicocele",
+      "Orchitis",
+      "Hydrocele",
+      "Cryptorchidism"
+    ],
+    "a": 3,
+    "e": "Cryptorchidism is the condition in which one or both testes fail to descend into the scrotum."
+  },
+  {
+    "t": "MCQ",
+    "q": "By what age is surgical correction (orchiopexy) for cryptorchidism generally recommended?",
+    "o": [
+      "12 to 14 years of age",
+      "6 to 18 months of age",
+      "5 to 7 years of age",
+      "Immediately at birth within 24 hours"
+    ],
+    "a": 1,
+    "e": "Orchiopexy is generally performed during infancy, usually between 6 and 18 months of age, to reduce risks of impaired fertility and testicular cancer."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two long-term complications are most closely associated with untreated cryptorchidism?",
+    "o": [
+      "Prostatitis and seminal vesicle obstruction",
+      "Benign prostatic hyperplasia and urinary retention",
+      "Erectile dysfunction and premature ejaculation",
+      "Impaired fertility and increased risk of testicular cancer"
+    ],
+    "a": 3,
+    "e": "Untreated cryptorchidism exposes the testis to higher abdominal temperatures, leading to impaired fertility and an elevated risk of testicular cancer."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which male accessory gland produces most of the semen volume and secretes fructose-rich fluid as an energy source for sperm?",
+    "o": [
+      "Bulbourethral (Cowper's) glands",
+      "Prostate gland",
+      "Seminal vesicles",
+      "Epididymis"
+    ],
+    "a": 2,
+    "e": "The seminal vesicles contribute the majority of semen volume and provide fructose-rich fluid that supplies energy for sperm motility."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do the ducts of the paired bulbourethral (Cowper's) glands open?",
+    "o": [
+      "Into the tail of the epididymis",
+      "Into the ejaculatory duct",
+      "Into the proximal spongy urethra",
+      "Directly into the urinary bladder"
+    ],
+    "a": 2,
+    "e": "The paired bulbourethral glands lie inferior to the prostate and their ducts open into the proximal spongy urethra."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main physiological role of the clear mucus-like pre-ejaculate secreted by the bulbourethral glands?",
+    "o": [
+      "Provides the majority of fructose for sperm energy",
+      "Triggers the acrosome reaction before ejaculation",
+      "Coagulates semen immediately after entry into the vagina",
+      "Lubricates the urethra and neutralizes residual acidic urine"
+    ],
+    "a": 3,
+    "e": "Bulbourethral gland secretions lubricate the urethra and neutralize residual urine acidity prior to ejaculation."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the WHO 2021 semen analysis guidelines, what are the lower reference limits for semen volume and sperm concentration?",
+    "o": [
+      "1.4 mL volume and 16 million/mL sperm concentration",
+      "0.5 mL volume and 5 million/mL sperm concentration",
+      "2.5 mL volume and 60 million/mL sperm concentration",
+      "3.0 mL volume and 40 million/mL sperm concentration"
+    ],
+    "a": 0,
+    "e": "The WHO 2021 lower reference limits are 1.4 mL for semen volume and 16 million/mL for sperm concentration; these serve as reference limits rather than absolute cutoffs for fertility."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is semen slightly alkaline in pH?",
+    "o": [
+      "To protect sperm from the acidic environment of the vagina",
+      "To activate gastric enzymes",
+      "To prevent erection from subsiding too quickly",
+      "To dissolve the corona radiata inside the vas deferens"
+    ],
+    "a": 0,
+    "e": "The slightly alkaline pH of semen helps buffer and protect spermatozoa against the acidic vaginal environment."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which erectile tissue mass of the penis surrounds the urethra?",
+    "o": [
+      "Left corpus cavernosum",
+      "Right corpus cavernosum",
+      "Corpus spongiosum",
+      "Tunica albuginea"
+    ],
+    "a": 2,
+    "e": "The penis contains three erectile masses: two corpora cavernosa and a single corpus spongiosum that surrounds the urethra."
+  },
+  {
+    "t": "MCQ",
+    "q": "Penile erection is primarily mediated by which autonomic division and key local vasodilator?",
+    "o": [
+      "Sympathetic nervous system and norepinephrine",
+      "Sympathetic nervous system and endothelin-1",
+      "Somatic motor nerves and acetylcholine on skeletal muscle",
+      "Parasympathetic nervous system and nitric oxide (NO)"
+    ],
+    "a": 3,
+    "e": "Parasympathetic stimulation releases nitric oxide (NO), causing relaxation of cavernosal smooth muscle and increased blood flow into the erectile tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which autonomic division controls emission, the movement of sperm and accessory gland secretions into the posterior urethra?",
+    "o": [
+      "Enteric nervous system",
+      "Sympathetic nervous system",
+      "Parasympathetic nervous system",
+      "Cranial nerve X (vagus)"
+    ],
+    "a": 1,
+    "e": "Sympathetic nerve stimulation drives emission by contracting the vas deferens and accessory glands to move sperm and secretions into the posterior urethra."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which mechanism directly produces ejaculation?",
+    "o": [
+      "Parasympathetic relaxation of the corpora cavernosa",
+      "Contraction of the dartos and cremaster muscles alone",
+      "Passive gravity drainage from the epididymis",
+      "Rhythmic contractions of the urethra and pelvic floor muscles expelling semen"
+    ],
+    "a": 3,
+    "e": "Ejaculation consists of rhythmic contractions of the urethral and pelvic floor muscles that forcibly expel semen from the urethra."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells within the developing ovarian follicle primarily produce estrogen (mainly estradiol)?",
+    "o": [
+      "Granulosa cells",
+      "Trophoblast cells",
+      "Leydig cells",
+      "Sertoli cells"
+    ],
+    "a": 0,
+    "e": "Under FSH stimulation, ovarian follicles grow and their granulosa cells produce estrogen, predominantly estradiol."
+  },
+  {
+    "t": "MCQ",
+    "q": "What event does the mid-cycle LH surge directly trigger in the ovary?",
+    "o": [
+      "Completion of meiosis II before fertilization",
+      "Completion of meiosis I and ovulation of the secondary oocyte",
+      "Regression of the corpus luteum into the corpus albicans",
+      "Shedding of the stratum functionalis of the endometrium"
+    ],
+    "a": 1,
+    "e": "The LH surge triggers the primary oocyte to complete meiosis I (forming a secondary oocyte and first polar body) and induces ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormones are secreted by the corpus luteum to support a secretory endometrium and suppress further follicular development?",
+    "o": [
+      "Progesterone, estrogen, and inhibin A",
+      "FSH, LH, and GnRH",
+      "hCG, relaxin, and cortisol",
+      "Oxytocin, prolactin, and testosterone"
+    ],
+    "a": 0,
+    "e": "The corpus luteum secretes progesterone, estrogen, and inhibin A, maintaining the secretory endometrium and inhibiting new follicle maturation."
+  },
+  {
+    "t": "MCQ",
+    "q": "If pregnancy occurs, which hormone produced by the developing embryo maintains the corpus luteum?",
+    "o": [
+      "Follicle-stimulating hormone (FSH)",
+      "Inhibin B",
+      "Human chorionic gonadotropin (hCG)",
+      "Prolactin"
+    ],
+    "a": 2,
+    "e": "Embryonic human chorionic gonadotropin (hCG) rescues and maintains the corpus luteum so it continues secreting progesterone in early pregnancy."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does the corpus luteum regress into if fertilization and pregnancy do not occur?",
+    "o": [
+      "Corpus albicans",
+      "Decidua basalis",
+      "Primordial follicle",
+      "Graafian follicle"
+    ],
+    "a": 0,
+    "e": "In the absence of pregnancy and hCG support, the corpus luteum degenerates into a fibrous scar called the corpus albicans."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which part of the uterine (fallopian) tube does fertilization most commonly occur?",
+    "o": [
+      "Isthmus",
+      "Infundibulum",
+      "Ampulla",
+      "Intramural (interstitial) segment"
+    ],
+    "a": 2,
+    "e": "Fertilization typically takes place in the ampulla, the widest section of the uterine tube."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how long after ovulation does an unfertilized secondary oocyte degenerate?",
+    "o": [
+      "After 14 days",
+      "After 5 to 7 days",
+      "Within about 24 hours",
+      "Within 2 to 3 hours"
+    ],
+    "a": 2,
+    "e": "If not fertilized, the ovulated secondary oocyte remains viable briefly and degenerates within approximately 24 hours."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many days after fertilization does the early embryo typically reach the uterine cavity?",
+    "o": [
+      "Within 6 hours",
+      "14 to 16 days",
+      "3 to 4 days",
+      "10 to 12 days"
+    ],
+    "a": 2,
+    "e": "Guided by cilia and smooth muscle contractions of the uterine tube, the early embryo reaches the uterine cavity 3 to 4 days after fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which layer of the endometrium remains intact during menstruation and regenerates the superficial layer in the next cycle?",
+    "o": [
+      "Stratum basalis",
+      "Myometrium",
+      "Stratum functionalis",
+      "Perimetrium"
+    ],
+    "a": 0,
+    "e": "The deep stratum basalis is retained during menstruation and serves as the source for regenerating the stratum functionalis each cycle."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which bacterial population helps maintain the normal acidic vaginal pH of 3.8 to 4.5?",
+    "o": [
+      "Staphylococcus aureus",
+      "Lactobacilli",
+      "Streptococcus pyogenes",
+      "Escherichia coli"
+    ],
+    "a": 1,
+    "e": "Vaginal lactobacilli produce lactic acid that maintains the protective acidic vaginal pH between 3.8 and 4.5."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which glands open into the vaginal vestibule and secrete lubricating mucus?",
+    "o": [
+      "Bulbourethral (Cowper) glands",
+      "Seminal vesicles",
+      "Mammary glands",
+      "Greater vestibular (Bartholin) glands"
+    ],
+    "a": 3,
+    "e": "The greater vestibular (Bartholin) glands open into the vestibule of the vulva and produce mucus for lubrication."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal adult menstrual cycle length range?",
+    "o": [
+      "18 to 24 days",
+      "21 to 35 days",
+      "28 to 45 days",
+      "14 to 21 days"
+    ],
+    "a": 1,
+    "e": "While the textbook average is 28 days, a normal adult menstrual cycle ranges from 21 to 35 days."
+  },
+  {
+    "t": "MCQ",
+    "q": "What hormonal change directly initiates the menstrual phase and shedding of the stratum functionalis?",
+    "o": [
+      "Withdrawal of progesterone and estrogen",
+      "Peak secretion of inhibin A",
+      "Rising levels of hCG",
+      "A sharp surge in LH"
+    ],
+    "a": 0,
+    "e": "Regression of the corpus luteum causes progesterone and estrogen levels to fall, triggering shedding of the stratum functionalis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which ovarian hormone is primarily responsible for rebuilding and thickening the endometrium during the proliferative (follicular) phase?",
+    "o": [
+      "Oxytocin",
+      "Inhibin A",
+      "Estrogen",
+      "Progesterone"
+    ],
+    "a": 2,
+    "e": "Rising estrogen secreted by growing follicles stimulates endometrial proliferation and rebuilding during the follicular phase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which physiological change occurs during the luteal phase due to rising progesterone from the corpus luteum?",
+    "o": [
+      "Stimulation of multiple new dominant follicles to ovulate",
+      "Conversion to a secretory endometrium and a slight rise in basal body temperature",
+      "Shedding of the stratum basalis and a drop in basal body temperature",
+      "Decreased blood supply and thinning of the endometrial glands"
+    ],
+    "a": 1,
+    "e": "Progesterone transforms the proliferative endometrium into a secretory lining prepared for implantation and causes a slight elevation in basal body temperature."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which mechanism occurs immediately after sperm-oocyte membrane fusion to prevent polyspermy?",
+    "o": [
+      "Gastrulation",
+      "Acrosome reaction",
+      "Cleavage",
+      "Cortical reaction"
+    ],
+    "a": 3,
+    "e": "Fusion of the sperm and oocyte membranes triggers the cortical reaction, which alters the zona pellucida to block additional sperm from entering (preventing polyspermy)."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what point does the secondary oocyte complete meiosis II?",
+    "o": [
+      "During fetal life in the ovary",
+      "Upon fertilization by a sperm",
+      "During the mid-cycle LH surge before ovulation",
+      "At the time of implantation on day 6"
+    ],
+    "a": 1,
+    "e": "The ovulated secondary oocyte is arrested in meiosis II and only completes meiosis II after fertilization, allowing male and female pronuclei to form a diploid zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many chromosomes are present in a normal human diploid zygote after the male and female pronuclei combine?",
+    "o": [
+      "69 chromosomes",
+      "46 chromosomes",
+      "23 chromosomes",
+      "92 chromosomes"
+    ],
+    "a": 1,
+    "e": "Combining the 23 chromosomes from the sperm and 23 chromosomes from the oocyte restores the diploid number of 46 chromosomes in the zygote."
+  },
+  {
+    "t": "MCQ",
+    "q": "On approximately which day after fertilization does the developing embryo form a solid ball of cells called a morula?",
+    "o": [
+      "Day 12",
+      "Day 6",
+      "Day 3",
+      "Day 1"
+    ],
+    "a": 2,
+    "e": "First cleavage occurs around 30 hours after fertilization, and by Day 3 the embryo has reached the morula stage."
+  },
+  {
+    "t": "MCQ",
+    "q": "At which developmental stage does the embryo typically exist on Day 5 after fertilization, just before implantation begins?",
+    "o": [
+      "Blastocyst",
+      "Morula",
+      "Zygote",
+      "Gastrula"
+    ],
+    "a": 0,
+    "e": "By Day 5 after fertilization, the embryo develops into a hollow fluid-filled blastocyst, and implantation begins around Days 6 to 7."
+  },
+  {
+    "t": "MCQ",
+    "q": "When does implantation of the blastocyst into the endometrium typically begin?",
+    "o": [
+      "Week 4 after fertilization",
+      "Day 3 after fertilization",
+      "Day 1 after fertilization",
+      "Days 6 to 7 after fertilization"
+    ],
+    "a": 3,
+    "e": "Implantation begins around Days 6 to 7 post-fertilization and progresses through Days 10 to 12."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which time span defines the embryonic period, characterized by gastrulation and rapid organogenesis?",
+    "o": [
+      "Weeks 3 to 8 of development",
+      "Weeks 12 to 24 of development",
+      "Weeks 9 to 38 of development",
+      "Weeks 1 to 2 of development"
+    ],
+    "a": 0,
+    "e": "The embryonic period spans Weeks 3 to 8 (up to the end of Week 8), during which gastrulation forms the three germ layers and major organ systems develop."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three primary germ layers are formed during gastrulation?",
+    "o": [
+      "Endometrium, myometrium, and perimetrium",
+      "Chorion, amnion, and decidua",
+      "Stratum basalis, stratum functionalis, and zona pellucida",
+      "Ectoderm, mesoderm, and endoderm"
+    ],
+    "a": 3,
+    "e": "Gastrulation during Weeks 3 to 4 establishes the three primary germ layers: ectoderm, mesoderm, and endoderm."
+  },
+  {
+    "t": "MCQ",
+    "q": "When does the fetal period begin, and what is its main focus?",
+    "o": [
+      "Begins at Day 6, focusing on implantation and cleavage",
+      "Begins at Week 9 until birth, focusing on growth and functional maturation",
+      "Begins at Week 20 until birth, focusing on organogenesis",
+      "Begins at Week 3 until Week 8, focusing on gastrulation"
+    ],
+    "a": 1,
+    "e": "The fetal period starts at Week 9 and continues until birth, characterized primarily by rapid growth and functional maturation of organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which clinical landmark is gestational age standardly counted?",
+    "o": [
+      "The exact hour of fertilization",
+      "The day implantation completes (Day 12)",
+      "The first day of the last menstrual period (LMP)",
+      "The start of Week 9"
+    ],
+    "a": 2,
+    "e": "Clinically, gestational age is counted from the last menstrual period (LMP)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structures form the main fetal and maternal components of the placenta, respectively?",
+    "o": [
+      "Amnion (fetal) and corpus luteum (maternal)",
+      "Chorion (fetal) and decidua basalis (maternal)",
+      "Corona radiata (fetal) and perimetrium (maternal)",
+      "Zona pellucida (fetal) and myometrium (maternal)"
+    ],
+    "a": 1,
+    "e": "The placenta consists mainly of the fetal chorion and the maternal decidua basalis, facilitating exchange of oxygen, nutrients, and wastes without direct mixing of maternal and fetal blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hypothalamic hormone initiates puberty by stimulating the anterior pituitary?",
+    "o": [
+      "Gonadotropin-releasing hormone (GnRH)",
+      "Oxytocin",
+      "Antidiuretic hormone (ADH)",
+      "Growth hormone-releasing hormone (GHRH)"
+    ],
+    "a": 0,
+    "e": "Puberty is initiated when the hypothalamus increases pulsatile release of GnRH, stimulating pituitary LH and FSH secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is menopause clinically diagnosed in women?",
+    "o": [
+      "Immediately upon the first hot flash after age 40",
+      "When a single random FSH measurement is slightly elevated",
+      "After 3 consecutive missed menstrual periods",
+      "After 12 consecutive months without menstruation with no other cause"
+    ],
+    "a": 3,
+    "e": "Menopause is diagnosed retrospectively after 12 consecutive months of amenorrhea with no other pathological or physiological cause, typically occurring between ages 45 and 55."
+  },
+  {
+    "t": "MCQ",
+    "q": "Low estrogen levels during menopause commonly cause which pair of clinical symptoms?",
+    "o": [
+      "Increased vaginal lactobacilli and hyperacidic pH",
+      "Excessive endometrial proliferation and prolonged heavy bleeding",
+      "Elevated basal body temperature throughout the year and galactorrhea",
+      "Vasomotor symptoms and genitourinary symptoms such as vaginal dryness"
+    ],
+    "a": 3,
+    "e": "Declining estrogen at menopause leads to vasomotor symptoms (such as hot flashes) and genitourinary symptoms including vaginal dryness."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does reproductive aging in men differ from menopause in women?",
+    "o": [
+      "Men experience a gradual decline in testosterone and sperm production without a fixed menopause",
+      "Men undergo abrupt complete cessation of spermatogenesis at age 50",
+      "Prostate size progressively shrinks in nearly all aging men",
+      "Male testosterone levels rise steadily after age 60"
+    ],
+    "a": 0,
+    "e": "Unlike women, men have no abrupt fixed menopause; instead, testosterone and sperm production decline gradually with age, while benign prostatic enlargement becomes more common."
+  }
+]

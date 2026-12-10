@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which three classes of chemical messengers regulate gastrointestinal function?",
+    "o": [
+      "Biliary, lymphatic, and vascular",
+      "Exocrine, apocrine, and holocrine",
+      "Autocrine, synaptic, and mechanical",
+      "Endocrine, paracrine, and neurocrine"
+    ],
+    "a": 3,
+    "e": "GI chemical messengers are classified as endocrine (blood-borne), paracrine (local diffusion), and neurocrine (released from nerve endings)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified as a paracrine mediator rather than a true endocrine hormone?",
+    "o": [
+      "Cholecystokinin (CCK)",
+      "Histamine",
+      "Gastrin",
+      "Secretin"
+    ],
+    "a": 1,
+    "e": "Histamine diffuses locally from ECL cells to adjacent parietal cells as a paracrine mediator, not a blood-borne endocrine hormone."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair represents classic neurocrine messengers released from nerve endings in the GI tract?",
+    "o": [
+      "Histamine and ghrelin",
+      "Gastrin and secretin",
+      "Cholecystokinin and motilin",
+      "Acetylcholine (ACh) and vasoactive intestinal peptide (VIP)"
+    ],
+    "a": 3,
+    "e": "Neurocrine messengers such as ACh and VIP are released directly from enteric or autonomic nerve endings."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which endocrine cells secrete gastrin, and where are they predominantly located?",
+    "o": [
+      "S cells in the duodenum",
+      "I cells in the jejunum",
+      "G cells in the gastric antrum",
+      "K cells in the ileum"
+    ],
+    "a": 2,
+    "e": "Gastrin is secreted by G cells located predominantly in the gastric antrum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which set of stimuli directly triggers gastrin release from gastric G cells?",
+    "o": [
+      "Prolonged fasting and low blood glucose",
+      "Acidic chyme in the duodenum and high somatostatin",
+      "Peptides and amino acids in the stomach, gastric distension, and vagal stimulation via GRP",
+      "Bile salts in the terminal ileum"
+    ],
+    "a": 2,
+    "e": "Gastrin secretion is stimulated by luminal peptides/amino acids, gastric wall distension, and vagal stimulation acting through gastrin-releasing peptide (GRP)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Through which two pathways does gastrin stimulate gastric acid secretion from parietal cells?",
+    "o": [
+      "Directly via parietal CCK2 receptors and indirectly via ECL cell histamine acting on H2 receptors",
+      "Directly via S cells and indirectly via pancreatic bicarbonate",
+      "Directly via H2 receptors and indirectly via secretin",
+      "Directly via D cells and indirectly via somatostatin"
+    ],
+    "a": 0,
+    "e": "Gastrin acts directly on CCK2 receptors on parietal cells and indirectly stimulates ECL cells to release histamine, which activates parietal H2 receptors."
+  },
+  {
+    "t": "MCQ",
+    "q": "Besides stimulating acid secretion, what trophic and motor actions does gastrin have on the stomach?",
+    "o": [
+      "Promotes gastric mucosal growth/maintenance and supports gastric motility",
+      "Triggers the fasting migrating motor complex",
+      "Stimulates gallbladder contraction and relaxes the sphincter of Oddi",
+      "Causes mucosal atrophy and halts gastric motility"
+    ],
+    "a": 0,
+    "e": "Gastrin exerts a trophic effect promoting gastric mucosal growth and maintenance while also supporting gastric motility."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which clinical syndrome is caused by a gastrin-secreting tumor (gastrinoma) leading to excessive acid secretion, multiple or recurrent peptic ulcers, and diarrhea?",
+    "o": [
+      "Zollinger-Ellison syndrome",
+      "Achalasia",
+      "Hirschsprung disease",
+      "Small intestinal bacterial overgrowth"
+    ],
+    "a": 0,
+    "e": "Zollinger-Ellison syndrome is caused by a gastrinoma that secretes unregulated gastrin, producing severe acid hypersecretion, refractory/multiple peptic ulcers, and diarrhea."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells secrete secretin, and where are they located?",
+    "o": [
+      "D cells in the gastric fundus",
+      "ECL cells in the gastric body",
+      "G cells in the gastric antrum",
+      "S cells in the duodenum and proximal small intestine"
+    ],
+    "a": 3,
+    "e": "Secretin is secreted by S cells in the mucosa of the duodenum and proximal small intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary stimulus for secretin release?",
+    "o": [
+      "Gastric distension during a meal",
+      "Acidic chyme entering the duodenum",
+      "Prolonged fasting between meals",
+      "Oral glucose ingestion alone"
+    ],
+    "a": 1,
+    "e": "Low duodenal pH from acidic gastric chyme is the principal trigger for secretin release from S cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone is the major stimulator of pancreatic bicarbonate secretion?",
+    "o": [
+      "Motilin",
+      "Secretin",
+      "Ghrelin",
+      "Gastrin"
+    ],
+    "a": 1,
+    "e": "Secretin strongly stimulates both pancreatic ducts and biliary ducts to secrete bicarbonate-rich fluid to neutralize duodenal acid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is secretin-mediated neutralization of duodenal acid essential for small intestinal digestion?",
+    "o": [
+      "Bicarbonate directly digests dietary triglycerides into fatty acids",
+      "Alkaline pH is required to trigger gastrin secretion",
+      "Pancreatic digestive enzymes function optimally in a near-neutral to slightly alkaline pH",
+      "Pancreatic enzymes require strongly acidic pH below 2.0 to activate"
+    ],
+    "a": 2,
+    "e": "Acid neutralization protects the duodenal mucosa and creates the near-neutral to slightly alkaline pH needed for pancreatic enzymes to work effectively."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does secretin affect gastric acid secretion and gastric emptying?",
+    "o": [
+      "Increases acid secretion while slowing gastric emptying",
+      "Has no effect on the stomach",
+      "Reduces gastric acid secretion and slows gastric emptying",
+      "Increases gastric acid secretion and speeds gastric emptying"
+    ],
+    "a": 2,
+    "e": "Secretin provides negative feedback to the stomach by inhibiting gastric acid secretion and slowing gastric emptying."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enteroendocrine cells secrete cholecystokinin (CCK), and where are they located?",
+    "o": [
+      "I cells in the duodenum and jejunum",
+      "G cells in the colon",
+      "K cells in the gastric fundus",
+      "S cells in the gastric antrum"
+    ],
+    "a": 0,
+    "e": "Cholecystokinin (CCK) is produced by I cells in the mucosa of the duodenum and jejunum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which luminal digestion products are the primary stimuli for cholecystokinin (CCK) secretion?",
+    "o": [
+      "Fatty acids, monoglycerides, peptides, and amino acids",
+      "Pure water and electrolytes",
+      "Hydrochloric acid alone",
+      "Indigestible dietary fiber"
+    ],
+    "a": 0,
+    "e": "CCK is released by I cells mainly in response to lipid digestion products (fatty acids and monoglycerides) and protein digestion products (peptides and amino acids)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which set of actions is directly mediated by cholecystokinin (CCK)?",
+    "o": [
+      "Stimulates pancreatic enzyme secretion, contracts the gallbladder, relaxes the sphincter of Oddi, slows gastric emptying, and promotes satiety",
+      "Stimulates gastric acid secretion, accelerates gastric emptying, and increases appetite",
+      "Triggers the fasting MMC and inhibits insulin release",
+      "Produces bile in hepatocytes and blocks pancreatic bicarbonate"
+    ],
+    "a": 0,
+    "e": "CCK coordinates fat and protein digestion by stimulating pancreatic enzymes, contracting the gallbladder, relaxing the sphincter of Oddi, slowing gastric emptying, and contributing to satiety."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which common misconception about cholecystokinin (CCK) and bile is important to avoid?",
+    "o": [
+      "CCK constricts the sphincter of Oddi to trap bile",
+      "CCK inhibits gallbladder contraction during fatty meals",
+      "CCK contracts the gallbladder to release stored bile, but it does not produce bile (the liver produces bile)",
+      "CCK is secreted by the gallbladder mucosa itself"
+    ],
+    "a": 2,
+    "e": "The liver synthesizes bile; CCK only causes the gallbladder to contract and the sphincter of Oddi to relax so stored bile enters the duodenum."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does GIP stand for in modern GI physiology, and which cells secrete it?",
+    "o": [
+      "Glucagon-inhibiting peptide, secreted by M cells in the ileum",
+      "Glucose-dependent insulinotropic peptide, secreted by K cells in the duodenum and jejunum",
+      "Gastric intrinsic protein, secreted by parietal cells in the stomach",
+      "Gastrointestinal pepsinogen, secreted by chief cells in the antrum"
+    ],
+    "a": 1,
+    "e": "GIP (glucose-dependent insulinotropic peptide, formerly gastric inhibitory peptide) is secreted by K cells of the duodenum and jejunum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which stimuli trigger GIP release from intestinal K cells?",
+    "o": [
+      "Intravenous glucose infusion only",
+      "Prolonged fasting",
+      "Vagal inhibition during stress",
+      "Oral glucose, fatty acids, and amino acids"
+    ],
+    "a": 3,
+    "e": "Luminal nutrients—specifically oral glucose, fatty acids, and amino acids—stimulate K cells to secrete GIP."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the 'incretin effect' mediated by GIP and GLP-1?",
+    "o": [
+      "Oral glucose elicits a significantly greater insulin response than an equivalent amount of intravenous glucose",
+      "Fasting elevates insulin secretion via motilin",
+      "Dietary fat completely blocks pancreatic insulin release",
+      "Intravenous glucose produces more insulin than oral glucose"
+    ],
+    "a": 0,
+    "e": "The incretin effect describes the amplified insulin release after oral glucose compared to IV glucose, with GIP and GLP-1 accounting for up to 70 percent of post-glucose insulin secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what proportion of post-glucose insulin secretion is mediated by incretins such as GIP and GLP-1?",
+    "o": [
+      "100 percent",
+      "Exactly 10 percent",
+      "Less than 5 percent",
+      "Up to 70 percent"
+    ],
+    "a": 3,
+    "e": "GIP and GLP-1 together account for up to 70 percent of the insulin secretory response following oral glucose."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which metabolic disorder are incretin pathways such as GIP and GLP-1 widely targeted by modern therapies?",
+    "o": [
+      "Type 2 diabetes mellitus",
+      "Achalasia",
+      "Zollinger-Ellison syndrome",
+      "Pernicious anemia"
+    ],
+    "a": 0,
+    "e": "Modern incretin-based medications target GIP and GLP-1 pathways to enhance glucose-dependent insulin secretion in type 2 diabetes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells secrete motilin, and what is the primary physiological stimulus for its release?",
+    "o": [
+      "Duodenal I cells after fat ingestion",
+      "Small intestinal endocrine (M) cells during fasting between meals",
+      "Pancreatic islet D cells during high gastric acidity",
+      "Gastric G cells after protein ingestion"
+    ],
+    "a": 1,
+    "e": "Motilin is released cyclically by small intestinal endocrine (M) cells during fasting between meals."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the main physiological action of motilin?",
+    "o": [
+      "Stimulates gallbladder contraction after a fatty meal",
+      "Initiates the Migrating Motor Complex (MMC) every 90 to 120 minutes during fasting",
+      "Inhibits gastric acid secretion in response to duodenal acid",
+      "Stimulates appetite in the hypothalamus before meals"
+    ],
+    "a": 1,
+    "e": "Motilin triggers the fasting MMC every 90 to 120 minutes to clear the GI tract, and its cycling is interrupted by eating."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a clinical limitation of using erythromycin as a motilin-receptor agonist prokinetic agent?",
+    "o": [
+      "It permanently destroys parietal cells",
+      "Its prokinetic effect may diminish with continued use",
+      "It causes severe gastrinoma formation",
+      "It blocks pancreatic insulin secretion"
+    ],
+    "a": 1,
+    "e": "Although erythromycin acts as a motilin-receptor agonist to stimulate motility, its prokinetic effectiveness can diminish (tachyphylaxis) with ongoing use."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells secrete somatostatin, and what is its overall regulatory role in the GI tract?",
+    "o": [
+      "ECL cells (stomach); promotes histamine release",
+      "G cells (antrum); acts as the main stimulator of acid secretion",
+      "D cells (stomach, intestine, pancreatic islets); acts as a broad inhibitory regulator",
+      "I cells (duodenum); stimulates pancreatic enzymes"
+    ],
+    "a": 2,
+    "e": "D cells secrete somatostatin, which inhibits gastrin, gastric acid, pancreatic and intestinal secretions, and other GI hormones."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does somatostatin mediate negative-feedback regulation of gastric acid secretion?",
+    "o": [
+      "High gastric acidity inhibits D cells so acid output rises further",
+      "Low gastric acidity stimulates D cells to release gastrin",
+      "Somatostatin activates parietal H2 receptors directly",
+      "Increased gastric acidity stimulates D cells to release somatostatin, which inhibits gastrin and acid secretion"
+    ],
+    "a": 3,
+    "e": "When gastric acid levels become high, D cells release somatostatin to suppress G-cell gastrin release and parietal acid output."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which drug is a synthetic somatostatin analogue used clinically in hormone-secreting neuroendocrine tumors and acute variceal bleeding?",
+    "o": [
+      "Octreotide",
+      "Omeprazole",
+      "Ondansetron",
+      "Famotidine"
+    ],
+    "a": 0,
+    "e": "Octreotide mimics somatostatin to suppress excessive hormone release from neuroendocrine tumors and reduce portal/splanchnic blood flow in acute variceal bleeding."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is ghrelin predominantly produced, and what is its primary nickname and role?",
+    "o": [
+      "Mainly colon; the 'housekeeping hormone' that drives MMC",
+      "Mainly gastric fundus; the 'hunger hormone' that stimulates appetite before meals",
+      "Mainly duodenum; the 'satiety hormone' that stops eating",
+      "Mainly pancreas; the 'incretin hormone' that releases insulin"
+    ],
+    "a": 1,
+    "e": "Ghrelin is secreted mainly by the gastric fundus, rises during fasting to stimulate appetite before meals, and falls after eating."
+  },
+  {
+    "t": "MCQ",
+    "q": "Through which hypothalamic signaling pathway does ghrelin stimulate appetite?",
+    "o": [
+      "Activates 5-HT3 receptors in the vomiting center",
+      "Blocks H2 receptors in the parietal cell membrane",
+      "Binds CCK2 receptors in the gastric antrum",
+      "Acts on GHSR in the ventromedial hypothalamus, activating AMPK to pAMPK"
+    ],
+    "a": 3,
+    "e": "Ghrelin binds to growth hormone secretagogue receptors (GHSR) in the ventromedial hypothalamus, stimulating AMPK phosphorylation (pAMPK) to drive hunger."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do plasma ghrelin levels normally fluctuate around a meal?",
+    "o": [
+      "Rise only in response to intravenous glucose",
+      "Fall during fasting and spike sharply after eating",
+      "Rise during fasting before meals and fall after eating",
+      "Remain completely constant regardless of food intake"
+    ],
+    "a": 2,
+    "e": "Ghrelin climbs during fasting to promote hunger and drops promptly following meal ingestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which gastric cells release histamine to stimulate acid secretion, and which receptor on parietal cells does histamine activate?",
+    "o": [
+      "D cells acting on muscarinic receptors",
+      "G cells acting on CCK1 receptors",
+      "Enterochromaffin (EC) cells acting on 5-HT3 receptors",
+      "Enterochromaffin-like (ECL) cells acting on parietal H2 receptors"
+    ],
+    "a": 3,
+    "e": "ECL cells release paracrine histamine, which binds H2 receptors on adjacent parietal cells to potently stimulate HCl secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which medication reduces gastric acid secretion specifically by blocking histamine H2 receptors on parietal cells?",
+    "o": [
+      "Omeprazole",
+      "Ondansetron",
+      "Octreotide",
+      "Famotidine"
+    ],
+    "a": 3,
+    "e": "Famotidine is an H2 receptor antagonist that blocks histamine-stimulated acid secretion on parietal cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the exact molecular target inhibited by omeprazole to suppress gastric acid secretion?",
+    "o": [
+      "The histamine H2 receptor",
+      "The serotonin 5-HT3 receptor",
+      "The gastrin CCK2 receptor",
+      "The parietal cell proton pump (H+/K+ ATPase)"
+    ],
+    "a": 3,
+    "e": "Omeprazole is a proton pump inhibitor (PPI) that directly inhibits the H+/K+ ATPase proton pump, the final common step of acid secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which intestinal cells produce serotonin (5-HT) as a local paracrine mediator?",
+    "o": [
+      "Hepatic Kupffer cells",
+      "Enterochromaffin (EC) cells",
+      "Pancreatic acinar cells",
+      "Enterochromaffin-like (ECL) cells"
+    ],
+    "a": 1,
+    "e": "Enterochromaffin (EC) cells in the GI mucosa release serotonin (5-HT), which regulates intestinal motility, secretion, and nausea/vomiting sensory pathways."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which antiemetic medication blocks 5-HT3 serotonin receptors to prevent or treat nausea and vomiting?",
+    "o": [
+      "Octreotide",
+      "Ondansetron",
+      "Erythromycin",
+      "Famotidine"
+    ],
+    "a": 1,
+    "e": "Ondansetron is a selective 5-HT3 receptor antagonist used clinically to prevent and treat nausea and vomiting."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which neuropeptide mediates vagal stimulation of G cells to release gastrin?",
+    "o": [
+      "Gastrin-releasing peptide (GRP)",
+      "Motilin",
+      "Secretin",
+      "Somatostatin"
+    ],
+    "a": 0,
+    "e": "Vagal efferent fibers stimulate gastric G cells via gastrin-releasing peptide (GRP)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI hormone stimulates biliary duct bicarbonate-rich secretion in addition to pancreatic duct bicarbonate secretion?",
+    "o": [
+      "GIP",
+      "Secretin",
+      "Ghrelin",
+      "Gastrin"
+    ],
+    "a": 1,
+    "e": "Secretin stimulates bicarbonate-rich fluid secretion from both the pancreatic ducts and the biliary ducts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair of hormones has opposing effects on appetite, with one promoting hunger and the other contributing to satiety?",
+    "o": [
+      "Motilin promotes satiety; somatostatin promotes hunger",
+      "Secretin promotes hunger; gastrin causes satiety",
+      "Ghrelin promotes hunger; CCK contributes to satiety",
+      "CCK promotes hunger; ghrelin contributes to satiety"
+    ],
+    "a": 2,
+    "e": "Ghrelin (from the gastric fundus) stimulates appetite before meals, whereas CCK (from duodenal/jejunal I cells) contributes to post-meal satiety."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which hormone relaxes the sphincter of Oddi while simultaneously contracting the gallbladder?",
+    "o": [
+      "Motilin",
+      "Cholecystokinin (CCK)",
+      "Gastrin",
+      "Somatostatin"
+    ],
+    "a": 1,
+    "e": "CCK coordinates bile delivery into the duodenum by contracting the gallbladder and relaxing the sphincter of Oddi."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does somatostatin affect pancreatic and intestinal secretions?",
+    "o": [
+      "It strongly stimulates pancreatic enzyme release",
+      "It increases biliary bicarbonate output",
+      "It stimulates ECL cell histamine secretion",
+      "It inhibits pancreatic and intestinal secretions"
+    ],
+    "a": 3,
+    "e": "Somatostatin is a broad GI inhibitory hormone that suppresses gastrin, gastric acid, pancreatic/intestinal secretions, and other GI hormones."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI hormone is properly paired with its source cell?",
+    "o": [
+      "Gastrin — D cells",
+      "Secretin — I cells",
+      "GIP — K cells",
+      "CCK — S cells"
+    ],
+    "a": 2,
+    "e": "GIP comes from K cells, whereas secretin comes from S cells, CCK from I cells, gastrin from G cells, and somatostatin from D cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which endocrine messenger travels through the bloodstream to act on distant target organs in the GI system?",
+    "o": [
+      "Serotonin acting locally on adjacent mucosal nerves",
+      "Secretin",
+      "Histamine",
+      "Acetylcholine"
+    ],
+    "a": 1,
+    "e": "True GI endocrine hormones (such as gastrin, secretin, and CCK) enter the bloodstream to reach distant target organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does Zollinger-Ellison syndrome frequently present with diarrhea in addition to multiple peptic ulcers?",
+    "o": [
+      "Complete absence of stomach acid allows bacterial overgrowth",
+      "Excessive motilin causes continuous MMC sweeps",
+      "Excessive somatostatin blocks water absorption",
+      "Marked gastric acid hypersecretion overwhelms the small intestine and impairs digestion/absorption"
+    ],
+    "a": 3,
+    "e": "Excessive gastrin from a gastrinoma drives extreme gastric acid secretion, producing recurrent/multiple peptic ulcers and acid-induced diarrhea."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT an action of cholecystokinin (CCK)?",
+    "o": [
+      "Stimulating gastric acid secretion",
+      "Stimulating pancreatic enzyme secretion",
+      "Contributing to satiety",
+      "Slowing gastric emptying"
+    ],
+    "a": 0,
+    "e": "CCK stimulates pancreatic enzymes, contracts the gallbladder, relaxes the sphincter of Oddi, slows gastric emptying, and promotes satiety; gastrin (not CCK) is the primary hormonal stimulator of gastric acid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best describes the effect of GIP on gastric acid and activity?",
+    "o": [
+      "Maximally stimulates gastric acid secretion via parietal H2 receptors",
+      "Triggers the fasting MMC every 90 minutes",
+      "Modestly reduces gastric acid and gastric activity while strongly enhancing glucose-dependent insulin release",
+      "Blocks all pancreatic insulin secretion after oral glucose"
+    ],
+    "a": 2,
+    "e": "GIP modestly inhibits gastric acid and motility, while its major physiological role is glucose-dependent stimulation of insulin secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair correctly matches a GI clinical drug to its mechanism of action?",
+    "o": [
+      "Octreotide — motilin agonist; Erythromycin — somatostatin analogue",
+      "Famotidine — 5-HT3 antagonist; Ondansetron — H2 receptor blocker",
+      "Famotidine — H2 receptor blocker; Omeprazole — H+/K+ ATPase inhibitor",
+      "Omeprazole — CCK2 agonist; Octreotide — proton pump inhibitor"
+    ],
+    "a": 2,
+    "e": "Famotidine blocks parietal H2 receptors, omeprazole inhibits the H+/K+ ATPase proton pump, ondansetron blocks 5-HT3 receptors, octreotide is a somatostatin analogue, and erythromycin is a motilin agonist."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which paracrine mediator plays a key role in both intestinal motility/secretion and nausea/vomiting sensory pathways?",
+    "o": [
+      "Serotonin (5-HT)",
+      "Secretin",
+      "Ghrelin",
+      "GIP"
+    ],
+    "a": 0,
+    "e": "Serotonin (5-HT) released by enterochromaffin cells regulates intestinal motility and secretion and activates sensory pathways involved in nausea and vomiting."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI hormone is secreted in response to oral glucose and is directly responsible for part of the incretin effect?",
+    "o": [
+      "GIP",
+      "Gastrin",
+      "Secretin",
+      "Motilin"
+    ],
+    "a": 0,
+    "e": "GIP (along with GLP-1) is an incretin hormone secreted in response to oral nutrients that amplifies glucose-dependent insulin secretion."
+  },
+  {
+    "t": "MCQ",
+    "q": "When luminal pH in the stomach drops sharply (high acidity), which hormone rises to shut down further gastrin and acid release?",
+    "o": [
+      "Motilin",
+      "Ghrelin",
+      "Somatostatin",
+      "Histamine"
+    ],
+    "a": 2,
+    "e": "High gastric acidity stimulates D cells to release somatostatin, completing a negative-feedback loop that inhibits gastrin and acid secretion."
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The parotid gland is the largest major salivary gland and produces a mainly serous, watery secretion rich in salivary amylase.",
+    "a": true,
+    "e": "True. Parotid glands are the largest salivary glands and secrete watery, amylase-rich serous saliva."
+  },
+  {
+    "t": "TF",
+    "q": "Stensen ducts drain the submandibular glands beside the lingual frenulum.",
+    "a": false,
+    "e": "False. Stensen ducts drain the parotid glands opposite the upper second molars; Wharton ducts drain the submandibular glands beside the lingual frenulum."
+  },
+  {
+    "t": "TF",
+    "q": "Parasympathetic innervation to the parotid gland travels via the glossopharyngeal nerve (CN IX) through the otic ganglion.",
+    "a": true,
+    "e": "True. CN IX via the otic ganglion provides parasympathetic control to the parotid gland."
+  },
+  {
+    "t": "TF",
+    "q": "The submandibular gland produces most of the resting salivary secretion.",
+    "a": true,
+    "e": "True. Submandibular glands contribute the majority of unstimulated resting saliva."
+  },
+  {
+    "t": "TF",
+    "q": "The submandibular gland is predominantly mucous, whereas the sublingual gland is predominantly serous.",
+    "a": false,
+    "e": "False. The submandibular gland is mixed (predominantly serous), whereas the sublingual gland is predominantly mucous."
+  },
+  {
+    "t": "TF",
+    "q": "Both the submandibular and sublingual glands receive parasympathetic innervation via the facial nerve (CN VII).",
+    "a": true,
+    "e": "True. CN VII (via the chorda tympani and submandibular ganglion) supplies both glands."
+  },
+  {
+    "t": "TF",
+    "q": "The sublingual gland drains through a single large Stensen duct opposite the upper second molar.",
+    "a": false,
+    "e": "False. The sublingual gland drains through multiple small ducts opening into the floor of the mouth."
+  },
+  {
+    "t": "TF",
+    "q": "Normal daily salivary secretion in adults is approximately 0.5 to 1.5 litres.",
+    "a": true,
+    "e": "True. Healthy adults produce roughly 0.5 to 1.5 litres of saliva daily."
+  },
+  {
+    "t": "TF",
+    "q": "Salivary amylase begins fat digestion, whereas lingual lipase begins starch digestion.",
+    "a": false,
+    "e": "False. Salivary amylase begins starch digestion, and lingual lipase begins fat digestion (with greater activity in the stomach)."
+  },
+  {
+    "t": "TF",
+    "q": "Lingual lipase exhibits greater fat-digesting activity once it reaches the stomach.",
+    "a": true,
+    "e": "True. Lingual lipase starts lipid breakdown in the mouth and works more actively in the stomach."
+  },
+  {
+    "t": "TF",
+    "q": "Bicarbonate and phosphate in saliva buffer acids and help support oral health.",
+    "a": true,
+    "e": "True. Salivary bicarbonate and phosphate neutralize acids to protect teeth and mucosa."
+  },
+  {
+    "t": "TF",
+    "q": "Lysozyme, IgA, and lactoferrin are protective antimicrobial and immune components of saliva.",
+    "a": true,
+    "e": "True. Together they defend the oral cavity against bacterial growth and infection."
+  },
+  {
+    "t": "TF",
+    "q": "Saliva aids taste by dissolving food substances so they can contact taste receptors.",
+    "a": true,
+    "e": "True. Tastants must be dissolved in saliva to stimulate taste buds."
+  },
+  {
+    "t": "TF",
+    "q": "Primary saliva produced by acinar cells in Step 1 is approximately isotonic to plasma.",
+    "a": true,
+    "e": "True. Acinar cells secrete isotonic primary saliva containing enzymes and mucins."
+  },
+  {
+    "t": "TF",
+    "q": "In Step 2 of salivary secretion, duct cells secrete Na+ and Cl- while reabsorbing K+ and HCO3-.",
+    "a": false,
+    "e": "False. Duct cells reabsorb Na+ and Cl- and secrete K+ and HCO3-."
+  },
+  {
+    "t": "TF",
+    "q": "Final saliva is hypotonic to plasma because salivary ducts are relatively impermeable to water while removing more solute than they add.",
+    "a": true,
+    "e": "True. Net solute removal without proportional water reabsorption produces hypotonic final saliva."
+  },
+  {
+    "t": "TF",
+    "q": "At high salivary flow rates, saliva becomes more hypotonic with lower Na+ and Cl- concentrations.",
+    "a": false,
+    "e": "False. At high flow rates, there is less time for duct modification, resulting in higher Na+ and Cl- and less hypotonic saliva."
+  },
+  {
+    "t": "TF",
+    "q": "Both parasympathetic and sympathetic stimulation increase salivary secretion, though with different fluid characteristics.",
+    "a": true,
+    "e": "True. Parasympathetic input yields copious watery saliva; sympathetic input yields smaller-volume, protein-rich, viscous saliva."
+  },
+  {
+    "t": "TF",
+    "q": "Sympathetic stimulation of salivary glands originates from the upper thoracic spinal cord and contributes to dry mouth during stress.",
+    "a": true,
+    "e": "True. Sympathetic output produces scant viscous saliva that contributes to dry mouth under stress."
+  },
+  {
+    "t": "TF",
+    "q": "Parasympathetic stimulation increases glandular blood flow and produces copious watery saliva via brainstem salivatory nuclei.",
+    "a": true,
+    "e": "True. Brainstem salivatory nuclei act via CN VII and CN IX to drive watery salivation and vasodilation."
+  },
+  {
+    "t": "TF",
+    "q": "Sour taste, chewing, smell or sight of food, and nausea all stimulate salivary secretion.",
+    "a": true,
+    "e": "True. These sensory, mechanical, and conditioned stimuli activate salivary reflexes."
+  },
+  {
+    "t": "TF",
+    "q": "Sleep, dehydration, fear or anxiety, and anticholinergic drugs strongly stimulate salivary secretion.",
+    "a": false,
+    "e": "False. All of these factors reduce salivary secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Xerostomia is the subjective sensation of dry mouth and increases the risk of dental caries and oral infections.",
+    "a": true,
+    "e": "True. Reduced saliva impairs lubrication, buffering, and antimicrobial protection, leading to caries, infections, and difficulty swallowing dry food or speaking."
+  },
+  {
+    "t": "TF",
+    "q": "The pharyngeal stage is the only primarily voluntary stage of swallowing.",
+    "a": false,
+    "e": "False. The oral stage is the only primarily voluntary stage; the pharyngeal and oesophageal stages are involuntary."
+  },
+  {
+    "t": "TF",
+    "q": "During the oral stage, the tongue pushes the bolus backward against the hard palate into the oropharynx to initiate the swallowing reflex.",
+    "a": true,
+    "e": "True. Contact of the bolus with oropharyngeal sensory receptors triggers the involuntary pharyngeal reflex."
+  },
+  {
+    "t": "TF",
+    "q": "During the pharyngeal stage of swallowing, the soft palate elevates to close off the nasopharynx.",
+    "a": true,
+    "e": "True. Soft palate elevation prevents nasal regurgitation of food and liquid."
+  },
+  {
+    "t": "TF",
+    "q": "During the pharyngeal stage, the larynx moves upward and forward, the vocal folds close, and the epiglottis directs the bolus away from the laryngeal inlet.",
+    "a": true,
+    "e": "True. These coordinated movements protect the lower airway from aspiration."
+  },
+  {
+    "t": "TF",
+    "q": "Swallowing apnoea refers to a brief involuntary pause in breathing during the pharyngeal stage of swallowing.",
+    "a": true,
+    "e": "True. Brief inhibition of respiration prevents inhaling food or fluid into the trachea."
+  },
+  {
+    "t": "TF",
+    "q": "During the pharyngeal stage of swallowing, the upper esophageal sphincter (UES) contracts tightly to block bolus entry.",
+    "a": false,
+    "e": "False. The UES relaxes during the pharyngeal stage to allow the bolus into the oesophagus, then closes in the oesophageal stage."
+  },
+  {
+    "t": "TF",
+    "q": "Secondary oesophageal peristalsis requires initiating a completely new voluntary swallow.",
+    "a": false,
+    "e": "False. Secondary peristalsis is triggered locally by retained food distending the oesophagus and clears it without another swallow."
+  },
+  {
+    "t": "TF",
+    "q": "Primary oesophageal peristalsis is initiated by the swallow itself.",
+    "a": true,
+    "e": "True. Primary peristalsis is the continuation of the swallowing reflex down the oesophagus."
+  },
+  {
+    "t": "TF",
+    "q": "During the oesophageal stage, the LES relaxes to allow the bolus into the stomach and then contracts again.",
+    "a": true,
+    "e": "True. Coordinated LES relaxation and subsequent re-contraction allow gastric entry while preventing reflux."
+  },
+  {
+    "t": "TF",
+    "q": "The swallowing centre is located in the medulla oblongata and lower pons.",
+    "a": true,
+    "e": "True. This brainstem center coordinates the involuntary sequence of swallowing."
+  },
+  {
+    "t": "TF",
+    "q": "Cranial nerve V (trigeminal) is responsible for tongue movements during swallowing.",
+    "a": false,
+    "e": "False. CN XII (hypoglossal) controls tongue movements, whereas CN V (trigeminal) controls mastication and oral sensation."
+  },
+  {
+    "t": "TF",
+    "q": "Cranial nerve VII (facial) controls lip closure and facial muscles during swallowing.",
+    "a": true,
+    "e": "True. Facial nerve motor fibers maintain lip seal during the oral phase."
+  },
+  {
+    "t": "TF",
+    "q": "Cranial nerve X (vagus) is particularly important for pharyngeal and oesophageal muscle control during swallowing.",
+    "a": true,
+    "e": "True. The vagus nerve coordinates pharyngeal and oesophageal motor activity."
+  },
+  {
+    "t": "TF",
+    "q": "Cranial nerve IX (glossopharyngeal) provides pharyngeal sensation and contributes to swallowing.",
+    "a": true,
+    "e": "True. CN IX conveys afferent sensory input from the pharynx and assists the swallowing reflex."
+  },
+  {
+    "t": "TF",
+    "q": "Oropharyngeal dysphagia is the sensation that food gets stuck in the chest after swallowing.",
+    "a": false,
+    "e": "False. That describes oesophageal dysphagia; oropharyngeal dysphagia is difficulty initiating a swallow or transferring food from mouth to pharynx."
+  },
+  {
+    "t": "TF",
+    "q": "Aspiration is the entry of food, liquid, or saliva into the airway and carries a high risk after stroke.",
+    "a": true,
+    "e": "True. Stroke can impair swallowing coordination, leading to coughing during meals, choking, or aspiration pneumonia."
+  },
+  {
+    "t": "TF",
+    "q": "Achalasia is characterized by failure of the LES to relax, loss of normal oesophageal peristalsis, and dysphagia for both solids and liquids.",
+    "a": true,
+    "e": "True. Impaired inhibitory myenteric neurons cause both aperistalsis and failure of LES relaxation."
+  },
+  {
+    "t": "TF",
+    "q": "Achalasia typically causes dysphagia for solid foods only, while liquids pass effortlessly.",
+    "a": false,
+    "e": "False. Because achalasia is a motility disorder with LES non-relaxation, it characteristically causes dysphagia for both solids and liquids."
+  },
+  {
+    "t": "TF",
+    "q": "The 'Bird's Beak Sign' on a contrast swallow study is a classic finding in achalasia.",
+    "a": true,
+    "e": "True. Smooth tapering of the distal oesophagus at the non-relaxing LES creates the 'Bird's Beak Sign.'"
+  },
+  {
+    "t": "TF",
+    "q": "Achalasia is caused by overactivity of inhibitory neurons in the oesophageal myenteric plexus.",
+    "a": false,
+    "e": "False. Achalasia is caused by impaired or lost inhibitory neurons in the oesophageal myenteric plexus."
+  },
+  {
+    "t": "TF",
+    "q": "GERD results from reduced LES competence and presents with heartburn, regurgitation, and a sour taste.",
+    "a": true,
+    "e": "True. An incompetent LES allows gastric acid to reflux into the oesophagus."
+  },
+  {
+    "t": "TF",
+    "q": "Sialolithiasis (salivary gland stones) most commonly affects the sublingual gland.",
+    "a": false,
+    "e": "False. Sialolithiasis most commonly affects the submandibular gland."
+  },
+  {
+    "t": "TF",
+    "q": "Sialolithiasis characteristically presents with pain during meals, gland swelling, and reduced salivary flow.",
+    "a": true,
+    "e": "True. Duct obstruction prevents meal-stimulated saliva from draining, causing painful swelling."
+  },
+  {
+    "t": "TF",
+    "q": "Salivary mucins are responsible for lubricating the oral cavity and food bolus.",
+    "a": true,
+    "e": "True. Mucins coat food and mucosa to facilitate chewing, speech, and swallowing."
+  },
+  {
+    "t": "TF",
+    "q": "Some antidepressants and antihistamines can reduce salivary flow and contribute to xerostomia.",
+    "a": true,
+    "e": "True. Along with anticholinergics, certain antidepressants and antihistamines suppress salivation."
+  },
+  {
+    "t": "TF",
+    "q": "Saliva helps maintain oral health by supporting enamel remineralization.",
+    "a": true,
+    "e": "True. Buffering and mineral content in saliva protect against demineralization and support enamel remineralization."
+  },
+  {
+    "t": "TF",
+    "q": "The swallowing centre is located exclusively in the cerebral cortex.",
+    "a": false,
+    "e": "False. The swallowing centre is located in the medulla oblongata and lower pons of the brainstem."
+  }
+]

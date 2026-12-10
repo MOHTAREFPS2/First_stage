@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is an antigenic determinant?",
+    "o": [
+      "A specific region of an antigen recognized by a lymphocyte",
+      "An enzyme found in saliva and tears that lyses bacteria",
+      "A cytokine produced by virus-infected cells",
+      "A plasma protein that forms a membrane attack complex"
+    ],
+    "a": 0,
+    "e": "Antigenic determinants are the specific regions of an antigen that are recognized by a lymphocyte."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an example of a beneficial immune response against self-antigens?",
+    "o": [
+      "Destruction of abnormal tumor cells",
+      "Autoimmune destruction of normal tissue",
+      "Allergic reaction to pollen",
+      "Hemolysis in a mismatched blood transfusion"
+    ],
+    "a": 0,
+    "e": "An adaptive immune response to self-antigens can be harmful (autoimmune disease) or beneficial (tumor destruction)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Into which two cell types do activated B-lymphocytes differentiate?",
+    "o": [
+      "Plasma cells and memory B-cells",
+      "Cytotoxic cells and suppressor cells",
+      "Helper cells and natural killer cells",
+      "Macrophages and mast cells"
+    ],
+    "a": 0,
+    "e": "Activated B-cells differentiate into plasma cells (which produce antibodies) and memory B-cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair of organs constitutes the primary lymphoid organs?",
+    "o": [
+      "Thymus and bone marrow",
+      "Tonsils and appendix",
+      "Spleen and lymph nodes",
+      "Peyer's patches and spleen"
+    ],
+    "a": 0,
+    "e": "Primary lymphoid organs consist of the thymus and bone marrow, whereas tonsils, lymph nodes, spleen, Peyer's patches, and appendix are secondary lymphoid organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified as a secondary lymphoid organ?",
+    "o": [
+      "Stratum corneum",
+      "Thymus",
+      "Peyer's patches",
+      "Red bone marrow"
+    ],
+    "a": 2,
+    "e": "Secondary lymphoid organs include the tonsils, lymph nodes, spleen, Peyer's patches, appendix, and lymphatic system."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which white blood cells are central to all immune responses?",
+    "o": [
+      "Leukocytes (WBCs)",
+      "Erythrocytes",
+      "Keratinocytes",
+      "Platelets"
+    ],
+    "a": 0,
+    "e": "Leukocytes (white blood cells) are central to all immune responses, supported by tissue macrophages and soluble cytokines."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which inappropriate immune response occurs when the immune system reacts to normally harmless substances?",
+    "o": [
+      "Transplant rejection",
+      "Autoimmune disease",
+      "Allergy",
+      "Opsonization"
+    ],
+    "a": 2,
+    "e": "Allergies are inappropriate immune responses directed against normally harmless substances, whereas autoimmune diseases attack the body's own tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best describes innate (nonspecific) immunity?",
+    "o": [
+      "It relies mainly on antibodies produced by plasma cells",
+      "It responds faster and stronger on second exposure to a specific antigen",
+      "It requires prior vaccination to become active",
+      "It recognizes and destroys certain foreign substances with the same response each time"
+    ],
+    "a": 3,
+    "e": "Innate immunity is nonspecific; the body recognizes and destroys certain foreign substances and responds to them in the same way each time."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are defensins in the innate immune system?",
+    "o": [
+      "Plasma proteins activated by antigen-antibody complexes",
+      "Antimicrobial chemicals produced by living cells of the epidermis",
+      "Lipids secreted by sebaceous glands",
+      "Y-shaped immunoglobulins secreted into breast milk"
+    ],
+    "a": 1,
+    "e": "Living cells of the epidermis produce antimicrobial chemicals called defensins as part of the innate skin barrier."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do fatty acids in sebum contribute to innate immunity?",
+    "o": [
+      "By activating cytotoxic CD8 T-cells",
+      "By triggering the classical complement pathway",
+      "By neutralizing bacterial toxins in the stomach",
+      "By helping limit the growth of bacteria on the skin"
+    ],
+    "a": 3,
+    "e": "Fatty acids in sebum help limit bacterial growth on the surface of the skin."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the ciliated epithelium of the upper respiratory tract protect against inhaled pathogens?",
+    "o": [
+      "By trapping dust and pathogens in mucus and sweeping the mucus to the pharynx to be swallowed",
+      "By releasing IgG directly into the nasal cavity",
+      "By secreting hydrochloric acid to dissolve dust",
+      "By forming a membrane attack complex around inhaled bacteria"
+    ],
+    "a": 0,
+    "e": "Dust and pathogens are trapped on mucus in the upper respiratory tract, and cilia sweep the mucus to the pharynx where it is swallowed and destroyed by gastric acid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the antibacterial enzyme lysozyme notably found as a surface barrier?",
+    "o": [
+      "Gastric juice and bile",
+      "Synovial fluid",
+      "Saliva and tears",
+      "Sebum and sweat only"
+    ],
+    "a": 2,
+    "e": "Lysozyme is found in saliva and tears, where it inhibits bacterial growth in the oral cavity and on the surface of the eye."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the inflammatory response, what causes the cardinal signs of redness and heat?",
+    "o": [
+      "Capillary dilation resulting in increased blood flow",
+      "Direct destruction of nerve endings",
+      "Constriction of arterioles to limit bleeding",
+      "Accumulation of tissue fluid in interstitial spaces"
+    ],
+    "a": 0,
+    "e": "Redness and heat during inflammation result from capillary dilation and increased blood flow (along with greater metabolic activity contributing to heat)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What causes swelling during an inflammatory response?",
+    "o": [
+      "Deposition of antibodies on the skin surface",
+      "Vasoconstriction of local capillaries",
+      "Passage of plasma from the bloodstream into the damaged tissue",
+      "Rapid proliferation of epidermal cells"
+    ],
+    "a": 2,
+    "e": "Swelling results from increased capillary permeability allowing plasma (tissue fluid) to pass from the bloodstream into the damaged tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which intracellular chemical is specifically mentioned as being used by phagocytic cells (macrophages, neutrophils, eosinophils) to destroy ingested pathogens?",
+    "o": [
+      "Hydrochloric acid (HCl)",
+      "Perforin",
+      "Hydrogen peroxide (H2O2)",
+      "Histamine"
+    ],
+    "a": 2,
+    "e": "Phagocytic cells such as macrophages, neutrophils, and eosinophils use intracellular enzymes and chemicals like hydrogen peroxide (H2O2) to destroy ingested pathogens."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what percentage of total lymphocytes are natural killer (NK) cells?",
+    "o": [
+      "About 1%",
+      "About 50%",
+      "About 10%",
+      "About 80%"
+    ],
+    "a": 2,
+    "e": "Natural killer (NK) cells make up a small portion (about 10%) of total lymphocytes and circulate in blood as well as red bone marrow, spleen, and lymph nodes."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do natural killer (NK) cells kill foreign cells and tumor cells upon direct contact?",
+    "o": [
+      "By rupturing their cell membranes using chemicals called perforins",
+      "By releasing histamine and leukotrienes",
+      "By engulfing them through phagocytosis",
+      "By secreting IgM antibodies"
+    ],
+    "a": 0,
+    "e": "NK cells make direct contact with foreign or tumor cells and kill them by rupturing their cell membranes with chemicals called perforins or inflicting other chemical damage."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two cells produce histamine and leukotrienes during inflammation?",
+    "o": [
+      "Helper T-cells and suppressor T-cells",
+      "Basophils and mast cells",
+      "Plasma cells and memory B-cells",
+      "Langerhans cells and NK cells"
+    ],
+    "a": 1,
+    "e": "Basophils and mast cells release histamine (causing vasodilation and increased capillary permeability) and leukotrienes (increasing permeability and attracting phagocytes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary role of interferon released by virus-infected cells?",
+    "o": [
+      "Directly lysing bacterial cell walls",
+      "Presenting antigens on MHC class II molecules",
+      "Preventing nearby uninfected cells from producing more virus",
+      "Stimulating mast cells to release histamine"
+    ],
+    "a": 2,
+    "e": "Interferon is released by virus-infected cells to interfere with viral multiplication and spread by preventing nearby cells from producing more virus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is interferon used therapeutically in the autoimmune disorder multiple sclerosis (MS)?",
+    "o": [
+      "Because it destroys viral DNA in neurons",
+      "Because it stimulates cells that depress the immune response",
+      "Because it blocks complement C3 cleavage",
+      "Because it directly replaces myelin sheaths"
+    ],
+    "a": 1,
+    "e": "Interferon is used to treat viral infections like hepatitis, boost immunity in certain malignancies, and treat multiple sclerosis because it stimulates cells that depress the immune response."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many plasma proteins make up the complement system?",
+    "o": [
+      "Only 3 proteins (C1, C2, C3)",
+      "About 5 proteins",
+      "More than 20 plasma proteins",
+      "Exactly 100 plasma proteins"
+    ],
+    "a": 2,
+    "e": "The complement system is a group of more than 20 plasma proteins that circulate in the blood until activated."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the classical pathway of complement activation triggered?",
+    "o": [
+      "By perforins released from NK cells",
+      "By complement proteins binding directly to microbial polysaccharides",
+      "By complement proteins binding to an antigen-antibody complex",
+      "By histamine released from mast cells"
+    ],
+    "a": 2,
+    "e": "The classical pathway is triggered by antibodies when complement proteins (C1, C2, C4) bind to an antigen-antibody complex, whereas the alternate pathway is triggered by binding to microbial polysaccharides."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the complement cascade diagram, which complement fragment stimulates mast cells and basophils to secrete inflammatory chemicals?",
+    "o": [
+      "Factor D",
+      "C3b",
+      "C5b",
+      "C3a"
+    ],
+    "a": 3,
+    "e": "Complement protein C3 splits into C3a and C3b: C3a stimulates mast cells and basophils to promote inflammation, while C3b promotes opsonization and activates C5b-C9."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which complement proteins assemble to form the membrane attack complex (MAC) that creates holes in microbial plasma membranes?",
+    "o": [
+      "Factors B, D, and P",
+      "C1, C2, and C4",
+      "C3a and C5a",
+      "C5b to C9"
+    ],
+    "a": 3,
+    "e": "Complement proteins C5b to C9 bind to the enemy plasma membrane, forming the membrane attack complex (MAC) that creates a hole and causes cytolysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is opsonization?",
+    "o": [
+      "Coating or labeling of a microbial membrane or antigen to enhance phagocytosis",
+      "Release of histamine from basophils to dilate capillaries",
+      "Suppression of excessive T-cell responses",
+      "Creation of pores in a bacterial wall by perforin"
+    ],
+    "a": 0,
+    "e": "Opsonization is the binding of antibodies or complement proteins (such as C3b) to a foreign antigen or microbe to label it and promote phagocytosis by macrophages and neutrophils."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cytokine group listed in the lecture controls lymphocyte differentiation and growth?",
+    "o": [
+      "Perforins",
+      "Defensins",
+      "Colony-stimulating factors",
+      "Interleukins"
+    ],
+    "a": 3,
+    "e": "Interleukins control lymphocyte differentiation and growth, while colony-stimulating factors stimulate bone marrow to produce lymphocytes and tumor necrosis factor stops tumor growth and causes fever."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a hapten, and which example is given in the lecture?",
+    "o": [
+      "A self-antigen produced by tumor cells; example: interferon",
+      "A small molecule that combines with larger blood proteins to stimulate adaptive immunity; example: penicillin",
+      "A complement factor in the alternate pathway; example: Factor P",
+      "A large bacterial toxin that triggers innate immunity; example: lysozyme"
+    ],
+    "a": 1,
+    "e": "Haptens are small molecules capable of combining with larger molecules like blood proteins to stimulate an adaptive immune response; penicillin is the classic example given."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do T-lymphocytes and B-lymphocytes originate and mature?",
+    "o": [
+      "Both originate in the spleen; T-cells mature in lymph nodes and B-cells in the thymus",
+      "Both originate from stem cells in the bone marrow; T-cells mature in the thymus while B-cells mature in the bone marrow",
+      "T-cells originate in the thymus; B-cells originate in Peyer's patches",
+      "Both originate and mature exclusively in the thymus"
+    ],
+    "a": 1,
+    "e": "Lymphocytes originate as stem cells in the bone marrow; some migrate to the thymus to develop into T-cells, while others remain in the bone marrow to develop into B-cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Against which targets are B-lymphocytes most effective compared with T-lymphocytes?",
+    "o": [
+      "B-cells act exclusively in innate immunity; T-cells act exclusively in humoral immunity",
+      "B-cells are most effective against bacteria and their toxins (plus a few viruses); T-cells recognize and destroy virus-infected cells and cancer cells",
+      "B-cells destroy transplanted organs; T-cells produce antibodies against toxins",
+      "B-cells destroy only cancer cells; T-cells destroy only extracellular bacteria"
+    ],
+    "a": 1,
+    "e": "B-cells (humoral immunity) are most effective against bacteria, their toxins, and a few viruses, whereas T-cells (cell-mediated immunity) recognize and destroy virus-infected cells, fungi, cancer cells, and foreign grafts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which surface marker identifies helper T-cells versus cytotoxic (killer) T-cells?",
+    "o": [
+      "Helper T-cells are MHC I; cytotoxic T-cells are MHC II",
+      "Helper T-cells are CD8; cytotoxic T-cells are CD4",
+      "Both helper and cytotoxic T-cells express only IgA",
+      "Helper T-cells are CD4; cytotoxic T-cells are CD8"
+    ],
+    "a": 3,
+    "e": "Helper T-cells are called CD4 T-cells, whereas cytotoxic (killer) T-cells are called CD8 T-cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do cytotoxic (killer) T-cells eliminate infected body cells?",
+    "o": [
+      "By secreting histamine to increase blood flow",
+      "By activating the alternate complement pathway via polysaccharides",
+      "By producing Y-shaped immunoglobulins that clump bacteria",
+      "By disrupting cell membranes, releasing toxins to promote apoptosis, and secreting cytokines that attract macrophages"
+    ],
+    "a": 3,
+    "e": "Cytotoxic T-cells destroy infected or foreign cells by disrupting membranes, releasing toxins that promote apoptosis (programmed cell death), and secreting cytokines to attract and activate macrophages."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of suppressor T-cells (also called regulatory T-cells)?",
+    "o": [
+      "Limit responses of other immune cells and prevent excessive immune responses detrimental to the body",
+      "Initiate the classical complement cascade",
+      "Present endogenous antigens on Class I MHC molecules",
+      "Secrete large quantities of IgG during secondary exposure"
+    ],
+    "a": 0,
+    "e": "Suppressor (regulatory) T-cells limit the responses of other immune cells to prevent excessive, harmful immune reactions."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are antibodies also called, and what is their characteristic molecular shape?",
+    "o": [
+      "Beta globulins shaped like the letter T",
+      "Immunoglobulins (Ig) or gamma globulins shaped like the letter Y",
+      "Alpha globulins shaped like a closed ring",
+      "Cytokines shaped like a helix"
+    ],
+    "a": 1,
+    "e": "Antibodies are called immunoglobulins (Ig) or gamma globulins and have a characteristic Y-shaped protein structure maintained by disulfide bonds."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the difference between complete and partial complement fixation by an antigen-antibody complex?",
+    "o": [
+      "Complete fixation occurs with cellular antigens causing cell lysis (as in transfusion hemolysis); partial fixation occurs with non-cellular antigens like viruses to produce a chemotactic factor",
+      "Complete fixation occurs in the thymus; partial fixation occurs in the bone marrow",
+      "Complete fixation produces antibodies; partial fixation produces T-cells",
+      "Complete fixation occurs only with viruses; partial fixation occurs only with red blood cells"
+    ],
+    "a": 0,
+    "e": "Complete complement fixation forms holes in cellular antigens causing lysis (e.g., hemolysis in transfusion reactions), whereas partial fixation on non-cellular antigens like viruses acts as a chemotactic factor."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does a person typically develop clinical measles on first exposure to the measles virus but remain protected on second exposure?",
+    "o": [
+      "First exposure triggers only innate immunity without any antibody production",
+      "Measles virus is neutralized solely by maternal IgA on second exposure",
+      "Second exposure is blocked completely by gastric hydrochloric acid",
+      "Primary antibody production is too slow and small to prevent disease, whereas memory cells on second exposure rapidly produce large amounts of antibodies"
+    ],
+    "a": 3,
+    "e": "On first exposure, antibody production is slow and small; recovery leaves specific memory cells that initiate a rapid, strong secondary antibody response upon re-exposure, preventing disease."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does agglutination by antibodies refer to?",
+    "o": [
+      "Changing the shape of a bacterial toxin to inactivate it",
+      "Clumping bacterial cells together so they are more easily phagocytized by macrophages",
+      "Activating T-cells to undergo apoptosis",
+      "Preventing a virus from entering a host cell"
+    ],
+    "a": 1,
+    "e": "Agglutination means clumping—antibodies bind to and link bacterial cells together, making them easier for macrophages to phagocytize."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do antibodies neutralize viruses?",
+    "o": [
+      "By converting the virus into a hapten",
+      "By digesting viral nucleic acids directly in the bloodstream",
+      "By attaching to the virus so it cannot enter a living host cell to reproduce, leading to its phagocytosis",
+      "By stimulating viral replication until the virus exhausts itself"
+    ],
+    "a": 2,
+    "e": "A virus must enter a living cell to reproduce; antibodies attached to the virus prevent attachment and cell entry, neutralizing it until it is phagocytized."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which immunoglobulin class crosses the placenta from mother to fetus to provide natural passive immunity?",
+    "o": [
+      "IgG",
+      "IgE",
+      "IgM",
+      "IgA"
+    ],
+    "a": 0,
+    "e": "IgG travels across the placenta from mother to fetus, providing natural passive immunity during the first months of life."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which immunoglobulin is received by nursing infants from breast milk to protect the digestive tract?",
+    "o": [
+      "IgE",
+      "IgA",
+      "IgD",
+      "IgG"
+    ],
+    "a": 1,
+    "e": "Breast milk (and colostrum) supplies nursing infants with IgA, which protects their digestive tract."
+  },
+  {
+    "t": "MCQ",
+    "q": "How long does passive immunity typically last?",
+    "o": [
+      "Only a few weeks",
+      "For the entire lifetime",
+      "10 to 20 years",
+      "Only a few hours"
+    ],
+    "a": 0,
+    "e": "Because passive immunity involves direct transfer of pre-formed antibodies without stimulating memory cell formation, it typically lasts only a few weeks."
+  },
+  {
+    "t": "MCQ",
+    "q": "Giving immune serum globulin (gamma globulin) to protect travelers against hepatitis is an example of which type of immunity?",
+    "o": [
+      "Naturally acquired active immunity",
+      "Artificially acquired passive immunity",
+      "Artificially acquired active immunity",
+      "Naturally acquired passive immunity"
+    ],
+    "a": 1,
+    "e": "Injection of antibody-containing immune serum (gamma globulin) confers artificially acquired passive immunity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Vaccination with killed or attenuated microorganisms confers which type of immunity?",
+    "o": [
+      "Innate nonspecific immunity",
+      "Naturally acquired passive immunity",
+      "Artificially acquired passive immunity",
+      "Artificially acquired active immunity"
+    ],
+    "a": 3,
+    "e": "Vaccines stimulate the body to produce its own antibodies and memory cells without causing full-blown disease, producing artificially acquired active immunity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does an attenuated vaccine contain?",
+    "o": [
+      "Pure bacterial toxins mixed with histamine",
+      "Pre-formed gamma globulin antibodies from an immune donor",
+      "Complement proteins C5b through C9",
+      "A live virus that has been weakened by growing it for many cycles in animals or cell cultures"
+    ],
+    "a": 3,
+    "e": "Attenuated vaccines are made from a live virus that has been weakened by growing it for many cycles in animals or cell cultures so it induces immunity without full disease."
+  },
+  {
+    "t": "MCQ",
+    "q": "Class I MHC proteins present endogenous antigenic peptides to which type of T-cell?",
+    "o": [
+      "Memory B-cells",
+      "Natural killer cells",
+      "CD4 helper T-cells",
+      "CD8 cytotoxic T-cells"
+    ],
+    "a": 3,
+    "e": "Class I MHC proteins display endogenous (intracellular) antigen peptides to CD8 cytotoxic T-cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the Class I MHC antigen-presentation pathway, how do degraded endogenous antigen peptides enter the endoplasmic reticulum (ER)?",
+    "o": [
+      "By binding to the invariant chain",
+      "Via the TAP transporter",
+      "By diffusion through perforin pores",
+      "Through phagolysosome fusion"
+    ],
+    "a": 1,
+    "e": "Endogenous antigens are degraded by proteases in the cytoplasm and enter the ER via TAP, where they are loaded onto Class I MHC molecules."
+  },
+  {
+    "t": "MCQ",
+    "q": "Class II MHC proteins present phagocytosed exogenous antigens to which type of T-cell?",
+    "o": [
+      "Mast cells",
+      "Plasma cells",
+      "CD4 helper T-cells",
+      "CD8 cytotoxic T-cells"
+    ],
+    "a": 2,
+    "e": "Class II MHC proteins on antigen-presenting cells (APCs) present degraded exogenous antigens to CD4 helper T-cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the Class II MHC pathway, what is the role of the invariant chain attached to Class II MHC in the endoplasmic reticulum?",
+    "o": [
+      "It triggers apoptosis of the antigen-presenting cell",
+      "It transports peptides into the ER",
+      "It prevents Class II MHC from binding to peptides in the ER before reaching the phagolysosome",
+      "It degrades the phagocytosed bacterium directly"
+    ],
+    "a": 2,
+    "e": "The invariant chain prevents Class II MHC from binding endogenous peptides in the ER; it is later removed in the phagolysosome so exogenous antigenic peptides can be loaded."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement correctly refutes the misconception that all bacteria are pathogens?",
+    "o": [
+      "Only viruses can cause human disease",
+      "Most bacteria are harmless and beneficial, aiding digestion, vitamin production, and occupying niches that block pathogenic bacteria",
+      "Bacteria cannot survive in the human gastrointestinal tract",
+      "Antibiotics selectively kill only pathogenic bacteria without affecting GI flora"
+    ],
+    "a": 1,
+    "e": "Most bacteria are harmless and essential—they help digest food, produce vitamins, and occupy niches so pathogens cannot overgrow; wiping out GI flora with antibiotics can cause diarrhea."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why must the influenza (flu) vaccine formulation change each year?",
+    "o": [
+      "Because memory B-cells cannot recognize respiratory viruses",
+      "Because flu vaccines provide passive immunity lasting only 2 weeks",
+      "Because the flu shot contains only complement proteins",
+      "Because the flu virus mutates rapidly, reducing the effectiveness of prior vaccines over time"
+    ],
+    "a": 3,
+    "e": "The flu virus mutates rapidly, so the vaccine becomes less effective over time and its formulation is updated annually for predicted prominent strains."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to the lecture's diagram of antibodies, which immunoglobulin class is shown as a large pentamer (five Y-shaped units joined together)?",
+    "o": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgE"
+    ],
+    "a": 1,
+    "e": "In Figure 14-8 of the lecture, IgG, IgD, and IgE are monomers, IgA is shown as a dimer, and IgM is shown as a pentamer."
+  }
+]

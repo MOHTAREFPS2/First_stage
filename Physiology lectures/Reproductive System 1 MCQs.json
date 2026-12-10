@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following is one of the three primary functions of the reproductive system listed in the lecture?",
+    "o": [
+      "Filtration of plasma to produce urine",
+      "Secretion of erythropoietin for red blood cell maturation",
+      "Synthesis of sex hormones required for sexual development and fertility",
+      "Production of bile salts for lipid digestion"
+    ],
+    "a": 2,
+    "e": "The three core functions of the reproductive system are producing gametes, synthesizing sex hormones, and (in females) supporting pregnancy, fetal development, and childbirth."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many chromosomes are present in a normal human haploid (n) cell versus a diploid (2n) cell?",
+    "o": [
+      "Haploid has 23 chromosomes; diploid has 46 chromosomes",
+      "Haploid has 12 chromosomes; diploid has 24 chromosomes",
+      "Haploid has 46 chromosomes; diploid has 23 chromosomes",
+      "Haploid has 22 chromosomes; diploid has 44 chromosomes"
+    ],
+    "a": 0,
+    "e": "A haploid (n) human cell contains one set of 23 chromosomes (gametes), whereas a diploid (2n) cell contains two sets totaling 46 chromosomes (somatic cells and zygote)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the exact developmental stage of the female gamete released at ovulation?",
+    "o": [
+      "A fully mature ovum that has completed meiosis II",
+      "A secondary oocyte arrested in metaphase II",
+      "A diploid oogonium",
+      "A primary oocyte arrested in prophase I"
+    ],
+    "a": 1,
+    "e": "The cell released at ovulation is actually a secondary oocyte arrested in metaphase II; it completes meiosis II only after fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where in the human body does meiosis exclusively occur?",
+    "o": [
+      "Only in the gonads (testes and ovaries)",
+      "In the epithelium of the fallopian tubes",
+      "In all somatic tissues undergoing repair",
+      "In red bone marrow stem cells"
+    ],
+    "a": 0,
+    "e": "Meiosis is a specialized type of cell division occurring only in the gonads (testes and ovaries) to produce haploid gametes."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does meiosis generate genetic diversity?",
+    "o": [
+      "Through cytoplasmic bridge breakdown",
+      "Through crossing-over and independent assortment",
+      "Through binary fission and budding",
+      "Through identical mitotic replication"
+    ],
+    "a": 1,
+    "e": "Meiosis involves two consecutive divisions (Meiosis I and II) and generates genetic diversity through crossing-over and independent assortment."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the outcome of mitosis in a human somatic cell?",
+    "o": [
+      "Two haploid cells with 23 chromosomes each",
+      "One functional cell and three polar bodies",
+      "Two identical diploid daughter cells with 46 chromosomes each",
+      "Four genetically distinct haploid cells with 23 chromosomes each"
+    ],
+    "a": 2,
+    "e": "Mitosis maintains the diploid (2n = 46) chromosome number, produces two identical daughter cells, and does not create genetic variation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the four stages of mitosis in correct sequential order?",
+    "o": [
+      "Metaphase, prophase, telophase, anaphase",
+      "Prophase, anaphase, metaphase, telophase",
+      "Anaphase, prophase, metaphase, telophase",
+      "Prophase, metaphase, anaphase, telophase"
+    ],
+    "a": 3,
+    "e": "The four stages of mitosis are prophase, metaphase, anaphase, and telophase."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which adult human cell types are noted in the lecture as generally unable to divide by mitosis, resulting in permanent loss of function if damaged?",
+    "o": [
+      "Epidermal and intestinal epithelial cells",
+      "Hepatocytes and fibroblasts",
+      "Nerve and muscle cells",
+      "Spermatogonia and granulosa cells"
+    ],
+    "a": 2,
+    "e": "Most adult nerve and muscle cells seem unable to divide by mitosis, leading to permanent loss of function when destroyed."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what age range do biological males typically begin producing sperm at puberty?",
+    "o": [
+      "5 to 8 years old",
+      "Before birth in fetal life",
+      "10 to 16 years old",
+      "20 to 25 years old"
+    ],
+    "a": 2,
+    "e": "Males begin spermatogenesis at puberty, usually between 10 and 16 years of age, under the influence of FSH and LH."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many sperm do biological males continually produce per day?",
+    "o": [
+      "About 2 million per day",
+      "About 200 million per day",
+      "About 40,000 per day",
+      "About 7 million per day"
+    ],
+    "a": 1,
+    "e": "Biological males produce approximately 200 million sperm per day to maximize the likelihood of fertilization."
+  },
+  {
+    "t": "MCQ",
+    "q": "Within which specific structures of the testes does sperm production (spermatogenesis) occur?",
+    "o": [
+      "Seminiferous tubules",
+      "Epididymis",
+      "Rete testis",
+      "Efferent ductules"
+    ],
+    "a": 0,
+    "e": "Spermatogenesis occurs specifically within the seminiferous tubules of the testes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structures form the blood-testis barrier?",
+    "o": [
+      "Gap junctions between Leydig cells",
+      "Desmosomes between primary spermatocytes",
+      "Tight junctions between adjacent Sertoli cells",
+      "Basement membrane of the epididymis"
+    ],
+    "a": 2,
+    "e": "The blood-testis barrier is formed by tight junctions between adjacent Sertoli cells, isolating the seminiferous tubules from systemic circulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is the blood-testis barrier essential for protecting developing sperm?",
+    "o": [
+      "It prevents the male's immune system from recognizing genetically different sperm as foreign",
+      "It supplies maternal IgG to spermatids",
+      "It prevents testosterone from entering the testes",
+      "It removes cholesterol from the sperm head"
+    ],
+    "a": 0,
+    "e": "Because haploid sperm are genetically different from somatic cells and express different surface antigens, the blood-testis barrier prevents immune recognition and attack."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of spermatogonia replenishes the stem-cell pool so that males remain fertile throughout adult life?",
+    "o": [
+      "Spermatids",
+      "Type A (A1) spermatogonia",
+      "Type B spermatogonia",
+      "Secondary spermatocytes"
+    ],
+    "a": 1,
+    "e": "Type A (A1) spermatogonia replenish and maintain the stem-cell population, while type B spermatogonia differentiate into primary spermatocytes."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells are formed when type B spermatogonia replicate by mitosis and remain linked by cytoplasmic bridges?",
+    "o": [
+      "Secondary spermatocytes",
+      "Primary spermatocytes",
+      "Spermatids",
+      "Mature spermatozoa"
+    ],
+    "a": 1,
+    "e": "Type B spermatogonia divide by mitosis to form diploid primary spermatocytes linked by cytoplasmic bridges."
+  },
+  {
+    "t": "MCQ",
+    "q": "What cells are produced directly at the end of Meiosis I and Meiosis II during spermatogenesis?",
+    "o": [
+      "Meiosis I produces one secondary spermatocyte and one polar body; Meiosis II produces two spermatozoa",
+      "Meiosis I produces two type A spermatogonia; Meiosis II produces four type B spermatogonia",
+      "Meiosis I produces four spermatids (n); Meiosis II produces two primary spermatocytes (2n)",
+      "Meiosis I produces two secondary spermatocytes (n); Meiosis II produces four spermatids (n)"
+    ],
+    "a": 3,
+    "e": "In spermatogenesis, Meiosis I converts a primary spermatocyte (2n) into two haploid secondary spermatocytes (n), and Meiosis II produces four haploid spermatids (n)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is spermiogenesis?",
+    "o": [
+      "The mitotic division of type A spermatogonia",
+      "The remodeling and differentiation of haploid spermatids into mature spermatozoa within seminiferous tubules",
+      "The removal of cholesterol from the sperm head in the female reproductive tract",
+      "The release of spermatozoa from Sertoli cells into the lumen of seminiferous tubules"
+    ],
+    "a": 1,
+    "e": "Spermiogenesis is the process by which spermatids undergo remodeling and differentiation into spermatozoa within the seminiferous tubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is spermiation?",
+    "o": [
+      "Release of spermatozoa from Sertoli cells into the lumen of seminiferous tubules",
+      "Meiotic division of primary spermatocytes",
+      "Storage of sperm in the epididymis",
+      "Penetration of the zona pellucida by sperm"
+    ],
+    "a": 0,
+    "e": "Spermiation is the release of spermatozoa from Sertoli cells into the lumen of the seminiferous tubules."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do sperm undergo functional maturation, acquire progressive motility, and get stored?",
+    "o": [
+      "Epididymis",
+      "Rete testis",
+      "Fallopian tube ampulla",
+      "Seminiferous tubules"
+    ],
+    "a": 0,
+    "e": "In the epididymis, sperm undergo functional maturation, acquire progressive motility, and are stored."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does excess fluid absorption primarily occur to concentrate sperm after leaving the seminiferous tubules?",
+    "o": [
+      "Exclusively inside the rete testis",
+      "Within the granulosa cell layer",
+      "Inside the uterine cavity",
+      "Mainly in the efferent ductules and epididymis"
+    ],
+    "a": 3,
+    "e": "The lecture clarifies that the rete testis transports sperm toward the efferent ductules and does not primarily concentrate sperm; fluid absorption occurs mainly in the efferent ductules and epididymis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many days does the complete process of spermatogenesis take, and how often do new groups of spermatogonia arise?",
+    "o": [
+      "Takes approximately 70 days; new groups arise every 16 days (spermatogenic cycle)",
+      "Takes 14 days; new groups arise every 3 days",
+      "Takes 28 days; new groups arise every 7 days",
+      "Takes 9 months; new groups arise every 30 days"
+    ],
+    "a": 0,
+    "e": "Spermatogenesis takes approximately 70 days, with new groups of spermatogonia arising every 16 days (the spermatogenic cycle) so sperm production remains continuous."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is capacitation, and where does it occur?",
+    "o": [
+      "Remodeling of spermatids in the seminiferous tubules",
+      "Formation of the blood-testis barrier in the testes",
+      "Acquisition of progressive motility in the epididymis",
+      "Removal of cholesterol and glycoproteins from the sperm head within the female reproductive tract (uterus and fallopian tubes)"
+    ],
+    "a": 3,
+    "e": "Capacitation occurs in the female reproductive tract (particularly uterus and fallopian tubes) and removes cholesterol and glycoproteins from the sperm head so it can undergo the acrosome reaction and bind the zona pellucida."
+  },
+  {
+    "t": "MCQ",
+    "q": "When does oogenesis begin in females, and at what meiotic stage do primary oocytes become arrested until puberty?",
+    "o": [
+      "Begins during fetal life before birth; arrested in prophase I",
+      "Begins at puberty; arrested in metaphase II",
+      "Begins at birth; arrested in anaphase I",
+      "Begins at fertilization; arrested in telophase II"
+    ],
+    "a": 0,
+    "e": "Unlike spermatogenesis, oogenesis begins during fetal life before birth, and primary oocytes enter meiosis I and arrest in prophase I until puberty."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do primordial germ cells originate in the embryo before migrating to colonize the cortex of the primordial gonad?",
+    "o": [
+      "The placenta",
+      "The yolk sac of the embryo",
+      "The pituitary gland",
+      "The fallopian tube fimbriae"
+    ],
+    "a": 1,
+    "e": "Primordial germ cells originate in the yolk sac of the embryo and migrate to colonize the cortex of the primordial gonad."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many germ cells are present at peak mitotic replication by mid-gestation (~20 weeks) in the female fetus?",
+    "o": [
+      "About 40,000",
+      "About 2 million",
+      "Approximately 7 million",
+      "About 200 million"
+    ],
+    "a": 2,
+    "e": "Mitotic replication peaks at approximately 7 million germ cells by mid-gestation (~20 weeks), then declines via cell death to roughly 2 million at birth and ~40,000 at puberty."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many eggs remain at puberty following childhood atresia (cell death)?",
+    "o": [
+      "About 15 to 20",
+      "About 40,000",
+      "About 2 million",
+      "About 7 million"
+    ],
+    "a": 1,
+    "e": "Further atresia during childhood leaves approximately 40,000 eggs at puberty, of which 15 to 20 begin maturing each month."
+  },
+  {
+    "t": "MCQ",
+    "q": "What distinguishes a primordial follicle from a primary follicle?",
+    "o": [
+      "A primordial follicle has a corpus luteum; a primary follicle has a zona pellucida only",
+      "A primordial follicle contains a secondary oocyte; a primary follicle contains a mature ovum",
+      "A primordial follicle has a fluid-filled antrum; a primary follicle lacks an antrum",
+      "A primordial follicle has a single layer of flattened follicular cells; a primary follicle has cuboidal follicular cells"
+    ],
+    "a": 3,
+    "e": "A primary oocyte surrounded by a single layer of flattened follicular cells is a primordial follicle; when those cells become cuboidal, it is called a primary follicle."
+  },
+  {
+    "t": "MCQ",
+    "q": "For each primary oocyte that completes meiosis, how many functional egg cells and how many polar bodies are produced?",
+    "o": [
+      "2 functional egg cells and 2 polar bodies",
+      "1 functional egg cell and 3 polar bodies",
+      "3 functional egg cells and 1 polar body",
+      "4 functional egg cells and 0 polar bodies"
+    ],
+    "a": 1,
+    "e": "Meiosis of each primary oocyte yields only 1 functional egg cell; the other 3 cells are non-functional polar bodies that deteriorate."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells are the primary target of FSH during ovarian follicle development?",
+    "o": [
+      "Theca externa cells",
+      "Sertoli cells only",
+      "Granulosa cells",
+      "Fimbrial epithelial cells"
+    ],
+    "a": 2,
+    "e": "FSH stimulates growth and development of ovarian follicles by acting mainly on granulosa cells, stimulating them to convert androgens into estrogen."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the three stages that primary oocytes undergo during follicular maturation?",
+    "o": [
+      "Primordial, zygotic, and menopausal",
+      "Prophase, metaphase, and anaphase",
+      "Spermiogenesis, spermiation, and capacitation",
+      "Pre-antral, antral, and preovulatory"
+    ],
+    "a": 3,
+    "e": "Primary oocytes undergo three follicular stages: pre-antral, antral, and preovulatory."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the pre-antral stage, which cells secrete glycoproteins to form the zona pellucida around the primary oocyte?",
+    "o": [
+      "Theca interna cells",
+      "Granulosa cells",
+      "Sertoli cells",
+      "Polar bodies"
+    ],
+    "a": 1,
+    "e": "In the pre-antral stage, follicular cells proliferate into stratified cuboidal granulosa cells that secrete glycoproteins forming the zona pellucida."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the pre-antral stage, how do theca interna cells and granulosa cells cooperate to produce estrogens?",
+    "o": [
+      "Both cell layers synthesize estrogen directly from FSH without androgens",
+      "Theca interna cells secrete FSH to stimulate the pituitary",
+      "Granulosa cells respond to LH to make androgens, and theca cells convert them to estrogen",
+      "Theca interna cells respond to LH to produce androgens, which granulosa cells convert into estrogens under FSH stimulation"
+    ],
+    "a": 3,
+    "e": "Theca interna cells respond to LH and produce androgens, which are converted into estrogens by granulosa cells under FSH stimulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What defines the antral stage of follicular development, and what are the follicles called at this stage?",
+    "o": [
+      "Rupture of the ovarian wall; called polar bodies",
+      "Formation of a central fluid-filled space called the antrum between granulosa cells; called secondary follicles",
+      "Loss of the zona pellucida; called primordial follicles",
+      "Completion of meiosis II; called corpora lutea"
+    ],
+    "a": 1,
+    "e": "In the antral stage, fluid-filled spaces between granulosa cells coalesce into a central antrum, and the follicles are called secondary follicles."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is one follicle selected as the dominant follicle from a monthly cohort of developing follicles?",
+    "o": [
+      "Because it is located closest to the uterus",
+      "Because it lacks a theca interna layer",
+      "Because it has already completed meiosis II",
+      "Primarily because of its greater sensitivity to FSH"
+    ],
+    "a": 3,
+    "e": "The dominant follicle is selected from a cohort of developing secondary follicles primarily due to its greater sensitivity to FSH."
+  },
+  {
+    "t": "MCQ",
+    "q": "What hormonal event triggers the primary oocyte to complete meiosis I during the pre-ovulatory stage?",
+    "o": [
+      "Inhibition of FSH by polar bodies",
+      "Secretion of progesterone by the placenta",
+      "The LH surge",
+      "A sharp drop in estrogen"
+    ],
+    "a": 2,
+    "e": "Following the LH surge, the primary oocyte completes meiosis I, producing one large secondary oocyte and one small first polar body."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the mature follicle called just prior to ovulation?",
+    "o": [
+      "Graafian follicle",
+      "Antral body",
+      "Primary follicle",
+      "Primordial follicle"
+    ],
+    "a": 0,
+    "e": "When the follicle has grown in size and reached maturity for ovulation, it is called a Graafian follicle."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme's activity is increased by the LH surge to weaken the follicular wall and allow ovulation?",
+    "o": [
+      "Salivary amylase",
+      "Alkaline phosphatase",
+      "Glucocerebrosidase",
+      "Collagenase"
+    ],
+    "a": 3,
+    "e": "The LH surge increases collagenase activity, which disrupts collagen and weakens the follicular wall; combined with ovarian wall contractions, this releases the oocyte."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two layers surround the secondary oocyte when it is released at ovulation and captured by the fimbriae of the fallopian tube?",
+    "o": [
+      "Endometrium and myometrium",
+      "Rete testis and tunica albuginea",
+      "Theca externa and stratum basalis",
+      "Zona pellucida and corona radiata"
+    ],
+    "a": 3,
+    "e": "The ovulated secondary oocyte is surrounded by its zona pellucida and corona radiata and is swept into the fallopian tube by the fimbriae."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which specific region of the fallopian tube does fertilization usually occur?",
+    "o": [
+      "Posterior uterine wall",
+      "Ampulla",
+      "Cervical canal",
+      "Fimbriae"
+    ],
+    "a": 1,
+    "e": "Fertilization usually occurs in the ampulla of the fallopian tube."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the ovulated secondary oocyte if fertilization does not occur?",
+    "o": [
+      "It returns to the ovary to become a primordial follicle",
+      "It degenerates about 24 hours after ovulation while remaining arrested in meiosis II",
+      "It completes meiosis II anyway and implants in the uterus",
+      "It survives for 16 days in the fallopian tube"
+    ],
+    "a": 1,
+    "e": "If fertilization does not occur, the secondary oocyte remains arrested in meiosis II and degenerates approximately 24 hours after ovulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What directly results when sperm penetrates the secondary oocyte during fertilization?",
+    "o": [
+      "The oocyte undergoes mitosis to form four spermatids",
+      "The secondary oocyte arrests in prophase I",
+      "The zona pellucida thickens before meiosis I begins",
+      "The secondary oocyte completes meiosis II, producing one mature ovum and a second polar body, followed by union of pronuclei"
+    ],
+    "a": 3,
+    "e": "Sperm penetration triggers completion of meiosis II, producing one mature ovum and a second polar body; male and female pronuclei then unite to restore the diploid chromosome number."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the fertilized egg transported from the fallopian tube to the uterus for implantation?",
+    "o": [
+      "By collagenase digestion of the uterine wall",
+      "By arterial blood flow in the uterine artery",
+      "By peristaltic movements of the fallopian tube",
+      "By flagellar swimming of the ovum"
+    ],
+    "a": 2,
+    "e": "Peristaltic movements of the fallopian tube move the fertilized egg to the uterus, where it can implant into the posterior uterine wall."
+  },
+  {
+    "t": "MCQ",
+    "q": "During what approximate age span is female egg production cyclical?",
+    "o": [
+      "Only during fetal life",
+      "From birth until age 14",
+      "From age 20 until age 80",
+      "From puberty (10 to 14 years) until menopause, spanning 30 to 40 years"
+    ],
+    "a": 3,
+    "e": "Production of ova begins at puberty (10 to 14 years of age) and continues cyclically for 30 to 40 years until menopause, when ovaries atrophy and stop responding to pituitary hormones."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the other developing follicles in the ovary once the first mature follicle ruptures at ovulation?",
+    "o": [
+      "Rupturing of the first mature follicle stops the growth of the others",
+      "They all ovulate simultaneously 24 hours later",
+      "They transform into primary spermatocytes",
+      "They fuse to form a single Graafian follicle"
+    ],
+    "a": 0,
+    "e": "Although several follicles (15 to 20) begin to develop each cycle, rupturing (ovulation) of the first follicle to mature stops the growth of the others."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following cells is diploid (2n) in the spermatogenesis sequence?",
+    "o": [
+      "Primary spermatocyte",
+      "Mature spermatozoon",
+      "Spermatid",
+      "Secondary spermatocyte"
+    ],
+    "a": 0,
+    "e": "Spermatogonia and primary spermatocytes are diploid (2n); secondary spermatocytes, spermatids, and spermatozoa are haploid (n)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What enables sperm to undergo the acrosome reaction and fertilize the oocyte?",
+    "o": [
+      "Formation of cytoplasmic bridges in the seminiferous tubules",
+      "Mitotic division of type A spermatogonia",
+      "Biochemical and membrane changes during capacitation, including cholesterol removal",
+      "Exposure to FSH inside the rete testis"
+    ],
+    "a": 2,
+    "e": "Capacitation involves biochemical and membrane changes—including cholesterol removal from the sperm membrane—that enable the sperm to undergo the acrosome reaction and fertilize the oocyte."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the ploidy (chromosome number) of a human zygote?",
+    "o": [
+      "Diploid (46 chromosomes)",
+      "Haploid (23 chromosomes)",
+      "Triploid (69 chromosomes)",
+      "Tetraploid (92 chromosomes)"
+    ],
+    "a": 0,
+    "e": "A zygote is diploid (2n = 46 chromosomes), receiving one set of 23 chromosomes from each parent."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the ovaries at menopause?",
+    "o": [
+      "They switch from oogenesis to mitosis of secondary oocytes",
+      "They increase their response to FSH and LH",
+      "They atrophy and no longer respond to pituitary hormones",
+      "They begin producing 7 million new oogonia"
+    ],
+    "a": 2,
+    "e": "At menopause, the ovaries atrophy and no longer respond to pituitary hormones, ending cyclical ovum production."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the role of the cytoplasmic bridges linking type B spermatogonia and their daughter primary spermatocytes before spermiation?",
+    "o": [
+      "They keep the dividing germ cells connected until the bridges break down at spermiation",
+      "They transport sperm into the uterus",
+      "They form the blood-testis barrier",
+      "They secrete testosterone into the blood"
+    ],
+    "a": 0,
+    "e": "Type B spermatogonia divide by mitosis to form diploid primary spermatocytes linked by cytoplasmic bridges, which later break down during spermiation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where in the uterus does the lecture note that the fertilized egg can implant after arriving from the fallopian tube?",
+    "o": [
+      "The cervical canal",
+      "The fimbriae",
+      "The posterior uterine wall",
+      "The vaginal vault"
+    ],
+    "a": 2,
+    "e": "Peristaltic movements of the fallopian tube carry the fertilized egg to the uterus, where it can implant into the posterior uterine wall."
+  }
+]

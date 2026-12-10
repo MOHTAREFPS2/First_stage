@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "A pathogen is a disease-causing agent such as a virus or bacterial microorganism.",
+    "a": true,
+    "e": "True. A pathogen is defined as a disease-causing agent like a virus or bacterium."
+  },
+  {
+    "t": "TF",
+    "q": "Self-antigens can never stimulate an adaptive immune response.",
+    "a": false,
+    "e": "False. Self-antigens can stimulate adaptive immunity, which may be harmful (autoimmune disease) or beneficial (tumor destruction)."
+  },
+  {
+    "t": "TF",
+    "q": "Normal immune functions include removal of worn-out cells such as old red blood cells and tissue debris.",
+    "a": true,
+    "e": "True. Normal immune activities include defending against pathogens, removing worn-out cells and debris, destroying mutant cells, and rejecting foreign grafts."
+  },
+  {
+    "t": "TF",
+    "q": "The spleen and lymph nodes are classified as primary lymphoid organs.",
+    "a": false,
+    "e": "False. The thymus and bone marrow are primary lymphoid organs; the spleen, lymph nodes, tonsils, Peyer's patches, and appendix are secondary lymphoid organs."
+  },
+  {
+    "t": "TF",
+    "q": "Innate immunity uses physical and chemical barriers as the body's first line of defense.",
+    "a": true,
+    "e": "True. Innate immunity relies first on physical and chemical barriers such as skin, mucous membranes, stomach acid, and lysozyme."
+  },
+  {
+    "t": "TF",
+    "q": "The innate immune response becomes progressively faster and stronger each time it encounters the same pathogen.",
+    "a": false,
+    "e": "False. Innate immunity responds the same way each time; faster and stronger secondary responses are a hallmark of adaptive immunity."
+  },
+  {
+    "t": "TF",
+    "q": "The four classic signs of inflammation are redness, heat, swelling, and pain.",
+    "a": true,
+    "e": "True. Inflammation produces redness, heat, swelling, and pain due to vasodilation, increased capillary permeability, metabolic activity, and tissue damage."
+  },
+  {
+    "t": "TF",
+    "q": "Hydrochloric acid in gastric juice destroys most pathogens that enter the stomach with mucus, food, or drink.",
+    "a": true,
+    "e": "True. Gastric HCl is a major chemical barrier of innate immunity that destroys swallowed pathogens."
+  },
+  {
+    "t": "TF",
+    "q": "Natural killer (NK) cells make up roughly 70% of all circulating lymphocytes.",
+    "a": false,
+    "e": "False. NK cells represent a small portion (about 10%) of total lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "NK cells kill foreign and tumor cells by making direct contact and rupturing their membranes with perforins.",
+    "a": true,
+    "e": "True. NK cells contact target cells directly and rupture their membranes using perforins or other chemical damage."
+  },
+  {
+    "t": "TF",
+    "q": "Histamine causes vasoconstriction and decreases capillary permeability during inflammation.",
+    "a": false,
+    "e": "False. Histamine causes vasodilation and makes capillaries more permeable."
+  },
+  {
+    "t": "TF",
+    "q": "Leukotrienes released by basophils and mast cells increase capillary permeability and attract phagocytic cells to the injured area.",
+    "a": true,
+    "e": "True. Leukotrienes both increase capillary permeability and attract phagocytes to the site of inflammation."
+  },
+  {
+    "t": "TF",
+    "q": "Interferon is produced by healthy bacteria in the gut to stimulate viral replication.",
+    "a": false,
+    "e": "False. Interferon is released by virus-infected cells to interfere with viral multiplication and spread in nearby cells."
+  },
+  {
+    "t": "TF",
+    "q": "Interferon produced by genetic engineering can be used to treat viral infections such as hepatitis.",
+    "a": true,
+    "e": "True. Genetically engineered interferon is used to treat viral infections like hepatitis, certain malignancies, and multiple sclerosis."
+  },
+  {
+    "t": "TF",
+    "q": "The alternate pathway of complement activation is triggered when complement proteins bind to microbial polysaccharides.",
+    "a": true,
+    "e": "True. The alternate pathway is initiated when complement factors B, D, and P bind to polysaccharides on microbial cell walls."
+  },
+  {
+    "t": "TF",
+    "q": "Complement protein C3b coats bacterial surfaces to promote phagocytosis (opsonization).",
+    "a": true,
+    "e": "True. C3b binds to bacterial surfaces and interacts with neutrophils and macrophages to enhance phagocytosis."
+  },
+  {
+    "t": "TF",
+    "q": "Tumor necrosis factor (TNF) stops tumor growth and causes the fever that accompanies bacterial infection.",
+    "a": true,
+    "e": "True. According to the cytokines table, TNF stops tumor growth, releases growth factors, causes fever in bacterial infection, and stimulates lymphocyte differentiation."
+  },
+  {
+    "t": "TF",
+    "q": "Colony-stimulating factors inhibit the bone marrow from producing lymphocytes.",
+    "a": false,
+    "e": "False. Colony-stimulating factors stimulate the bone marrow to produce lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "Humoral immunity is mediated by antibodies produced by B-lymphocytes.",
+    "a": true,
+    "e": "True. Adaptive immunity consists of humoral immunity (antibodies from B-lymphocytes) and cell-mediated immunity (activated T-lymphocytes)."
+  },
+  {
+    "t": "TF",
+    "q": "Penicillin is an example of a hapten that can combine with blood proteins to stimulate an adaptive immune response.",
+    "a": true,
+    "e": "True. Haptens are small molecules like penicillin that combine with larger blood proteins to become immunogenic."
+  },
+  {
+    "t": "TF",
+    "q": "B-lymphocytes migrate to the thymus to complete their maturation.",
+    "a": false,
+    "e": "False. T-lymphocytes migrate to the thymus to mature, whereas B-lymphocytes remain in the bone marrow to develop."
+  },
+  {
+    "t": "TF",
+    "q": "Cell-mediated (T-cell) immunity results in the direct production of antibodies by cytotoxic T-cells.",
+    "a": false,
+    "e": "False. Cell-mediated immunity does not result in antibody production; it is effective against intracellular pathogens, malignant cells, and foreign grafts."
+  },
+  {
+    "t": "TF",
+    "q": "CD4 helper T-cells and CD8 cytotoxic T-cells also produce feedback chemicals to limit the immune response once the foreign antigen is destroyed.",
+    "a": true,
+    "e": "True. Both CD4 and CD8 T-cells release feedback chemicals to limit the immune response after clearing the foreign antigen."
+  },
+  {
+    "t": "TF",
+    "q": "Cytotoxic T-cells help eliminate infected body cells by releasing toxins into them and promoting apoptosis.",
+    "a": true,
+    "e": "True. Killer (cytotoxic) T-cells release toxins into infected cells and promote programmed cell death (apoptosis)."
+  },
+  {
+    "t": "TF",
+    "q": "Antibodies directly digest and destroy foreign antigens on their own without assistance from phagocytes or complement.",
+    "a": false,
+    "e": "False. Antibodies do not themselves destroy foreign antigens; they attach to them to label them for phagocytosis, neutralization, agglutination, or complement fixation."
+  },
+  {
+    "t": "TF",
+    "q": "Each antibody produced by a plasma cell is specific for only one antigen.",
+    "a": true,
+    "e": "True. Each antibody produced is specific for a single antigen."
+  },
+  {
+    "t": "TF",
+    "q": "Complete complement fixation on cellular antigens is the cause of hemolysis in an incompatible blood transfusion reaction.",
+    "a": true,
+    "e": "True. Complete complement fixation forms holes in cellular antigens causing lysis, including hemolysis in transfusion reactions."
+  },
+  {
+    "t": "TF",
+    "q": "Partial complement fixation occurs when the foreign antigen is a non-cellular agent such as a virus, creating a chemotactic factor.",
+    "a": true,
+    "e": "True. With non-cellular antigens like viruses, partial complement fixation occurs and acts as a chemotactic factor attracting macrophages."
+  },
+  {
+    "t": "TF",
+    "q": "Chemotaxis is a process that repels macrophages away from sites of infection.",
+    "a": false,
+    "e": "False. Chemotaxis attracts macrophages and other phagocytes to engulf and destroy foreign antigens."
+  },
+  {
+    "t": "TF",
+    "q": "During a first exposure to a foreign antigen, antibodies are produced very rapidly and in massive amounts.",
+    "a": false,
+    "e": "False. On first exposure, antibodies are produced slowly and in small amounts; rapid, large-scale production occurs on second exposure via memory cells."
+  },
+  {
+    "t": "TF",
+    "q": "Bacterial toxins can be neutralized when antibodies bind to them and change their shape.",
+    "a": true,
+    "e": "True. Antibodies alter the shape of bacterial toxins, preventing harmful effects and promoting phagocytosis by macrophages."
+  },
+  {
+    "t": "TF",
+    "q": "Allergies are caused exclusively by cytotoxic T-cells and never involve antibody activity.",
+    "a": false,
+    "e": "False. The lecture explicitly states that allergies are also the result of antibody activity."
+  },
+  {
+    "t": "TF",
+    "q": "Suppressor T-cells are also known as regulatory T-cells.",
+    "a": true,
+    "e": "True. Suppressor T-cells (regulatory T-cells) limit the responses of other immune cells to prevent excessive immune damage."
+  },
+  {
+    "t": "TF",
+    "q": "Newborn infants have strong, fully mature adaptive immune responses at birth and do not need maternal antibodies.",
+    "a": false,
+    "e": "False. Infants are born with relatively weak immune responses and rely on natural passive immunity from maternal IgG and IgA."
+  },
+  {
+    "t": "TF",
+    "q": "IgA crosses the placenta from mother to fetus, whereas IgG is transferred only in breast milk.",
+    "a": false,
+    "e": "False. IgG crosses the placenta to protect the fetus, whereas IgA is received from breast milk to protect the infant's digestive tract."
+  },
+  {
+    "t": "TF",
+    "q": "Treatment for rabies or snake venom using pre-formed antibodies is an example of passive immunity.",
+    "a": true,
+    "e": "True. Direct transfer of pre-formed antibodies for rabies or snake venom provides immediate passive immunity."
+  },
+  {
+    "t": "TF",
+    "q": "Active immunity results from exposure to an antigen through natural infection or vaccination.",
+    "a": true,
+    "e": "True. Active immunity involves the body producing its own antibodies in response to antigen exposure (infection or vaccination)."
+  },
+  {
+    "t": "TF",
+    "q": "All vaccines are made strictly from dead microbes and never use weakened live viruses.",
+    "a": false,
+    "e": "False. Some vaccines use killed microbes, some use slightly altered microbes unable to multiply, and some use weakened (attenuated) live viruses."
+  },
+  {
+    "t": "TF",
+    "q": "MHC molecules present antigens to T-cells so the immune system can identify infected and abnormal cells.",
+    "a": true,
+    "e": "True. Major Histocompatibility Complex (MHC) molecules display antigenic peptides to T-cells."
+  },
+  {
+    "t": "TF",
+    "q": "Class I MHC molecules present exogenous phagocytosed bacteria to CD4 helper T-cells.",
+    "a": false,
+    "e": "False. Class I MHC molecules present endogenous intracellular antigens to CD8 T-cells; Class II MHC molecules present exogenous phagocytosed antigens to CD4 T-cells."
+  },
+  {
+    "t": "TF",
+    "q": "In the Class II MHC pathway, a lysosome merges with a phagosome to form a phagolysosome where the antigen is degraded and loaded onto Class II MHC.",
+    "a": true,
+    "e": "True. In antigen-presenting cells, the bacterium is degraded in the phagolysosome, the invariant chain is removed, and the peptide is loaded onto Class II MHC."
+  },
+  {
+    "t": "TF",
+    "q": "Langerhans cells are defensive immune cells located in the skin.",
+    "a": true,
+    "e": "True. Langerhans cells of the skin act as defensive cells that capture antigens and help activate lymphocytes."
+  },
+  {
+    "t": "TF",
+    "q": "Subcutaneous tissue contains many white blood cells as part of innate defense.",
+    "a": true,
+    "e": "True. The subcutaneous tissue contains abundant white blood cells to defend against microbes breaching the epidermis."
+  },
+  {
+    "t": "TF",
+    "q": "Use of antibiotics can wipe out normal gastrointestinal flora and allow pathogenic bacteria to cause diarrhea.",
+    "a": true,
+    "e": "True. Helpful GI bacteria occupy niches that prevent pathogens from colonizing; wiping them out with antibiotics can lead to diarrhea and GI upset."
+  },
+  {
+    "t": "TF",
+    "q": "Once a disease becomes rare due to vaccination, people should immediately stop vaccinating against it.",
+    "a": false,
+    "e": "False. Most of those diseases still exist in the human population, so stopping vaccination puts people at risk of getting and spreading the disease."
+  },
+  {
+    "t": "TF",
+    "q": "Every vaccine provides lifelong permanent immunity after a single dose.",
+    "a": false,
+    "e": "False. Many diseases require multiple doses or updated vaccinations (such as the annual flu shot due to viral mutation)."
+  },
+  {
+    "t": "TF",
+    "q": "Disulfide bonds help maintain the Y-shaped structure of an IgG antibody molecule.",
+    "a": true,
+    "e": "True. Multiple disulfide bonds hold the polypeptide chains together to maintain the shape of the antibody molecule."
+  },
+  {
+    "t": "TF",
+    "q": "Sensitized helper T-cells present foreign antigen to B-cells, providing a strong stimulus for B-cell activation.",
+    "a": true,
+    "e": "True. Helper T-cells play a key role in activating antigen-specific B-cells to proliferate into plasma cells and memory B-cells."
+  },
+  {
+    "t": "TF",
+    "q": "The stratum corneum of the epidermis is an internal adaptive immune defense.",
+    "a": false,
+    "e": "False. The stratum corneum of the epidermis is an external physical barrier belonging to innate immunity."
+  },
+  {
+    "t": "TF",
+    "q": "Antibodies can activate NK cells when the antibodies adhere to the surface of a foreign cell.",
+    "a": true,
+    "e": "True. According to the Ag-Ab interactions table, NK cells respond to antibodies adhering to a cell surface and attack the target cell."
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "GI chemical messengers are divided into three classes: endocrine, paracrine, and neurocrine.",
+    "a": true,
+    "e": "True. Endocrine messengers travel via blood, paracrine messengers diffuse locally, and neurocrine messengers are released from nerve endings."
+  },
+  {
+    "t": "TF",
+    "q": "Histamine is a classic blood-borne endocrine hormone rather than a local paracrine mediator.",
+    "a": false,
+    "e": "False. Histamine is a local paracrine mediator released by ECL cells to act on nearby parietal cells, not a true endocrine hormone."
+  },
+  {
+    "t": "TF",
+    "q": "Acetylcholine (ACh) and vasoactive intestinal peptide (VIP) are examples of neurocrine messengers.",
+    "a": true,
+    "e": "True. Both ACh and VIP are released from nerve endings to regulate GI target cells."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrin is secreted primarily by G cells located in the gastric antrum.",
+    "a": true,
+    "e": "True. Antral G cells are the principal source of gastrin."
+  },
+  {
+    "t": "TF",
+    "q": "Peptides, amino acids, gastric distension, and vagal stimulation via GRP all stimulate gastrin secretion.",
+    "a": true,
+    "e": "True. These luminal, mechanical, and neural stimuli promote gastrin release."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrin stimulates gastric acid secretion solely by binding to H2 receptors on parietal cells.",
+    "a": false,
+    "e": "False. Gastrin binds CCK2 receptors directly on parietal cells and also stimulates ECL cells to release histamine, which then binds parietal H2 receptors."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrin promotes gastric mucosal growth and maintenance in addition to supporting gastric motility.",
+    "a": true,
+    "e": "True. Gastrin has both trophic effects on gastric mucosa and stimulatory effects on gastric motility."
+  },
+  {
+    "t": "TF",
+    "q": "Zollinger-Ellison syndrome is caused by a gastrinoma that leads to excessive acid secretion, recurrent or multiple peptic ulcers, and diarrhea.",
+    "a": true,
+    "e": "True. Unregulated gastrin secretion from a gastrinoma drives severe hyperacidity, ulcers, and diarrhea."
+  },
+  {
+    "t": "TF",
+    "q": "Secretin is secreted by S cells in the duodenum and proximal small intestine.",
+    "a": true,
+    "e": "True. S cells in the proximal small intestine produce secretin."
+  },
+  {
+    "t": "TF",
+    "q": "The primary stimulus for secretin release is dietary fat in the ileum.",
+    "a": false,
+    "e": "False. The main stimulus for secretin release is acidic chyme entering the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "Secretin is the major hormone stimulating pancreatic bicarbonate secretion and also stimulates biliary duct bicarbonate-rich secretion.",
+    "a": true,
+    "e": "True. Secretin promotes bicarbonate secretion from both pancreatic and biliary ducts."
+  },
+  {
+    "t": "TF",
+    "q": "Secretin increases gastric acid secretion and accelerates gastric emptying.",
+    "a": false,
+    "e": "False. Secretin reduces gastric acid secretion and slows gastric emptying."
+  },
+  {
+    "t": "TF",
+    "q": "Neutralizing duodenal acid is critical because pancreatic enzymes work best in a near-neutral to slightly alkaline pH.",
+    "a": true,
+    "e": "True. Pancreatic enzymes are inactivated by strong acid and require near-neutral to slightly alkaline conditions."
+  },
+  {
+    "t": "TF",
+    "q": "Cholecystokinin (CCK) is secreted by I cells in the duodenum and jejunum.",
+    "a": true,
+    "e": "True. Duodenal and jejunal I cells produce CCK."
+  },
+  {
+    "t": "TF",
+    "q": "Fatty acids, monoglycerides, peptides, and amino acids stimulate CCK release.",
+    "a": true,
+    "e": "True. Digestion products of fats and proteins are the primary triggers for CCK secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Cholecystokinin (CCK) directly synthesizes bile inside the gallbladder.",
+    "a": false,
+    "e": "False. The liver produces bile; CCK stimulates gallbladder contraction and sphincter of Oddi relaxation to deliver stored bile."
+  },
+  {
+    "t": "TF",
+    "q": "CCK stimulates pancreatic enzyme secretion, contracts the gallbladder, relaxes the sphincter of Oddi, slows gastric emptying, and contributes to satiety.",
+    "a": true,
+    "e": "True. These coordinated actions optimize digestion of fat and protein."
+  },
+  {
+    "t": "TF",
+    "q": "GIP is secreted by K cells in the duodenum and jejunum.",
+    "a": true,
+    "e": "True. Intestinal K cells produce glucose-dependent insulinotropic peptide (GIP)."
+  },
+  {
+    "t": "TF",
+    "q": "GIP stands for glucose-dependent insulinotropic peptide and was formerly known as gastric inhibitory peptide.",
+    "a": true,
+    "e": "True. Its modern name reflects its major role in glucose-dependent insulin stimulation."
+  },
+  {
+    "t": "TF",
+    "q": "According to the incretin effect, intravenous glucose produces a much larger insulin response than an equivalent dose of oral glucose.",
+    "a": false,
+    "e": "False. Oral glucose produces a greater insulin response than equivalent IV glucose because oral nutrients trigger incretins (GIP and GLP-1)."
+  },
+  {
+    "t": "TF",
+    "q": "Incretin hormones such as GIP and GLP-1 account for up to 70 percent of post-glucose insulin secretion.",
+    "a": true,
+    "e": "True. GIP and GLP-1 drive the majority of the postprandial insulin surge after oral glucose."
+  },
+  {
+    "t": "TF",
+    "q": "Incretin pathways involving GIP and GLP-1 are therapeutic targets in modern type 2 diabetes treatment.",
+    "a": true,
+    "e": "True. Incretin-based therapies are widely used in managing type 2 diabetes."
+  },
+  {
+    "t": "TF",
+    "q": "Motilin is secreted by small intestinal endocrine (M) cells during fasting.",
+    "a": true,
+    "e": "True. M cells release motilin cyclically between meals during the fasting state."
+  },
+  {
+    "t": "TF",
+    "q": "Motilin initiates the Migrating Motor Complex (MMC) every 90 to 120 minutes, and eating interrupts this cycle.",
+    "a": true,
+    "e": "True. Meal ingestion stops motilin-driven MMC cycles and switches the gut to the fed pattern."
+  },
+  {
+    "t": "TF",
+    "q": "Erythromycin is a motilin-receptor antagonist that stops gastric contractions.",
+    "a": false,
+    "e": "False. Erythromycin is a motilin-receptor agonist used as a prokinetic, though its effect may diminish with continued use."
+  },
+  {
+    "t": "TF",
+    "q": "Somatostatin is secreted by D cells in the stomach, intestine, and pancreatic islets.",
+    "a": true,
+    "e": "True. D cells distributed across the stomach, intestine, and pancreatic islets produce somatostatin."
+  },
+  {
+    "t": "TF",
+    "q": "Somatostatin stimulates gastrin release and increases pancreatic enzyme secretion.",
+    "a": false,
+    "e": "False. Somatostatin is a broad inhibitory regulator that suppresses gastrin, gastric acid, pancreatic/intestinal secretions, and other GI hormones."
+  },
+  {
+    "t": "TF",
+    "q": "Increased gastric acidity triggers D cells to release somatostatin as a negative-feedback mechanism to inhibit gastrin and acid secretion.",
+    "a": true,
+    "e": "True. Acid-induced somatostatin release prevents excessive gastric acidification."
+  },
+  {
+    "t": "TF",
+    "q": "Octreotide is a somatostatin analogue used clinically in hormone-secreting neuroendocrine tumors and acute variceal bleeding.",
+    "a": true,
+    "e": "True. Octreotide replicates the inhibitory actions of somatostatin in these clinical settings."
+  },
+  {
+    "t": "TF",
+    "q": "Ghrelin is produced mainly in the gastric fundus and is known as the 'hunger hormone.'",
+    "a": true,
+    "e": "True. Fundic ghrelin stimulates appetite and promotes hunger before meals."
+  },
+  {
+    "t": "TF",
+    "q": "Ghrelin levels fall during fasting and rise sharply immediately after eating a meal.",
+    "a": false,
+    "e": "False. Ghrelin rises during fasting before meals and falls after eating."
+  },
+  {
+    "t": "TF",
+    "q": "Ghrelin acts on GHSR receptors in the ventromedial hypothalamus, activating AMPK to pAMPK.",
+    "a": true,
+    "e": "True. Hypothalamic GHSR activation and AMPK phosphorylation mediate ghrelin's appetite-stimulating effects."
+  },
+  {
+    "t": "TF",
+    "q": "Histamine released by ECL cells binds H2 receptors on parietal cells to stimulate HCl secretion.",
+    "a": true,
+    "e": "True. Paracrine histamine via parietal H2 receptors is a potent driver of gastric acid output."
+  },
+  {
+    "t": "TF",
+    "q": "Famotidine inhibits gastric acid secretion by blocking the parietal H+/K+ ATPase proton pump.",
+    "a": false,
+    "e": "False. Famotidine blocks histamine H2 receptors; omeprazole inhibits the H+/K+ ATPase proton pump."
+  },
+  {
+    "t": "TF",
+    "q": "Omeprazole inhibits the parietal cell proton pump (H+/K+ ATPase).",
+    "a": true,
+    "e": "True. Omeprazole directly blocks the H+/K+ ATPase to potently reduce acid secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Serotonin (5-HT) in the GI tract is produced by enterochromaffin (EC) cells.",
+    "a": true,
+    "e": "True. Enterochromaffin cells release 5-HT to modulate intestinal motility, secretion, and nausea/vomiting pathways."
+  },
+  {
+    "t": "TF",
+    "q": "Ondansetron blocks 5-HT3 receptors to prevent and treat nausea and vomiting.",
+    "a": true,
+    "e": "True. Blocking 5-HT3 receptors interrupts serotonergic emetic signaling."
+  },
+  {
+    "t": "TF",
+    "q": "CCK accelerates gastric emptying to rapidly push fats into the small intestine.",
+    "a": false,
+    "e": "False. CCK slows gastric emptying so dietary fats and proteins can be properly digested in the small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "GIP stimulates insulin secretion in a glucose-dependent manner and modestly reduces gastric acid and activity.",
+    "a": true,
+    "e": "True. GIP's insulinotropic effect depends on elevated glucose, and it also modestly inhibits gastric activity."
+  },
+  {
+    "t": "TF",
+    "q": "Somatostatin is classified as a purely endocrine hormone that never acts locally.",
+    "a": false,
+    "e": "False. Somatostatin acts prominently as a local paracrine inhibitor (such as D cells inhibiting adjacent G and parietal cells)."
+  },
+  {
+    "t": "TF",
+    "q": "Vagal stimulation of gastrin release from G cells is mediated by gastrin-releasing peptide (GRP).",
+    "a": true,
+    "e": "True. Vagal fibers release GRP to stimulate antral G cells."
+  },
+  {
+    "t": "TF",
+    "q": "Secretin is secreted by duodenal I cells, whereas CCK is secreted by duodenal S cells.",
+    "a": false,
+    "e": "False. Secretin is secreted by S cells, and CCK is secreted by I cells."
+  },
+  {
+    "t": "TF",
+    "q": "CCK constricts the sphincter of Oddi to prevent bile from entering the duodenum.",
+    "a": false,
+    "e": "False. CCK relaxes the sphincter of Oddi while contracting the gallbladder so bile flows into the duodenum."
+  },
+  {
+    "t": "TF",
+    "q": "Oral glucose, fatty acids, and amino acids are stimuli for GIP secretion.",
+    "a": true,
+    "e": "True. Luminal nutrients including glucose, fatty acids, and amino acids stimulate K cells to release GIP."
+  },
+  {
+    "t": "TF",
+    "q": "Ghrelin is secreted primarily by the colon and suppresses appetite.",
+    "a": false,
+    "e": "False. Ghrelin is secreted mainly by the gastric fundus and stimulates appetite."
+  },
+  {
+    "t": "TF",
+    "q": "Ondansetron is used primarily to heal peptic ulcers by blocking H2 receptors.",
+    "a": false,
+    "e": "False. Ondansetron is a 5-HT3 receptor antagonist used for nausea and vomiting; famotidine blocks H2 receptors."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrin, secretin, and CCK are examples of endocrine GI hormones.",
+    "a": true,
+    "e": "True. All three travel via the bloodstream to act on target organs."
+  },
+  {
+    "t": "TF",
+    "q": "The prokinetic effect of erythromycin may diminish with continued administration.",
+    "a": true,
+    "e": "True. Repeated use of erythromycin as a motilin agonist can lead to diminished prokinetic response."
+  },
+  {
+    "t": "TF",
+    "q": "Serotonin (5-HT) plays a role in both intestinal motility/secretion and nausea/vomiting sensory pathways.",
+    "a": true,
+    "e": "True. Enterochromaffin-derived 5-HT regulates local gut motility/secretion and transmits emetic sensory signals."
+  },
+  {
+    "t": "TF",
+    "q": "Somatostatin enhances the release of gastrin and gastric acid when stomach acidity increases.",
+    "a": false,
+    "e": "False. Somatostatin inhibits gastrin and gastric acid secretion when stomach acidity rises."
+  }
+]

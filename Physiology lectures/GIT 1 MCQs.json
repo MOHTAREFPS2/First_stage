@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following is one of the six major functions of the gastrointestinal tract?",
+    "o": [
+      "Erythropoiesis",
+      "Propulsion",
+      "Gas exchange",
+      "Filtration of urea"
+    ],
+    "a": 1,
+    "e": "The six major functions of the GIT are ingestion, propulsion, mechanical digestion, chemical digestion, absorption, and defecation."
+  },
+  {
+    "t": "MCQ",
+    "q": "During GIT absorption, digested nutrients pass from the lumen into which two transport systems?",
+    "o": [
+      "Bile ducts or pancreatic ducts",
+      "Cerebrospinal fluid or synovial fluid",
+      "Blood or lymph",
+      "Pleural fluid or pericardial fluid"
+    ],
+    "a": 2,
+    "e": "Absorbed nutrients enter either the blood capillaries (most water-soluble nutrients) or the lymphatic vessels (most dietary lipids)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how long is the alimentary canal in a living person?",
+    "o": [
+      "About 4.0 meters",
+      "About 7.6 meters",
+      "About 15 meters",
+      "About 2.5 meters"
+    ],
+    "a": 1,
+    "e": "The alimentary canal measures approximately 7.6 meters in a living individual and becomes longer after death due to loss of smooth muscle tone."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the alimentary canal measure longer after death than in a living person?",
+    "o": [
+      "Postmortem elongation of the mucosal epithelium",
+      "Accumulation of bile in the duodenum",
+      "Loss of smooth muscle tone",
+      "Expansion of the submucosal plexus"
+    ],
+    "a": 2,
+    "e": "In a living person, tonic smooth muscle contraction keeps the tract shorter (~7.6 m); after death, loss of muscle tone allows it to lengthen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which list contains ONLY segments of the small intestine in correct anatomical order?",
+    "o": [
+      "Duodenum, jejunum, ileum",
+      "Duodenum, ileum, jejunum",
+      "Cecum, jejunum, ileum",
+      "Pylorus, duodenum, cecum"
+    ],
+    "a": 0,
+    "e": "The small intestine consists sequentially of the duodenum, jejunum, and ileum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure is part of the large intestine rather than the small intestine?",
+    "o": [
+      "Ileum",
+      "Duodenum",
+      "Cecum",
+      "Jejunum"
+    ],
+    "a": 2,
+    "e": "The large intestine begins with the cecum and appendix, followed by the ascending, transverse, descending, and sigmoid colon, rectum, and anal canal."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is an accessory digestive organ through which food does NOT directly pass?",
+    "o": [
+      "Pharynx",
+      "Esophagus",
+      "Duodenum",
+      "Pancreas"
+    ],
+    "a": 3,
+    "e": "The pancreas is an accessory digestive organ that secretes digestive enzymes and bicarbonate into the GI tract without food passing through it."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three pairs make up the major salivary glands?",
+    "o": [
+      "Submandibular, Brunner's, and Bartholin glands",
+      "Parotid, lacrimal, and thyroid glands",
+      "Parotid, submandibular, and sublingual glands",
+      "Sublingual, adrenal, and pancreatic glands"
+    ],
+    "a": 2,
+    "e": "The major salivary glands are the parotid, submandibular, and sublingual glands."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary digestive role of the gallbladder?",
+    "o": [
+      "Synthesis of bile salts from cholesterol",
+      "Secretion of pancreatic lipase and amylase",
+      "Storage and concentration of bile",
+      "Mechanical breakdown of chyme"
+    ],
+    "a": 2,
+    "e": "The liver produces bile, while the gallbladder stores and concentrates it until needed for digestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which accessory digestive organ produces bile?",
+    "o": [
+      "Liver",
+      "Gallbladder",
+      "Spleen",
+      "Pancreas"
+    ],
+    "a": 0,
+    "e": "The liver synthesizes and secretes bile; the gallbladder only stores and concentrates it."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two major secretions does the exocrine pancreas supply to the gastrointestinal tract?",
+    "o": [
+      "Salivary amylase and mucins",
+      "Bile salts and intrinsic factor",
+      "Hydrochloric acid and pepsinogen",
+      "Digestive enzymes and bicarbonate"
+    ],
+    "a": 3,
+    "e": "The pancreas secretes digestive enzymes to break down macromolecules and bicarbonate to neutralize gastric acid."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which accessory digestive structures are primarily responsible for mechanical digestion in the oral cavity?",
+    "o": [
+      "Pharynx and soft palate",
+      "Teeth and tongue",
+      "Parotid and sublingual ducts",
+      "Epiglottis and uvula"
+    ],
+    "a": 1,
+    "e": "The teeth and tongue are accessory organs that perform mechanical digestion (chewing and mixing food into a bolus)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the correct order of the four layers of the GIT wall from the lumen (inside) outward?",
+    "o": [
+      "Serosa, muscularis externa, submucosa, mucosa",
+      "Submucosa, mucosa, muscularis externa, adventitia",
+      "Mucosa, muscularis externa, submucosa, serosa",
+      "Mucosa, submucosa, muscularis externa, serosa"
+    ],
+    "a": 3,
+    "e": "From inside outward, the four layers of the GI tract wall are mucosa, submucosa, muscularis externa (propria), and serosa (or adventitia)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three sublayers compose the mucosa of the gastrointestinal tract?",
+    "o": [
+      "Lamina propria, Meissner's plexus, and longitudinal muscle",
+      "Goblet cells, Auerbach's plexus, and serosa",
+      "Epithelium, submucosa, and circular muscle",
+      "Epithelium, lamina propria, and muscularis mucosae"
+    ],
+    "a": 3,
+    "e": "The mucosa consists of an inner epithelium, a middle lamina propria, and a thin outer smooth muscle layer called the muscularis mucosae."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which sublayer of the mucosa contains connective tissue, blood vessels, lymphatic lacteals, and immune cells?",
+    "o": [
+      "Muscularis mucosae",
+      "Serosa",
+      "Lamina propria",
+      "Epithelium"
+    ],
+    "a": 2,
+    "e": "The lamina propria is a connective tissue layer within the mucosa housing blood vessels, lacteals, and immune cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the function of the muscularis mucosae?",
+    "o": [
+      "Produces local movements of the mucosa",
+      "Secretes digestive enzymes into the lumen",
+      "Anchors the esophagus to surrounding mediastinal structures",
+      "Drives long-distance peristalsis along the entire colon"
+    ],
+    "a": 0,
+    "e": "The muscularis mucosae is a thin layer of smooth muscle that creates local mucosal movements to enhance secretion and absorption."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which cells within the mucosal epithelium secrete protective mucus?",
+    "o": [
+      "Kupffer cells",
+      "Leydig cells",
+      "Goblet cells",
+      "Parietal cells"
+    ],
+    "a": 2,
+    "e": "Goblet cells in the GI epithelium produce mucus that lubricates and protects the lining."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enteric nerve plexus is located in the submucosa?",
+    "o": [
+      "Meissner's (submucosal) plexus",
+      "Celiac plexus",
+      "Brachial plexus",
+      "Auerbach's (myenteric) plexus"
+    ],
+    "a": 0,
+    "e": "Meissner's plexus lies within the submucosa and regulates local secretion, absorption, and local blood flow."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the primary functions regulated by the submucosal (Meissner's) plexus?",
+    "o": [
+      "Strength and frequency of muscularis externa peristalsis",
+      "Local secretion, absorption, and local blood flow",
+      "Voluntary swallowing and chewing",
+      "Bile synthesis in hepatocytes"
+    ],
+    "a": 1,
+    "e": "Meissner's (submucosal) plexus primarily controls mucosal secretion, absorption, and local blood flow."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the two standard smooth muscle layers of the muscularis externa arranged?",
+    "o": [
+      "Inner circular layer and outer longitudinal layer",
+      "Inner longitudinal layer and outer circular layer",
+      "Inner transverse layer and outer radial layer",
+      "Inner oblique layer and outer skeletal layer"
+    ],
+    "a": 0,
+    "e": "Throughout most of the GIT, the muscularis externa has an inner circular layer and an outer longitudinal layer."
+  },
+  {
+    "t": "MCQ",
+    "q": "What mechanical effect does contraction of the inner circular smooth muscle layer produce?",
+    "o": [
+      "Dilates the pyloric sphincter",
+      "Shortens the intestinal segment",
+      "Narrows the lumen",
+      "Anchors the gut to the abdominal wall"
+    ],
+    "a": 2,
+    "e": "Contraction of the inner circular layer constricts and narrows the lumen, whereas the outer longitudinal layer shortens the segment."
+  },
+  {
+    "t": "MCQ",
+    "q": "What mechanical effect does contraction of the outer longitudinal smooth muscle layer produce?",
+    "o": [
+      "Narrows the lumen",
+      "Separates the mucosa from the submucosa",
+      "Shortens the GI segment",
+      "Closes the lacteals"
+    ],
+    "a": 2,
+    "e": "The outer longitudinal muscle layer shortens the segment of the digestive tract during motility."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI organ is an exception to the standard two-layer muscularis externa because it has an additional inner oblique smooth muscle layer?",
+    "o": [
+      "Duodenum",
+      "Esophagus",
+      "Descending colon",
+      "Stomach"
+    ],
+    "a": 3,
+    "e": "The stomach has three smooth muscle layers (inner oblique, middle circular, outer longitudinal) to support vigorous mixing and churning."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is the myenteric (Auerbach's) plexus located?",
+    "o": [
+      "Between the inner circular and outer longitudinal muscle layers",
+      "Within the lamina propria directly beneath the epithelium",
+      "Inside the serosa facing the peritoneal cavity",
+      "Between the epithelium and the muscularis mucosae"
+    ],
+    "a": 0,
+    "e": "Auerbach's (myenteric) plexus lies between the circular and longitudinal smooth muscle layers of the muscularis externa."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary physiological role of Auerbach's (myenteric) plexus?",
+    "o": [
+      "Produces mucus for epithelial protection",
+      "Controls only local submucosal blood flow",
+      "Directly absorbs dietary lipids into chylomicrons",
+      "Controls GI motility, including the strength and frequency of contractions"
+    ],
+    "a": 3,
+    "e": "The myenteric plexus regulates gastrointestinal motility, governing the strength and frequency of muscular contractions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which outermost layer covers most intraperitoneal organs of the GIT to provide a smooth, friction-reducing surface?",
+    "o": [
+      "Lamina propria",
+      "Submucosa",
+      "Serosa",
+      "Adventitia"
+    ],
+    "a": 2,
+    "e": "The serosa is a smooth outer covering over intraperitoneal GI organs that reduces friction during organ movement."
+  },
+  {
+    "t": "MCQ",
+    "q": "In regions such as much of the esophagus, what outermost connective tissue layer anchors the tube to surrounding structures instead of a serosa?",
+    "o": [
+      "Muscularis mucosae",
+      "Adventitia",
+      "Peritoneum",
+      "Omentum"
+    ],
+    "a": 1,
+    "e": "Where the GI tract is not suspended in the peritoneal cavity (such as much of the esophagus), an outer adventitia anchors it to adjacent tissues."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how many neurons are contained within the enteric nervous system (ENS)?",
+    "o": [
+      "About 1 million neurons",
+      "About 100 million neurons",
+      "About 10 billion neurons",
+      "About 100 thousand neurons"
+    ],
+    "a": 1,
+    "e": "The intrinsic enteric nervous system contains approximately 100 million neurons and can coordinate GI functions independently of the CNS."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does parasympathetic ('rest and digest') autonomic stimulation affect the gastrointestinal tract?",
+    "o": [
+      "Decreases motility and secretion, inhibiting digestion",
+      "Causes severe constipation by halting peristalsis",
+      "Blocks blood flow to the mucosa",
+      "Increases motility and secretion, promoting digestion"
+    ],
+    "a": 3,
+    "e": "Parasympathetic extrinsic innervation stimulates GI motility and glandular secretion to promote digestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does sympathetic ('fight or flight') autonomic stimulation affect the gastrointestinal tract?",
+    "o": [
+      "Accelerates gastric emptying and diarrhea",
+      "Decreases motility and secretion, inhibiting digestion",
+      "Increases peristalsis and digestive enzyme release",
+      "Has no effect on GI smooth muscle or glands"
+    ],
+    "a": 1,
+    "e": "Sympathetic stimulation inhibits GI motility and secretion, diverting resources away from digestion."
+  },
+  {
+    "t": "MCQ",
+    "q": "What GI clinical manifestation is associated with severe stress due to increased sympathetic nervous system activity?",
+    "o": [
+      "Increased salivary and gastric secretion",
+      "Constipation or altered bowel habits",
+      "Hypertrophy of the oblique gastric muscle",
+      "Enhanced small intestinal absorption"
+    ],
+    "a": 1,
+    "e": "Severe stress elevates sympathetic outflow, which reduces GI motility and can lead to constipation or altered bowel habits."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three major unpaired branches of the abdominal aorta supply arterial blood to the gastrointestinal tract?",
+    "o": [
+      "Celiac trunk, superior mesenteric artery, and inferior mesenteric artery",
+      "Hepatic, splenic, and portal veins",
+      "Renal, gonadal, and internal iliac arteries",
+      "Coronary, carotid, and subclavian arteries"
+    ],
+    "a": 0,
+    "e": "The GIT receives its arterial blood supply from the celiac trunk (foregut), superior mesenteric artery (midgut), and inferior mesenteric artery (hindgut)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which embryological division of the GIT is supplied by the celiac trunk?",
+    "o": [
+      "Foregut",
+      "Midgut",
+      "Hindgut",
+      "Lower anal canal only"
+    ],
+    "a": 0,
+    "e": "The celiac trunk supplies foregut derivatives: abdominal esophagus, stomach, proximal duodenum, liver, gallbladder, pancreas, and spleen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which set of organs is supplied by the celiac trunk?",
+    "o": [
+      "Stomach, proximal duodenum, liver, gallbladder, pancreas, and spleen",
+      "Jejunum, ileum, cecum, and ascending colon",
+      "Distal transverse colon, rectum, and anal canal",
+      "Descending colon, sigmoid colon, and upper rectum"
+    ],
+    "a": 0,
+    "e": "The celiac trunk supplies the foregut organs including the abdominal esophagus, stomach, proximal duodenum, liver, gallbladder, pancreas, and spleen."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery supplies the midgut structures of the GIT?",
+    "o": [
+      "Superior mesenteric artery (SMA)",
+      "Internal pudendal artery",
+      "Inferior mesenteric artery (IMA)",
+      "Celiac trunk"
+    ],
+    "a": 0,
+    "e": "The superior mesenteric artery supplies midgut derivatives from the distal duodenum through the proximal two-thirds of the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which colonic segment marks the distal boundary of the superior mesenteric artery (SMA) territory?",
+    "o": [
+      "Descending colon",
+      "Distal one-third of the transverse colon",
+      "Sigmoid colon",
+      "Proximal two-thirds of the transverse colon"
+    ],
+    "a": 3,
+    "e": "The SMA supplies the distal duodenum, jejunum, ileum, cecum, appendix, ascending colon, and the proximal two-thirds of the transverse colon."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which artery supplies the hindgut, including the distal one-third of the transverse colon, descending colon, sigmoid colon, and upper rectum?",
+    "o": [
+      "Celiac trunk",
+      "Hepatic artery proper",
+      "Inferior mesenteric artery (IMA)",
+      "Superior mesenteric artery (SMA)"
+    ],
+    "a": 2,
+    "e": "The inferior mesenteric artery supplies hindgut derivatives from the distal third of the transverse colon to the upper rectum."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which segment of the duodenum is supplied by the celiac trunk rather than the superior mesenteric artery?",
+    "o": [
+      "Entire duodenum is supplied only by the IMA",
+      "Proximal duodenum",
+      "Duodenojejunal flexure",
+      "Distal duodenum"
+    ],
+    "a": 1,
+    "e": "The proximal duodenum is a foregut structure supplied by the celiac trunk, while the distal duodenum is supplied by the SMA."
+  },
+  {
+    "t": "MCQ",
+    "q": "Through which vessel does venous blood from the stomach, intestines, pancreas, and spleen travel first before entering systemic circulation?",
+    "o": [
+      "Pulmonary vein",
+      "Thoracic duct",
+      "Inferior vena cava directly",
+      "Hepatic portal vein"
+    ],
+    "a": 3,
+    "e": "Venous blood from these GI organs drains via the hepatic portal vein to the liver for nutrient processing and detoxification prior to systemic circulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which key metabolic functions occur when portal venous blood passes through the liver?",
+    "o": [
+      "Mechanical churning of undigested chyme",
+      "Packaging of dietary triglycerides into chylomicrons",
+      "Production of hydrochloric acid and intrinsic factor",
+      "Glucose storage as glycogen, amino acid metabolism, and detoxification of harmful substances"
+    ],
+    "a": 3,
+    "e": "The liver processes portal blood by storing glucose as glycogen, metabolizing amino acids, and detoxifying absorbed toxins and drugs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which class of absorbed dietary nutrients bypasses the hepatic portal vein initially and enters the lymphatic circulation instead?",
+    "o": [
+      "Glucose and galactose",
+      "Most dietary lipids absorbed as chylomicrons",
+      "Water-soluble B vitamins",
+      "Water-soluble amino acids"
+    ],
+    "a": 1,
+    "e": "Most dietary lipids are packaged into chylomicrons and enter intestinal lymphatic capillaries (lacteals) rather than going directly into the portal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the specialized lymphatic capillaries in the lamina propria that absorb chylomicrons called?",
+    "o": [
+      "Lacteals",
+      "Vasa recta",
+      "Sinusoids",
+      "Fenestrated arterioles"
+    ],
+    "a": 0,
+    "e": "Lacteals are lymphatic vessels in the lamina propria of the intestinal mucosa that transport absorbed dietary lipids (chylomicrons)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs is supplied by the superior mesenteric artery (SMA)?",
+    "o": [
+      "Sigmoid colon",
+      "Spleen",
+      "Stomach",
+      "Cecum and appendix"
+    ],
+    "a": 3,
+    "e": "The cecum, appendix, ascending colon, jejunum, ileum, distal duodenum, and proximal two-thirds of the transverse colon are all supplied by the SMA."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best describes the relationship between the enteric nervous system (ENS) and the central nervous system (CNS)?",
+    "o": [
+      "The ENS cannot function without continuous voluntary motor commands from the cerebral cortex",
+      "The ENS can coordinate local GI functions independently of the CNS, while the ANS modulates it extrinsically",
+      "The ENS consists only of sympathetic postganglionic fibers",
+      "The ENS is located exclusively in the liver and gallbladder"
+    ],
+    "a": 1,
+    "e": "The ENS is an intrinsic neural network capable of independent local coordination, while parasympathetic and sympathetic fibers provide extrinsic modulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two motility patterns are generated by the coordinated activity of the circular and longitudinal layers of the muscularis externa?",
+    "o": [
+      "Ventilation and perfusion",
+      "Segmentation and peristalsis",
+      "Gastrulation and cleavage",
+      "Filtration and reabsorption"
+    ],
+    "a": 1,
+    "e": "The muscularis externa drives GI motility, including mixing (segmentation) and forward propulsion (peristalsis)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI wall layer contains connective tissue, larger blood vessels, lymphatics, and region-specific glands in addition to Meissner's plexus?",
+    "o": [
+      "Serosa",
+      "Epithelium",
+      "Muscularis externa",
+      "Submucosa"
+    ],
+    "a": 3,
+    "e": "The submucosa is a connective tissue layer housing blood vessels, lymphatics, certain regional glands, and Meissner's submucosal plexus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI function specifically refers to the enzymatic breakdown of large food molecules into smaller absorbable units?",
+    "o": [
+      "Propulsion",
+      "Chemical digestion",
+      "Ingestion",
+      "Defecation"
+    ],
+    "a": 1,
+    "e": "Chemical digestion uses digestive enzymes and secretions to cleave macromolecules into absorbable monomers, whereas mechanical digestion physically breaks food into smaller pieces."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which GI function refers to the elimination of indigestible waste products from the body as feces?",
+    "o": [
+      "Defecation",
+      "Ingestion",
+      "Segmentation",
+      "Absorption"
+    ],
+    "a": 0,
+    "e": "Defecation is the final of the six major GI functions, expelling indigestible residues via the rectum and anal canal."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which arterial branch supplies the upper rectum?",
+    "o": [
+      "Splenic artery",
+      "Superior mesenteric artery (SMA)",
+      "Inferior mesenteric artery (IMA)",
+      "Celiac trunk"
+    ],
+    "a": 2,
+    "e": "The upper rectum is a hindgut structure supplied by the inferior mesenteric artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does the stomach possess an extra inner oblique layer of smooth muscle compared to the rest of the GI tract?",
+    "o": [
+      "To enhance mechanical mixing and churning of food",
+      "To house Meissner's submucosal plexus",
+      "To absorb chylomicrons directly into the portal vein",
+      "To anchor the stomach to the posterior thoracic wall"
+    ],
+    "a": 0,
+    "e": "The stomach's third (inner oblique) smooth muscle layer strengthens its ability to mix and churn food into chyme."
+  }
+]

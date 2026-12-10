@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "Testes must remain approximately 2 to 4 degrees Celsius below core body temperature for viable sperm production.",
+    "a": true,
+    "e": "True. Scrotal positioning keeps the testes around 96 degrees Fahrenheit (2 to 4 degrees Celsius cooler than core body temperature), which is essential for spermatogenesis."
+  },
+  {
+    "t": "TF",
+    "q": "Leydig cells are located inside the seminiferous tubules and directly nourish developing spermatids.",
+    "a": false,
+    "e": "False. Sertoli (sustentacular) cells are inside the seminiferous tubules nourishing germ cells, whereas Leydig cells lie between the tubules and produce testosterone."
+  },
+  {
+    "t": "TF",
+    "q": "Leydig (interstitial) cells produce testosterone in response to luteinizing hormone (LH).",
+    "a": true,
+    "e": "True. LH stimulates interstitial Leydig cells to synthesize and secrete testosterone."
+  },
+  {
+    "t": "TF",
+    "q": "The head of a mature human sperm cell contains 46 chromosomes.",
+    "a": false,
+    "e": "False. A mature sperm cell is haploid and carries 23 chromosomes in its head."
+  },
+  {
+    "t": "TF",
+    "q": "The acrosome on the tip of the sperm head contains enzymes that help digest the egg membrane.",
+    "a": true,
+    "e": "True. Acrosomal enzymes enable the sperm to penetrate the outer layers surrounding the oocyte."
+  },
+  {
+    "t": "TF",
+    "q": "Mitochondria in a spermatozoon are concentrated primarily in the middle piece.",
+    "a": true,
+    "e": "True. The middle piece houses mitochondria that generate ATP to power flagellar movement."
+  },
+  {
+    "t": "TF",
+    "q": "Sperm acquire progressive motility and undergo maturation inside the epididymis.",
+    "a": true,
+    "e": "True. The epididymis is the site of sperm maturation, acquisition of progressive motility, and storage."
+  },
+  {
+    "t": "TF",
+    "q": "In the sperm transport pathway, sperm move directly from the seminiferous tubules into the vas deferens, bypassing the rete testis and epididymis.",
+    "a": false,
+    "e": "False. Sperm travel from seminiferous tubules through the rete testis, efferent ductules, and epididymis before entering the vas deferens."
+  },
+  {
+    "t": "TF",
+    "q": "Cryptorchidism refers to failure of one or both testes to descend into the scrotum.",
+    "a": true,
+    "e": "True. Cryptorchidism is undescended testis and increases the risk of impaired fertility and testicular cancer."
+  },
+  {
+    "t": "TF",
+    "q": "Orchiopexy for cryptorchidism is typically delayed until adolescence (14 to 16 years of age).",
+    "a": false,
+    "e": "False. Orchiopexy is generally performed during infancy, usually by 6 to 18 months of age."
+  },
+  {
+    "t": "TF",
+    "q": "The prostate gland produces the majority of semen volume and is the primary source of seminal fructose.",
+    "a": false,
+    "e": "False. The seminal vesicles produce most of the semen volume and secrete fructose-rich fluid for sperm energy."
+  },
+  {
+    "t": "TF",
+    "q": "Bulbourethral (Cowper's) glands lie inferior to the prostate and secrete clear mucus-like pre-ejaculate that lubricates the urethra and neutralizes residual urine acidity.",
+    "a": true,
+    "e": "True. Their ducts open into the proximal spongy urethra to lubricate and neutralize residual acidic urine."
+  },
+  {
+    "t": "TF",
+    "q": "Semen is strongly acidic to match the pH of the vagina.",
+    "a": false,
+    "e": "False. Semen is slightly alkaline, which helps protect sperm in the acidic vaginal environment."
+  },
+  {
+    "t": "TF",
+    "q": "WHO 2021 semen lower reference limits (1.4 mL volume and 16 million/mL concentration) represent absolute boundaries separating fertile from infertile men.",
+    "a": false,
+    "e": "False. They are statistical reference limits, not absolute boundaries between fertility and infertility."
+  },
+  {
+    "t": "TF",
+    "q": "The penis contains two corpora cavernosa and one corpus spongiosum that surrounds the urethra.",
+    "a": true,
+    "e": "True. These three erectile masses fill with blood during erection, with the corpus spongiosum enclosing the urethra."
+  },
+  {
+    "t": "TF",
+    "q": "Penile erection is driven by parasympathetic stimulation and nitric oxide (NO)-mediated smooth muscle relaxation.",
+    "a": true,
+    "e": "True. Parasympathetic activity and NO relax cavernosal smooth muscle, increasing arterial blood inflow."
+  },
+  {
+    "t": "TF",
+    "q": "Emission is mediated primarily by parasympathetic nerves, whereas erection is mediated by sympathetic nerves.",
+    "a": false,
+    "e": "False. Erection is parasympathetic (with NO), whereas emission is mediated by the sympathetic nervous system."
+  },
+  {
+    "t": "TF",
+    "q": "Ejaculation involves rhythmic contractions of the urethra and pelvic floor muscles that expel semen.",
+    "a": true,
+    "e": "True. Coordinated rhythmic contractions of urethral and pelvic floor musculature expel semen from the body."
+  },
+  {
+    "t": "TF",
+    "q": "FSH stimulates ovarian follicular growth, and granulosa cells produce estrogen (mainly estradiol).",
+    "a": true,
+    "e": "True. Developing ovarian follicles grow under FSH stimulation and their granulosa cells secrete estradiol."
+  },
+  {
+    "t": "TF",
+    "q": "The mid-cycle LH surge triggers completion of meiosis I and ovulation.",
+    "a": true,
+    "e": "True. The LH surge induces completion of meiosis I (producing a secondary oocyte and first polar body) and follicular rupture."
+  },
+  {
+    "t": "TF",
+    "q": "After ovulation, the ruptured follicle becomes the corpus albicans, which secretes high levels of progesterone.",
+    "a": false,
+    "e": "False. The ruptured follicle becomes the corpus luteum, which secretes progesterone, estrogen, and inhibin A; it only becomes the corpus albicans when it regresses."
+  },
+  {
+    "t": "TF",
+    "q": "In pregnancy, embryonic human chorionic gonadotropin (hCG) maintains the corpus luteum.",
+    "a": true,
+    "e": "True. hCG sustains the corpus luteum so progesterone secretion continues to support the endometrium."
+  },
+  {
+    "t": "TF",
+    "q": "Fimbriae at the end of the uterine tube help collect the ovulated oocyte.",
+    "a": true,
+    "e": "True. Finger-like fimbriae sweep over the ovary to capture the ovulated oocyte into the uterine tube."
+  },
+  {
+    "t": "TF",
+    "q": "Fertilization normally occurs in the uterine cavity after the oocyte has traveled through the entire fallopian tube.",
+    "a": false,
+    "e": "False. Fertilization usually takes place in the ampulla of the uterine tube."
+  },
+  {
+    "t": "TF",
+    "q": "An unfertilized secondary oocyte remains viable for up to 5 days after ovulation.",
+    "a": false,
+    "e": "False. An unfertilized secondary oocyte degenerates within approximately 24 hours after ovulation."
+  },
+  {
+    "t": "TF",
+    "q": "An early embryo typically reaches the uterine cavity 3 to 4 days after fertilization.",
+    "a": true,
+    "e": "True. Tubal cilia and smooth muscle transport the developing embryo to the uterine cavity within 3 to 4 days."
+  },
+  {
+    "t": "TF",
+    "q": "The stratum basalis of the endometrium is the superficial layer that is shed during menstruation.",
+    "a": false,
+    "e": "False. The superficial stratum functionalis is shed during menstruation, while the deep stratum basalis remains to regenerate it."
+  },
+  {
+    "t": "TF",
+    "q": "Estrogen promotes endometrial proliferation, whereas progesterone converts the endometrium into a secretory lining.",
+    "a": true,
+    "e": "True. Estrogen drives the proliferative phase and progesterone drives the secretory phase."
+  },
+  {
+    "t": "TF",
+    "q": "Vaginal lactobacilli maintain an alkaline vaginal pH above 7.5.",
+    "a": false,
+    "e": "False. Lactobacilli maintain an acidic vaginal pH of 3.8 to 4.5."
+  },
+  {
+    "t": "TF",
+    "q": "Greater vestibular (Bartholin) glands open into the vestibule and secrete lubricating mucus.",
+    "a": true,
+    "e": "True. Bartholin glands provide mucus lubrication at the vaginal vestibule."
+  },
+  {
+    "t": "TF",
+    "q": "A normal adult menstrual cycle ranges from 21 to 35 days, with an average of 28 days.",
+    "a": true,
+    "e": "True. Although 28 days is the average, cycles between 21 and 35 days are within the normal adult range."
+  },
+  {
+    "t": "TF",
+    "q": "Menstruation is triggered by a sudden surge in progesterone and estrogen levels.",
+    "a": false,
+    "e": "False. Menstruation is triggered by the withdrawal (drop) of progesterone and estrogen following corpus luteum regression."
+  },
+  {
+    "t": "TF",
+    "q": "Sustained high estrogen levels near mid-cycle trigger the LH surge that leads to ovulation.",
+    "a": true,
+    "e": "True. Sustained elevation of estrogen stimulates the mid-cycle LH surge."
+  },
+  {
+    "t": "TF",
+    "q": "Progesterone secreted during the luteal phase causes a slight increase in basal body temperature.",
+    "a": true,
+    "e": "True. Post-ovulatory progesterone from the corpus luteum slightly elevates basal body temperature."
+  },
+  {
+    "t": "TF",
+    "q": "During fertilization, the sperm crosses the zona pellucida before reaching the corona radiata.",
+    "a": false,
+    "e": "False. The sperm crosses the outer corona radiata first and then penetrates the zona pellucida."
+  },
+  {
+    "t": "TF",
+    "q": "The cortical reaction following sperm-oocyte membrane fusion prevents polyspermy.",
+    "a": true,
+    "e": "True. The cortical reaction modifies the zona pellucida so no additional sperm can fertilize the egg."
+  },
+  {
+    "t": "TF",
+    "q": "The secondary oocyte completes meiosis II before ovulation occurs.",
+    "a": false,
+    "e": "False. Meiosis II is completed only after fertilization by a sperm."
+  },
+  {
+    "t": "TF",
+    "q": "First cleavage of the zygote occurs at approximately 30 hours after fertilization.",
+    "a": true,
+    "e": "True. Following Day 0 fertilization, first mitotic cleavage occurs at roughly 30 hours."
+  },
+  {
+    "t": "TF",
+    "q": "The embryo reaches the blastocyst stage on Day 3 and the morula stage on Day 5.",
+    "a": false,
+    "e": "False. The morula forms around Day 3, and the blastocyst forms around Day 5."
+  },
+  {
+    "t": "TF",
+    "q": "Implantation typically begins on Days 6 to 7 after fertilization and progresses through Days 10 to 12.",
+    "a": true,
+    "e": "True. The blastocyst starts implanting around Days 6 to 7 and embeds further through Days 10 to 12."
+  },
+  {
+    "t": "TF",
+    "q": "The embryonic period spans Weeks 3 to 8 and is the primary time of gastrulation and organogenesis.",
+    "a": true,
+    "e": "True. Weeks 3 to 8 encompass gastrulation into three germ layers and rapid organ formation."
+  },
+  {
+    "t": "TF",
+    "q": "The fetal period begins at Week 4 of development.",
+    "a": false,
+    "e": "False. The fetal period begins at Week 9 and extends until birth."
+  },
+  {
+    "t": "TF",
+    "q": "External genital differentiation begins during the embryonic period.",
+    "a": true,
+    "e": "True. Rapid organ formation, limb buds, facial structures, and early external genital differentiation occur during Weeks 5 to 8 of the embryonic period."
+  },
+  {
+    "t": "TF",
+    "q": "Gestational age is clinically counted from the last menstrual period (LMP).",
+    "a": true,
+    "e": "True. Standard obstetric gestational age is measured starting from the LMP."
+  },
+  {
+    "t": "TF",
+    "q": "In a normal placenta, maternal blood and fetal blood mix directly to maximize oxygen transfer.",
+    "a": false,
+    "e": "False. Maternal and fetal blood supplies normally do not mix directly; exchange occurs across the placental barrier."
+  },
+  {
+    "t": "TF",
+    "q": "The main fetal component of the placenta is the chorion, and the maternal component is the decidua basalis.",
+    "a": true,
+    "e": "True. The placenta develops from the fetal chorion and maternal decidua basalis."
+  },
+  {
+    "t": "TF",
+    "q": "Puberty is initiated by hypothalamic release of GnRH.",
+    "a": true,
+    "e": "True. Hypothalamic GnRH secretion activates the hypothalamic-pituitary-gonadal axis to begin puberty."
+  },
+  {
+    "t": "TF",
+    "q": "Menopause is diagnosed after 6 months without menstruation and typically occurs between ages 35 and 40.",
+    "a": false,
+    "e": "False. Menopause is diagnosed after 12 months without menstruation (with no other cause) and usually occurs between ages 45 and 55."
+  },
+  {
+    "t": "TF",
+    "q": "Low estrogen levels at menopause can cause vasomotor symptoms and vaginal dryness.",
+    "a": true,
+    "e": "True. Estrogen deficiency after menopause produces both vasomotor and genitourinary symptoms such as vaginal dryness."
+  },
+  {
+    "t": "TF",
+    "q": "Aging men experience a fixed menopause around age 50 accompanied by progressive shrinkage of the prostate gland.",
+    "a": false,
+    "e": "False. Men have no fixed menopause (only a gradual decline in testosterone and sperm), and benign prostatic enlargement becomes more common with age."
+  }
+]

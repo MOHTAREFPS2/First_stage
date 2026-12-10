@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The two primary purposes of gastrointestinal motility are propulsion and mixing.",
+    "a": true,
+    "e": "True. GI motility propels contents along the tract and mixes chyme with digestive secretions."
+  },
+  {
+    "t": "TF",
+    "q": "GI smooth muscle is voluntary and cannot be coordinated over long distances.",
+    "a": false,
+    "e": "False. GI smooth muscle is involuntary and is coordinated over long distances via electrical coupling and neural networks."
+  },
+  {
+    "t": "TF",
+    "q": "Plasticity is the smooth muscle property that allows organs like the stomach to accommodate large volume changes.",
+    "a": true,
+    "e": "True. Plasticity lets smooth muscle stretch to accommodate varying volumes without excessive tension."
+  },
+  {
+    "t": "TF",
+    "q": "Slow waves (basic electrical rhythm) are true action potentials that always produce maximal smooth muscle contraction.",
+    "a": false,
+    "e": "False. Slow waves are spontaneous rhythmic resting potential fluctuations, not true action potentials, and alone usually do not produce strong contractions."
+  },
+  {
+    "t": "TF",
+    "q": "Interstitial Cells of Cajal (ICC) serve as the primary pacemaker cells generating GI slow waves.",
+    "a": true,
+    "e": "True. ICC in the muscular layers generate the spontaneous slow waves that pace GI motility."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrointestinal stromal tumors (GISTs) are clinically associated with Interstitial Cells of Cajal (ICC) or their precursors.",
+    "a": true,
+    "e": "True. GISTs are mesenchymal GI tumors linked to ICC or their precursor cells."
+  },
+  {
+    "t": "TF",
+    "q": "Slow waves set the timing and maximum frequency of GI smooth muscle contractions.",
+    "a": true,
+    "e": "True. Contractions occur only when spike potentials fire at the peaks of slow waves, so slow waves dictate timing and maximum frequency."
+  },
+  {
+    "t": "TF",
+    "q": "The slow-wave frequency of the stomach is 12 per minute, while the duodenum is 3 per minute.",
+    "a": false,
+    "e": "False. The stomach has a slow-wave frequency of 3 per minute, whereas the duodenum is 12 per minute."
+  },
+  {
+    "t": "TF",
+    "q": "Slow-wave frequency decreases distally along the small intestine from 12/min in the duodenum to 10 to 11/min in the jejunum and 8 to 9/min in the ileum.",
+    "a": true,
+    "e": "True. This decreasing frequency gradient helps guide net aboral movement of chyme."
+  },
+  {
+    "t": "TF",
+    "q": "Spike potentials in GI smooth muscle are true action potentials triggered when depolarization reaches threshold and voltage-gated Ca2+ channels open.",
+    "a": true,
+    "e": "True. Opening of voltage-gated Ca2+ channels causes Ca2+ influx, generating spike potentials and actin-myosin contraction."
+  },
+  {
+    "t": "TF",
+    "q": "Stretch, acetylcholine (ACh), and parasympathetic stimulation stimulate spike potentials in GI smooth muscle.",
+    "a": true,
+    "e": "True. These excitatory inputs depolarize the smooth muscle membrane toward threshold."
+  },
+  {
+    "t": "TF",
+    "q": "Norepinephrine and sympathetic stimulation depolarize GI smooth muscle to trigger forceful contractions.",
+    "a": false,
+    "e": "False. Norepinephrine and sympathetic stimulation hyperpolarize GI smooth muscle and inhibit contractions."
+  },
+  {
+    "t": "TF",
+    "q": "The four integrated components of GI motility are ICC (pacemaker), ENS (local coordination), ANS (external modulation), and smooth muscle (effector).",
+    "a": true,
+    "e": "True. These four elements work together to regulate GI movement."
+  },
+  {
+    "t": "TF",
+    "q": "Peristalsis is a forward propulsive movement involving both circular and longitudinal smooth muscle layers.",
+    "a": true,
+    "e": "True. Peristalsis coordinates circular and longitudinal muscles to propel contents forward."
+  },
+  {
+    "t": "TF",
+    "q": "According to the Law of the intestine, peristalsis involves relaxation behind the bolus and contraction ahead of the bolus.",
+    "a": false,
+    "e": "False. The Law of the intestine consists of ascending contraction behind the bolus and descending relaxation ahead of the bolus."
+  },
+  {
+    "t": "TF",
+    "q": "During peristalsis, contraction behind the bolus is mediated by acetylcholine (ACh) and substance P.",
+    "a": true,
+    "e": "True. Excitatory ENS neurons release ACh and substance P behind the bolus."
+  },
+  {
+    "t": "TF",
+    "q": "During peristalsis, relaxation ahead of the bolus is mediated by nitric oxide (NO) and vasoactive intestinal peptide (VIP).",
+    "a": true,
+    "e": "True. Inhibitory ENS neurons release NO and VIP ahead of the bolus."
+  },
+  {
+    "t": "TF",
+    "q": "Hirschsprung disease results from absence of enteric ganglion cells in a colonic segment, leading to loss of inhibitory input and functional intestinal obstruction.",
+    "a": true,
+    "e": "True. Loss of inhibitory ganglion cells prevents coordinated relaxation and increases resting tone in the affected colon."
+  },
+  {
+    "t": "TF",
+    "q": "Segmentation is primarily a long-distance propulsive movement that occurs mainly in the esophagus.",
+    "a": false,
+    "e": "False. Segmentation is a back-and-forth mixing movement occurring mainly in the small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "Segmentation relies mainly on circular smooth muscle contractions to mix chyme with pancreatic juice, bile, and intestinal secretions.",
+    "a": true,
+    "e": "True. Circular muscle contractions divide and blend chyme and increase mucosal contact."
+  },
+  {
+    "t": "TF",
+    "q": "Segmentation occurs at roughly 12 contractions per minute in the duodenum and 8 per minute in the ileum.",
+    "a": true,
+    "e": "True. Segmentation frequency follows the regional slow-wave pacemaker rate."
+  },
+  {
+    "t": "TF",
+    "q": "The Migrating Motor Complex (MMC) is a fed-state motility pattern triggered immediately after eating a large meal.",
+    "a": false,
+    "e": "False. The MMC is a fasting motility pattern that is interrupted by eating and replaced by the fed pattern."
+  },
+  {
+    "t": "TF",
+    "q": "The Migrating Motor Complex (MMC) repeats every 90 to 120 minutes during fasting and clears residual food, secretions, and bacteria.",
+    "a": true,
+    "e": "True. Known as the intestinal housekeeping mechanism, the MMC cycles every 90 to 120 minutes between meals."
+  },
+  {
+    "t": "TF",
+    "q": "Motilin levels increase during fasting to stimulate the MMC and decrease after eating.",
+    "a": true,
+    "e": "True. Motilin, along with the vagus nerve and ENS, regulates the fasting MMC."
+  },
+  {
+    "t": "TF",
+    "q": "Impaired Migrating Motor Complex (MMC) activity can contribute to small intestinal bacterial overgrowth (SIBO).",
+    "a": true,
+    "e": "True. Without regular MMC sweeps, bacteria and residual material accumulate in the small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "Erythromycin inhibits motilin receptors and is used to treat diarrhea.",
+    "a": false,
+    "e": "False. Erythromycin stimulates motilin receptors and can act as a prokinetic agent in selected gastroparesis patients."
+  },
+  {
+    "t": "TF",
+    "q": "The upper esophageal sphincter (UES) is composed of skeletal muscle and prevents air from entering the esophagus during breathing.",
+    "a": true,
+    "e": "True. The UES is skeletal muscle that stays closed during respiration and opens during swallowing."
+  },
+  {
+    "t": "TF",
+    "q": "The lower esophageal sphincter (LES) is composed of voluntary skeletal muscle.",
+    "a": false,
+    "e": "False. The LES is a smooth muscle high-pressure zone at the gastroesophageal junction."
+  },
+  {
+    "t": "TF",
+    "q": "Incompetence of the lower esophageal sphincter (LES) causes gastroesophageal reflux disease (GERD).",
+    "a": true,
+    "e": "True. A weak or incompetent LES permits gastric acid to reflux into the esophagus."
+  },
+  {
+    "t": "TF",
+    "q": "The pyloric sphincter lies between the ileum and the cecum.",
+    "a": false,
+    "e": "False. The pyloric sphincter lies between the stomach and duodenum; the ileocecal sphincter lies between the ileum and cecum."
+  },
+  {
+    "t": "TF",
+    "q": "The ileocecal sphincter prevents reflux of colonic contents back into the ileum.",
+    "a": true,
+    "e": "True. It acts as a barrier between the colon and the distal small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "The internal anal sphincter is involuntary smooth muscle that maintains resting tone, whereas the external anal sphincter is voluntary skeletal muscle.",
+    "a": true,
+    "e": "True. The internal sphincter provides involuntary resting tone, while the external sphincter allows conscious control of defecation."
+  },
+  {
+    "t": "TF",
+    "q": "Sympathetic stimulation decreases GI sphincter tone while increasing peristalsis.",
+    "a": false,
+    "e": "False. Sympathetic stimulation decreases GI wall motility and secretion while increasing sphincter tone."
+  },
+  {
+    "t": "TF",
+    "q": "Gastrin increases gastric motility.",
+    "a": true,
+    "e": "True. Gastrin enhances gastric motility as well as gastric acid secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Cholecystokinin (CCK) accelerates gastric emptying when fat enters the duodenum.",
+    "a": false,
+    "e": "False. CCK slows gastric emptying in response to duodenal fat and protein."
+  },
+  {
+    "t": "TF",
+    "q": "Secretin generally inhibits gastric activity and stimulates pancreatic bicarbonate secretion in response to acidic chyme.",
+    "a": true,
+    "e": "True. Acid in the duodenum triggers secretin release to neutralize acid and slow further gastric emptying."
+  },
+  {
+    "t": "TF",
+    "q": "GIP stimulates gastric emptying and increases gastric acid secretion.",
+    "a": false,
+    "e": "False. GIP inhibits gastric activity and slows gastric emptying."
+  },
+  {
+    "t": "TF",
+    "q": "Hyperosmolar chyme entering the duodenum inhibits gastric emptying.",
+    "a": true,
+    "e": "True. Duodenal osmoreceptors trigger inhibitory feedback to slow gastric emptying."
+  },
+  {
+    "t": "TF",
+    "q": "Luminal distension in the intestine is a local trigger for peristalsis.",
+    "a": true,
+    "e": "True. Stretch of the intestinal wall activates ENS sensory neurons that initiate the peristaltic reflex."
+  },
+  {
+    "t": "TF",
+    "q": "The inner circular muscle layer shortens the GI segment, whereas the outer longitudinal layer narrows the lumen.",
+    "a": false,
+    "e": "False. The inner circular layer narrows the lumen, and the outer longitudinal layer shortens the segment."
+  },
+  {
+    "t": "TF",
+    "q": "The MMC begins in the stomach or proximal small intestine and migrates down to the ileum.",
+    "a": true,
+    "e": "True. The fasting housekeeping wave sweeps from the stomach/proximal small intestine to the terminal ileum."
+  },
+  {
+    "t": "TF",
+    "q": "Slow waves spread from cell to cell through electrical coupling.",
+    "a": true,
+    "e": "True. Electrical coupling propagates pacemaker slow waves smoothly across GI smooth muscle."
+  },
+  {
+    "t": "TF",
+    "q": "Automaticity, excitability, contractility, and plasticity are the four functional characteristics of GI smooth muscle.",
+    "a": true,
+    "e": "True. Together these four properties enable spontaneous, regulated, volume-adaptive GI contractions."
+  },
+  {
+    "t": "TF",
+    "q": "During the peristaltic reflex, nitric oxide (NO) stimulates strong contraction behind the bolus.",
+    "a": false,
+    "e": "False. Nitric oxide (with VIP) mediates relaxation ahead of the bolus; ACh and substance P mediate contraction behind it."
+  },
+  {
+    "t": "TF",
+    "q": "In GI motility, the esophagus primarily functions to propel swallowed food to the stomach.",
+    "a": true,
+    "e": "True. The esophagus conducts food boluses from the pharynx to the stomach via peristalsis."
+  },
+  {
+    "t": "TF",
+    "q": "Calcium influx during spike potentials promotes actin-myosin interaction in GI smooth muscle.",
+    "a": true,
+    "e": "True. Voltage-gated Ca2+ entry initiates cross-bridge cycling between actin and myosin."
+  },
+  {
+    "t": "TF",
+    "q": "The external anal sphincter is composed of involuntary smooth muscle.",
+    "a": false,
+    "e": "False. The external anal sphincter is voluntary skeletal muscle; the internal anal sphincter is involuntary smooth muscle."
+  },
+  {
+    "t": "TF",
+    "q": "Parasympathetic stimulation increases both GI motility and digestive secretion.",
+    "a": true,
+    "e": "True. Parasympathetic outflow promotes 'rest and digest' motility and secretion."
+  },
+  {
+    "t": "TF",
+    "q": "Fat and protein in the duodenum stimulate gastrin release to speed up gastric emptying.",
+    "a": false,
+    "e": "False. Fat and protein in the duodenum stimulate CCK release, which slows gastric emptying."
+  },
+  {
+    "t": "TF",
+    "q": "The pyloric sphincter regulates the rate of gastric emptying from the stomach into the duodenum.",
+    "a": true,
+    "e": "True. Controlled opening and closing of the pyloric sphincter regulates chyme delivery into the duodenum."
+  }
+]
