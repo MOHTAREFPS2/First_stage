@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The ureter is a 25 to 30 cm long muscular tube that begins as a continuation of the renal pelvis.",
+    "a": true,
+    "e": "True. Each ureter is 25 to 30 cm long and continues from the renal pelvis to transport urine to the bladder."
+  },
+  {
+    "t": "TF",
+    "q": "In the abdomen, the ureter descends posterior to the psoas major muscle.",
+    "a": false,
+    "e": "False. The ureter descends anterior to the psoas major muscle, opposite the tips of the lumbar transverse processes."
+  },
+  {
+    "t": "TF",
+    "q": "The ureter crosses the end (bifurcation) of the common iliac artery to enter the pelvis.",
+    "a": true,
+    "e": "True. Crossing the common iliac artery bifurcation marks the ureter's entry into the pelvic cavity."
+  },
+  {
+    "t": "TF",
+    "q": "In the pelvis, the ureter runs downward in front of the internal iliac artery until it reaches the ischial spine.",
+    "a": true,
+    "e": "True. At the ischial spine, it then turns forward and medially to enter the bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The ureter enters the apex of the urinary bladder after turning forward and medially.",
+    "a": false,
+    "e": "False. The ureter enters the upper lateral angle of the urinary bladder, not the apex."
+  },
+  {
+    "t": "TF",
+    "q": "Near its termination in males, the ureter is crossed by the vas deferens.",
+    "a": true,
+    "e": "True. The vas deferens crosses the ureter near where the ureter enters the bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The ureter passes obliquely through the bladder wall for about three-quarters of an inch before opening into the bladder cavity.",
+    "a": true,
+    "e": "True. This oblique intramural tunnel prevents urine reflux when the bladder contracts."
+  },
+  {
+    "t": "TF",
+    "q": "Contraction of the bladder muscle mechanically opens the ureteral orifice wider to allow urine reflux toward the kidney.",
+    "a": false,
+    "e": "False. Bladder muscle contraction mechanically closes off the ureteral orifice, preventing reverse flow of urine toward the kidney."
+  },
+  {
+    "t": "TF",
+    "q": "The ureter has three anatomical points of constriction where stones commonly impact.",
+    "a": true,
+    "e": "True. The three constrictions are at the ureteropelvic junction, the iliac artery crossing, and the entrance to the bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The crossing of the superior mesenteric artery is one of the three normal anatomical constrictions of the ureter.",
+    "a": false,
+    "e": "False. The second constriction is at the crossing of the external or common iliac artery at the pelvic inlet."
+  },
+  {
+    "t": "TF",
+    "q": "From above downward, the ureter is supplied by the renal, gonadal, common iliac, and internal iliac arteries.",
+    "a": true,
+    "e": "True. These four segmental arterial sources supply the ureter along its course."
+  },
+  {
+    "t": "TF",
+    "q": "The urinary bladder wall consists of three layers: inner transitional epithelium, middle involuntary detrusor muscle, and outer loose connective tissue.",
+    "a": true,
+    "e": "True. These three layers form the wall of the urinary bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The detrusor muscle of the urinary bladder is a voluntary skeletal muscle.",
+    "a": false,
+    "e": "False. The detrusor muscle is an involuntary smooth muscle under autonomic nervous system control."
+  },
+  {
+    "t": "TF",
+    "q": "The urinary bladder lies immediately behind the pubic symphysis.",
+    "a": true,
+    "e": "True. Its position directly behind the pubic symphysis changes upward as it fills."
+  },
+  {
+    "t": "TF",
+    "q": "An empty urinary bladder in adults is entirely a pelvic organ, but in young children it projects above the pelvic inlet.",
+    "a": true,
+    "e": "True. In adults it only rises into the hypogastric region as it fills, whereas in young children even an empty bladder projects above the pelvic inlet."
+  },
+  {
+    "t": "TF",
+    "q": "An empty urinary bladder is pyramidal in shape with an apex, a base, a superior surface, two inferolateral surfaces, and a neck.",
+    "a": true,
+    "e": "True. These five anatomical regions describe the pyramidal empty bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The apex of the urinary bladder is directed backward toward the rectum.",
+    "a": false,
+    "e": "False. The apex is directed forward and lies behind the upper margin of the pubic symphysis."
+  },
+  {
+    "t": "TF",
+    "q": "The apex of the urinary bladder is connected to the umbilicus by the median umbilical ligament, which is the remnant of the urachus.",
+    "a": true,
+    "e": "True. The median umbilical ligament runs from the bladder apex to the umbilicus."
+  },
+  {
+    "t": "TF",
+    "q": "The base (posterior surface) of the urinary bladder is completely devoid of peritoneal covering.",
+    "a": false,
+    "e": "False. The upper part of the triangular posterior surface (base) is covered by peritoneum."
+  },
+  {
+    "t": "TF",
+    "q": "The lower part of the bladder base is related to the vas deferentia and seminal vesicles in males and to the vagina in females.",
+    "a": true,
+    "e": "True. These structures lie directly behind the lower posterior surface of the bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The superior surface of the urinary bladder is completely covered by peritoneum.",
+    "a": true,
+    "e": "True. It is related to coils of ileum or sigmoid colon in males and to the uterus in females."
+  },
+  {
+    "t": "TF",
+    "q": "In females, the superior surface of the urinary bladder is directly related to the uterus.",
+    "a": true,
+    "e": "True. The uterus rests over the peritoneum-covered superior surface of the bladder in females."
+  },
+  {
+    "t": "TF",
+    "q": "The inferolateral surfaces of the bladder are related anteriorly to the retropubic pad of fat and pubic bones.",
+    "a": true,
+    "e": "True. Posteriorly, they contact the obturator internus above and levator ani below."
+  },
+  {
+    "t": "TF",
+    "q": "Posteriorly, the inferolateral surfaces of the urinary bladder contact the levator ani above and the obturator internus below.",
+    "a": false,
+    "e": "False. They contact the obturator internus above and the levator ani below."
+  },
+  {
+    "t": "TF",
+    "q": "The retropubic fat pad accommodates bladder distension and is continuous with the anterior abdominal wall.",
+    "a": true,
+    "e": "True. Because of this continuity, bladder rupture can cause urine to escape into the anterior abdominal wall."
+  },
+  {
+    "t": "TF",
+    "q": "The apex is the most fixed part of the urinary bladder.",
+    "a": false,
+    "e": "False. The neck, located inferiorly, is the most fixed part of the urinary bladder."
+  },
+  {
+    "t": "TF",
+    "q": "The bladder neck is supported by the pubovesical ligaments in females and the puboprostatic ligaments in males.",
+    "a": true,
+    "e": "True. These ligaments anchor the neck to the pubic region."
+  },
+  {
+    "t": "TF",
+    "q": "In males, the bladder neck rests on the upper surface of the prostate, and smooth muscle fibers of the bladder are continuous with those of the prostate.",
+    "a": true,
+    "e": "True. The neck sits directly atop the prostate with continuous smooth muscle."
+  },
+  {
+    "t": "TF",
+    "q": "Thickened circular muscle fibers at the neck of the bladder form the sphincter vesicae.",
+    "a": true,
+    "e": "True. This circular smooth muscle thickening forms the internal sphincter at the bladder neck."
+  },
+  {
+    "t": "TF",
+    "q": "The mucous membrane over the trigone of the urinary bladder is thrown into deep folds when the bladder is empty.",
+    "a": false,
+    "e": "False. The mucous membrane of the trigone is always smooth, even when the bladder is empty."
+  },
+  {
+    "t": "TF",
+    "q": "The trigone is the triangular area at the base of the bladder lying between the two ureteric openings and the urethral opening.",
+    "a": true,
+    "e": "True. These three orifices define the corners of the smooth trigone."
+  },
+  {
+    "t": "TF",
+    "q": "The uvula vesicae is a small elevation just behind the urethral orifice produced by the median lobe of the prostate.",
+    "a": true,
+    "e": "True. The median lobe of the prostate bulges slightly into the bladder interior to form the uvula vesicae."
+  },
+  {
+    "t": "TF",
+    "q": "The urinary bladder receives its arterial supply from the superior and inferior vesical arteries, which arise from the external iliac artery.",
+    "a": false,
+    "e": "False. The superior and inferior vesical arteries are branches of the internal iliac artery, not the external iliac artery."
+  },
+  {
+    "t": "TF",
+    "q": "Venous blood from the urinary bladder drains into the internal iliac vein, and lymphatics drain into the internal iliac lymph nodes.",
+    "a": true,
+    "e": "True. Both venous and lymphatic drainage of the bladder follow the internal iliac pathway."
+  },
+  {
+    "t": "TF",
+    "q": "Sympathetic fibers in the vesical nerve plexus are derived mainly from L1 and L2.",
+    "a": true,
+    "e": "True. Sympathetic innervation arises primarily from L1 and L2, while parasympathetic fibers come from S2, S3, and S4."
+  },
+  {
+    "t": "TF",
+    "q": "Parasympathetic fibers supplying the urinary bladder are derived from the pelvic splanchnic nerves (S2, S3, and S4).",
+    "a": true,
+    "e": "True. Pelvic splanchnic nerves from S2-S4 supply parasympathetic input to the vesical plexus."
+  },
+  {
+    "t": "TF",
+    "q": "Sensory fibers from the urinary bladder are somatic fibers that cannot detect overdistension pain.",
+    "a": false,
+    "e": "False. Bladder sensory fibers are visceral and transmit pain sensation resulting from overdistension."
+  },
+  {
+    "t": "TF",
+    "q": "The normal capacity of the urinary bladder is about 300 to 500 mL.",
+    "a": true,
+    "e": "True. Normal bladder capacity is approximately 300 to 500 mL."
+  },
+  {
+    "t": "TF",
+    "q": "As the bladder fills, it peels the peritoneum off the lower anterior abdominal wall and comes into direct contact with the anterior abdominal wall.",
+    "a": true,
+    "e": "True. This direct contact allows suprapubic access without entering the peritoneal cavity when the bladder is full."
+  },
+  {
+    "t": "TF",
+    "q": "The male urethra is approximately 20 cm (8 inches) long and extends from the bladder neck to the external urinary meatus on the tip of the glans penis.",
+    "a": true,
+    "e": "True. It comprises the prostatic (3 cm), membranous (1 cm), and penile (16 cm) segments."
+  },
+  {
+    "t": "TF",
+    "q": "The male urethra is divided into four parts: intramural, prostatic, membranous, and penile.",
+    "a": false,
+    "e": "False. According to the lecture, the male urethra is divided into three parts: prostatic, membranous, and penile."
+  },
+  {
+    "t": "TF",
+    "q": "The prostatic urethra is 3 cm long and is the widest and most dilatable part of the male urethra.",
+    "a": true,
+    "e": "True. The prostatic segment passes inside the prostate and is the widest, most dilatable portion."
+  },
+  {
+    "t": "TF",
+    "q": "The ejaculatory ducts and the ducts of the prostate gland open into the membranous urethra.",
+    "a": false,
+    "e": "False. The ejaculatory ducts and prostatic ducts open into the prostatic urethra."
+  },
+  {
+    "t": "TF",
+    "q": "The membranous urethra is 1 cm long and is surrounded by the external urethral sphincter.",
+    "a": true,
+    "e": "True. The short 1 cm membranous urethra is encircled by the external urethral sphincter."
+  },
+  {
+    "t": "TF",
+    "q": "The penile (spongy) urethra is 16 cm long and is the longest part of the male urethra.",
+    "a": true,
+    "e": "True. At 16 cm, the penile urethra accounts for the majority of the 20 cm male urethra."
+  },
+  {
+    "t": "TF",
+    "q": "The female urethra opens externally posterior to the vaginal opening.",
+    "a": false,
+    "e": "False. The external urethral orifice in females opens anterior to the vaginal opening."
+  },
+  {
+    "t": "TF",
+    "q": "The female urethra has only a urinary function.",
+    "a": true,
+    "e": "True. Unlike the male urethra, the female urethra serves exclusively for urine passage."
+  },
+  {
+    "t": "TF",
+    "q": "The bladder neck is related to the upper margin of the pubic symphysis.",
+    "a": false,
+    "e": "False. The bladder neck is related to the lower border of the pubic symphysis, whereas the apex lies behind the upper margin."
+  },
+  {
+    "t": "TF",
+    "q": "The shape and anatomical relations of the urinary bladder remain fixed regardless of how much urine it contains.",
+    "a": false,
+    "e": "False. Both the shape and relations of the urinary bladder vary according to the amount of urine it contains."
+  },
+  {
+    "t": "TF",
+    "q": "The ureter is supplied by only a single artery (the renal artery) along its entire 25 to 30 cm length.",
+    "a": false,
+    "e": "False. The ureter receives multiple segmental arteries along its course: renal, gonadal, common iliac, and internal iliac arteries."
+  }
+]

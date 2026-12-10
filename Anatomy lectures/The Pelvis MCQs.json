@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which bones make up the bony pelvis?",
+    "o": [
+      "Two innominate (hip) bones (ilium, ischium, pubis), sacrum, and coccyx",
+      "Ilium, ribs, sternum, and coccyx",
+      "Lumbar vertebrae L1 to L5 and pubic symphysis only",
+      "Femur, tibia, fibula, and sacrum"
+    ],
+    "a": 0,
+    "e": "The bony pelvis consists of the paired innominate bones (each formed by ilium, ischium, and pubis), the sacrum, and the coccyx."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which joints unite the bones of the pelvis anteriorly and posteriorly, respectively?",
+    "o": [
+      "Pubic symphysis anteriorly and sacroiliac joints posteriorly",
+      "Obturator membrane anteriorly and inguinal ligament posteriorly",
+      "Sacroiliac joints anteriorly and pubic symphysis posteriorly",
+      "Hip joints anteriorly and lumbosacral joint posteriorly"
+    ],
+    "a": 0,
+    "e": "The bony pelvis is joined anteriorly by the pubic symphysis (secondary cartilaginous joint) and posteriorly by the sacroiliac joints."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which bony landmarks trace the pelvic brim (superior pelvic aperture)?",
+    "o": [
+      "Tip of the coccyx, sacrotuberous ligament, ischial tuberosity, and inferior pubic ramus",
+      "Obturator foramen, ischial spine, and acetabulum",
+      "Iliac crest, anterior superior iliac spine, and greater trochanter",
+      "Sacral promontory, arcuate line of the ilium, pectineal line of the pubis, and pubic crest"
+    ],
+    "a": 3,
+    "e": "The pelvic brim is an imaginary line connecting the sacral promontory, arcuate line of the ilium, pectineal line (pecten pubis), and pubic crest."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are the greater (false) pelvis and lesser (true) pelvis defined relative to the pelvic brim?",
+    "o": [
+      "Greater pelvis is below the pelvic brim; lesser pelvis is above the pelvic brim",
+      "Greater pelvis lies anterior to the pubis; lesser pelvis lies posterior to the sacrum",
+      "Greater (false) pelvis is all of the bony pelvis above the pelvic brim; lesser (true) pelvis is all of the pelvis below the pelvic brim",
+      "Greater pelvis contains the urinary bladder; lesser pelvis contains the liver"
+    ],
+    "a": 2,
+    "e": "The pelvic brim divides the pelvis into the greater (false) pelvis above it and the lesser (true) pelvis below it."
+  },
+  {
+    "t": "MCQ",
+    "q": "How many fused vertebrae typically form the sacrum and the coccyx, respectively?",
+    "o": [
+      "12 fused sacral vertebrae and 5 coccygeal vertebrae",
+      "7 fused sacral vertebrae and 2 coccygeal vertebrae",
+      "5 fused sacral vertebrae and 3 to 5 fused coccygeal vertebrae",
+      "3 fused sacral vertebrae and 6 coccygeal vertebrae"
+    ],
+    "a": 2,
+    "e": "The sacrum consists of 5 fused sacral vertebrae (with foramina for spinal nerves), and the coccyx consists of 3 to 5 fused coccygeal vertebrae."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three bones meet to form the acetabulum for the hip joint?",
+    "o": [
+      "Ischium, femur, and sacrum",
+      "Ilium, sacrum, and coccyx",
+      "Pubis, sacrum, and fifth lumbar vertebra",
+      "Ilium, pubic bone, and ischium"
+    ],
+    "a": 3,
+    "e": "The ilium, ischium, and pubis fuse at the acetabulum, which articulates with the head of the femur."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two parts of the hip bone articulate to enclose the obturator foramen?",
+    "o": [
+      "Sacrum and coccyx",
+      "Ischium and pubic bone",
+      "Ilium and sacrum",
+      "Ilium and femur"
+    ],
+    "a": 1,
+    "e": "The obturator foramen is formed by the articulation of the ischium with the pubic bone."
+  },
+  {
+    "t": "MCQ",
+    "q": "What type of joint is the pubic symphysis?",
+    "o": [
+      "Ball-and-socket synovial joint",
+      "Hinge synovial joint",
+      "Fibrous suture joint",
+      "Secondary cartilaginous joint"
+    ],
+    "a": 3,
+    "e": "The pubic symphysis is a secondary cartilaginous joint joining the two pubic bones anteriorly."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which abdominal muscle are the arched fibers of the inguinal ligament derived?",
+    "o": [
+      "Rectus abdominis muscle",
+      "External oblique muscle",
+      "Obturator internus muscle",
+      "Psoas major muscle"
+    ],
+    "a": 1,
+    "e": "The inguinal ligament is formed by the arched lower fibers of the external oblique aponeurosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the shape of the pelvic inlet differ between a typical male pelvis and a typical female pelvis?",
+    "o": [
+      "Oval in males; heart-shaped in females",
+      "Triangular in males; square in females",
+      "Heart-shaped in males; oval and larger in females",
+      "Circular and identical in both sexes"
+    ],
+    "a": 2,
+    "e": "The male pelvic inlet is heart-shaped, whereas the female pelvic inlet is larger and oval to optimize childbirth."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the subpubic angle (pubic arch) compare between males and females?",
+    "o": [
+      "Acute (less than 90 degrees, around 70 degrees) in males; wider and more rounded (90 degrees or more, around 100 degrees) in females",
+      "Wide (100 degrees) in males; acute (70 degrees) in females",
+      "Greater than 120 degrees in males; less than 60 degrees in females",
+      "Exactly 45 degrees in both males and females"
+    ],
+    "a": 0,
+    "e": "Males have a narrow, acute subpubic angle (less than 90 degrees, ~70 degrees), whereas females have a wider, more rounded subpubic angle (90 degrees or more, ~100 degrees)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the shape of the obturator foramen differ between male and female pelves?",
+    "o": [
+      "Absent in males; circular in females",
+      "Rectangular in both sexes",
+      "Smaller and triangular in males; larger and oval in females",
+      "Larger and oval in males; smaller and triangular in females"
+    ],
+    "a": 3,
+    "e": "In males the obturator foramen is larger and oval, while in females it is smaller and triangular."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do the sacrum and ischial tuberosities differ between males and females?",
+    "o": [
+      "Male: long, narrow sacrum and inturned ischial tuberosities; Female: short, wide, flat sacrum and everted ischial tuberosities",
+      "Both have short flat sacra and inturned tuberosities",
+      "Male: short, wide sacrum and everted tuberosities; Female: long, narrow sacrum and inturned tuberosities",
+      "Female sacrum is longer and narrower than the male sacrum"
+    ],
+    "a": 0,
+    "e": "The male pelvis has a long, narrow sacrum and inturned ischial tuberosities, whereas the female pelvis has a shorter, wider, flatter sacrum and everted ischial tuberosities."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which comparison accurately describes the false pelvis, pelvic outlet, and bone structure of males versus females?",
+    "o": [
+      "Male: heavy/thick bones, deep false pelvis, smaller pelvic outlet; Female: light/thin bones, shallow false pelvis, larger pelvic outlet",
+      "Male: shallow false pelvis and indistinct muscle markings; Female: deep false pelvis and well-marked muscle attachments",
+      "Male: short cylindrical cavity with parallel sides; Female: long tapered cone-shaped cavity",
+      "Male: light/thin bones, shallow false pelvis, larger outlet; Female: heavy/thick bones, deep false pelvis, smaller outlet"
+    ],
+    "a": 0,
+    "e": "The male pelvis is heavy/thick with a deep false pelvis and smaller outlet, whereas the female pelvis is light/thin with a shallow false pelvis and larger outlet."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which abdominal viscera are commonly located in the greater (false) pelvis, and what are its boundaries?",
+    "o": [
+      "Rectum and prostate; bounded solely by the obturator membrane",
+      "Urinary bladder and uterus; bounded by coccyx anteriorly and pubic symphysis posteriorly",
+      "Stomach and spleen; bounded by the pelvic diaphragm inferiorly",
+      "Ileum and sigmoid colon; bounded by abdominal wall anteriorly, iliac fossae posterolaterally, and L5-S1 vertebrae posteriorly"
+    ],
+    "a": 3,
+    "e": "The greater (false) pelvis houses lower abdominal viscera (ileum and sigmoid colon), supports pregnancy, and is bounded by the anterior abdominal wall, iliac fossae, and lumbar/L5-S1 vertebrae."
+  },
+  {
+    "t": "MCQ",
+    "q": "What limits the lesser (true) pelvis inferiorly, and what organs does it contain?",
+    "o": [
+      "Has no inferior muscular limit",
+      "Limited inferiorly by the musculofascial pelvic diaphragm; contains urinary bladder and pelvic reproductive organs such as uterus and ovaries",
+      "Limited inferiorly by the respiratory diaphragm; contains ileum and sigmoid colon only",
+      "Limited inferiorly by the inguinal ligament; contains kidneys and adrenals"
+    ],
+    "a": 1,
+    "e": "The lesser (true) pelvis is bounded by hip bones, sacrum, and coccyx, limited inferiorly by the pelvic diaphragm, and houses the urinary bladder, rectum, and pelvic reproductive organs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structures form the anterior pelvic wall?",
+    "o": [
+      "Bodies and rami of the pubic bones and the pubic symphysis",
+      "Iliac wings and quadratus lumborum",
+      "Sacrum, coccyx, and piriformis muscle",
+      "Ischial spines and sacrotuberous ligaments"
+    ],
+    "a": 0,
+    "e": "The anterior pelvic wall is formed primarily by the bodies and rami of the pubic bones joined at the pubic symphysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which muscle lines the lateral pelvic wall, and where does it insert?",
+    "o": [
+      "Psoas major muscle, inserting into the pubic crest",
+      "Coccygeus muscle, inserting into the ischial tuberosity",
+      "Obturator internus muscle, inserting into the greater trochanter of the femur",
+      "Piriformis muscle, inserting into the lesser trochanter of the femur"
+    ],
+    "a": 2,
+    "e": "The lateral pelvic walls are formed by the hip bones and obturator internus muscles (arising from ilium, ischium, and obturator membrane and inserting on the greater trochanter of the femur)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which muscle covers the posterior pelvic wall, and where does it insert?",
+    "o": [
+      "Iliacus muscle, inserting on the lesser trochanter of the femur",
+      "Quadratus lumborum, inserting on the twelfth rib",
+      "Piriformis muscle, inserting on the greater trochanter of the femur",
+      "Levator ani, inserting on the pubic symphysis"
+    ],
+    "a": 2,
+    "e": "The posterior pelvic wall (sacrum, coccyx, adjacent ilia, SI joints) is covered by the piriformis muscle (arising from pelvic surface of S2-S4, greater sciatic notch, and sacrotuberous ligament, inserting on the greater trochanter)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three parts make up the levator ani muscle?",
+    "o": [
+      "Psoas major, iliacus, and quadratus lumborum",
+      "Piriformis, obturator internus, and coccygeus",
+      "Pubococcygeus, puborectalis, and iliococcygeus",
+      "Subcutaneous, superficial, and deep parts"
+    ],
+    "a": 2,
+    "e": "The levator ani consists of three muscular divisions: pubococcygeus, puborectalis, and iliococcygeus."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which three structures does the levator ani collectively originate?",
+    "o": [
+      "Coccyx, anococcygeal ligament, and perineal body",
+      "Iliac crest, anterior superior iliac spine, and twelfth rib",
+      "Body of the pubis, tendinous arch of the obturator fascia, and ischial spine",
+      "Sacral promontory, greater trochanter, and femur"
+    ],
+    "a": 2,
+    "e": "The levator ani arises from the body of the pubis, tendinous arch of the obturator fascia, and ischial spine, and inserts onto the perineal body, coccyx, anococcygeal ligament, prostate/vagina walls, rectum, and anal canal."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the innervation of the levator ani muscle listed in the lecture?",
+    "o": [
+      "Femoral nerve (L2-L4) and obturator nerve",
+      "Superior gluteal nerve (L4-S1)",
+      "Iliohypogastric nerve (T12-L1)",
+      "Nerve to levator ani from S4, inferior anal (rectal) nerve from S2-S4, and coccygeal plexus"
+    ],
+    "a": 3,
+    "e": "Levator ani is innervated by the nerve to levator ani (S4), the inferior anal (rectal) nerve (S2-S4), and the coccygeal plexus."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the origin, insertion, innervation, and action of the coccygeus muscle?",
+    "o": [
+      "Origin: twelfth rib; Insertion: iliac crest; Innervation: T12; Action: lateral flexion of trunk",
+      "Origin: pubic symphysis; Insertion: greater trochanter; Innervation: obturator nerve; Action: adducts the thigh",
+      "Origin: ischial spine; Insertion: inferior end of sacrum (and coccyx); Innervation: branches of S4 and S5; Action: supports pelvic viscera and flexes the coccyx",
+      "Origin: iliac fossa; Insertion: lesser trochanter; Innervation: femoral nerve; Action: flexes the hip"
+    ],
+    "a": 2,
+    "e": "The coccygeus muscle arises from the ischial spine, inserts at the inferior sacrum/coccyx, is innervated by S4-S5, supports pelvic viscera, and flexes the coccyx."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two muscles of the greater pelvis unite at the lesser trochanter of the femur to form the iliopsoas, a primary hip and trunk flexor?",
+    "o": [
+      "Psoas major and iliacus",
+      "Quadratus lumborum and piriformis",
+      "Levator ani and coccygeus",
+      "Piriformis and obturator internus"
+    ],
+    "a": 0,
+    "e": "Psoas major (from lumbar vertebrae) and iliacus (from internal iliac fossa) join to insert on the lesser trochanter as the iliopsoas."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the attachments and action of the quadratus lumborum muscle in the greater pelvis?",
+    "o": [
+      "From anterior sacrum to greater trochanter; acts as a lateral rotator",
+      "From internal iliac fossa to lesser trochanter; acts as a hip flexor",
+      "From iliac crest to twelfth rib and L1-L4; acts as a lateral flexor",
+      "From body of pubis to coccyx; prevents urinary incontinence"
+    ],
+    "a": 2,
+    "e": "Quadratus lumborum runs from the iliac crest to the twelfth rib and L1-L4 vertebrae and functions as a lateral flexor."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary hip movement produced by the piriformis muscle?",
+    "o": [
+      "Lateral flexion of the lumbar spine",
+      "Medial rotation of the hip",
+      "Lateral rotation of the hip",
+      "Adduction of the hip"
+    ],
+    "a": 2,
+    "e": "Piriformis extends from the anterior sacrum and greater sciatic notch to the greater trochanter and acts as a lateral rotator."
+  },
+  {
+    "t": "MCQ",
+    "q": "At which vertebral level does the gonadal artery originate from the abdominal aorta?",
+    "o": [
+      "L5",
+      "S2",
+      "T12",
+      "L2"
+    ],
+    "a": 3,
+    "e": "The gonadal artery arises directly from the abdominal aorta at the level of L2."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pelvic artery in females corresponds to the inferior vesical artery in males?",
+    "o": [
+      "Iliolumbar artery",
+      "Vaginal artery",
+      "Superior rectal artery",
+      "Superior gluteal artery"
+    ],
+    "a": 1,
+    "e": "The inferior vesical artery in males is represented by the vaginal artery in females, arising from the internal iliac artery."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three organs are supplied by the uterine artery?",
+    "o": [
+      "Rectum, anal canal, and sigmoid colon",
+      "Ovary, kidney, and spleen",
+      "Gluteus maximus, piriformis, and femur",
+      "Uterus, vagina, and ureter"
+    ],
+    "a": 3,
+    "e": "The uterine artery (branch of internal iliac) supplies the uterus, vagina, and distal ureter."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three branches arise from the posterior division of the internal iliac artery?",
+    "o": [
+      "Superior vesical, uterine, and middle rectal arteries",
+      "Internal pudendal, inferior gluteal, and obturator arteries",
+      "Superior rectal, gonadal, and median sacral arteries",
+      "Iliolumbar, lateral sacral, and superior gluteal arteries"
+    ],
+    "a": 3,
+    "e": "As shown in the internal iliac artery diagram, the posterior division gives off the iliolumbar, lateral sacral, and superior gluteal arteries."
+  },
+  {
+    "t": "MCQ",
+    "q": "At which vertebral level do the two common iliac veins join to form the inferior vena cava (IVC)?",
+    "o": [
+      "L2",
+      "T8",
+      "S3",
+      "L5"
+    ],
+    "a": 3,
+    "e": "Pelvic veins follow arteries and drain via the common iliac veins, which unite to form the IVC at the level of L5 (while the IVC pierces the diaphragm at T8)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does the left testicular vein drain instead of emptying directly into the inferior vena cava?",
+    "o": [
+      "Splenic vein",
+      "Left renal vein",
+      "Inferior mesenteric vein",
+      "Left common iliac vein"
+    ],
+    "a": 1,
+    "e": "The left testicular (gonadal) vein drains into the left renal vein rather than directly into the IVC."
+  },
+  {
+    "t": "MCQ",
+    "q": "Most pelvic lymphatics drain to nodes along the internal iliac veins, with which two major exceptions?",
+    "o": [
+      "Ovary drains to para-aortic nodes, and superior portion of the rectum drains to inferior mesenteric nodes",
+      "All pelvic organs drain exclusively to superficial inguinal nodes",
+      "Bladder drains to axillary nodes, and uterus drains to mediastinal nodes",
+      "Prostate drains to superficial inguinal nodes, and vagina drains to celiac nodes"
+    ],
+    "a": 0,
+    "e": "Pelvic viscera generally drain to internal iliac lymph nodes, except the ovary (para-aortic nodes) and the superior rectum (inferior mesenteric nodes)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where do lymphatics of the perineum drain first, and where do all pelvic/perineal lymphatics ultimately drain?",
+    "o": [
+      "First to celiac nodes; ultimately into the right atrium directly",
+      "First to para-aortic nodes; ultimately into the hepatic portal vein",
+      "First to superficial inguinal lymph nodes; ultimately into the lymphatic duct and cisterna chyli",
+      "First to internal iliac nodes; ultimately into the renal vein"
+    ],
+    "a": 2,
+    "e": "The perineum drains to the superficial inguinal lymph nodes, and all pelvic/perineal lymph ultimately reaches the lymphatic duct and cisterna chyli."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which dermatome levels correspond to the suprapubic region, groin, and upper thigh, respectively?",
+    "o": [
+      "T12 (suprapubic), L1 (groin), and L2 (upper thigh)",
+      "L1 (suprapubic), L2 (groin), and L3 (upper thigh)",
+      "S1 (suprapubic), S2 (groin), and S3 (upper thigh)",
+      "T10 (suprapubic), T12 (groin), and S1 (upper thigh)"
+    ],
+    "a": 0,
+    "e": "According to the lecture dermatome map: T12 covers suprapubic, L1 covers groin, L2 covers upper thigh, S1-S5 cover buttocks/perineal/perianal, and S1-S2 cover genitals."
+  },
+  {
+    "t": "MCQ",
+    "q": "On which muscle do the L1 to L5 roots of the lumbar plexus lie, and which branch emerges anterior to this muscle?",
+    "o": [
+      "Obturator internus muscle; pudendal nerve emerges anterior to it",
+      "Psoas major muscle; genitofemoral nerve emerges anterior to it",
+      "Iliacus muscle; femoral nerve emerges anterior to it",
+      "Piriformis muscle; sciatic nerve emerges anterior to it"
+    ],
+    "a": 1,
+    "e": "The lumbar plexus (L1-L5) lies on the psoas major: three branches emerge laterally (lateral cutaneous, iliohypogastric, ilioinguinal), one anteriorly (genitofemoral), and two medially (femoral, obturator)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two nerves are listed in the lecture as emerging medial to the psoas major muscle from the lumbar plexus?",
+    "o": [
+      "Pudendal and sciatic nerves",
+      "Iliohypogastric and ilioinguinal nerves",
+      "Genitofemoral and lateral cutaneous nerves",
+      "Femoral and obturator nerves"
+    ],
+    "a": 3,
+    "e": "In the lecture's lumbar plexus classification, femoral and obturator are listed as the 2 medial branches, genitofemoral as the 1 anterior branch, and lateral cutaneous, iliohypogastric, and ilioinguinal as the 3 lateral branches."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which spinal cord segments form the sacral plexus and the parasympathetic outflow to the pelvis?",
+    "o": [
+      "Sacral plexus: L1 to L5; Parasympathetic: T12 to L2",
+      "Sacral plexus: S1 to S4; Parasympathetic (pelvic splanchnic): S2 to S4",
+      "Sacral plexus: T10 to L2; Parasympathetic: C3 to C5",
+      "Sacral plexus: S3 to Co1; Parasympathetic: L1 to L3"
+    ],
+    "a": 1,
+    "e": "The sacral plexus arises from S1-S4, while pelvic parasympathetic outflow (pelvic splanchnic nerves) arises from S2-S4."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do sympathetic hypogastric nerves differ in synapse site from sacral splanchnic nerves in the lecture?",
+    "o": [
+      "Neither connects to the hypogastric plexus",
+      "Both synapse exclusively inside the adrenal medulla",
+      "Hypogastric nerves: preganglionic fibers synapse in the hypogastric plexus; Sacral splanchnic nerves: fibers synapse in the sympathetic chain and travel postganglionically to the hypogastric plexus",
+      "Hypogastric nerves are parasympathetic; sacral splanchnic nerves are somatic motor"
+    ],
+    "a": 2,
+    "e": "In the lecture's autonomic summary, hypogastric preganglionic fibers synapse at the hypogastric plexus before reaching viscera, whereas sacral splanchnic fibers synapse at the sympathetic chain before traveling to the hypogastric plexus."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the primary physiological effects of parasympathetic pelvic splanchnic nerves (S2-S4)?",
+    "o": [
+      "Cause ejaculation and vasoconstriction of erectile tissue",
+      "Provide voluntary motor control to the quadratus lumborum",
+      "Inhibit detrusor contraction and contract internal sphincters",
+      "Cause erection and sphincter relaxation for micturition and defecation"
+    ],
+    "a": 3,
+    "e": "Pelvic splanchnic nerves (S2-S4) travel via the hypogastric plexus to synapse at pelvic viscera, mediating erection and sphincter relaxation for micturition and defecation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the spinal root origins of the pudendal nerve?",
+    "o": [
+      "T12 and L1",
+      "S2, S3, and S4",
+      "L4 and L5",
+      "L1 and L2"
+    ],
+    "a": 1,
+    "e": "The pudendal nerve originates from S2 to S4 and carries both somatic and autonomic fibers."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which key functions are promoted by the pudendal nerve?",
+    "o": [
+      "Lymphatic drainage into the cisterna chyli",
+      "Ejaculation, sexual arousal, and anal and bladder sphincter control",
+      "Peristalsis of the sigmoid colon only",
+      "Hip flexion and trunk lateral flexion"
+    ],
+    "a": 1,
+    "e": "Through its perineal, dorsal penis/clitoris, and inferior anal branches, the pudendal nerve promotes ejaculation, sexual arousal, and anal/bladder sphincter control."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fascial structure forms Alcock's (pudendal) canal on the lateral wall of the ischiorectal fossa?",
+    "o": [
+      "Obturator internus fascia",
+      "Transversalis fascia",
+      "Gluteal aponeurosis",
+      "Piriformis fascia"
+    ],
+    "a": 0,
+    "e": "Alcock's canal is formed by the obturator internus fascia on the lateral wall of the ischiorectal fossa and transmits the pudendal nerve, internal pudendal artery, and pudendal vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which muscle of the lesser pelvis specifically elevates the vagina?",
+    "o": [
+      "Piriformis",
+      "Pubovaginalis",
+      "Quadratus lumborum",
+      "Iliacus"
+    ],
+    "a": 1,
+    "e": "As noted on the pelvic muscles slide, the pubovaginalis (a medial sling of pubococcygeus) elevates the vagina."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure passes through the gap between the pubic symphysis and the perineal membrane?",
+    "o": [
+      "Superior rectal artery",
+      "Dorsal vein of the penis or clitoris",
+      "Obturator internus tendon",
+      "Sciatic nerve"
+    ],
+    "a": 1,
+    "e": "The inferior pelvic floor diagram highlights that the dorsal vein of the penis and clitoris passes through the anterior gap between the pubic symphysis and perineal membrane."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three orifices pierce the pelvic floor in females from anterior to posterior?",
+    "o": [
+      "Urethra, vagina, and anus",
+      "Ureter, urethra, and rectum",
+      "Anus, urethra, and vagina",
+      "Vagina, urethra, and anus"
+    ],
+    "a": 0,
+    "e": "From anterior to posterior, the three openings in the female pelvic floor are the urethra, vagina, and anus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which muscle exits the pelvis through the lesser sciatic foramen along with the pudendal nerve and internal pudendal vessels?",
+    "o": [
+      "Psoas major muscle",
+      "Obturator internus muscle",
+      "Quadratus lumborum muscle",
+      "Rectus abdominis muscle"
+    ],
+    "a": 1,
+    "e": "The lesser sciatic foramen transmits the obturator internus muscle (tendon), the pudendal nerve, and the internal pudendal artery and vein."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the anterior longitudinal ligament function along the vertebral column?",
+    "o": [
+      "Connects the ischial spine to the sacrum",
+      "Runs down the entire vertebral column and prevents hyperflexion/excessive spinal movement",
+      "Joins the pubic bones at the pubic symphysis",
+      "Forms the arched fibers of the inguinal canal"
+    ],
+    "a": 1,
+    "e": "The lecture notes that the anterior longitudinal ligament runs down the entire vertebral column and prevents hyperflexion (and posterior ligaments like sacrotuberous and sacrospinous provide pelvic stability)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which specific feature on the inferior pubic ramus is well-marked in males for attachment of the crus of the penis, but absent in females?",
+    "o": [
+      "A strong everted surface on the inferior pubic ramus",
+      "A wide rounded subpubic arch",
+      "An anterior superior iliac spine",
+      "A shallow triangular obturator foramen"
+    ],
+    "a": 0,
+    "e": "The male-vs-female comparison table highlights a strong everted surface on the male inferior pubic ramus for attachment of the crus of the penis, which is absent in females."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the sacroiliac articular facet (auricular surface) on the sacrum compare between males and females?",
+    "o": [
+      "In males it extends down to the lower border of the third sacral piece; in females it extends only to the upper border of the third sacral piece",
+      "It is absent in females",
+      "In males it is confined to S1 only; in females it reaches the coccyx",
+      "It is identical in both sexes"
+    ],
+    "a": 0,
+    "e": "In males the auricular surface extends down to the lower border of S3, whereas in females it extends only to the upper border of S3."
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "t": "TF",
+    "q": "The pelvic diaphragm is formed by the levator ani muscles, small coccygeus muscles, and their covering fascia.",
+    "a": true,
+    "e": "True. These muscles and fascia form the funnel-shaped pelvic diaphragm."
+  },
+  {
+    "t": "TF",
+    "q": "The pelvic diaphragm is completely closed anteriorly with no openings for pelvic organs.",
+    "a": false,
+    "e": "False. It is incomplete anteriorly to allow passage of the urethra in males and both the urethra and vagina in females."
+  },
+  {
+    "t": "TF",
+    "q": "The pelvic diaphragm is supplied by the perineal branch of S4 and the perineal branch of the pudendal nerve.",
+    "a": true,
+    "e": "True. Both branches provide innervation to the pelvic diaphragm."
+  },
+  {
+    "t": "TF",
+    "q": "The pelvic diaphragm divides the pelvic cavity into the main pelvic cavity above and the perineum below.",
+    "a": true,
+    "e": "True. The perineum is the region of the trunk lying inferior to the pelvic diaphragm."
+  },
+  {
+    "t": "TF",
+    "q": "When the thighs are abducted, the perineum is a diamond-shaped area extending from the pubic symphysis to the tip of the coccyx.",
+    "a": true,
+    "e": "True. In anatomical position it is narrow between the thighs, but with thighs abducted it appears diamond-shaped."
+  },
+  {
+    "t": "TF",
+    "q": "An imaginary transverse line joining the anterior ends of the ischial tuberosities divides the perineum into an anterior anal triangle and a posterior urogenital triangle.",
+    "a": false,
+    "e": "False. The urogenital triangle lies anteriorly and the anal triangle lies posteriorly."
+  },
+  {
+    "t": "TF",
+    "q": "The anal triangle is bounded posteriorly by the tip of the coccyx and on each side by the ischial tuberosity and sacrotuberous ligament.",
+    "a": true,
+    "e": "True. Anteriorly it is bounded by the imaginary inter-tuberosity line."
+  },
+  {
+    "t": "TF",
+    "q": "The perianal skin is pigmented, thrown into folds, contains many sweat and sebaceous glands, and drains lymphatically to the medial group of superficial inguinal lymph nodes.",
+    "a": true,
+    "e": "True. It is also supplied by the inferior rectal nerve and vessels."
+  },
+  {
+    "t": "TF",
+    "q": "The anococcygeal body (raphe) is a fibrofatty mass extending from the anus to the tip of the coccyx.",
+    "a": true,
+    "e": "True. It lies directly posterior to the anal canal within the anal triangle."
+  },
+  {
+    "t": "TF",
+    "q": "The anal canal is approximately 12 cm long and passes downward and forward.",
+    "a": false,
+    "e": "False. The anal canal is about 4 cm long and passes downward and backward from the rectal ampulla to the anus."
+  },
+  {
+    "t": "TF",
+    "q": "Except during defecation, the anal canal remains contracted as an anteroposterior slit kept closed by the levator ani and anal sphincter.",
+    "a": true,
+    "e": "True. Tonic contraction of these muscles keeps the anal walls in apposition."
+  },
+  {
+    "t": "TF",
+    "q": "Anteriorly, the anal canal is related to the perineal body, urogenital diaphragm, and lower vagina in females (or membranous urethra and bulb of penis in males).",
+    "a": true,
+    "e": "True. Posteriorly it relates to the anococcygeal body, and laterally to the ischiorectal fossae."
+  },
+  {
+    "t": "TF",
+    "q": "Embryologically, the upper half of the anal canal derives from proctodeal ectoderm and the lower half derives from hindgut endoderm.",
+    "a": false,
+    "e": "False. The upper half derives from hindgut endoderm and the lower half derives from ectoderm of the proctodeum."
+  },
+  {
+    "t": "TF",
+    "q": "The pectinate line marks the junction between the upper and lower embryological parts of the anal canal.",
+    "a": true,
+    "e": "True. Epithelium, arterial supply, venous drainage, innervation, and lymphatics all differ above versus below the pectinate line."
+  },
+  {
+    "t": "TF",
+    "q": "The white line (below the pectinate line) indicates the site of the mucocutaneous junction.",
+    "a": true,
+    "e": "True. The white line marks the mucocutaneous transition below the pectinate line."
+  },
+  {
+    "t": "TF",
+    "q": "The upper half of the anal canal is lined by columnar epithelium and contains vertical folds called anal columns (Columns of Morgagni).",
+    "a": true,
+    "e": "True. Their lower ends are joined by semilunar anal valves (remnants of the anal membrane)."
+  },
+  {
+    "t": "TF",
+    "q": "The lower half of the anal canal is lined by stratified squamous epithelium and contains prominent vertical anal columns.",
+    "a": false,
+    "e": "False. The lower half is lined by stratified squamous epithelium and has no anal columns."
+  },
+  {
+    "t": "TF",
+    "q": "The involuntary internal anal sphincter is formed by a thickening of the inner circular smooth muscle layer at the upper end of the anal canal.",
+    "a": true,
+    "e": "True. It is enclosed externally by a sheath of voluntary skeletal muscle forming the external sphincter."
+  },
+  {
+    "t": "TF",
+    "q": "All three parts of the external anal sphincter (subcutaneous, superficial, and deep) have firm bony attachments to the coccyx.",
+    "a": false,
+    "e": "False. Only the superficial part attaches to the perineal body anteriorly and the coccyx posteriorly; the subcutaneous and deep parts have no bony attachment."
+  },
+  {
+    "t": "TF",
+    "q": "The anorectal ring is formed by the internal sphincter, the deep part of the external sphincter, and the puborectalis.",
+    "a": true,
+    "e": "True. It can be felt on rectal examination and helps maintain the anorectal angle."
+  },
+  {
+    "t": "TF",
+    "q": "The upper half of the anal canal is supplied by the inferior rectal artery, whereas the lower half is supplied by the superior rectal artery.",
+    "a": false,
+    "e": "False. The upper half is supplied by the superior rectal artery (continuation of IMA), and the lower half by the inferior rectal artery."
+  },
+  {
+    "t": "TF",
+    "q": "The superior rectal vein drains into the inferior mesenteric vein, whereas the inferior rectal vein drains into the internal pudendal vein, forming a portal-systemic anastomosis.",
+    "a": true,
+    "e": "True. This anastomosis links portal venous drainage above with systemic venous drainage below."
+  },
+  {
+    "t": "TF",
+    "q": "The mucous membrane of the upper half of the anal canal is sensitive only to stretching and is supplied by the inferior hypogastric plexus.",
+    "a": true,
+    "e": "True. In contrast, the lower half is supplied by the inferior rectal nerve and is sensitive to pain, temperature, touch, and pressure."
+  },
+  {
+    "t": "TF",
+    "q": "The voluntary external anal sphincter is innervated by the inferior rectal nerve and the perineal branch of the S4 nerve.",
+    "a": true,
+    "e": "True. The involuntary internal sphincter receives autonomic fibers from the inferior hypogastric plexus and pelvic splanchnic nerves."
+  },
+  {
+    "t": "TF",
+    "q": "Lymphatics from the upper half of the anal canal drain directly into the superficial inguinal lymph nodes.",
+    "a": false,
+    "e": "False. The upper half drains to pararectal nodes and then inferior mesenteric lymph nodes; the lower half drains to the medial group of superficial inguinal nodes."
+  },
+  {
+    "t": "TF",
+    "q": "The two ischiorectal fossae communicate with each other behind the anal canal.",
+    "a": true,
+    "e": "True. This posterior communication (horseshoe recess) allows an abscess on one side to spread to the opposite fossa."
+  },
+  {
+    "t": "TF",
+    "q": "The base of the wedge-shaped ischiorectal fossa lies superiorly at the pelvic diaphragm, while the apex lies superficially at the skin.",
+    "a": false,
+    "e": "False. The base is superficial (skin and fascia), and the apex lies superiorly at the junction of the medial and lateral walls."
+  },
+  {
+    "t": "TF",
+    "q": "The medial wall of the ischiorectal fossa is formed by the sloping levator ani muscle and anal canal, while the lateral wall is formed by the ischial tuberosity and lower obturator internus with its fascia.",
+    "a": true,
+    "e": "True. These boundaries enclose the wedge-shaped fossa."
+  },
+  {
+    "t": "TF",
+    "q": "The anterior recess of the ischioanal fossa extends forward above the urogenital diaphragm almost to the posterior surface of the body of the pubis.",
+    "a": true,
+    "e": "True. The posterior recess extends deep to the sacrotuberous ligament, and the horseshoe recess connects both fossae behind the anal canal."
+  },
+  {
+    "t": "TF",
+    "q": "Infections in the perianal space are less painful than infections in the ischiorectal space because perianal fat is arranged loosely in large loculi.",
+    "a": false,
+    "e": "False. Perianal fat is tightly packed in small loculi with complete septa, making infections very painful, whereas ischiorectal fat is loosely arranged in large loculi with incomplete septa, making infections less painful."
+  },
+  {
+    "t": "TF",
+    "q": "The pudendal canal (Alcock's canal) is a fascial canal formed by splitting of the obturator fascia on the lateral wall of the ischiorectal fossa.",
+    "a": true,
+    "e": "True. It lies on the medial side of the ischial tuberosity and transmits the pudendal nerve and internal pudendal vessels."
+  },
+  {
+    "t": "TF",
+    "q": "The pudendal nerve leaves the pelvic cavity through the lesser sciatic foramen and enters the perineum through the greater sciatic foramen.",
+    "a": false,
+    "e": "False. It leaves the pelvic cavity through the greater sciatic foramen and enters the perineum through the lesser sciatic foramen."
+  },
+  {
+    "t": "TF",
+    "q": "The pudendal nerve arises from the sacral plexus and gives off the inferior rectal nerve, perineal nerve, and dorsal nerve of the penis or clitoris.",
+    "a": true,
+    "e": "True. These three branches innervate the perineum and external genitalia."
+  },
+  {
+    "t": "TF",
+    "q": "The internal pudendal artery is a branch of the internal iliac artery and follows the same foraminal course as the pudendal nerve.",
+    "a": true,
+    "e": "True. It exits via the greater sciatic foramen, enters the perineum via the lesser sciatic foramen, and runs forward in the pudendal canal."
+  },
+  {
+    "t": "TF",
+    "q": "A pudendal nerve block is performed to produce analgesia of the perineum during forceps delivery and can be injected by transvaginal or perineal methods.",
+    "a": true,
+    "e": "True. Both transvaginal and perineal routes target the pudendal nerve in the pudendal canal."
+  },
+  {
+    "t": "TF",
+    "q": "Rectal prolapse may be either incomplete (involving only mucosa) or complete (involving the full rectal wall).",
+    "a": true,
+    "e": "True. Weakening of supporting ligaments and muscles from age, chronic constipation, or childbirth can cause either form."
+  },
+  {
+    "t": "TF",
+    "q": "Internal hemorrhoids are varicosities of tributaries of the inferior rectal vein covered by skin.",
+    "a": false,
+    "e": "False. Internal hemorrhoids are varicosities of tributaries of the superior rectal vein covered by mucous membrane."
+  },
+  {
+    "t": "TF",
+    "q": "Internal hemorrhoids are most prone to occur at the 3, 7, and 11 o'clock positions in the anal columns.",
+    "a": true,
+    "e": "True. Superior rectal vein tributaries at 3, 7, and 11 o'clock are the classic primary sites."
+  },
+  {
+    "t": "TF",
+    "q": "Third-degree internal hemorrhoids protrude during defecation and remain outside afterward.",
+    "a": true,
+    "e": "True. First-degree remain inside, second-degree protrude and return spontaneously, and third-degree protrude and remain outside."
+  },
+  {
+    "t": "TF",
+    "q": "External hemorrhoids are varicosities of tributaries of the inferior rectal vein covered by skin, and their rupture can form a perianal hematoma.",
+    "a": true,
+    "e": "True. Coughing or straining can rupture these veins, producing a subcutaneous perianal hematoma."
+  },
+  {
+    "t": "TF",
+    "q": "Perianal abscesses are produced by fecal trauma to the anal mucosa and may be submucosal, subcutaneous, pelvirectal, or ischiorectal.",
+    "a": true,
+    "e": "True. Spread or inadequate treatment of these abscesses can lead to anal fistula and anal sinus."
+  },
+  {
+    "t": "TF",
+    "q": "An anal fissure is a painless condition that almost never requires anaesthesia for examination.",
+    "a": false,
+    "e": "False. Anal fissure is an extremely painful condition that is usually examined under anaesthesia."
+  },
+  {
+    "t": "TF",
+    "q": "An anal fissure is an elongated ulcer caused by tearing of anal valves by hard feces, occurring most commonly in the midline posteriorly or anteriorly.",
+    "a": true,
+    "e": "True. Lower anal canal fissures also cause reflex spasm of the external anal sphincter."
+  },
+  {
+    "t": "TF",
+    "q": "The ischiorectal fossa is richly vascularized, making it highly resistant to infection from the anal canal.",
+    "a": false,
+    "e": "False. The ischiorectal fossa is filled with poorly vascularized fat, making it vulnerable to infection from the anal canal."
+  },
+  {
+    "t": "TF",
+    "q": "An ischiorectal abscess on one side can spread across the midline behind the anal canal to involve the opposite fossa.",
+    "a": true,
+    "e": "True. The posterior communication between both fossae permits bilateral spread."
+  },
+  {
+    "t": "TF",
+    "q": "The external anal sphincter surrounds the entire upper half of the rectum.",
+    "a": false,
+    "e": "False. The external anal sphincter surrounds the inferior two-thirds of the anal canal."
+  },
+  {
+    "t": "TF",
+    "q": "The lower part of the anal canal lies in the anal triangle, while the upper part lies in the pelvis.",
+    "a": true,
+    "e": "True. Only the lower portion of the anal canal is situated within the perineal anal triangle."
+  },
+  {
+    "t": "TF",
+    "q": "The perianal space extends from the white line of Hilton medially to the pudendal canal laterally.",
+    "a": true,
+    "e": "True. Its fat is compartmentalized in small loculi by complete septa."
+  },
+  {
+    "t": "TF",
+    "q": "First-degree internal hemorrhoids protrude out of the anal canal during defecation and then return back inside.",
+    "a": false,
+    "e": "False. First-degree internal hemorrhoids remain contained within the anal canal; second-degree protrude during defecation and return afterward."
+  },
+  {
+    "t": "TF",
+    "q": "The ischiorectal fossa contains perforating branches of S2-S3, the perineal branch of S4, and posterior scrotal or labial vessels and nerves.",
+    "a": true,
+    "e": "True. These neurovascular structures traverse the ischiorectal fossa alongside fat, inferior rectal vessels/nerve, and the pudendal canal."
+  }
+]
