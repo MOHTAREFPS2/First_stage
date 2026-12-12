@@ -1,0 +1,52 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The prostatic utricle is a remnant of which embryonic structure?",
+    "o": [
+      "Wolffian duct",
+      "Müllerian duct",
+      "Mesonephric duct",
+      "Metanephric duct",
+      "Vitelline duct"
+    ],
+    "a": 1,
+    "e": "The prostatic utricle is a small 6 mm indentation at the seminal colliculus that represents an embryonic remnant of the paramesonephric (Müllerian) duct (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The Denonvilliers' fascia (the rectovesical septum) separates dorsally the prostate from the:",
+    "o": [
+      "Rectum",
+      "Urethra",
+      "Anal canal",
+      "Vagina",
+      "Urinary bladder"
+    ],
+    "a": 0,
+    "e": "Denonvilliers' fascia (rectovesical septum) separates the dorsal (posterior) surface of the prostate from the rectum (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs is pierced by the ejaculatory ducts?",
+    "o": [
+      "Prostate",
+      "Bladder",
+      "Both",
+      "Neither"
+    ],
+    "a": 0,
+    "e": "The paired ejaculatory ducts pierce the posterior aspect of the prostate to open into the prostatic urethra at the seminal colliculus (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs contains the prostatic utricle?",
+    "o": [
+      "Prostate",
+      "Bladder",
+      "Both",
+      "Neither"
+    ],
+    "a": 0,
+    "e": "The prostatic utricle is located within the prostate at the seminal colliculus of the prostatic urethra (Source: فاينل تشريح كورس 1)."
+  }
+]

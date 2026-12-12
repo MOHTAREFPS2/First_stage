@@ -1,0 +1,77 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The rectal ampulla is located in the:",
+    "o": [
+      "Upper third of the rectum",
+      "Lower third of the rectum",
+      "Middle third of the rectum",
+      "Entire length of the rectum"
+    ],
+    "a": 1,
+    "e": "The lower third of the rectum is dilated to form the rectal ampulla, which stores feces prior to defecation (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The peritoneum covers the rectum in its:",
+    "o": [
+      "Upper third only",
+      "Middle third only",
+      "Lower third only",
+      "Upper and middle thirds",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "Peritoneum covers the upper third of the rectum anteriorly and laterally, and the middle third anteriorly only; the lower third is devoid of peritoneum (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lateral flexures of the rectum are located in the:",
+    "o": [
+      "Upper third of the rectum",
+      "Middle third of the rectum",
+      "Lower third of the rectum",
+      "Entire length of the rectum",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "The rectum has three lateral flexures (upper concave to the left, middle concave to the right, and lower concave to the left) distributed along its entire length (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The middle and inferior rectal arteries are branches of the:",
+    "o": [
+      "External iliac artery",
+      "Internal iliac artery",
+      "Femoral artery",
+      "Popliteal artery",
+      "Aorta"
+    ],
+    "a": 1,
+    "e": "The middle rectal artery arises directly from the internal iliac artery, and the inferior rectal artery arises from the internal pudendal artery (a branch of the internal iliac artery) (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the portosystemic anastomosis of the rectum, the portal component is the superior rectal vein, while the systemic component is formed by the:",
+    "o": [
+      "Middle and inferior rectal veins",
+      "Inferior mesenteric and splenic veins",
+      "Left colic and sigmoid veins",
+      "Paraumbilical and epigastric veins"
+    ],
+    "a": 0,
+    "e": "In the rectum and anal canal, the superior rectal vein (portal system via inferior mesenteric vein) anastomoses with the middle and inferior rectal veins (systemic system via internal iliac/internal pudendal veins) (Source: مد اول+ ثاني تشريح نظري دفعة ال 22)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sigmoid colon continues as the rectum at the level of which vertebra?",
+    "o": [
+      "S3 vertebra",
+      "L5 vertebra",
+      "S1 vertebra",
+      "Coccyx"
+    ],
+    "a": 0,
+    "e": "The rectum begins as a continuation of the sigmoid colon in front of the 3rd sacral vertebra (S3) (Source: مد اول+ ثاني تشريح نظري دفعة ال 22)."
+  }
+]

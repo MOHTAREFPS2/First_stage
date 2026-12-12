@@ -1,0 +1,117 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The pudendal nerve originates from which spinal nerve roots?",
+    "o": [
+      "S2-S4",
+      "C5-T1",
+      "T12-L1",
+      "L4-S1",
+      "None of the above"
+    ],
+    "a": 0,
+    "e": "The pudendal nerve arises from the sacral plexus with spinal nerve roots S2, S3, and S4 (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pudendal nerve leaves the pelvic cavity through the:",
+    "o": [
+      "Greater sciatic foramen",
+      "Lesser sciatic foramen",
+      "Inguinal canal",
+      "Sacral canal",
+      "Obturator foramen"
+    ],
+    "a": 0,
+    "e": "The pudendal nerve exits the pelvic cavity through the greater sciatic foramen and re-enters the perineum via the lesser sciatic foramen (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The pelvic splanchnic nerves synapse with:",
+    "o": [
+      "Inferior hypogastric plexus",
+      "Celiac ganglion",
+      "Inguinal ganglion",
+      "None of the above"
+    ],
+    "a": 3,
+    "e": "Preganglionic parasympathetic fibers of the pelvic splanchnic nerves (S2-S4) pass through the inferior hypogastric plexus without synapsing there; they travel to and synapse at ganglia in the walls of the pelvic viscera (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sympathetic innervation to the pelvic organs is primarily derived from which spinal cord segments?",
+    "o": [
+      "T1-T4",
+      "T5-T9",
+      "T10-T12",
+      "L1-L2",
+      "S2-S4"
+    ],
+    "a": 3,
+    "e": "Sympathetic fibers to the pelvic organs are primarily derived from the upper lumbar spinal cord segments L1-L2, whereas parasympathetic fibers arise from S2-S4 (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The greater pelvis contains which of the following organs?",
+    "o": [
+      "Urinary bladder",
+      "Uterus",
+      "Ovaries",
+      "Sigmoid colon",
+      "Prostate gland"
+    ],
+    "a": 3,
+    "e": "The greater (false) pelvis contains lower abdominal viscera such as the ileum and sigmoid colon, whereas the urinary bladder, uterus, ovaries, and prostate lie in the lesser (true) pelvis (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following organs drains into the para-aortic lymph nodes?",
+    "o": [
+      "Ovaries",
+      "Uterus",
+      "Testes",
+      "Fallopian tubes"
+    ],
+    "a": 0,
+    "e": "Per the Pelvis lecture lymphatics slide, pelvic viscera drain to internal iliac lymph nodes except the ovary, which drains to the para-aortic lymph nodes. Note: anatomically the testes also drain to lumbar/para-aortic nodes, while the exam key selects Ovaries (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are boundaries of the pelvic outlet EXCEPT:",
+    "o": [
+      "Pubic arch",
+      "Sacrum",
+      "Coccyx",
+      "Ischial tuberosity",
+      "Sacrospinous ligament"
+    ],
+    "a": 4,
+    "e": "The pelvic outlet is bounded by the pubic arch anteriorly, ischial tuberosities and sacrotuberous ligaments laterally, and the tip of the coccyx posteriorly. The sacrospinous ligament (not sacrotuberous) is not a boundary of the pelvic outlet (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "All of the following are boundaries of the pelvic inlet EXCEPT:",
+    "o": [
+      "Sacral promontory",
+      "Pectineal line",
+      "Arcuate line of ilium",
+      "Pubic crest",
+      "Ischial spine"
+    ],
+    "a": 4,
+    "e": "The pelvic inlet (pelvic brim) is formed by the sacral promontory, arcuate line of the ilium, pectineal line, and pubic crest. The ischial spine lies inferiorly in the pelvic cavity and is not part of the inlet (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The boundaries of the lateral pelvic wall include:",
+    "o": [
+      "Obturator internus",
+      "Iliac fossa",
+      "Pudendal canal",
+      "Both obturator internus and iliac fossa",
+      "Both iliac fossa and pudendal canal"
+    ],
+    "a": 0,
+    "e": "The lateral pelvic walls of the true pelvis are formed by the hip bones and the obturator internus muscles with their fascia (the iliac fossa bounds the greater/false pelvis posterolaterally) (Source: فاينل تشريح كورس 1)."
+  }
+]

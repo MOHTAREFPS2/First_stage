@@ -1,0 +1,132 @@
+[
+  {
+    "t": "MCQ",
+    "q": "The perineal body is a key anatomical structure in the perineum. It serves as a point of attachment for various muscles and ligaments. Which of the following muscles does NOT attach to the perineal body?",
+    "o": [
+      "External anal sphincter",
+      "Bulbospongiosus muscle",
+      "Superficial transverse perineal muscle",
+      "Deep transverse perineal muscle",
+      "Ischiocavernosus muscle"
+    ],
+    "a": 4,
+    "e": "The ischiocavernosus muscle covers the crus of the penis/clitoris along the pubic arch and does NOT attach to the perineal body (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Sensory innervation of the posterior scrotum is provided by the:",
+    "o": [
+      "Ilioinguinal nerve",
+      "Genitofemoral nerve",
+      "Femoral nerve",
+      "Pudendal nerve",
+      "Obturator nerve"
+    ],
+    "a": 3,
+    "e": "The posterior surface of the scrotum is supplied by the posterior scrotal branches of the pudendal nerve (and perineal branch of posterior femoral cutaneous nerve), whereas the anterior surface is supplied by the ilioinguinal and genitofemoral nerves (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following structures is NOT located within the superficial perineal pouch?",
+    "o": [
+      "Bulbospongiosus muscle",
+      "Ischiocavernosus muscle",
+      "Superficial transverse perineal muscle",
+      "External anal sphincter",
+      "Perineal branches of the pudendal nerve and vessels"
+    ],
+    "a": 3,
+    "e": "The external anal sphincter is located in the anal triangle (surrounding the anal canal), not in the superficial perineal pouch of the urogenital triangle (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT located in the deep perineal pouch?",
+    "o": [
+      "Urethra",
+      "Vagina",
+      "External anal sphincter",
+      "Sphincter urethrae",
+      "Deep transverse perineal muscle"
+    ],
+    "a": 2,
+    "e": "In females, the deep perineal pouch contains part of the urethra, part of the vagina, sphincter urethrae, deep transverse perineal muscles, internal pudendal vessels, and dorsal nerves of the clitoris. The external anal sphincter lies in the anal triangle (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The primary support for the upper third of the vagina is provided by the:",
+    "o": [
+      "Levator ani muscles",
+      "Pubocervical ligament",
+      "Sacrocervical ligament",
+      "Urogenital diaphragm",
+      "Perineal body"
+    ],
+    "a": 0,
+    "e": "The upper third of the vagina is supported primarily by the levator ani muscles (along with the transverse cervical, pubocervical, and sacrocervical ligaments); the middle third is supported by the urogenital diaphragm, and the lower third by the perineal body (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The upper portion of the vagina lies in the:",
+    "o": [
+      "Perineum",
+      "Pelvic cavity",
+      "Abdominal cavity",
+      "Inguinal canal",
+      "None of the above"
+    ],
+    "a": 1,
+    "e": "The upper half of the vagina lies above the pelvic floor within the main pelvic cavity (between the urinary bladder anteriorly and rectum posteriorly), while its lower half lies in the perineum (Source: فاينل تشريح كورس 1)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Internal pudendal artery is the artery that supplies the penis and is a branch of the:",
+    "o": [
+      "Anterior division of internal iliac artery",
+      "Posterior division of internal iliac artery",
+      "Anterior external iliac artery",
+      "Posterior external iliac artery"
+    ],
+    "a": 0,
+    "e": "The internal pudendal artery arises from the anterior division of the internal iliac artery and enters the deep perineal pouch to give branches supplying the penis (Source: مد اول+ ثاني تشريح نظري دفعة ال 22)."
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the spongy part of the urethra.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. The deep perineal pouch contains the MEMBRANOUS part of the urethra, not the spongy (penile) part (Source: اسئلة تشريح نظري الكورس الاول)."
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the transversus perinei profundus (deep transverse perineal muscle).",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. The deep transverse perineal muscles (transversus perinei profundus) lie in the deep perineal pouch posterior to the sphincter urethrae (Source: اسئلة تشريح نظري الكورس الاول)."
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the bulbourethral glands.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. The paired bulbourethral (Cowper's) glands lie within the deep perineal pouch beneath the sphincter urethrae muscle (Source: اسئلة تشريح نظري الكورس الاول)."
+  },
+  {
+    "t": "TF",
+    "q": "Contents of the deep perineal pouch include the sphincter vesicae.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. The deep perineal pouch contains the sphincter urethrae (external urethral sphincter); the sphincter vesicae is located at the neck of the urinary bladder (Source: اسئلة تشريح نظري الكورس الاول)."
+  }
+]
