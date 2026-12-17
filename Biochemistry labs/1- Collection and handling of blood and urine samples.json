@@ -1,0 +1,530 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which of the following is classified under 'other body fluids' rather than a blood sub-type in clinical biochemistry?",
+    "o": [
+      "Synovial fluid",
+      "Plasma",
+      "Serum",
+      "Whole blood"
+    ],
+    "a": 0,
+    "e": "Biological samples include blood (whole blood, serum, plasma), urine, feces, and other body fluids such as saliva, spinal fluid, synovial fluid, pericardial fluid, and peritoneal fluid."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal approximate percentage composition of blood?",
+    "o": [
+      "45% fluid and 55% blood cells",
+      "55% fluid and 45% blood cells",
+      "70% fluid and 30% blood cells",
+      "30% fluid and 70% blood cells"
+    ],
+    "a": 1,
+    "e": "Blood consists of 55% fluid and 45% blood cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "A blood specimen is collected in a plain tube without any anticoagulant, allowed to clot, and centrifuged. What is the resulting clear supernatant fluid?",
+    "o": [
+      "Whole blood",
+      "Plasma",
+      "Serum",
+      "Fibrinogen concentrate"
+    ],
+    "a": 2,
+    "e": "Serum is obtained from blood collected without any anticoagulant and centrifuged; it is devoid of fibrin products (clotting factors), expressed as Serum = plasma - fibrinogen."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is a whole blood specimen defined in laboratory specimen collection?",
+    "o": [
+      "A centrifuged blood sample devoid of all clotting factors",
+      "The clear liquid portion remaining after removing blood cells",
+      "Only an arterial blood sample collected without anticoagulant",
+      "A venous, arterial, or capillary blood sample collected in an anticoagulant tube"
+    ],
+    "a": 3,
+    "e": "Whole blood is a venous, arterial, or capillary blood sample collected in an anticoagulant tube."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 6-month-old infant requires a rapid blood glucose check. Which blood collection technique and anatomical site are most appropriate?",
+    "o": [
+      "Capillary blood collection from the heel",
+      "Arterial blood collection from the radial artery",
+      "Venous blood collection from the antecubital fossa",
+      "Venous blood collection from the dorsal hand vein"
+    ],
+    "a": 0,
+    "e": "Capillary blood is collected from the fingertip, earlobe, or heel, and is specifically used for pediatric and geriatric patients as well as rapid analysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "A hospitalized patient with severe respiratory distress requires blood gas analysis. Which blood collection technique is indicated, and who must perform it?",
+    "o": [
+      "Venous collection performed by a routine phlebotomist",
+      "Arterial blood collection performed by a skilled physician with special training",
+      "Capillary collection performed by a nursing assistant",
+      "Capillary collection from the earlobe performed by any lab technician"
+    ],
+    "a": 1,
+    "e": "Arterial blood collection is used for blood gas analysis, requires special training, and must be performed by a skilled physician."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood collection technique is the most commonly used in clinical chemistry and serology?",
+    "o": [
+      "Capillary blood collection",
+      "Arterial blood collection",
+      "Venous blood collection",
+      "Heel-stick collection"
+    ],
+    "a": 2,
+    "e": "Venous blood collection is the most commonly used technique and is primarily used for clinical chemistry and serology."
+  },
+  {
+    "t": "MCQ",
+    "q": "Before drawing blood from an outpatient, which set of patient details should laboratory staff inquire about to avoid pre-analytical errors?",
+    "o": [
+      "Family income, exercise routine, and sleep duration",
+      "Occupation, blood type, marital status, and height",
+      "Dietary preferences, allergies to pollen, and vaccination history",
+      "Full name, medications, diet, venous state, chronic disease, and intravenous fluids"
+    ],
+    "a": 3,
+    "e": "Laboratory staff should ask the patient about their full name, drug use, diet, venous state, chronic disease, and intravenous fluids prior to collection."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the correct patient positioning during venous blood collection?",
+    "o": [
+      "Sitting or lying comfortably on a bed with the arm extended straight from wrist to shoulder",
+      "Standing upright with the arm bent at the elbow",
+      "Standing with the arm hanging freely at the side",
+      "Sitting with the wrist flexed inward and elbow bent at 90 degrees"
+    ],
+    "a": 0,
+    "e": "The patient should be comfortable, sitting or lying on a bed, with the arm extended straight from wrist to shoulder; blood collection must never be performed on a standing patient."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where should the tourniquet be placed relative to the selected venipuncture site?",
+    "o": [
+      "1 to 2 inches below the puncture site",
+      "3 to 4 inches above the selected puncture site",
+      "Directly over the puncture site",
+      "6 to 8 inches above the shoulder"
+    ],
+    "a": 1,
+    "e": "To select a suitable site for venipuncture, the tourniquet is placed 3 to 4 inches above the selected puncture site."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the maximum recommended duration a tourniquet should remain tied on a patient's arm during venipuncture?",
+    "o": [
+      "Up to 5 minutes",
+      "Up to 3 minutes",
+      "No longer than 1 minute",
+      "Until the sample is centrifuged"
+    ],
+    "a": 2,
+    "e": "The tourniquet must not be applied too tightly or left on the patient for longer than one minute."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why must the venipuncture site be allowed to dry completely after cleaning in a circular motion with alcohol?",
+    "o": [
+      "Wet alcohol prevents the needle from entering the vein",
+      "Alcohol accelerates clot formation inside the syringe",
+      "Wet alcohol neutralizes the anticoagulant inside the tube",
+      "Alcohol causes hemolysis and interferes with laboratory results"
+    ],
+    "a": 3,
+    "e": "Allowing the alcohol-cleaned area to dry is essential because residual alcohol can cause hemolysis and interfere with test results."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what angle should the needle be inserted into the vein during routine venipuncture?",
+    "o": [
+      "15–30°",
+      "5–10°",
+      "45–60°",
+      "75–90°"
+    ],
+    "a": 0,
+    "e": "During venipuncture, the needle is inserted at an angle of approximately 15–30°."
+  },
+  {
+    "t": "MCQ",
+    "q": "At the end of venipuncture, what is the correct sequence when terminating the blood draw?",
+    "o": [
+      "Remove the needle first, then remove the tourniquet, then apply cotton",
+      "Remove the tourniquet before removing the needle, and place a cotton ball over the site as the needle is withdrawn",
+      "Apply a bandage over the needle before removing the tourniquet",
+      "Leave the tourniquet on until blood is transferred into tubes"
+    ],
+    "a": 1,
+    "e": "Before removing the needle from the vein, remove the tourniquet and place a cotton ball over the puncture site as the needle is withdrawn."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is hemolysis in the context of blood specimen handling?",
+    "o": [
+      "Clotting of blood due to insufficient anticoagulant",
+      "Separation of serum from blood cells by centrifugation",
+      "Rupturing of red blood cells and release of their cytoplasmic contents into the surrounding fluid",
+      "Precipitation of calcium ions by chelating agents"
+    ],
+    "a": 2,
+    "e": "Hemolysis is the rupturing (lysis) of red blood cells and the release of their intracellular contents (cytoplasm) into the surrounding fluid."
+  },
+  {
+    "t": "MCQ",
+    "q": "A phlebotomist vigorously shakes a newly collected blood tube and notices pink-red serum after centrifugation. Which pre-analytical factor most likely caused this?",
+    "o": [
+      "Using a dry collection tube",
+      "Allowing alcohol to dry before puncture",
+      "Removing the tourniquet within 30 seconds",
+      "Strong mixing of the blood causing hemolysis"
+    ],
+    "a": 3,
+    "e": "Causes of hemolysis include moisture in the tube/syringe, strong mixing or rapid expansion of blood in the tube or centrifuge, incorrect needle size, and poor separation."
+  },
+  {
+    "t": "MCQ",
+    "q": "By what mechanism does EDTA (Ethylene Diamine Tetra Acetic Acid) prevent blood coagulation?",
+    "o": [
+      "Chelating calcium molecules in the blood",
+      "Inhibiting thrombin directly",
+      "Destroying fibrinogen in plasma",
+      "Preserving red blood cell glycolysis"
+    ],
+    "a": 0,
+    "e": "EDTA works as an anticoagulant by chelating the calcium molecules in the blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which anticoagulant is the most commonly used in clinical chemistry because it causes the least analytical interference?",
+    "o": [
+      "Oxalate",
+      "Heparin",
+      "Citrate",
+      "Sodium fluoride"
+    ],
+    "a": 1,
+    "e": "Heparin is the most commonly used anticoagulant because it has the least interference with laboratory assays."
+  },
+  {
+    "t": "MCQ",
+    "q": "A laboratory orders AST, ALT, and ALP enzyme assays on a patient's blood. Which calcium-chelating anticoagulant must be avoided because it interferes with these specific enzymes?",
+    "o": [
+      "Heparin",
+      "Sodium fluoride",
+      "Citrate",
+      "EDTA"
+    ],
+    "a": 2,
+    "e": "Citrate works by chelating calcium and interferes with certain enzyme assays including AST, ALT, and ALP."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which anticoagulant forms an insoluble complex with calcium ions and may interfere with ALP, amylase, and LDH assays?",
+    "o": [
+      "Sodium fluoride",
+      "Heparin",
+      "Citrate",
+      "Oxalate"
+    ],
+    "a": 3,
+    "e": "Oxalate forms an insoluble complex with calcium ions and can interfere with enzyme assays such as ALP, amylase, and LDH."
+  },
+  {
+    "t": "MCQ",
+    "q": "A blood sample must be transported to a central lab for blood glucose estimation. Which additive is primarily chosen as a preservative for glucose despite being a weak anticoagulant?",
+    "o": [
+      "Sodium fluoride",
+      "EDTA",
+      "Heparin",
+      "Citrate"
+    ],
+    "a": 0,
+    "e": "Sodium fluoride is a weak anticoagulant used mainly as a preservative for blood glucose samples."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal 24-hour urinary output in a healthy adult?",
+    "o": [
+      "100–400 ml/24 hours",
+      "750–2500 ml/24 hours",
+      "400–750 ml/24 hours",
+      "2500–4000 ml/24 hours"
+    ],
+    "a": 1,
+    "e": "Normal urinary output is 750–2500 ml/24 hours."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why must a freshly collected urine sample be analyzed within one hour?",
+    "o": [
+      "To prevent urochrome from turning into bilirubin",
+      "Because urine volume evaporates by half after one hour",
+      "To avoid bacterial contamination that alters pH and causes cast degeneration and cellular lysis",
+      "Because glucose rapidly precipitates into crystals"
+    ],
+    "a": 2,
+    "e": "Urine must be analyzed within one hour to avoid bacterial contamination that can change urine pH and result in cast degeneration and cellular lysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with obstructive jaundice submits a urine sample that appears yellowish-brown instead of the normal light yellow. Which substance accounts for this abnormal color, and what causes normal urine color?",
+    "o": [
+      "Lysed RBCs cause yellowish-brown; urobilinogen causes normal light yellow",
+      "Urochromes cause yellowish-brown; ketones cause normal light yellow",
+      "Volatile aromatic acids cause yellowish-brown; albumin causes normal light yellow",
+      "Bile pigments cause yellowish-brown; urochromes cause normal light yellow"
+    ],
+    "a": 3,
+    "e": "Normal urine is light yellow due to urochromes, whereas bile pigments produce a yellowish-brown color."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 22-year-old patient with uncontrolled diabetes mellitus presents with a sweet, fruity urine odor. Which compound causes this fruity odor, and what causes the normal pungent odor of urine?",
+    "o": [
+      "Ketones cause fruity odor; volatile aromatic acids cause pungent odor",
+      "Glucose causes fruity odor; urea causes pungent odor",
+      "Bilirubin causes fruity odor; ammonia causes pungent odor",
+      "Albumin causes fruity odor; uric acid causes pungent odor"
+    ],
+    "a": 0,
+    "e": "The characteristic pungent odor of normal urine is due to volatile aromatic acids, whereas diabetes mellitus produces a fruity odor due to ketones."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient passes 3200 ml of urine in 24 hours. How is this condition classified, and which disorders are classic causes?",
+    "o": [
+      "Oliguria; seen in dehydration and shock",
+      "Polyuria (> 2500 ml/day); seen in diabetes mellitus and diabetes insipidus",
+      "Anuria; seen in end-stage renal failure",
+      "Normal output; seen in healthy hydration"
+    ],
+    "a": 1,
+    "e": "Polyuria is defined as urine output > 2500 ml/day and occurs in diabetes mellitus (DM) and diabetes insipidus (DI)."
+  },
+  {
+    "t": "MCQ",
+    "q": "An elderly patient admitted with severe dehydration and heart failure produces only 280 ml of urine over 24 hours. What is the correct term for this finding?",
+    "o": [
+      "Polyuria",
+      "Anuria",
+      "Oliguria (< 400 ml/day)",
+      "Hematuria"
+    ],
+    "a": 2,
+    "e": "Oliguria is defined as urine output < 400 ml/day and occurs in dehydration, shock, or heart failure."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with bilateral obstructing urinary stones has complete absence of urine output for 24 hours. What is this condition called?",
+    "o": [
+      "Oliguria",
+      "Proteinuria",
+      "Polyuria",
+      "Anuria"
+    ],
+    "a": 3,
+    "e": "Anuria is the absence of urine output per day and occurs in end-stage renal failure or complete urinary tract obstruction by stones."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal pH range of a freshly collected urine sample?",
+    "o": [
+      "5–7",
+      "2–4",
+      "7.4–8.5",
+      "8–10"
+    ],
+    "a": 0,
+    "e": "Urine pH must be measured on fresh samples; it is normally 5–7 and may vary with diet or drugs."
+  },
+  {
+    "t": "MCQ",
+    "q": "During chemical urinalysis, glucose is detected in a patient's urine. Besides diabetes mellitus, in which physiological condition can glucosuria occur?",
+    "o": [
+      "Dehydration",
+      "Some cases of pregnancy",
+      "Renal stone obstruction",
+      "Biliary obstruction"
+    ],
+    "a": 1,
+    "e": "Glucose is normally absent in urine but increases in diabetes mellitus and some cases of pregnancy."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with nephrotic syndrome excretes 1200 mg of protein in 24 hours, predominantly albumin. What is the diagnostic threshold for proteinuria, and what mechanism leads to it?",
+    "o": [
+      "> 30 mg/24 hours due to decreased tubular secretion",
+      "> 1000 mg/24 hours due to RBC hemolysis",
+      "> 300 mg/24 hours due to increased glomerular permeability",
+      "> 2500 mg/24 hours due to ketonuria"
+    ],
+    "a": 2,
+    "e": "Proteinuria is the presence of > 300 mg/24 hours of protein (mostly albumin), occurring due to increased glomerular permeability in conditions such as DM, hypertension, UTI, and nephrotic syndrome."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient with hemolytic anemia undergoes chemical urinalysis. Which finding is most expected compared to a patient with biliary obstruction?",
+    "o": [
+      "Insoluble indirect bilirubin in urine in biliary obstruction",
+      "Bilirubinuria in hemolysis; absent urobilinogen in hepatitis",
+      "Decreased urobilinogen in both hemolysis and hepatitis",
+      "Increased urinary urobilinogen in hemolysis; bilirubinuria (direct, water-soluble) in biliary obstruction"
+    ],
+    "a": 3,
+    "e": "Direct (water-soluble) bilirubinuria occurs in hepatitis or biliary obstruction, whereas increased urinary urobilinogen occurs in hepatitis or RBC hemolysis."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 45-year-old man presents with flank pain and positive blood/Hb on chemical urinalysis due to lysed RBCs. Which of the following is NOT listed as a classic cause of hematuria?",
+    "o": [
+      "Diabetes insipidus",
+      "Urinary tract infection (UTI)",
+      "Renal tract injury or tumor",
+      "Renal stone"
+    ],
+    "a": 0,
+    "e": "Causes of hematuria include renal stones, UTI, renal tract injury, and renal tract tumor; diabetes insipidus causes polyuria."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is categorized under 'miscellaneous elements' rather than crystals during microscopic urine examination?",
+    "o": [
+      "Triple phosphate",
+      "Pinworms",
+      "Calcium oxalate",
+      "Amorphous urate"
+    ],
+    "a": 1,
+    "e": "Microscopic miscellaneous elements include bacteria, pinworms, and sperms in male urine, whereas calcium oxalate, amorphous urate, uric acid, cholesterol, calcium carbonate, and triple phosphate are crystals."
+  },
+  {
+    "t": "TF",
+    "q": "Plasma is the clear supernatant fluid obtained when blood is collected and mixed with an anticoagulant and centrifuged, with thrombosis inhibited.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Plasma is obtained from anticoagulated blood after centrifugation, leaving a clear supernatant with clotting inhibited."
+  },
+  {
+    "t": "TF",
+    "q": "Capillary blood consists exclusively of venous blood drawn from superficial forearm veins.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Capillary blood is a mixture of blood originating from arteries, veins, and capillaries, typically collected from the fingertip, earlobe, or heel."
+  },
+  {
+    "t": "TF",
+    "q": "Before collecting a blood sample, laboratory staff should wash their hands and wear protective gloves and a face mask.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Standard blood collection preparation requires handwashing and wearing protective gloves and a face mask."
+  },
+  {
+    "t": "TF",
+    "q": "Using a needle that is too large prevents hemolysis because only excessively small needles can rupture red blood cells.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Incorrect needle size—whether too small or too large—is a recognized cause of sample hemolysis."
+  },
+  {
+    "t": "TF",
+    "q": "General urine examination provides a quick clinical indication of glucose status, hepatobiliary function, and kidney function.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Urinalysis is an easily obtained investigation that gives a quick indication of glucose status, hepatobiliary function, and kidney function."
+  },
+  {
+    "t": "TF",
+    "q": "Routine urinalysis specimens can only be obtained via a 24-hour collection and should never be collected as a fresh early morning specimen.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Urine samples for urinalysis can be either a fresh early morning specimen (EMS) or a 24-hour collection."
+  },
+  {
+    "t": "TF",
+    "q": "Red or reddish-brown urine observed during physical examination indicates the presence of red blood cells (hematuria).",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "In physical urine examination, RBCs (hematuria) impart a red or reddish-brown color to the urine."
+  },
+  {
+    "t": "TF",
+    "q": "Normal urine contains a high level of direct bilirubin and completely lacks urobilinogen.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Normal urine contains no bilirubin and a small amount of urobilinogen."
+  },
+  {
+    "t": "TF",
+    "q": "Normal 24-hour urine protein excretion is < 30 mg/24 hours.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Normally, urine contains < 30 mg of protein per 24 hours."
+  },
+  {
+    "t": "TF",
+    "q": "To prepare a urine sample for microscopic examination, the technician removes the sediment and examines the clear supernatant under the microscope.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "After centrifugation, the supernatant is removed and the remaining sediment is used to prepare the slide for microscopic examination."
+  },
+  {
+    "t": "TF",
+    "q": "Red blood cells, white blood cells, and epithelial cells are the three main cell types looked for during microscopic urine examination.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Microscopic examination of urine evaluates cells including RBCs, WBCs, and epithelial cells."
+  },
+  {
+    "t": "TF",
+    "q": "Blood delivers metabolic waste products to body cells and removes oxygen and nutrients away from them.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Blood delivers nutrients and oxygen to body cells and transports metabolic waste products away from those cells."
+  }
+]

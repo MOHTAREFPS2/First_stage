@@ -1,0 +1,460 @@
+[
+  {
+    "t": "MCQ",
+    "q": "To which class of lipids does cholesterol belong, and what are its two general sources in the human body?",
+    "o": [
+      "Sterol lipid; derived from diet (exogenous) or synthesized in the body (endogenous)",
+      "Phospholipid; derived only from diet",
+      "Triglyceride; synthesized exclusively in adipose tissue",
+      "Glycolipid; absorbed solely from bile"
+    ],
+    "a": 0,
+    "e": "Cholesterol is a sterol lipid that can be obtained from the diet (exogenous) or synthesized within the body (endogenous)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what fraction of plasma cholesterol is esterified with fatty acids to form cholesterol esters?",
+    "o": [
+      "One-quarter",
+      "Two-thirds",
+      "One-third",
+      "Nine-tenths"
+    ],
+    "a": 1,
+    "e": "About two-thirds of plasma cholesterol is esterified with fatty acids to form cholesterol esters."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately 25% of total body cholesterol is concentrated in which anatomical system?",
+    "o": [
+      "The skeletal musculature",
+      "The renal cortex",
+      "The brain and nervous system",
+      "The bone marrow"
+    ],
+    "a": 2,
+    "e": "Approximately 25% of total body cholesterol is located in the brain and nervous system."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structural role does cholesterol play in every cell of the human body?",
+    "o": [
+      "It forms the genetic backbone of nuclear DNA",
+      "It serves as the sole intracellular enzyme catalyst",
+      "It acts as the primary oxygen-binding pigment",
+      "It is part of the outer layer (membrane) of all cells"
+    ],
+    "a": 3,
+    "e": "One of the four main functions of cholesterol is serving as a structural component of the outer layer (membrane) of all cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fat-soluble vitamin is synthesized using cholesterol as a precursor?",
+    "o": [
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin E",
+      "Vitamin K"
+    ],
+    "a": 0,
+    "e": "Cholesterol is used by the body to synthesize vitamin D."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does cholesterol contribute to the digestion of dietary fats?",
+    "o": [
+      "It is converted directly into pancreatic amylase",
+      "It is used to make bile, which helps digest fats",
+      "It neutralizes gastric hydrochloric acid",
+      "It activates pepsinogen in the stomach"
+    ],
+    "a": 1,
+    "e": "Cholesterol is used to make bile, which aids in the digestion of fats."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why are lipids transported in body fluids as spherical, soluble protein complexes called lipoproteins?",
+    "o": [
+      "Because lipids are rapidly degraded by plasma albumin",
+      "Because lipids cannot pass through cardiac valves",
+      "Because lipids are relatively insoluble in aqueous media",
+      "Because lipids must bind hemoglobin to circulate"
+    ],
+    "a": 2,
+    "e": "Because lipids are relatively insoluble in aqueous media, they are transported in body fluids as spherical soluble protein complexes called lipoproteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three lipoprotein classes are classified as large and triglyceride-rich?",
+    "o": [
+      "LDL, HDL, and IDLs",
+      "VLDLs, LDL, and HDL",
+      "Chylomicrons, LDL, and HDL",
+      "Chylomicrons, VLDLs, and IDLs"
+    ],
+    "a": 3,
+    "e": "The five main lipoprotein groups are divided into three large, triglyceride-rich classes (chylomicrons, VLDLs, and IDLs) and two smaller, cholesterol-rich classes (LDL and HDL)."
+  },
+  {
+    "t": "MCQ",
+    "q": "From which lipoprotein is low-density lipoprotein (LDL) formed, and in which direction does it transport cholesterol?",
+    "o": [
+      "Formed from VLDLs; carries cholesterol from the liver to cells",
+      "Formed from HDL; carries cholesterol from cells to the liver",
+      "Formed from chylomicrons; carries triglycerides from muscles to adipose tissue",
+      "Formed from albumin; carries bile acids to the intestine"
+    ],
+    "a": 0,
+    "e": "LDL ('bad' cholesterol) is formed from VLDLs and transports cholesterol from the liver to peripheral cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 56-year-old man has markedly elevated LDL cholesterol. What pathological process occurs on his blood vessel walls, and what major events does it predispose him to?",
+    "o": [
+      "Vasodilation of capillaries, causing hypotension",
+      "Plaque buildup on vessel walls, increasing risk for heart disease and stroke",
+      "Dissolution of arterial smooth muscle, causing hemolysis",
+      "Increased reverse cholesterol clearance, protecting against stroke"
+    ],
+    "a": 1,
+    "e": "Excess LDL cholesterol builds up on the walls of blood vessels as plaque, increasing the risk of heart disease and stroke."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is high-density lipoprotein (HDL) referred to as 'good' cholesterol?",
+    "o": [
+      "It delivers dietary triglycerides directly to arterial walls",
+      "It converts VLDL into atherosclerotic plaque",
+      "It absorbs cholesterol in the blood and carries it back to the liver to be flushed from the body, lowering heart disease and stroke risk",
+      "It inhibits vitamin D synthesis in the skin"
+    ],
+    "a": 2,
+    "e": "HDL absorbs cholesterol from the blood and carries it back to the liver, which flushes it from the body; high HDL levels lower the risk of heart disease and stroke."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the umbrella clinical term for any disorder of plasma lipoproteins, encompassing both elevated and decreased lipoprotein fractions?",
+    "o": [
+      "Atherosclerosis",
+      "Proteinuria",
+      "Hemolysis",
+      "Dyslipoproteinemia"
+    ],
+    "a": 3,
+    "e": "Disorders of plasma lipoproteins are termed dyslipoproteinemia, which includes hyperlipoproteinemia and hypolipoproteinemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does hypercholesterolemia (mainly elevated LDL) initiate atherosclerosis?",
+    "o": [
+      "By depositing cholesterol in the inner side of arteries, forming fibrous plaques and thickening the arterial wall",
+      "By causing acute lysis of endothelial cells via peroxidase",
+      "By decreasing platelet aggregation in the aorta",
+      "By increasing HDL-mediated cholesterol removal"
+    ],
+    "a": 0,
+    "e": "Increased cholesterol (mainly LDL) deposits in the inner arterial wall, leading to fibrous plaque formation and arterial wall thickening (atherosclerosis)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which three arterial beds are predominantly affected by atherosclerotic plaques?",
+    "o": [
+      "Pulmonary veins, renal veins, and portal vein",
+      "Coronary arteries, aorta, and cerebral vessels",
+      "Splenic artery, hepatic artery, and radial vein",
+      "Subclavian veins, jugular veins, and capillaries"
+    ],
+    "a": 1,
+    "e": "Coronary arteries, the aorta, and cerebral vessels are predominantly affected by atherosclerosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What hemodynamic consequence occurs when atherosclerotic plaques narrow the lumen of a blood vessel?",
+    "o": [
+      "Blood flow becomes laminar and prevents clotting",
+      "Blood pressure drops to zero distal to the heart",
+      "Blood flow becomes turbulent, increasing the tendency for clot formation",
+      "Red blood cells stop carrying oxygen"
+    ],
+    "a": 2,
+    "e": "Narrowing of blood vessels by plaques makes blood flow turbulent and increases the tendency for clot formation."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the progression of atherosclerosis, what term describes the final ischemic death of tissues after arterial occlusion and thrombosis?",
+    "o": [
+      "Hypercholesterolemia",
+      "Turbulence",
+      "Esterification",
+      "Infarction"
+    ],
+    "a": 3,
+    "e": "Plaques and clots occlude the artery (occlusion), stop blood flow (thrombosis), reduce oxygen supply (ischemia), and finally cause ischemic tissue death (infarction)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 61-year-old man with longstanding hypercholesterolemia develops crushing chest pain due to coronary artery thrombosis. What is the main clinical consequence of coronary atherosclerosis?",
+    "o": [
+      "Myocardial infarction",
+      "Acute pancreatitis",
+      "Diabetes insipidus",
+      "Tangier disease"
+    ],
+    "a": 0,
+    "e": "Because the coronary artery is one of the major arteries affected, myocardial infarction is the main consequence of atherosclerosis and hypercholesterolemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 28-year-old patient has severely elevated serum cholesterol and a family history of premature coronary heart disease. He is diagnosed with Familial Hypercholesterolemia (Familial type IIa hyperlipoproteinemia). What is the underlying defect?",
+    "o": [
+      "Excessive hepatic cholesterol esterase activity",
+      "A defect in LDL receptors",
+      "Genetic mutation in cholesterol absorption",
+      "Complete deficiency of chylomicrons"
+    ],
+    "a": 1,
+    "e": "Familial Hypercholesterolemia (type IIa hyperlipoproteinemia) is caused by a defect in LDL receptors, leading to increased blood cholesterol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following genetic mechanisms can cause hypocholesterolemia?",
+    "o": [
+      "Defect in LDL receptors",
+      "Overproduction of VLDL by the liver",
+      "Genetic mutation in the pathway of cholesterol absorption, biosynthesis, or metabolism",
+      "Excessive dietary intake of saturated fats"
+    ],
+    "a": 2,
+    "e": "Hypocholesterolemia results from genetic mutations in cholesterol absorption, biosynthesis or metabolism, or Tangier disease."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the first enzymatic step of the total cholesterol assay, what reaction is catalyzed by cholesterol esterase (CHE)?",
+    "o": [
+      "Cholesterol + O2 -> 4-Cholestenone + H2O2",
+      "Fatty acids + Glycerol -> Triglycerides",
+      "2 H2O2 + Phenol + 4-Aminophenazone -> Quinonimine + 4 H2O",
+      "Cholesterol esters + H2O -> Cholesterol + fatty acids"
+    ],
+    "a": 3,
+    "e": "Cholesterol esterase (CHE) hydrolyzes cholesterol esters with water into free cholesterol and fatty acids."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the enzymatic principle of the total cholesterol test, which enzyme converts free cholesterol and oxygen into 4-cholestenone and hydrogen peroxide (H2O2)?",
+    "o": [
+      "Cholesterol oxidase (CHOD)",
+      "Cholesterol esterase (CHE)",
+      "Peroxidase (POD)",
+      "Lipoprotein lipase"
+    ],
+    "a": 0,
+    "e": "Cholesterol oxidase (CHOD) catalyzes the oxidation of cholesterol + O2 to 4-cholestenone + H2O2."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the final step of the enzymatic total cholesterol reaction, peroxidase (POD) acts on H2O2, phenol, and 4-aminophenazone to produce water and which colored end-product?",
+    "o": [
+      "4-Cholestenone",
+      "Quinonimine",
+      "Urochrome",
+      "Bilirubin"
+    ],
+    "a": 1,
+    "e": "Peroxidase (POD) catalyzes the reaction of 2 H2O2 + phenol + 4-aminophenazone to form quinonimine + 4 H2O."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the enzymatic colorimetric determination of total cholesterol, how does the intensity of the color formed relate to the sample's cholesterol concentration?",
+    "o": [
+      "Inversely proportional",
+      "Exponentially unrelated",
+      "Directly proportional",
+      "Constant regardless of concentration"
+    ],
+    "a": 2,
+    "e": "The intensity of the quinonimine color formed is directly proportional to the cholesterol concentration in the sample."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal reference range for serum total cholesterol?",
+    "o": [
+      "< 150 mg/dL",
+      "> 240 mg/dL",
+      "200–239 mg/dL",
+      "< 200 mg/dL"
+    ],
+    "a": 3,
+    "e": "A serum total cholesterol level of < 200 mg/dL is classified as Normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 42-year-old patient's serum total cholesterol is 224 mg/dL. How is this result interpreted?",
+    "o": [
+      "Borderline",
+      "Normal",
+      "High",
+      "Hypocholesterolemia"
+    ],
+    "a": 0,
+    "e": "Total cholesterol levels between 200 and 239 mg/dL are categorized as Borderline."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what threshold is a patient's serum total cholesterol classified as High?",
+    "o": [
+      "> 150 mg/dL",
+      "> 240 mg/dL",
+      "> 200 mg/dL",
+      "> 500 mg/dL"
+    ],
+    "a": 1,
+    "e": "Serum total cholesterol > 240 mg/dL is classified as High."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a total cholesterol assay, the sample absorbance is 0.63 and the standard absorbance is 0.45 (standard concentration = 200 mg/dL). What is the patient's cholesterol concentration and classification?",
+    "o": [
+      "143 mg/dL — Normal",
+      "210 mg/dL — Borderline",
+      "280 mg/dL — High",
+      "315 mg/dL — High"
+    ],
+    "a": 2,
+    "e": "C = (0.63 / 0.45) × 200 = 280 mg/dL, which is > 240 mg/dL and therefore classified as High."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient's total cholesterol sample gives an absorbance of 0.36 while the standard (200 mg/dL) gives an absorbance of 0.45. What is the serum cholesterol level and its interpretation?",
+    "o": [
+      "180 mg/dL — Borderline",
+      "225 mg/dL — Borderline",
+      "250 mg/dL — High",
+      "160 mg/dL — Normal"
+    ],
+    "a": 3,
+    "e": "C = (0.36 / 0.45) × 200 = 160 mg/dL, which is < 200 mg/dL and classified as Normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient's serum total cholesterol is 200 mg/dL. Using the conversion factor 0.0258, what is this concentration in mmol/L?",
+    "o": [
+      "5.16 mmol/L",
+      "2.58 mmol/L",
+      "7.74 mmol/L",
+      "10.32 mmol/L"
+    ],
+    "a": 0,
+    "e": "Using the conversion factor (mg/dL × 0.0258 = mmol/L), 200 × 0.0258 = 5.16 mmol/L."
+  },
+  {
+    "t": "TF",
+    "q": "Endogenous cholesterol synthesis in the body takes place in the liver and small intestine.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Endogenous cholesterol is synthesized in the body in the liver and small intestine."
+  },
+  {
+    "t": "TF",
+    "q": "Chylomicrons and VLDLs are smaller in size than HDL and contain mainly cholesterol rather than triglycerides.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Chylomicrons, VLDLs, and IDLs are large and triglyceride-rich, whereas LDL and HDL are smaller and contain mainly cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "Hyperlipoproteinemia is also called hyperlipidemia and refers to an elevation of one or more lipoprotein fractions in plasma.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Hyperlipoproteinemia (hyperlipidemia) is defined as the elevation of one or more lipoprotein fractions in plasma."
+  },
+  {
+    "t": "TF",
+    "q": "Hypolipoproteinemia is defined as an abnormal elevation of one or more lipoprotein fractions in plasma.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Hypolipoproteinemia is a condition of decreased lipoprotein fraction in plasma."
+  },
+  {
+    "t": "TF",
+    "q": "Tangier disease is a genetic disorder associated with hypocholesterolemia.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Tangier disease is listed among the genetic disorders causing hypocholesterolemia."
+  },
+  {
+    "t": "TF",
+    "q": "In the enzymatic total cholesterol method, hydrogen peroxide (H2O2) is produced during the hydrolysis of cholesterol esters by cholesterol esterase (CHE).",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "H2O2 is produced in the second step by cholesterol oxidase (CHOD), not by cholesterol esterase (CHE)."
+  },
+  {
+    "t": "TF",
+    "q": "In the pathophysiology of atherosclerosis, ischemia refers to decreased oxygen supply to tissues caused by arterial thrombosis.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Thrombosis stops blood flow through the occluded artery, leading to decreased oxygen supply (ischemia) to the tissues."
+  },
+  {
+    "t": "TF",
+    "q": "Cholesterol is freely soluble in aqueous body fluids and therefore circulates without needing protein carriers.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Lipids such as cholesterol are relatively insoluble in aqueous media and must be transported as soluble protein complexes (lipoproteins)."
+  },
+  {
+    "t": "TF",
+    "q": "The cholesterol standard concentration used in the total cholesterol calculation formula is 200 mg/dL.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "The calculation formula uses a standard concentration of 200 mg/dL: C = (A sample / A standard) × 200 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "Familial type IIa hyperlipoproteinemia is caused by excessive activity of HDL receptors in the liver.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Familial type IIa hyperlipoproteinemia (Familial Hypercholesterolemia) is caused by a defect in LDL receptors."
+  },
+  {
+    "t": "TF",
+    "q": "Cholesterol serves as a precursor for steroid hormone formation in the adrenals and the gonads.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "One of cholesterol's four main functions is steroid hormone formation in the adrenals and the gonads."
+  }
+]

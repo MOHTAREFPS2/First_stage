@@ -1,0 +1,392 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Which combination of analytes is routinely reported alongside HDL cholesterol on a standard lipid panel?",
+    "o": [
+      "Albumin, globulin, and total bilirubin",
+      "Urea, creatinine, and uric acid",
+      "Chylomicrons, ketone bodies, and free fatty acids",
+      "LDL cholesterol, VLDL cholesterol, and triglycerides"
+    ],
+    "a": 3,
+    "e": "A lipid panel reports HDL cholesterol (HDL-C) together with LDL cholesterol, VLDL cholesterol, and triglycerides."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why must cholesterol be packaged into lipoprotein particles such as HDL to circulate in the bloodstream?",
+    "o": [
+      "It can only cross the glomerular membrane when attached to lipoproteins",
+      "Red blood cells actively absorb free cholesterol in circulation",
+      "Its chemical structure prevents it from traveling alone through blood",
+      "It is immediately destroyed by plasma enzymes unless bound to proteins"
+    ],
+    "a": 2,
+    "e": "Cholesterol requires lipoproteins—particles composed of lipids and proteins—because its chemical structure keeps it from traveling solo through the blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does HDL cholesterol protect against arterial plaque buildup?",
+    "o": [
+      "It deposits cholesterol into peripheral artery walls to reinforce endothelial integrity",
+      "It prevents intestinal absorption of dietary cholesterol by binding bile salts in the stomach",
+      "It converts triglycerides directly into glucose inside skeletal muscle cells",
+      "It collects excess cholesterol from the blood and delivers it to the liver for breakdown and excretion in stool"
+    ],
+    "a": 3,
+    "e": "HDL picks up excess cholesterol in the blood and transports it to the liver, which breaks it down and eliminates it from the body in stool, lowering arterial plaque risk."
+  },
+  {
+    "t": "MCQ",
+    "q": "Beyond reverse cholesterol transport, which additional cardioprotective functions are performed by HDL particles?",
+    "o": [
+      "Stimulating insulin secretion and lowering blood pressure",
+      "Increasing red blood cell production and oxygen transport",
+      "Combating inflammation and helping prevent blood clots",
+      "Activating thyroid hormone synthesis and hepatic glycogenolysis"
+    ],
+    "a": 2,
+    "e": "In addition to carrying excess cholesterol to the liver, HDL particles combat inflammation and play a role in preventing blood clots."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the clinical target for HDL cholesterol differ from that of LDL cholesterol?",
+    "o": [
+      "Both HDL and LDL should be kept as close to zero as possible",
+      "LDL should be kept above 80 mg/dL, whereas HDL should remain below 40 mg/dL",
+      "HDL levels have no relationship with cardiovascular disease risk, unlike LDL",
+      "HDL should be toward the higher end of normal, whereas LDL should be kept low"
+    ],
+    "a": 3,
+    "e": "An HDL level on the higher end of normal suggests a lower risk of heart disease, unlike LDL cholesterol, which should be kept low."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 48-year-old woman's routine lipid panel shows an HDL cholesterol of 96 mg/dL. What does an abnormally high HDL level (> 80 mg/dL) suggest?",
+    "o": [
+      "Guaranteed immunity against coronary artery disease and stroke",
+      "Severe deficiency of apolipoprotein A1",
+      "A normal physiological finding requiring no further evaluation",
+      "An underlying dyslipidemia with an abnormal balance between good and bad cholesterol"
+    ],
+    "a": 3,
+    "e": "Abnormally high HDL (> 80 mg/dL) is undesirable and may suggest an underlying dyslipidemia (an abnormal balance between good and bad cholesterol)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following represents the normal adult reference range for HDL cholesterol in males?",
+    "o": [
+      "45 to 80 mg/dL",
+      "50 to 80 mg/dL",
+      "40 to 80 mg/dL",
+      "20 to 40 mg/dL"
+    ],
+    "a": 2,
+    "e": "For adult males, normal HDL cholesterol is 40 to 80 mg/dL, low is < 40 mg/dL, and high is > 80 mg/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 32-year-old woman has a serum HDL cholesterol of 44 mg/dL. How should this result be classified?",
+    "o": [
+      "Normal HDL cholesterol",
+      "Borderline high dyslipidemia",
+      "Low HDL cholesterol",
+      "High HDL cholesterol"
+    ],
+    "a": 2,
+    "e": "For adult females, normal HDL is 50 to 80 mg/dL; any value < 50 mg/dL is classified as low."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 14-year-old adolescent undergoes a screening lipid profile. Which HDL cholesterol range is considered normal for children and teenagers?",
+    "o": [
+      "45 to 80 mg/dL",
+      "50 to 90 mg/dL",
+      "30 to 60 mg/dL",
+      "40 to 70 mg/dL"
+    ],
+    "a": 0,
+    "e": "For kids and teens, the normal HDL cholesterol range is 45 to 80 mg/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 52-year-old man with central obesity, elevated fasting glucose, hypertension, and an HDL cholesterol of 32 mg/dL is evaluated in clinic. Which condition best describes this cluster of cardiovascular risk factors?",
+    "o": [
+      "Tangier disease",
+      "Hyperthyroidism",
+      "Metabolic syndrome",
+      "Primary biliary cholangitis"
+    ],
+    "a": 2,
+    "e": "Metabolic syndrome is a combination of cardiovascular disease risk factors that includes lower-than-normal HDL cholesterol levels."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what body mass index (BMI) threshold do overweight and obesity begin to contribute to reduced HDL cholesterol levels?",
+    "o": [
+      "BMI > 35",
+      "BMI > 18.5",
+      "BMI < 20",
+      "BMI > 25"
+    ],
+    "a": 3,
+    "e": "A BMI > 25 (overweight or obesity) is a recognized cause of low HDL cholesterol."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 29-year-old man who switched from conventional cigarettes to e-cigarettes is surprised to find his HDL cholesterol remains low at 35 mg/dL. Which substance explains this finding?",
+    "o": [
+      "Menthol flavorings used in vaping liquids",
+      "Tar particles unique to filtered cigarettes",
+      "Carbon monoxide exclusively produced by burning tobacco leaves",
+      "Nicotine present in all tobacco products, including e-cigarettes"
+    ],
+    "a": 3,
+    "e": "Tobacco contains nicotine, which lowers HDL cholesterol; all tobacco products, including e-cigarettes, share this harmful effect."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does excess body fat contribute to low HDL cholesterol through insulin resistance?",
+    "o": [
+      "Excess fat prevents nicotine clearance in the kidneys",
+      "Excess fat destroys pancreatic alpha cells, halting glucagon release",
+      "Excess fat makes it difficult for insulin to manage blood sugar effectively, leading to low HDL levels",
+      "Excess fat accelerates hepatic conversion of LDL into HDL"
+    ],
+    "a": 2,
+    "e": "In insulin resistance, excess fat impairs insulin's ability to regulate blood sugar well, which can cause a low HDL cholesterol level."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 38-year-old man with a strong family history of premature heart disease has an HDL cholesterol of 28 mg/dL and a markedly elevated LDL cholesterol of 210 mg/dL. Which inherited disorder matches this lipid pattern?",
+    "o": [
+      "Tangier disease",
+      "Hyperthyroidism",
+      "Primary biliary cholangitis",
+      "Familial combined hyperlipidemia"
+    ],
+    "a": 3,
+    "e": "Familial combined hyperlipidemia is a genetic condition characterized by abnormally low HDL cholesterol combined with excessively high LDL cholesterol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which genetic condition specifically lowers HDL levels because affected individuals lack a key structural protein component of HDL particles?",
+    "o": [
+      "ApoA1 deficiency",
+      "Familial hypercholesterolemia",
+      "Alcohol-induced dyslipidemia",
+      "Primary biliary cholangitis"
+    ],
+    "a": 0,
+    "e": "People with ApoA1 deficiency lack sufficient Apolipoprotein A1, a key structural component of HDL, resulting in low HDL cholesterol."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 24-year-old patient is diagnosed with Tangier disease after genetic testing. Which abnormality is expected on his lipid profile?",
+    "o": [
+      "Normal HDL with undetectable triglycerides",
+      "Markedly low HDL cholesterol",
+      "Isolated elevation of VLDL with normal HDL",
+      "Markedly elevated HDL cholesterol (> 80 mg/dL)"
+    ],
+    "a": 1,
+    "e": "Tangier disease is a genetic condition that causes HDL cholesterol to be too low."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 58-year-old man newly started on a beta-blocker for hypertension develops a mild drop in his HDL cholesterol. Which other medication classes are also known to temporarily lower HDL?",
+    "o": [
+      "Proton pump inhibitors and antacids",
+      "Oral iron supplements and vitamin D",
+      "Penicillin antibiotics and antihistamines",
+      "Certain hormones and some diuretics"
+    ],
+    "a": 3,
+    "e": "Medications such as beta-blockers, certain hormones, and some diuretics can temporarily lower HDL cholesterol levels."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 41-year-old woman presents with heat intolerance, palpitations, weight loss, and a serum HDL cholesterol of 92 mg/dL. Which endocrine disorder explains her elevated HDL?",
+    "o": [
+      "Insulin resistance",
+      "Hypoparathyroidism",
+      "Hyperthyroidism",
+      "Metabolic syndrome"
+    ],
+    "a": 2,
+    "e": "Hyperthyroidism is a recognized cause of high HDL cholesterol (> 80 mg/dL)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 55-year-old woman with chronic cholestatic liver disease has an HDL cholesterol of 98 mg/dL. Which hepatic condition is listed as a cause of high HDL (> 80 mg/dL)?",
+    "o": [
+      "ApoA1 deficiency",
+      "Tangier disease",
+      "Familial combined hyperlipidemia",
+      "Primary biliary cholangitis"
+    ],
+    "a": 3,
+    "e": "Primary biliary cholangitis is a known cause of abnormally elevated HDL cholesterol (> 80 mg/dL)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 47-year-old man with a long history of heavy drinking has an HDL cholesterol of 89 mg/dL. Which of the following is the most likely cause from his history?",
+    "o": [
+      "Alcohol use disorder",
+      "Tobacco use disorder",
+      "Metabolic syndrome",
+      "Diuretic therapy"
+    ],
+    "a": 0,
+    "e": "Alcohol use disorder is a recognized cause of elevated HDL cholesterol above 80 mg/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "During an HDL cholesterol assay using a 50 mg/dL standard, a male patient's sample absorbance is 0.24 and the standard absorbance is 0.40. What is his HDL concentration and clinical classification?",
+    "o": [
+      "30 mg/dL — Low HDL",
+      "83.3 mg/dL — High HDL",
+      "48 mg/dL — Normal HDL",
+      "30 mg/dL — Normal HDL"
+    ],
+    "a": 0,
+    "e": "HDL = (0.24 / 0.40) × 50 = 30 mg/dL. For an adult male, < 40 mg/dL is classified as low HDL."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the practical biochemistry lab, a female patient's HDL sample gives an absorbance of 0.56 while the 50 mg/dL standard gives an absorbance of 0.32. What is her HDL concentration and interpretation?",
+    "o": [
+      "87.5 mg/dL — High HDL",
+      "65.0 mg/dL — Normal HDL",
+      "28.6 mg/dL — Low HDL",
+      "87.5 mg/dL — Normal HDL"
+    ],
+    "a": 0,
+    "e": "HDL = (0.56 / 0.32) × 50 = 87.5 mg/dL. Because it is > 80 mg/dL, it is classified as high HDL."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 36-year-old woman has a sample absorbance of 0.27 and a standard (50 mg/dL) absorbance of 0.30. What is her HDL concentration and status?",
+    "o": [
+      "45 mg/dL — Normal HDL",
+      "40 mg/dL — Normal HDL",
+      "55.6 mg/dL — Normal HDL",
+      "45 mg/dL — Low HDL"
+    ],
+    "a": 3,
+    "e": "HDL = (0.27 / 0.30) × 50 = 45 mg/dL. Although 45 mg/dL would be normal in a male or teen, it is < 50 mg/dL and therefore low for an adult female."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient's serum HDL cholesterol is 60 mg/dL. Using the conversion factor 0.0259, what is this concentration in mmol/L?",
+    "o": [
+      "0.60 mmol/L",
+      "3.11 mmol/L",
+      "1.55 mmol/L",
+      "2.32 mmol/L"
+    ],
+    "a": 2,
+    "e": "HDL (mmol/L) = 60 × 0.0259 = 1.554 mmol/L (1.55 mmol/L)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 12-year-old child has an HDL absorbance of 0.36 against a 50 mg/dL standard absorbance of 0.30. What is the child's HDL cholesterol in mg/dL and mmol/L?",
+    "o": [
+      "85 mg/dL (2.20 mmol/L) — High",
+      "60 mg/dL (1.55 mmol/L) — Normal",
+      "41.7 mg/dL (1.08 mmol/L) — Low",
+      "50 mg/dL (1.30 mmol/L) — Low"
+    ],
+    "a": 1,
+    "e": "HDL = (0.36 / 0.30) × 50 = 60 mg/dL, which falls within the normal pediatric range (45–80 mg/dL); 60 × 0.0259 = 1.55 mmol/L."
+  },
+  {
+    "t": "TF",
+    "q": "A lipoprotein is a circulating particle composed of both lipids and proteins.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Lipoproteins are particles made of lipids and proteins that transport cholesterol through the bloodstream."
+  },
+  {
+    "t": "TF",
+    "q": "In adults, the threshold for high HDL cholesterol (> 80 mg/dL) is the same for both males and females.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. While the lower cutoff differs by sex (< 40 mg/dL in males vs. < 50 mg/dL in females), high HDL is defined as > 80 mg/dL for everyone."
+  },
+  {
+    "t": "TF",
+    "q": "Gene changes can be an underlying cause of abnormally high HDL cholesterol levels.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Genetic variations (gene changes) are listed among the causes of high HDL cholesterol (> 80 mg/dL)."
+  },
+  {
+    "t": "TF",
+    "q": "Side effects from certain medications can cause abnormally high HDL cholesterol as well as low HDL cholesterol.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Specific drugs (e.g., beta-blockers, hormones, diuretics) lower HDL, while side effects from other medications can raise HDL above 80 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "The higher a person's HDL cholesterol rises above 80 mg/dL, the healthier and safer their cardiovascular profile becomes.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Abnormally high HDL (> 80 mg/dL) is not desirable because it may indicate an underlying dyslipidemia."
+  },
+  {
+    "t": "TF",
+    "q": "E-cigarettes do not lower HDL cholesterol because they do not burn traditional tobacco leaves.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. All tobacco products, including e-cigarettes, contain nicotine, which lowers HDL cholesterol."
+  },
+  {
+    "t": "TF",
+    "q": "An adult male with an HDL cholesterol of 45 mg/dL is classified as having low HDL.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. For adult males, 40 to 80 mg/dL is normal; low HDL is < 40 mg/dL."
+  },
+  {
+    "t": "TF",
+    "q": "To convert HDL cholesterol from mg/dL to mmol/L, the value in mg/dL is multiplied by 0.1665.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. The conversion factor for HDL cholesterol from mg/dL to mmol/L is 0.0259 (0.1665 is used for urea)."
+  },
+  {
+    "t": "TF",
+    "q": "HDL cholesterol is excreted from the body primarily as intact lipoprotein particles filtered directly into the urine.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. HDL delivers excess cholesterol to the liver, which breaks it down and excretes it out of the body through stool."
+  }
+]

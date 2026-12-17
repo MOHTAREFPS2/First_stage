@@ -1,0 +1,482 @@
+[
+  {
+    "t": "MCQ",
+    "q": "How does the intestinal absorption of fat-soluble vitamins (A, D, E, K) differ from that of water-soluble vitamins (B-complex and C)?",
+    "o": [
+      "Both groups require bile salts and chylomicrons equally",
+      "Water-soluble vitamins are absorbed only in the colon",
+      "Fat-soluble vitamins enter portal blood directly, while water-soluble vitamins require bile salts",
+      "Fat-soluble vitamins require dietary lipids and bile salts, while water-soluble vitamins enter portal blood directly"
+    ],
+    "a": 3,
+    "e": "Water-soluble vitamins enter portal blood directly, whereas fat-soluble vitamins (A, D, E, K) require dietary lipids and bile salts for absorption."
+  },
+  {
+    "t": "MCQ",
+    "q": "Water-soluble vitamins generally have minimal tissue reserves in the body, with the notable exception of which vitamin?",
+    "o": [
+      "Vitamin B1 (Thiamine)",
+      "Vitamin B12 (Cobalamin)",
+      "Vitamin B6 (Pyridoxine)",
+      "Vitamin C (Ascorbic acid)"
+    ],
+    "a": 1,
+    "e": "Water-soluble vitamins have minimal tissue storage except for Vitamin B12."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fat-soluble vitamin exists chemically as retinol, retinal, and retinoic acid, and functions in the visual cycle and epithelial differentiation?",
+    "o": [
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin A"
+    ],
+    "a": 3,
+    "e": "Vitamin A (retinol, retinal, retinoic acid) is essential for the visual cycle and epithelial differentiation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cholecalciferol (D3) and ergocalciferol (D2) are the scientific names of which vitamin, and what is its primary biochemical function?",
+    "o": [
+      "Vitamin D — calcium and phosphate homeostasis",
+      "Vitamin A — epithelial differentiation",
+      "Vitamin E — lipid-soluble membrane antioxidant",
+      "Vitamin K — gamma-carboxylation of clotting factors"
+    ],
+    "a": 0,
+    "e": "Vitamin D consists of cholecalciferol (D3) and ergocalciferol (D2) and regulates calcium and phosphate homeostasis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Tocopherols and tocotrienols are the chemical forms of Vitamin E. What is their primary biochemical role?",
+    "o": [
+      "Coenzyme in one-carbon transfer",
+      "Gamma-carboxylation of clotting factors",
+      "Visual pigment regeneration",
+      "Lipid-soluble membrane antioxidant"
+    ],
+    "a": 3,
+    "e": "Vitamin E (tocopherols and tocotrienols) acts primarily as a lipid-soluble membrane antioxidant."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which fat-soluble vitamin includes phylloquinone (K1) and menaquinone (K2) and is required for gamma-carboxylation of clotting factors?",
+    "o": [
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin E",
+      "Vitamin A"
+    ],
+    "a": 1,
+    "e": "Vitamin K (phylloquinone K1 and menaquinone K2) is the cofactor for gamma-carboxylation of clotting factors."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which water-soluble vitamin is known scientifically as thiamine and functions as the coenzyme TPP?",
+    "o": [
+      "Vitamin B3",
+      "Vitamin B2",
+      "Vitamin B1",
+      "Vitamin B6"
+    ],
+    "a": 2,
+    "e": "Vitamin B1 is thiamine, whose active coenzyme form is thiamine pyrophosphate (TPP)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Riboflavin (Vitamin B2) serves as the precursor for which pair of redox coenzymes?",
+    "o": [
+      "THF and methylcobalamin",
+      "FAD and FMN",
+      "Coenzyme A and PLP",
+      "NAD and NADP"
+    ],
+    "a": 1,
+    "e": "Vitamin B2 (riboflavin) forms the flavin coenzymes FAD and FMN."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which water-soluble vitamin is also called niacin (nicotinic acid) and gives rise to the coenzymes NAD and NADP?",
+    "o": [
+      "Vitamin B5",
+      "Vitamin B3",
+      "Vitamin B9",
+      "Vitamin B1"
+    ],
+    "a": 1,
+    "e": "Vitamin B3 (niacin / nicotinic acid) is the precursor of NAD and NADP."
+  },
+  {
+    "t": "MCQ",
+    "q": "Pyridoxine is the scientific name for which vitamin, and what is its active coenzyme form?",
+    "o": [
+      "Vitamin B9 — Tetrahydrofolate (THF)",
+      "Vitamin B7 — Carboxylation cofactor",
+      "Vitamin B6 — Pyridoxal phosphate (PLP)",
+      "Vitamin B5 — Coenzyme A"
+    ],
+    "a": 2,
+    "e": "Vitamin B6 is pyridoxine, which functions in its active form as pyridoxal phosphate (PLP)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which water-soluble vitamin is known as folic acid (folate) and functions via tetrahydrofolate (THF)?",
+    "o": [
+      "Vitamin B9",
+      "Vitamin B7",
+      "Vitamin B5",
+      "Vitamin B12"
+    ],
+    "a": 0,
+    "e": "Vitamin B9 is folic acid / folate, active as tetrahydrofolate (THF)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Ascorbic acid (Vitamin C) is essential primarily for which pair of biochemical roles?",
+    "o": [
+      "Clotting factor carboxylation and vision",
+      "Fatty acid activation via Coenzyme A",
+      "Collagen synthesis and antioxidant defense",
+      "Calcium homeostasis and bone resorption"
+    ],
+    "a": 2,
+    "e": "Vitamin C (ascorbic acid) functions in collagen synthesis and as a water-soluble antioxidant."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the cutaneous step of Vitamin D3 synthesis, UVB radiation (290–315 nm) converts which precursor in the skin into cholecalciferol?",
+    "o": [
+      "25-Hydroxycholesterol",
+      "Retinyl palmitate",
+      "Ergosterol",
+      "7-Dehydrocholesterol"
+    ],
+    "a": 3,
+    "e": "In the skin, UVB light (290–315 nm) converts 7-dehydrocholesterol into cholecalciferol (Vitamin D3)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the product of hepatic 25-hydroxylase action on Vitamin D3?",
+    "o": [
+      "1,25(OH)2D (Calcitriol)",
+      "7-Dehydrocholesterol",
+      "25(OH)D (Calcidiol), the major circulating storage marker",
+      "Parathyroid hormone (PTH)"
+    ],
+    "a": 2,
+    "e": "In the liver, 25-hydroxylase converts cholecalciferol into 25(OH)D (calcidiol), the major circulating storage form."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organ and enzyme convert 25(OH)D into biologically active calcitriol [1,25(OH)2D] under PTH stimulation?",
+    "o": [
+      "Liver via 25-hydroxylase",
+      "Intestine via CYP24A1",
+      "Kidney via 1α-hydroxylase",
+      "Skin via UVB photolysis"
+    ],
+    "a": 2,
+    "e": "In the kidney, 1α-hydroxylase produces active 1,25(OH)2D (calcitriol) under stimulation by parathyroid hormone (PTH)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do clinical laboratories measure serum 25(OH)D rather than active calcitriol [1,25(OH)2D] to assess Vitamin D status?",
+    "o": [
+      "Calcitriol does not circulate in human blood",
+      "25(OH)D has a circulating half-life of 2–3 weeks (vs. 4 hours for calcitriol), accurately reflecting total body Vitamin D stores",
+      "Calcitriol has a longer half-life of several months",
+      "25(OH)D is the biologically active hormone acting on the intestine"
+    ],
+    "a": 1,
+    "e": "25(OH)D has a circulating half-life of 2–3 weeks compared to only 4 hours for calcitriol, making it the reliable biomarker of total body Vitamin D stores."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 3-year-old child presents with progressive bowing of the legs and radiographic evidence of defective growth plate mineralization. Which Vitamin D deficiency disorder is present?",
+    "o": [
+      "Rickets",
+      "Nephrocalcinosis",
+      "Scurvy",
+      "Osteomalacia"
+    ],
+    "a": 0,
+    "e": "Rickets occurs in children due to Vitamin D deficiency, causing defective growth plate mineralization and leg bowing."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 50-year-old woman with minimal sun exposure presents with diffuse bone pain and proximal muscle weakness caused by impaired osteoid mineralization. What is the diagnosis?",
+    "o": [
+      "Hypervitaminosis D",
+      "Sarcoidosis",
+      "Osteomalacia",
+      "Rickets"
+    ],
+    "a": 2,
+    "e": "Osteomalacia is the adult manifestation of Vitamin D deficiency, characterized by impaired osteoid mineralization and diffuse bone pain."
+  },
+  {
+    "t": "MCQ",
+    "q": "When blood calcium levels fall, how do the parathyroid glands and kidneys respond to restore calcium homeostasis?",
+    "o": [
+      "PTH is released, increasing renal calcium reabsorption and stimulating renal 1α-hydroxylase to form calcitriol",
+      "Intestinal calcium absorption is inhibited to conserve phosphate",
+      "PTH is suppressed, decreasing renal calcium reabsorption and calcitriol synthesis",
+      "Calcitriol is degraded in the liver to release free calcium"
+    ],
+    "a": 0,
+    "e": "Low blood calcium triggers PTH release, which increases renal calcium reabsorption and stimulates renal 1α-hydroxylase to convert 25(OH)D into active calcitriol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Once blood calcium levels are restored or become elevated, what feedback effect occurs in the Vitamin D–PTH axis?",
+    "o": [
+      "Hepatic 25-hydroxylase increases calcidiol conversion to calcitriol",
+      "Positive feedback increases PTH and renal 1α-hydroxylase activity",
+      "Bone calcium mobilization accelerates",
+      "Negative feedback suppresses PTH and reduces renal calcitriol production"
+    ],
+    "a": 3,
+    "e": "Restored or high blood calcium exerts negative feedback that suppresses PTH release and reduces renal calcitriol production."
+  },
+  {
+    "t": "MCQ",
+    "q": "What immunoassay principle does the Finecare™ FIA system use to quantitatively determine serum 25-hydroxyvitamin D?",
+    "o": [
+      "Non-competitive enzymatic spectrophotometry",
+      "Direct colorimetric dye binding",
+      "Turbidimetric precipitation",
+      "Competitive fluorescence immunoassay"
+    ],
+    "a": 3,
+    "e": "Finecare™ FIA quantitatively measures 25(OH)D using a competitive fluorescence immunoassay."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the biochemical purpose of the releasing buffer dissociation step in the Finecare™ 25(OH)D immunoassay?",
+    "o": [
+      "To precipitate serum albumin and globulins",
+      "To free serum 25(OH)D from Vitamin D Binding Protein (DBP)",
+      "To neutralize urinary calcium ions",
+      "To convert 25(OH)D into calcitriol"
+    ],
+    "a": 1,
+    "e": "Releasing buffer dissociation frees serum 25(OH)D from Vitamin D Binding Protein (DBP) so it can participate in competitive binding."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the Finecare™ competitive fluorescence immunoassay, how does a HIGHER patient serum 25(OH)D concentration affect the Test-line (T-line) fluorescence intensity?",
+    "o": [
+      "It yields a LOWER Test-line fluorescence intensity (inverse relationship)",
+      "It has no effect on Test-line fluorescence",
+      "It yields a proportionally HIGHER Test-line fluorescence intensity",
+      "It eliminates fluorescence only on the Control line"
+    ],
+    "a": 0,
+    "e": "Because sample 25(OH)D competes with strip antigen for fluorescent antibodies, higher patient Vitamin D yields lower Test-line fluorescence intensity."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 46-year-old woman has a serum 25(OH)D concentration of 14 ng/mL (35 nmol/L). How is her Vitamin D status classified?",
+    "o": [
+      "Sufficiency",
+      "Deficiency",
+      "Potential toxicity",
+      "Insufficiency"
+    ],
+    "a": 1,
+    "e": "Serum 25(OH)D < 20 ng/mL (< 50 nmol/L) is classified as Vitamin D deficiency."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 34-year-old man has a routine serum 25(OH)D result of 24 ng/mL (60 nmol/L). Which clinical status does this fall into?",
+    "o": [
+      "Insufficiency",
+      "Potential toxicity",
+      "Sufficiency",
+      "Deficiency"
+    ],
+    "a": 0,
+    "e": "Serum 25(OH)D between 20 and 29.9 ng/mL (50–74.9 nmol/L) indicates Vitamin D insufficiency."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 55-year-old man taking unregulated high-dose Vitamin D supplements presents with nausea and confusion. His serum 25(OH)D is 135 ng/mL (337 nmol/L). How is this level classified?",
+    "o": [
+      "Potential toxicity",
+      "Insufficiency",
+      "Sufficiency",
+      "Deficiency"
+    ],
+    "a": 0,
+    "e": "Serum 25(OH)D > 100 ng/mL (> 250 nmol/L) indicates potential Vitamin D toxicity."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 29-year-old woman with untreated celiac disease and steatorrhea has a serum 25(OH)D of 11 ng/mL. Which mechanism explains her hypovitaminosis D?",
+    "o": [
+      "Ectopic 1α-hydroxylase activity",
+      "Excessive hepatic 25-hydroxylation",
+      "Malabsorption of fat-soluble Vitamin D",
+      "CYP24A1 genetic mutation"
+    ],
+    "a": 2,
+    "e": "Malabsorption disorders such as celiac disease, Crohn's disease, and biliary obstruction impair fat-soluble Vitamin D absorption, causing low 25(OH)D."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair of organ disorders are specifically listed as causes of decreased serum 25(OH)D?",
+    "o": [
+      "Congestive heart failure and asthma",
+      "Hyperthyroidism and pancreatitis",
+      "Sarcoidosis and tuberculosis",
+      "Chronic liver failure and nephrotic syndrome"
+    ],
+    "a": 3,
+    "e": "Chronic liver failure (impaired 25-hydroxylation) and nephrotic syndrome (urinary loss of DBP-bound Vitamin D) both cause decreased 25(OH)D."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 40-year-old obese patient taking phenytoin (an anticonvulsant) has a serum 25(OH)D of 15 ng/mL. Which two mechanisms contribute to this patient's low Vitamin D level?",
+    "o": [
+      "Ectopic 1α-hydroxylase expression and biliary obstruction",
+      "CYP450 enzyme induction by anticonvulsants and adipose tissue sequestration",
+      "CYP24A1 mutation and excessive sun exposure",
+      "Increased renal calcium reabsorption and hypercalciuria"
+    ],
+    "a": 1,
+    "e": "Anticonvulsants act as CYP450 inducers that accelerate Vitamin D catabolism, while obesity causes sequestration of fat-soluble Vitamin D in adipose tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 48-year-old man with sarcoidosis develops hypercalcemia and elevated Vitamin D activity without taking supplements. What is the underlying mechanism?",
+    "o": [
+      "Ectopic 1α-hydroxylase production by granulomatous tissue",
+      "Increased hepatic synthesis of Vitamin D Binding Protein",
+      "Excessive cutaneous UVB synthesis",
+      "Adipose tissue release of stored Vitamin D"
+    ],
+    "a": 0,
+    "e": "Granulomatous diseases such as sarcoidosis and tuberculosis produce ectopic 1α-hydroxylase, elevating active Vitamin D."
+  },
+  {
+    "t": "TF",
+    "q": "Fat-soluble vitamins (A, D, E, K) are accumulated and stored in the liver and adipose tissue.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Unlike most water-soluble vitamins, fat-soluble vitamins accumulate in the liver and adipose tissue."
+  },
+  {
+    "t": "TF",
+    "q": "Water-soluble vitamins act primarily as hormone regulators and clotting cofactors, whereas fat-soluble vitamins act mainly as metabolic coenzymes in energy pathways.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. The roles are reversed: water-soluble vitamins serve as metabolic coenzymes in energy pathways, while fat-soluble vitamins act as hormone regulators, antioxidants, and clotting cofactors."
+  },
+  {
+    "t": "TF",
+    "q": "Vitamin B5 is pantothenic acid, which is a structural component of Coenzyme A.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Pantothenic acid (Vitamin B5) is required for Coenzyme A."
+  },
+  {
+    "t": "TF",
+    "q": "Vitamin B7 (biotin) serves primarily as a cofactor for carboxylation reactions.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Biotin (Vitamin B7) is a carboxylation cofactor."
+  },
+  {
+    "t": "TF",
+    "q": "Vitamin B12 is chemically known as niacin and functions in its active form as NAD.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Vitamin B12 is cobalamin (methylcobalamin); niacin (NAD/NADP) is Vitamin B3."
+  },
+  {
+    "t": "TF",
+    "q": "Active Vitamin D maintains calcium balance in part by enhancing intestinal absorption of both calcium and phosphate.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Active Vitamin D enhances intestinal absorption of calcium and phosphate."
+  },
+  {
+    "t": "TF",
+    "q": "PTH and calcitriol inhibit calcium mobilization from bone even during hypocalcemia.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. When blood calcium is low, PTH and calcitriol promote calcium mobilization from bone when needed."
+  },
+  {
+    "t": "TF",
+    "q": "In the Finecare™ competitive immunoassay, patient 25(OH)D competes with strip antigen for binding to fluorescent antibodies at the Test line.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Sample 25(OH)D competes with immobilized strip antigen for fluorescent antibodies on the T-line."
+  },
+  {
+    "t": "TF",
+    "q": "A serum 25(OH)D level of 30–100 ng/mL (75–250 nmol/L) is classified as Vitamin D sufficiency.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. The sufficiency reference range for serum 25(OH)D is 30–100 ng/mL (75–250 nmol/L)."
+  },
+  {
+    "t": "TF",
+    "q": "Dark skin pigmentation increases cutaneous UVB-mediated Vitamin D3 synthesis, protecting against hypovitaminosis D.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Limited UVB exposure and dark skin pigmentation both reduce cutaneous Vitamin D3 synthesis and are causes of hypovitaminosis D."
+  },
+  {
+    "t": "TF",
+    "q": "Prolonged high-dose Vitamin D3 supplementation (> 10,000 IU/day) is a cause of hypovitaminosis D.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Prolonged high-dose supplementation (> 10,000 IU/day) causes hypervitaminosis D (elevated 25(OH)D)."
+  },
+  {
+    "t": "TF",
+    "q": "A CYP24A1 genetic mutation accelerates Vitamin D catabolism, causing hypocalcemia and rickets.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. A CYP24A1 mutation impairs Vitamin D catabolism, leading to hypervitaminosis D and clinical consequences including hypercalcemia, hypercalciuria, and nephrocalcinosis."
+  }
+]

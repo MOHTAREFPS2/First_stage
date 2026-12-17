@@ -1,0 +1,368 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Proteins are large biological macromolecules constructed from which fundamental building blocks?",
+    "o": [
+      "Amino acids",
+      "Monosaccharides",
+      "Fatty acids",
+      "Nucleotides"
+    ],
+    "a": 0,
+    "e": "Proteins are large biological molecules built from amino acids linked together into polypeptide chains."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which covalent bond directly links adjacent amino acids together to form a polypeptide chain?",
+    "o": [
+      "Hydrophobic interaction",
+      "Ionic bond",
+      "Hydrogen bond",
+      "Peptide bond"
+    ],
+    "a": 3,
+    "e": "Amino acids are joined by peptide bonds to form polypeptide chains."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where inside the cell are proteins synthesized using genetic instructions?",
+    "o": [
+      "Lysosomes",
+      "Peroxisomes",
+      "Ribosomes",
+      "Golgi vesicles"
+    ],
+    "a": 2,
+    "e": "Cells synthesize proteins on ribosomes using genetic instructions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT listed as a primary biological function of proteins?",
+    "o": [
+      "Transport of substances in blood",
+      "Immune defense and structural support",
+      "Primary genetic information storage across generations",
+      "Enzymatic catalysis and hormonal signaling"
+    ],
+    "a": 2,
+    "e": "Proteins function as enzymes, transport carriers, hormones, immune mediators, and structural support; genetic information storage is the role of nucleic acids."
+  },
+  {
+    "t": "MCQ",
+    "q": "How are globular proteins structurally distinguished from fibrous proteins?",
+    "o": [
+      "Globular proteins are elongated, whereas fibrous proteins are compact",
+      "Globular proteins are compact, whereas fibrous proteins are elongated",
+      "Globular proteins lack peptide bonds, whereas fibrous proteins contain them",
+      "Globular proteins exist only in plants, whereas fibrous proteins exist only in animals"
+    ],
+    "a": 1,
+    "e": "Globular proteins have a compact shape, whereas fibrous proteins have an elongated shape."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which level of protein structure is defined strictly by the linear sequence of amino acids?",
+    "o": [
+      "Secondary structure",
+      "Primary structure",
+      "Quaternary structure",
+      "Tertiary structure"
+    ],
+    "a": 1,
+    "e": "Primary protein structure refers to the specific linear amino acid sequence of the polypeptide chain."
+  },
+  {
+    "t": "MCQ",
+    "q": "Alpha-helices and beta-sheets are characteristic motifs of which level of protein organization?",
+    "o": [
+      "Tertiary structure",
+      "Secondary structure",
+      "Quaternary structure",
+      "Primary structure"
+    ],
+    "a": 1,
+    "e": "Secondary structure consists of local folded patterns such as α-helices and β-sheets."
+  },
+  {
+    "t": "MCQ",
+    "q": "The complete three-dimensional (3D) folding of a single polypeptide chain represents which level of protein structure?",
+    "o": [
+      "Tertiary structure",
+      "Quaternary structure",
+      "Primary structure",
+      "Secondary structure"
+    ],
+    "a": 0,
+    "e": "Tertiary structure is the overall 3D folding of one polypeptide chain."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which type of bond forms covalent sulfur-to-sulfur (S–S) bridges that help stabilize protein folding?",
+    "o": [
+      "Ionic interaction",
+      "Hydrogen bond",
+      "Disulfide bond",
+      "Peptide bond"
+    ],
+    "a": 2,
+    "e": "Disulfide bonds (S–S) are covalent linkages that stabilize protein structure alongside hydrogen bonds, ionic interactions, and hydrophobic interactions."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which organs or cells are responsible for producing serum globulins?",
+    "o": [
+      "The pancreas and thyroid gland",
+      "Exclusively skeletal muscle",
+      "The liver and immune cells",
+      "Exclusively the kidneys"
+    ],
+    "a": 2,
+    "e": "Serum albumin is produced by the liver, whereas serum globulins are produced by both the liver and immune cells."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which main serum protein acts primarily as a carrier protein transporting many important substances in the blood?",
+    "o": [
+      "Fibrinogen",
+      "Albumin",
+      "Collagen",
+      "Immunoglobulin G"
+    ],
+    "a": 1,
+    "e": "Albumin functions as a major carrier protein in blood, transporting numerous important substances."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 68-year-old man presents after three days of severe vomiting and poor fluid intake. His serum total protein is 9.1 g/dL, with proportionally elevated albumin and globulin. What is the most likely mechanism?",
+    "o": [
+      "Selective loss of low-molecular-weight globulins",
+      "Relative hyperproteinemia due to dehydration (hemoconcentration)",
+      "Hypoproteinemia masked by renal failure",
+      "True hyperproteinemia from hepatic overproduction"
+    ],
+    "a": 1,
+    "e": "Dehydration causes hemoconcentration, producing a relative rise in total serum protein."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 64-year-old woman presents with bone pain and fatigue. Laboratory testing reveals a total serum protein of 10.4 g/dL, albumin of 3.5 g/dL, and globulin of 6.9 g/dL due to excess immunoglobulins. Which condition best explains this true rise in serum protein?",
+    "o": [
+      "Overhydration",
+      "Severe dehydration",
+      "Malabsorption syndrome",
+      "Multiple myeloma"
+    ],
+    "a": 3,
+    "e": "Multiple myeloma causes excess immunoglobulin (globulin) production, resulting in a true rise in total serum protein."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 52-year-old man with advanced chronic liver cirrhosis has a serum total protein of 5.1 g/dL. Which mechanism primarily accounts for his hypoproteinemia?",
+    "o": [
+      "Increased dietary protein absorption",
+      "Excess immunoglobulin production",
+      "Hemoconcentration",
+      "Reduced hepatic protein synthesis"
+    ],
+    "a": 3,
+    "e": "Because the liver synthesizes albumin and many globulins, reduced liver protein synthesis leads to hypoproteinemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 30-year-old patient with heavy proteinuria and generalized edema has a total serum protein of 4.8 g/dL. Which category of hypoproteinemia does this represent?",
+    "o": [
+      "Dehydration-induced hemoconcentration",
+      "Chronic inflammation",
+      "Kidney protein loss",
+      "Excessive globulin synthesis"
+    ],
+    "a": 2,
+    "e": "Kidney or intestinal protein loss is a major cause of hypoproteinemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 40-year-old patient admitted to the burn unit with extensive thermal injuries develops a serum total protein of 4.6 g/dL. Which pair of conditions are both recognized causes of hypoproteinemia?",
+    "o": [
+      "Severe burns and dehydration",
+      "Severe burns and overhydration",
+      "Multiple myeloma and chronic infection",
+      "Dehydration and excess immunoglobulins"
+    ],
+    "a": 1,
+    "e": "Severe burns (protein loss through damaged skin) and overhydration (hemodilution) both cause hypoproteinemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 25-year-old patient with prolonged inadequate dietary intake and chronic intestinal malabsorption is most likely to exhibit which serum total protein finding?",
+    "o": [
+      "Hypoproteinemia",
+      "Isolated true elevation of globulins",
+      "Hyperproteinemia",
+      "Hemoconcentration"
+    ],
+    "a": 0,
+    "e": "Malnutrition and malabsorption reduce amino acid availability for protein synthesis, causing hypoproteinemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 55-year-old patient with chronic inflammatory disease and hepatic dysfunction has a total serum protein of 7.2 g/dL (albumin 2.8 g/dL, globulin 4.4 g/dL). What key clinical principle does this result illustrate?",
+    "o": [
+      "Albumin and globulin always increase or decrease together",
+      "A normal total serum protein rules out underlying disease",
+      "A normal total serum protein does not exclude disease because albumin and globulin can shift in opposite directions",
+      "Globulin concentration has no impact on total serum protein"
+    ],
+    "a": 2,
+    "e": "Total protein depends on both albumin and globulins; a decrease in albumin combined with an increase in globulins can produce a normal total protein, so a normal value does not exclude disease."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical adult reference interval for total serum protein?",
+    "o": [
+      "3.4–5.4 g/dL",
+      "8.5–10.5 g/dL",
+      "2.0–3.5 g/dL",
+      "6.0–8.3 g/dL"
+    ],
+    "a": 3,
+    "e": "The typical adult reference interval for total serum protein is 6.0–8.3 g/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical adult reference interval for serum globulin?",
+    "o": [
+      "2.0–3.5 g/dL",
+      "6.0–8.3 g/dL",
+      "1.0–1.8 g/dL",
+      "3.4–5.4 g/dL"
+    ],
+    "a": 0,
+    "e": "The typical adult reference interval for serum globulin is 2.0–3.5 g/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a healthy adult, what is the expected value of the albumin-to-globulin (A/G) ratio?",
+    "o": [
+      "Usually > 1",
+      "Usually equal to 0.8",
+      "Usually > 5",
+      "Usually < 0.5"
+    ],
+    "a": 0,
+    "e": "Because serum albumin concentration normally exceeds globulin concentration, the A/G ratio (Albumin ÷ Globulin) is usually > 1."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a colorimetric total serum protein assay, the sample absorbance is 0.420, the standard absorbance is 0.350, and the standard concentration is 6.0 g/dL. What is the patient's total serum protein?",
+    "o": [
+      "5.0 g/dL",
+      "8.4 g/dL",
+      "6.4 g/dL",
+      "7.2 g/dL"
+    ],
+    "a": 3,
+    "e": "Total Protein = (A sample ÷ A standard) × Standard concentration = (0.420 ÷ 0.350) × 6.0 = 1.2 × 6.0 = 7.2 g/dL."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has a measured total serum protein of 7.6 g/dL and a separately measured serum albumin of 4.4 g/dL. What are the calculated globulin concentration and A/G ratio?",
+    "o": [
+      "Globulin = 3.2 g/dL; A/G ratio = 1.38",
+      "Globulin = 3.2 g/dL; A/G ratio = 0.73",
+      "Globulin = 2.8 g/dL; A/G ratio = 1.57",
+      "Globulin = 4.4 g/dL; A/G ratio = 1.73"
+    ],
+    "a": 0,
+    "e": "Globulin = Total Protein − Albumin = 7.6 − 4.4 = 3.2 g/dL; A/G Ratio = 4.4 ÷ 3.2 = 1.375 (1.38)."
+  },
+  {
+    "t": "TF",
+    "q": "Dietary sources of protein include both animal products (such as meat, eggs, and milk) and plant foods (such as beans, lentils, and nuts).",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Common dietary sources of protein include meat, eggs, milk, beans, lentils, and nuts."
+  },
+  {
+    "t": "TF",
+    "q": "Quaternary protein structure describes the association of several polypeptide chains into a functional complex.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Quaternary structure is the association of multiple polypeptide chains."
+  },
+  {
+    "t": "TF",
+    "q": "Hydrogen bonds, ionic interactions, and hydrophobic interactions play no role in stabilizing protein structure.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Hydrogen bonds, disulfide bonds, ionic interactions, and hydrophobic interactions are all important in stabilizing protein structure."
+  },
+  {
+    "t": "TF",
+    "q": "Serum albumin is synthesized primarily by immune cells rather than the liver.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Albumin is produced by the liver, whereas globulins are produced by both the liver and immune cells."
+  },
+  {
+    "t": "TF",
+    "q": "Chronic infection or inflammation is a recognized cause of hyperproteinemia.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Chronic infection or inflammation increases globulin (immunoglobulin) production, leading to hyperproteinemia."
+  },
+  {
+    "t": "TF",
+    "q": "Excess globulin production causes a relative rise in total protein, whereas dehydration causes a true rise in protein mass.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. The opposite is true: dehydration causes a relative rise (hemoconcentration), while excess globulin production causes a true rise in protein."
+  },
+  {
+    "t": "TF",
+    "q": "Changes in total serum protein depend on both disease severity and the relative concentrations of albumin and globulins.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Total serum protein reflects the combined concentrations of albumin and globulins and varies with disease severity."
+  },
+  {
+    "t": "TF",
+    "q": "The typical adult reference interval for serum albumin is 3.4–5.4 g/dL.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "True. Adult serum albumin normally ranges from 3.4 to 5.4 g/dL."
+  },
+  {
+    "t": "TF",
+    "q": "Serum globulin concentration is calculated by adding serum albumin to total serum protein.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "False. Total Protein = Albumin + Globulin, so Globulin is calculated by subtracting Albumin from Total Protein (Globulin = Total Protein − Albumin)."
+  }
+]

@@ -1,0 +1,518 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is D-dimer?",
+    "o": [
+      "An inactive zymogen converted to thrombin by Factor XIIIa",
+      "A hepatic hormone that inhibits platelet aggregation",
+      "A pancreatic digestive enzyme released during acute inflammation",
+      "A soluble fragment released when plasmin degrades cross-linked fibrin"
+    ],
+    "a": 3,
+    "e": "D-dimer is a soluble fibrin degradation fragment released when plasmin cleaves cross-linked fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Structurally, what does the D-dimer molecule consist of?",
+    "o": [
+      "A single fibrinogen alpha chain",
+      "Two identical albumin chains",
+      "Two linked D domains",
+      "Three unlinked E domains"
+    ],
+    "a": 2,
+    "e": "D-dimer consists of two covalently linked D domains originating from cross-linked fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where does D-dimer enter the bloodstream?",
+    "o": [
+      "Released from endocrine glands during vascular stress",
+      "At sites where cross-linked fibrin is being broken down",
+      "Secreted directly by hepatocytes into hepatic sinusoids",
+      "Synthesized and secreted by bone marrow megakaryocytes"
+    ],
+    "a": 1,
+    "e": "D-dimer is not secreted by any specific organ or gland; it enters the circulation at sites where fibrin is being degraded."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme converts soluble fibrinogen into fibrin during the coagulation cascade?",
+    "o": [
+      "Alpha-amylase",
+      "Plasmin",
+      "Antithrombin",
+      "Thrombin"
+    ],
+    "a": 3,
+    "e": "Following activation of coagulation, thrombin converts fibrinogen to fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which clotting factor cross-links fibrin strands to stabilize the fibrin clot prior to D-dimer formation?",
+    "o": [
+      "Factor VII",
+      "Factor IX",
+      "Factor XIIIa",
+      "Factor X"
+    ],
+    "a": 2,
+    "e": "Factor XIIIa cross-links fibrin strands; subsequent cleavage of this cross-linked fibrin by plasmin produces D-dimer."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which enzyme cleaves cross-linked fibrin during fibrinolysis to generate D-dimer fragments?",
+    "o": [
+      "Protein C",
+      "Plasmin",
+      "Thrombin",
+      "Factor XIIIa"
+    ],
+    "a": 1,
+    "e": "During fibrinolysis, plasmin cleaves cross-linked fibrin and releases D-dimer into circulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "What dual physiological processes are reflected by the presence of D-dimer in the blood?",
+    "o": [
+      "Lipid emulsification and carbohydrate hydrolysis",
+      "Platelet production and red cell hemolysis",
+      "Formation and subsequent degradation of cross-linked fibrin",
+      "Hepatocellular injury and biliary obstruction"
+    ],
+    "a": 2,
+    "e": "D-dimer connects coagulation and fibrinolysis, reflecting both the formation and subsequent breakdown of cross-linked fibrin."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which group represents procoagulant proteins synthesized by the liver?",
+    "o": [
+      "ALT, AST, ALP, and GGT",
+      "Plasmin, D-dimer, and albumin",
+      "Protein C, Protein S, and antithrombin",
+      "Fibrinogen and clotting factors II, VII, IX, and X"
+    ],
+    "a": 3,
+    "e": "The liver synthesizes procoagulant proteins including fibrinogen and clotting factors II, VII, IX, and X."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which set of natural anticoagulant proteins is produced by the liver to balance hemostasis?",
+    "o": [
+      "Protein C, Protein S, and antithrombin",
+      "Fibrinogen, Factor II, and Factor X",
+      "Plasminogen, thrombin, and Factor XIIIa",
+      "Albumin, bilirubin, and GGT"
+    ],
+    "a": 0,
+    "e": "The liver produces key anticoagulant proteins: Protein C, Protein S, and antithrombin."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the liver contribute to the fibrinolytic system?",
+    "o": [
+      "By producing plasminogen and regulating or clearing several hemostatic proteins",
+      "By converting albumin into fibrin monomers",
+      "By directly secreting D-dimer into bile",
+      "By activating Factor XIIIa inside erythrocytes"
+    ],
+    "a": 0,
+    "e": "The liver supports fibrinolysis by producing plasminogen and regulating or clearing hemostatic proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 61-year-old man with decompensated liver cirrhosis has prolonged PT/INR yet develops a portal vein thrombosis. Why can both bleeding and thrombosis occur in advanced liver disease?",
+    "o": [
+      "Advanced liver disease completely halts plasminogen activity",
+      "Elevated ALT and AST directly cross-link fibrinogen into clots",
+      "The liver regulates procoagulant, anticoagulant, and fibrinolytic systems simultaneously, leading to altered hemostatic balance",
+      "Cirrhosis causes isolated overproduction of Factor XIIIa without affecting anticoagulants"
+    ],
+    "a": 2,
+    "e": "Because the liver synthesizes both procoagulant and anticoagulant proteins as well as fibrinolytic regulators, advanced liver disease can result in both bleeding and thrombosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "In chronic or advanced liver disease, which combination of mechanisms explains a possible elevation in D-dimer?",
+    "o": [
+      "Altered hemostasis (variable fibrin formation and lysis) and reduced clearance causing marker accumulation",
+      "Autoimmune destruction of red blood cells",
+      "Direct synthesis of D-dimer by AST and ALT",
+      "Excessive biliary excretion of fibrinogen"
+    ],
+    "a": 0,
+    "e": "In liver disease, altered hemostasis (variable fibrin formation and lysis) and reduced clearance of hemostatic markers can elevate D-dimer; ALT and AST do not directly produce D-dimer."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which laboratory marker pair primarily indicates hepatocellular injury, with one enzyme also having extrahepatic sources?",
+    "o": [
+      "PT / INR",
+      "FEU / DDU",
+      "ALP / GGT",
+      "ALT / AST"
+    ],
+    "a": 3,
+    "e": "ALT and AST reflect hepatocellular injury, and AST also has extrahepatic sources."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient has an elevated alkaline phosphatase (ALP). Measuring which marker helps support a hepatic origin of the raised ALP in a cholestatic pattern?",
+    "o": [
+      "Albumin",
+      "D-dimer",
+      "GGT",
+      "Factor XIIIa"
+    ],
+    "a": 2,
+    "e": "ALP and GGT reflect a cholestatic pattern, and elevated GGT supports a hepatic origin for a raised ALP."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which laboratory test reflects hepatic synthetic function (though also influenced by other factors)?",
+    "o": [
+      "Albumin",
+      "AST",
+      "GGT",
+      "D-dimer"
+    ],
+    "a": 0,
+    "e": "Albumin is a marker of hepatic synthetic function, whereas ALT/AST reflect injury and D-dimer reflects cross-linked fibrin breakdown."
+  },
+  {
+    "t": "MCQ",
+    "q": "How should PT/INR be interpreted in a patient with liver cirrhosis?",
+    "o": [
+      "As a direct measure of cross-linked fibrin degradation",
+      "As a specific diagnostic test for pulmonary embolism",
+      "As part of coagulation factor activity, but not a stand-alone bleeding-risk test in cirrhosis",
+      "As a stand-alone predictor of bleeding risk"
+    ],
+    "a": 2,
+    "e": "PT/INR reflects part of coagulation factor activity and is not a stand-alone bleeding-risk test in cirrhosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which statement best characterizes the diagnostic performance of an elevated D-dimer result?",
+    "o": [
+      "Useful only for confirming arterial hypertension",
+      "Sensitive to fibrin turnover, but not specific for thrombosis",
+      "Both 100% sensitive and 100% specific for deep vein thrombosis",
+      "Low sensitivity and high specificity for thrombosis"
+    ],
+    "a": 1,
+    "e": "D-dimer elevation is sensitive to fibrin turnover, but it is not specific for thrombosis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which triad of thrombotic conditions is classically associated with elevated D-dimer levels?",
+    "o": [
+      "Deep vein thrombosis (DVT), pulmonary embolism (PE), and disseminated intravascular coagulation (DIC)",
+      "Cystic fibrosis, parotid radiation, and sialolithiasis",
+      "Chronic pancreatitis, peptic ulcer, and gallstones",
+      "Iron-deficiency anemia, hypothyroidism, and gout"
+    ],
+    "a": 0,
+    "e": "Major thrombotic causes of elevated D-dimer include DVT, PE, and DIC."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 32-year-old woman in her third trimester of pregnancy who recently underwent minor surgery has an elevated D-dimer without signs of DVT. Which non-thrombotic factors can raise D-dimer?",
+    "o": [
+      "Fasting hypoglycemia and mild dehydration",
+      "Isolated low serum amylase",
+      "Pregnancy, recent surgery, infection/sepsis, cancer, and older age",
+      "Vitamin C supplementation and low-fat diet"
+    ],
+    "a": 2,
+    "e": "Non-thrombotic causes of elevated D-dimer include infection/sepsis/inflammation, cancer, advanced liver disease, recent surgery or trauma, pregnancy, postpartum period, and older age."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 68-year-old hospitalized patient with pneumonia has a D-dimer of 1.4 mg/L FEU. What is the correct clinical interpretation of this high result alone?",
+    "o": [
+      "It proves the patient has disseminated intravascular coagulation",
+      "It cannot alone confirm a clot or justify anticoagulant treatment",
+      "It establishes acute hepatocellular failure",
+      "It confirms pulmonary embolism and mandates immediate full-dose anticoagulation"
+    ],
+    "a": 1,
+    "e": "Because D-dimer is non-specific, a high result alone cannot confirm thrombosis or justify anticoagulant therapy."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which clinical scenario is a falling D-dimer concentration an expected physiological finding?",
+    "o": [
+      "Progression of untreated sepsis",
+      "Resolution of the underlying trigger or reduced clot formation and breakdown",
+      "Acute onset of disseminated intravascular coagulation",
+      "New-onset massive pulmonary embolism"
+    ],
+    "a": 1,
+    "e": "D-dimer is expected to decrease with resolution of the underlying trigger, reduced clot formation/breakdown, or after effective anticoagulation in some patients."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient presents 10 days after mild calf pain and had already received a dose of anticoagulant before blood collection. Why might his D-dimer result be misleadingly low?",
+    "o": [
+      "Sampling after anticoagulation, delayed presentation, or small clot burden can lower D-dimer",
+      "Anticoagulants convert D-dimer into fibrinogen",
+      "Small clots do not contain fibrin",
+      "Delayed presentation increases D-dimer degradation by amylase"
+    ],
+    "a": 0,
+    "e": "Potentially misleading low D-dimer values can occur with sampling after anticoagulation, delayed presentation, small clot burden, or assay-related limitations."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 45-year-old woman with unilateral leg swelling has a low/unlikely clinical pretest probability for VTE, and her D-dimer is below the validated cutoff. What is the appropriate clinical conclusion?",
+    "o": [
+      "Immediate thrombolysis is required",
+      "The result may be used to rule out VTE",
+      "Repeat D-dimer testing is needed in 30 minutes to confirm VTE",
+      "The patient has a bleeding disorder"
+    ],
+    "a": 1,
+    "e": "In patients with low or unlikely clinical pretest probability, a D-dimer below the validated cutoff may be used to rule out VTE."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 57-year-old man with active malignancy, unilateral swollen tender calf, and sudden dyspnea has a high/likely clinical pretest probability for PE. How should his diagnostic workup proceed?",
+    "o": [
+      "Check serum amylase and lipase before imaging",
+      "Wait 1 week and retest D-dimer",
+      "Order D-dimer first and exclude PE if it is normal",
+      "Follow the imaging pathway and do not rely on D-dimer alone"
+    ],
+    "a": 3,
+    "e": "In high/likely pretest probability VTE, clinicians should proceed directly to the imaging pathway and not rely on D-dimer alone, as a low D-dimer does not exclude high-probability VTE."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which set of values represents equivalent expressions of the common D-dimer FEU cutoff?",
+    "o": [
+      "5.0 mg/L FEU = 500 ng/mL FEU = 500 µg/L FEU",
+      "0.5 mg/L FEU = 500 ng/mL FEU = 500 µg/L FEU",
+      "0.5 mg/L FEU = 250 ng/mL FEU = 250 µg/L FEU",
+      "0.5 mg/L FEU = 50 ng/mL FEU = 50 µg/L FEU"
+    ],
+    "a": 1,
+    "e": "The common FEU cutoff is 0.5 mg/L FEU, which equals 500 ng/mL FEU and 500 µg/L FEU."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately what D-dimer unit (DDU) value corresponds to 500 ng/mL fibrinogen equivalent units (FEU)?",
+    "o": [
+      "250 ng/mL DDU",
+      "1000 ng/mL DDU",
+      "100 ng/mL DDU",
+      "500 ng/mL DDU"
+    ],
+    "a": 0,
+    "e": "FEU and DDU are not interchangeable; 500 ng/mL FEU is approximately equal to 250 ng/mL DDU."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 74-year-old man with low pretest probability for VTE is evaluated using a validated FEU assay that supports age-adjusted cutoffs (for patients > 50 years). What is his age-adjusted D-dimer cutoff?",
+    "o": [
+      "640 ng/mL FEU",
+      "500 ng/mL FEU",
+      "740 ng/mL FEU",
+      "1480 ng/mL FEU"
+    ],
+    "a": 2,
+    "e": "For validated FEU assays in patients > 50 years, the age-adjusted cutoff is Age × 10 ng/mL FEU: 74 × 10 = 740 ng/mL FEU."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which blood specimen type is NOT acceptable for the Finecare W211 D-dimer test?",
+    "o": [
+      "Sodium citrate plasma",
+      "Anticoagulated venous whole blood",
+      "Promptly centrifuged citrated plasma",
+      "Serum"
+    ],
+    "a": 3,
+    "e": "Finecare W211 accepts anticoagulated venous whole blood or plasma, NOT serum (since clotting consumes fibrinogen and alters fibrin degradation products)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which anticoagulant and blood-to-anticoagulant ratio are standard for collecting a venous blood specimen for D-dimer testing?",
+    "o": [
+      "3.2% sodium citrate at a 9:1 blood-to-citrate ratio",
+      "Plain clot activator tube with no anticoagulant",
+      "10% potassium oxalate at a 1:9 ratio",
+      "Sodium fluoride at a 4:1 ratio"
+    ],
+    "a": 0,
+    "e": "Venous blood for D-dimer is collected to the marked fill line in a 3.2% sodium citrate tube at a 9:1 blood-to-citrate ratio."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the analytical principle of the Finecare FIA D-dimer quantitative test?",
+    "o": [
+      "Sandwich fluorescence immunoassay",
+      "Acid-base titration",
+      "Kinetic colorimetric starch hydrolysis",
+      "Enzyme-linked triglyceride esterolysis"
+    ],
+    "a": 0,
+    "e": "The Finecare D-dimer test operates on the principle of a sandwich fluorescence immunoassay."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the sandwich fluorescence immunoassay for D-dimer, what is the correct sequence of events on the test membrane?",
+    "o": [
+      "Migrate → Precipitate fibrin → Hydrolyze ester bonds → Read absorbance",
+      "Read baseline → Bind thrombin → Cross-link with Factor XIIIa → Migrate",
+      "Capture → Read → Bind → Migrate",
+      "Bind fluorescent detector antibody → Migrate by capillary action → Capture by immobilized antibody → Read fluorescence signal"
+    ],
+    "a": 3,
+    "e": "The four steps of the sandwich FIA principle are: 1) Bind (D-dimer binds fluorescent detector antibody), 2) Migrate (capillary action along membrane), 3) Capture (immobilized antibody traps the complex), and 4) Read (analyzer measures fluorescence signal)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Within the measuring range of the sandwich fluorescence immunoassay, how does the amount of captured D-dimer antigen relate to the measured fluorescence signal?",
+    "o": [
+      "Fluorescence signal disappears once antigen binds the capture antibody",
+      "Fluorescence signal remains constant regardless of antigen concentration",
+      "More captured antigen produces a weaker fluorescence signal",
+      "More captured antigen generally produces a stronger fluorescence signal"
+    ],
+    "a": 3,
+    "e": "In a sandwich fluorescence immunoassay, more captured antigen generally produces a stronger fluorescence signal, which the analyzer converts to a quantitative concentration."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the analytical measuring range and limit of detection (LOD) for the W211 D-dimer assay?",
+    "o": [
+      "Measuring range 1–100 mg/L; LOD 1.0 mg/L",
+      "Measuring range 0.1–10 mg/L; LOD 0.1 mg/L",
+      "Measuring range 0.01–1.0 mg/L; LOD 0.01 mg/L",
+      "Measuring range 0.5–50 mg/L; LOD 0.5 mg/L"
+    ],
+    "a": 1,
+    "e": "The W211 assay has a measuring range of 0.1–10 mg/L and a limit of detection of 0.1 mg/L."
+  },
+  {
+    "t": "TF",
+    "q": "A low baseline concentration of D-dimer can occur normally in healthy individuals.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Healthy individuals can have a low baseline D-dimer concentration due to minimal physiological fibrin turnover."
+  },
+  {
+    "t": "TF",
+    "q": "D-dimer is classified as a liver enzyme and is part of the routine liver function test panel.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "D-dimer is a marker of cross-linked fibrin breakdown, not a liver enzyme, hormone, or routine liver function test."
+  },
+  {
+    "t": "TF",
+    "q": "There is a fixed, direct linear correlation between serum ALT/AST levels and D-dimer concentrations in liver disease.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "ALT and AST do not directly produce D-dimer, and no fixed correlation between liver enzymes and D-dimer is expected."
+  },
+  {
+    "t": "TF",
+    "q": "In a patient with low clinical pretest probability for VTE, a D-dimer result above the cutoff requires further assessment or imaging.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "When D-dimer is above the validated cutoff in a low-probability patient, further clinical assessment or imaging is required."
+  },
+  {
+    "t": "TF",
+    "q": "A low D-dimer concentration is itself a pathological disease state.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "A low D-dimer concentration is not a disease; it simply reflects low or absent detectable fibrin turnover."
+  },
+  {
+    "t": "TF",
+    "q": "FEU (fibrinogen equivalent units) and DDU (D-dimer units) can be used interchangeably when comparing D-dimer results across different laboratories.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "FEU and DDU are not interchangeable (500 ng/mL FEU ≈ 250 ng/mL DDU), so the assay-specific decision limit and reporting unit must always be verified."
+  },
+  {
+    "t": "TF",
+    "q": "Age-adjusted D-dimer cutoffs should not be applied to the W211 assay without assay-specific validation.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "The lecture explicitly warns not to apply age-adjusted cutoffs to W211 without assay-specific validation."
+  },
+  {
+    "t": "TF",
+    "q": "When collecting a citrate blood specimen for D-dimer testing, the tube should be gently inverted and checked for clots and proper fill volume.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Proper specimen collection requires filling to the marked line, gentle inversion per tube instructions, and checking for clots and correct fill."
+  },
+  {
+    "t": "TF",
+    "q": "Before releasing D-dimer test results, the operator must confirm specimen quality and a valid internal control.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Quality control requires confirming lot matching, specimen quality, and a valid internal control (plus external QC per SOP) before releasing results."
+  },
+  {
+    "t": "TF",
+    "q": "Invalid D-dimer test results can be reported directly as negative without repeating the test.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Invalid tests must be repeated, and out-of-range values must be reported according to the IFU and local SOP."
+  },
+  {
+    "t": "TF",
+    "q": "D-dimer is an enzyme secreted by vascular endothelial cells in response to injury.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "D-dimer is neither an enzyme nor a hormone, and it is not secreted by any organ or gland; it is a soluble fragment of cross-linked fibrin."
+  },
+  {
+    "t": "TF",
+    "q": "Effective anticoagulation can lead to decreasing D-dimer levels in some patients.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Expected decreases in D-dimer occur with resolution of the underlying trigger, reduced fibrin turnover, or after effective anticoagulation in some patients."
+  }
+]

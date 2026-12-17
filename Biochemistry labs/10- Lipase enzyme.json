@@ -1,0 +1,300 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Lipase is a digestive enzyme that breaks down triglycerides into which end products?",
+    "o": [
+      "Maltose and glucose",
+      "Amino acids and urea",
+      "Free fatty acids and glycerol",
+      "Cholesterol and bile salts"
+    ],
+    "a": 2,
+    "e": "Lipases break down triglycerides into free fatty acids and glycerol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which specific chemical bond in triglycerides is hydrolyzed by lipase?",
+    "o": [
+      "Peptide bonds",
+      "Ester bonds",
+      "Glycosidic bonds",
+      "Phosphodiester bonds"
+    ],
+    "a": 1,
+    "e": "Lipase catalyzes the hydrolysis of ester bonds in triglycerides to yield free fatty acids and glycerol."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where is hormone-sensitive lipase primarily expressed and active?",
+    "o": [
+      "Adipocytes",
+      "Hepatocytes",
+      "Small intestine lumen",
+      "Vascular endothelial surface"
+    ],
+    "a": 0,
+    "e": "Hormone-sensitive lipase is expressed in adipocytes, whereas hepatic lipase is in the liver, lipoprotein lipase is on the vascular endothelial surface, and pancreatic lipase acts in the small intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which lipase isoform is located on the vascular endothelial surface?",
+    "o": [
+      "Pancreatic lipase",
+      "Lipoprotein lipase",
+      "Hepatic lipase",
+      "Hormone-sensitive lipase"
+    ],
+    "a": 1,
+    "e": "Lipoprotein lipase is expressed and active on the vascular endothelial surface."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which anatomical site is pancreatic lipase active in digesting dietary fats?",
+    "o": [
+      "Stomach fundus",
+      "Small intestine",
+      "Large intestine",
+      "Oral cavity"
+    ],
+    "a": 1,
+    "e": "Pancreatic lipase is secreted from the pancreas and acts in the small intestine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Compared with serum amylase, why is serum lipase considered more useful for diagnosing acute pancreatitis?",
+    "o": [
+      "It rises earlier but clears within 2 hours",
+      "It is exclusively elevated in salivary gland disorders",
+      "It does not require enzymatic activity for measurement",
+      "It is more specific for pancreatic pathology and has a longer half-life"
+    ],
+    "a": 3,
+    "e": "Although both lipase and amylase are derived from the pancreas, lipase is more specific for pancreatic pathology and has a longer half-life than amylase."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 48-year-old man presents to the emergency department 6 hours after the sudden onset of severe epigastric pain radiating to the back. Within what time window after onset does serum lipase typically begin to increase in acute pancreatitis?",
+    "o": [
+      "Within 30 minutes",
+      "Within 4 to 8 hours",
+      "After 48 hours",
+      "Within 1 to 2 hours"
+    ],
+    "a": 1,
+    "e": "During acute pancreatitis, serum lipase increases within 4–8 hours of symptom onset."
+  },
+  {
+    "t": "MCQ",
+    "q": "A patient is admitted with confirmed acute pancreatitis. At approximately what time after onset does serum lipase reach its peak concentration?",
+    "o": [
+      "12 hours",
+      "72 hours",
+      "24 hours",
+      "6 hours"
+    ],
+    "a": 2,
+    "e": "In acute pancreatitis, serum lipase rises within 4–8 hours and peaks at 24 hours."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 55-year-old woman seeks medical care 8 days after an episode of severe upper abdominal pain. Serum lipase is still markedly elevated. For how long does serum lipase typically remain elevated in acute pancreatitis?",
+    "o": [
+      "1 to 2 weeks",
+      "2 to 3 months",
+      "12 to 24 hours",
+      "2 to 3 days"
+    ],
+    "a": 0,
+    "e": "Serum lipase remains elevated for 1 to 2 weeks during acute pancreatitis, making it valuable even in delayed presentations."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the diagnostic sensitivity of serum lipase for detecting acute pancreatitis?",
+    "o": [
+      "Greater than 90%",
+      "Between 70% and 75%",
+      "Approximately 60%",
+      "Less than 50%"
+    ],
+    "a": 0,
+    "e": "Serum lipase demonstrates > 90% sensitivity for diagnosing acute pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary physiological function of lipase in the human body?",
+    "o": [
+      "Hydrolysis of dietary proteins into peptides",
+      "Cross-linking of fibrin monomers",
+      "Breakdown and transport of dietary lipids",
+      "Conversion of glycogen to glucose-6-phosphate"
+    ],
+    "a": 2,
+    "e": "The main function of lipase is the breakdown and transport of dietary lipids."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 52-year-old woman with known cholelithiasis develops acute epigastric pain and elevated serum lipase. How do gallstones most commonly trigger acute pancreatitis?",
+    "o": [
+      "By directly digesting pancreatic acinar membranes",
+      "By blocking the pancreatic duct",
+      "By depleting hepatic lipase stores",
+      "By inhibiting lipoprotein lipase in vascular endothelium"
+    ],
+    "a": 1,
+    "e": "Gallstones that block the pancreatic duct are one of the most common causes of pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which pair represents the two most common causes of pancreatitis?",
+    "o": [
+      "Renal stones and hypothyroidism",
+      "Cystic fibrosis and salivary calculi",
+      "Viral hepatitis and peptic ulcer",
+      "Alcohol use and gallstones"
+    ],
+    "a": 3,
+    "e": "Alcohol use and gallstones are the most common causes of pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the most common presenting clinical symptom in patients with pancreatitis?",
+    "o": [
+      "Hemoptysis",
+      "Painless jaundice",
+      "Abdominal pain",
+      "Peripheral edema"
+    ],
+    "a": 2,
+    "e": "Abdominal pain is the most common symptom of pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 60-year-old patient has elevated serum lipase without acute pancreatitis. Which non-pancreatic gastrointestinal condition listed in the clinical significance of lipase can cause this elevation?",
+    "o": [
+      "Parotid gland radiation",
+      "Iron-deficiency anemia",
+      "Peptic ulcer",
+      "Chronic bronchitis"
+    ],
+    "a": 2,
+    "e": "Higher-than-normal serum lipase may be caused by pancreatic diseases (blocked duct, pancreatic cancer), peptic ulcer, gallbladder disease/gallstones, or intestinal problems."
+  },
+  {
+    "t": "MCQ",
+    "q": "Besides acute pancreatitis, which pancreatic disorders can cause higher-than-normal serum lipase levels?",
+    "o": [
+      "Pancreatic islet hyperplasia and diabetes insipidus",
+      "Isolated insulin deficiency and glucagonoma",
+      "Congenital absence of adipocytes",
+      "Blocked pancreatic duct and pancreatic cancer"
+    ],
+    "a": 3,
+    "e": "Diseases of the pancreas such as a blocked pancreatic duct or pancreatic cancer can elevate serum lipase."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 58-year-old man with a long history of chronic alcohol use presents with steatorrhea and abnormally low serum lipase. What does a lower-than-normal serum lipase level indicate?",
+    "o": [
+      "Damage to the pancreatic cells that produce lipase",
+      "Increased vascular endothelial lipoprotein lipase activity",
+      "Acute obstruction of the cystic duct",
+      "Excessive dietary triglyceride intake"
+    ],
+    "a": 0,
+    "e": "Lower-than-normal lipase levels indicate damage to the pancreatic cells that produce lipase, as seen in chronic pancreatitis."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a kinetic serum lipase assay, a patient's sample yields an average ΔA/min of 0.06, the standard yields an average ΔA/min of 0.02, and the standard concentration is 50 U/L. What is the patient's serum lipase activity?",
+    "o": [
+      "150 U/L",
+      "60 U/L",
+      "16.7 U/L",
+      "100 U/L"
+    ],
+    "a": 0,
+    "e": "Using the formula (ΔA/min sample / ΔA/min standard) × C standard: (0.06 / 0.02) × 50 = 3 × 50 = 150 U/L."
+  },
+  {
+    "t": "MCQ",
+    "q": "Consecutive 1-minute absorbance readings for a patient's serum lipase sample are 0.20, 0.24, 0.28, and 0.32. If the standard ΔA/min is 0.02 and C standard is 40 U/L, what is the patient's lipase concentration?",
+    "o": [
+      "40 U/L",
+      "20 U/L",
+      "160 U/L",
+      "80 U/L"
+    ],
+    "a": 3,
+    "e": "Consecutive absorbance differences are 0.04, 0.04, and 0.04, giving an average ΔA/min sample of 0.04. Lipase = (0.04 / 0.02) × 40 = 80 U/L."
+  },
+  {
+    "t": "TF",
+    "q": "Hepatic lipase is expressed and active in the liver.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Lipases are expressed across multiple tissues, including hepatic lipase in the liver."
+  },
+  {
+    "t": "TF",
+    "q": "The serum half-life of lipase is between 7 and 14 hours.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Serum lipase has a half-life between 7 and 14 hours, which is longer than that of amylase."
+  },
+  {
+    "t": "TF",
+    "q": "In addition to fat metabolism and lipid transport, lipases are also involved in inflammation.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 0,
+    "e": "Lipases participate in fat metabolism, lipid transportation, and inflammation."
+  },
+  {
+    "t": "TF",
+    "q": "Pancreatitis is always a temporary acute illness and never occurs as a life-long chronic condition.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "While pancreatitis is usually temporary (acute), it can also occur as a life-long chronic condition."
+  },
+  {
+    "t": "TF",
+    "q": "Gallbladder disease and intestinal disorders have no effect on serum lipase concentrations.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Gallbladder disease, gallstones, and intestinal problems are recognized causes of higher-than-normal serum lipase."
+  },
+  {
+    "t": "TF",
+    "q": "Lipase is expressed exclusively in the pancreas and is absent from other tissues in the body.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "Lipases are expressed in multiple tissues, including the liver, adipocytes, vascular endothelial surface, and small intestine (pancreatic lipase)."
+  },
+  {
+    "t": "TF",
+    "q": "To calculate serum lipase in U/L, the ΔA/min of the standard is divided by the ΔA/min of the sample and multiplied by the standard concentration.",
+    "o": [
+      "True",
+      "False"
+    ],
+    "a": 1,
+    "e": "The correct formula divides ΔA/min of the sample by ΔA/min of the standard, then multiplies by C standard."
+  }
+]
