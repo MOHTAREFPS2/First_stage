@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Under resting (basal) conditions, which organs consume the largest percentage of the body's energy (27% of BMR)?",
+    "o": [
+      "Brain",
+      "Liver and spleen",
+      "Kidneys",
+      "Heart"
+    ],
+    "a": 1,
+    "e": "Under basal conditions, the liver and spleen consume 27% of BMR (23 W and 67 mL/min O2), the highest share of any organ group."
+  },
+  {
+    "t": "MCQ",
+    "q": "Under resting (basal) conditions, what percentage of the body's energy is used by the brain?",
+    "o": [
+      "7%",
+      "10%",
+      "19%",
+      "27%"
+    ],
+    "a": 2,
+    "e": "The brain uses 19% of BMR at rest (16 W and 47 mL/min of oxygen)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 1, what is the total power consumed at rest and total oxygen consumption for the whole body?",
+    "o": [
+      "50 W and 150 mL/min",
+      "85 W and 250 mL/min",
+      "107 W and 500 mL/min",
+      "150 W and 350 mL/min"
+    ],
+    "a": 1,
+    "e": "Table 1 lists total resting power consumption as 85 W and total oxygen consumption as 250 mL/min."
+  },
+  {
+    "t": "MCQ",
+    "q": "Under basal conditions, what percentage of food energy is typically excreted unused in feces and urine?",
+    "o": [
+      "1%",
+      "5%",
+      "15%",
+      "25%"
+    ],
+    "a": 1,
+    "e": "A small proportion of about 5% of food energy is excreted in feces and urine."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 1, what percentage of BMR is consumed by the kidneys and the heart, respectively?",
+    "o": [
+      "10% and 7%",
+      "18% and 19%",
+      "27% and 10%",
+      "7% and 18%"
+    ],
+    "a": 0,
+    "e": "At rest, the kidneys consume 10% of BMR (9 W) and the heart consumes 7% of BMR (6 W)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to excess food energy that is not needed to operate organs, maintain body temperature, or perform external work?",
+    "o": [
+      "It is immediately converted to sound",
+      "It is stored as body fat",
+      "It is all excreted in sweat",
+      "It lowers the BMR to zero"
+    ],
+    "a": 1,
+    "e": "Any leftover food energy beyond organ operation, thermoregulation, and external work is stored as body fat."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which equation expresses the conservation of energy in the human body according to the first law of thermodynamics?",
+    "o": [
+      "ΔU = ΔQ + ΔW",
+      "ΔU = ΔQ - ΔW",
+      "ΔW = ΔU + ΔQ",
+      "ΔQ = ΔU - ΔW"
+    ],
+    "a": 1,
+    "e": "The first law of thermodynamics for the body is written as ΔU = ΔQ - ΔW, where ΔU is change in stored energy, ΔQ is heat lost or gained, and ΔW is work done by the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the time-rate form of energy conservation (ΔU/Δt = ΔQ/Δt - ΔW/Δt), what is the term ΔW/Δt called?",
+    "o": [
+      "Momentum",
+      "Power",
+      "Efficiency",
+      "Metabolic quotient"
+    ],
+    "a": 1,
+    "e": "The time rate of doing work (ΔW/Δt) is defined as power (P = ΔW/Δt = Fv)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following correctly expresses mechanical power P in terms of force F and velocity v?",
+    "o": [
+      "P = F / v",
+      "P = F v",
+      "P = v / F",
+      "P = F v²"
+    ],
+    "a": 1,
+    "e": "Since ΔW = FΔx, power P = ΔW/Δt = F(Δx/Δt) = Fv."
+  },
+  {
+    "t": "MCQ",
+    "q": "One kilocalorie (1 kcal or 1 nutritional Calorie C) is equal to how many joules?",
+    "o": [
+      "100 J",
+      "418.4 J",
+      "4184 J",
+      "41,840 J"
+    ],
+    "a": 2,
+    "e": "1 kcal = 1 C (Calorie) = 4184 J = 4184 N·m."
+  },
+  {
+    "t": "MCQ",
+    "q": "One joule (1 J) is equal to how many ergs?",
+    "o": [
+      "10³ ergs",
+      "10⁵ ergs",
+      "10⁷ ergs",
+      "10⁹ ergs"
+    ],
+    "a": 2,
+    "e": "1 J = 10⁷ ergs."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is 1 kcal/min equivalent to in watts (W)?",
+    "o": [
+      "1.43 W",
+      "58 W",
+      "69.7 W",
+      "107 W"
+    ],
+    "a": 2,
+    "e": "1 kcal/min = 69.7 W = 69.7 J/s (and 100 W = 1.43 kcal/min)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the unit '1 met' defined in terms of body surface area?",
+    "o": [
+      "10 kcal/hour per m²",
+      "50 kcal/hour per m² (58 W/m²)",
+      "100 kcal/hour per m²",
+      "250 kcal/hour per m²"
+    ],
+    "a": 1,
+    "e": "1 met is defined as 50 kcal/hour per m² of body surface area, which equals 58 watts/m²."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the typical body surface areas of a typical man and a typical woman as stated in the lecture?",
+    "o": [
+      "Man: 1.85 m², Woman: 1.4 m²",
+      "Man: 2.5 m², Woman: 2.0 m²",
+      "Man: 1.4 m², Woman: 1.85 m²",
+      "Man: 1.2 m², Woman: 1.0 m²"
+    ],
+    "a": 0,
+    "e": "A typical man has a surface area of 1.85 m² and a typical woman has about 1.4 m²."
+  },
+  {
+    "t": "MCQ",
+    "q": "For a typical person, 1 met corresponds to approximately what total rate of energy consumption?",
+    "o": [
+      "50 kcal/hr or 58 W",
+      "92 kcal/hr or 107 W",
+      "150 kcal/hr or 200 W",
+      "250 kcal/hr or 300 W"
+    ],
+    "a": 1,
+    "e": "For a typical person (1.85 m²), 1 met ≈ 92 kcal/hr ≈ 107 watts."
+  },
+  {
+    "t": "MCQ",
+    "q": "Metabolism is the sum of which two processes?",
+    "o": [
+      "Conduction and convection",
+      "Anabolism (building up) and catabolism (breaking down)",
+      "Inspiration and expiration",
+      "Vasodilation and shivering"
+    ],
+    "a": 1,
+    "e": "Metabolism = anabolism (building up) + catabolism (breaking down)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is energy consumption in the body directly proportional to oxygen consumption?",
+    "o": [
+      "Because oxygen cools the blood",
+      "Because the metabolic/digestive process is basically one of oxidizing food",
+      "Because oxygen is stored as fat",
+      "Because lungs consume 90% of BMR"
+    ],
+    "a": 1,
+    "e": "Energy consumption is directly proportional to oxygen consumption because food energy is released via cellular oxidation."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the complete oxidation of 1 mole (180 g) of glucose (C6H12O6 + 6O2 → 6H2O + 6CO2), how much heat energy is released?",
+    "o": [
+      "180 kcal",
+      "250 kcal",
+      "686 kcal",
+      "930 kcal"
+    ],
+    "a": 2,
+    "e": "Oxidation of 1 mole (180 g) of glucose releases 686 kcal of energy."
+  },
+  {
+    "t": "MCQ",
+    "q": "From the glucose oxidation equation, how many kilocalories of energy are released per gram of glucose?",
+    "o": [
+      "1.8 kcal/g",
+      "3.8 kcal/g",
+      "5.1 kcal/g",
+      "9.3 kcal/g"
+    ],
+    "a": 1,
+    "e": "686 kcal / 180 g = 3.8 kcal per gram of glucose."
+  },
+  {
+    "t": "MCQ",
+    "q": "For glucose oxidation, how many kilocalories of energy are released per liter of O2 used (using 22.4 L/mol)?",
+    "o": [
+      "0.75 kcal/L",
+      "3.8 kcal/L",
+      "5.1 kcal/L",
+      "6.8 kcal/L"
+    ],
+    "a": 2,
+    "e": "686 kcal / (22.4 × 6 L) = 5.1 kcal per liter of O2 used."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the 'respiratory quotient' (R) defined, and what is its value for glucose?",
+    "o": [
+      "Moles of O2 used / moles of CO2 produced; R = 0.75",
+      "Moles of CO2 produced / moles of O2 used; R = 1",
+      "Grams of glucose / liters of O2; R = 3.8",
+      "Heat released / O2 used; R = 5.1"
+    ],
+    "a": 1,
+    "e": "The respiratory quotient R is the ratio of moles of CO2 produced to moles of O2 used; for glucose (6 CO2 / 6 O2), R = 1."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 2, which food group has the highest caloric value per gram (9.3 kcal/g)?",
+    "o": [
+      "Carbohydrates",
+      "Proteins",
+      "Fats",
+      "Wood"
+    ],
+    "a": 2,
+    "e": "Fats have a caloric value of 9.3 kcal/g, compared to 4.1 kcal/g for both carbohydrates and proteins."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 2, what is the energy released per liter of O2 used for a typical diet?",
+    "o": [
+      "3.8–4.0 kcal/L",
+      "4.8–5.0 kcal/L",
+      "6.5–7.0 kcal/L",
+      "9.3 kcal/L"
+    ],
+    "a": 1,
+    "e": "Table 2 lists 4.8–5.0 kcal/liter of O2 used for a typical diet."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the typical daily energy requirements for an average male and female stated in the lecture?",
+    "o": [
+      "Male = 2500 kcal/day, Female = 2000 kcal/day",
+      "Male = 3500 kcal/day, Female = 2800 kcal/day",
+      "Male = 1800 kcal/day, Female = 1200 kcal/day",
+      "Male = 2000 kcal/day, Female = 2500 kcal/day"
+    ],
+    "a": 0,
+    "e": "The lecture states daily energy requirements as 2500 kcal/day for males and 2000 kcal/day for females."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to study notes in the lecture, a daily calorie deficit of 500 kcal/day results in approximately what rate of weight loss?",
+    "o": [
+      "0.1 kg/week",
+      "0.5 kg/week",
+      "2 kg/week",
+      "5 kg/week"
+    ],
+    "a": 1,
+    "e": "A calorie deficit of 500 kcal/day produces a weight loss of approximately 0.5 kg/week (while zero calorie intake causes ~2 kg/week)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the basic energy consumption rate per kilogram of body weight per hour used in Equation (4)?",
+    "o": [
+      "1 kJ/kg·hr",
+      "4 kJ/kg·hr",
+      "10 kJ/kg·hr",
+      "24 kJ/kg·hr"
+    ],
+    "a": 1,
+    "e": "The basic energy consumption is 4 kJ/kg of body weight per hour; Total Daily Energy (kcal) = Body weight (kg) × 4 × 24 / 4.18."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 3, which activity has the lowest energy consumption rate (1.2 kcal/min)?",
+    "o": [
+      "Sitting at rest",
+      "Standing relaxed",
+      "Sleeping",
+      "Sitting in class"
+    ],
+    "a": 2,
+    "e": "Sleeping consumes 1.2 kcal/min, lower than sitting at rest (1.7 kcal/min) and standing relaxed (1.8 kcal/min)."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Table 3, which activity has the highest energy consumption rate (26.5 kcal/min)?",
+    "o": [
+      "Playing basketball",
+      "Climbing stairs",
+      "Swimming breaststroke",
+      "Cycling, professional racer"
+    ],
+    "a": 3,
+    "e": "A professional racing cyclist consumes 26.5 kcal/min, the highest rate listed in Table 3."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is Basal Metabolic Rate (BMR)?",
+    "o": [
+      "Energy used during maximum exercise",
+      "The rate at which the body uses energy when completely at rest to perform minimal life-sustaining functions",
+      "Total daily caloric intake",
+      "Mechanical efficiency of muscles"
+    ],
+    "a": 1,
+    "e": "BMR is the rate of energy use when completely at rest to perform minimal functions such as breathing and pumping blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do children have high BMR values and men have slightly higher BMR values than women?",
+    "o": [
+      "Children need energy for growing; men have less body fat and use more energy maintaining body temperature",
+      "Children have lower body temperatures; men have more body fat",
+      "Children have underactive thyroids; women have higher muscle mass",
+      "Both are solely due to height differences"
+    ],
+    "a": 0,
+    "e": "Children require extra energy for growth, while men have less insulating body fat than women and thus expend more energy maintaining body temperature."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which endocrine gland primarily controls Basal Metabolic Rate (BMR)?",
+    "o": [
+      "Parathyroid gland",
+      "Thyroid gland",
+      "Pancreas",
+      "Pineal gland"
+    ],
+    "a": 1,
+    "e": "BMR depends primarily on thyroid function; an overactive thyroid leads to a higher BMR."
+  },
+  {
+    "t": "MCQ",
+    "q": "Across different animal species, how does BMR scale with body mass?",
+    "o": [
+      "Proportional to (mass)¹/²",
+      "Proportional to (mass)³/⁴",
+      "Proportional to (mass)²",
+      "Inversely proportional to mass"
+    ],
+    "a": 1,
+    "e": "BMR is proportional to (mass)³/⁴; as animals have larger mass, their total BMR increases along this power law."
+  },
+  {
+    "t": "MCQ",
+    "q": "How much does BMR change for every 1°C change in body temperature?",
+    "o": [
+      "1%",
+      "5%",
+      "10%",
+      "30%"
+    ],
+    "a": 2,
+    "e": "For each 1°C increase (or decrease) in body temperature, metabolic rate changes by about 10% (e.g., 30% for a 3°C change)."
+  },
+  {
+    "t": "MCQ",
+    "q": "If a person's body temperature rises 3°C above normal during a fever, how does their metabolic rate change?",
+    "o": [
+      "Decreases by 30%",
+      "Increases by 30%",
+      "Increases by 3%",
+      "Remains unchanged"
+    ],
+    "a": 1,
+    "e": "Since BMR changes by 10% per 1°C, a 3°C rise increases metabolic rate by about 30%."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why does a person walking horizontally still expend energy even though gravity is perpendicular to the direction of horizontal motion?",
+    "o": [
+      "Because gravity does positive work horizontally",
+      "Because muscles do internal work against friction and body movement, appearing as heat",
+      "Because potential energy increases continuously",
+      "Because BMR drops to zero while walking"
+    ],
+    "a": 1,
+    "e": "Even when external work against gravity appears zero, muscles perform internal work against friction and body motion, generating heat."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the additional heat generated in working muscles removed from the body?",
+    "o": [
+      "By bone absorption",
+      "By blood flowing through the muscle, conduction to the skin, and sweating",
+      "By shivering and vasoconstriction",
+      "By storing it as glycogen"
+    ],
+    "a": 1,
+    "e": "Muscle heat is removed by blood flow through the muscle, conduction to the skin, and evaporation of sweat."
+  },
+  {
+    "t": "MCQ",
+    "q": "How is the mechanical efficiency (E or ε) of the human body defined?",
+    "o": [
+      "Energy consumed / work done",
+      "Work done / energy consumed",
+      "Power × time",
+      "Heat lost / work done"
+    ],
+    "a": 1,
+    "e": "Efficiency is defined as E = work done / energy consumed."
+  },
+  {
+    "t": "MCQ",
+    "q": "Up to what efficiency can trained individuals achieve in activities such as cycling?",
+    "o": [
+      "5%",
+      "20%",
+      "50%",
+      "85%"
+    ],
+    "a": 1,
+    "e": "Human body efficiency is lowest at low power but can increase up to 20% for trained individuals in activities like cycling."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the body supply instantaneous energy for short-term, high-power anaerobic work (lasting about a minute)?",
+    "o": [
+      "By oxidizing body fat",
+      "By splitting energy-rich phosphates and glycogen, leaving an oxygen deficit",
+      "By increasing thyroid hormone",
+      "By absorbing heat from the environment"
+    ],
+    "a": 1,
+    "e": "During the anaerobic phase (about 1 minute), the body splits energy-rich phosphates and glycogen without oxygen, creating an oxygen deficit."
+  },
+  {
+    "t": "MCQ",
+    "q": "Long-term physical power output of the body is proportional to:",
+    "o": [
+      "Body fat percentage",
+      "Maximum rate of oxygen consumption in the working muscles",
+      "Skin surface area",
+      "Ambient humidity"
+    ],
+    "a": 1,
+    "e": "Long-term (aerobic) work requires oxygen and its power is proportional to the maximum rate of oxygen consumption in working muscles."
+  },
+  {
+    "t": "MCQ",
+    "q": "A 75 kg man climbs 50 steps (each 0.2 m high) in 15 seconds (g = 10 m/s²). What are his work done and power output?",
+    "o": [
+      "Work = 750 J, Power = 50 W",
+      "Work = 7500 J, Power = 500 W",
+      "Work = 1500 J, Power = 100 W",
+      "Work = 3750 J, Power = 250 W"
+    ],
+    "a": 1,
+    "e": "Total height h = 50 × 0.2 = 10 m. Work = mgh = 75 × 10 × 10 = 7500 J. Power = 7500 / 15 = 500 W."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are warm-blooded animals (birds and mammals) with constant body temperature called, versus cold-blooded animals (frogs and snakes)?",
+    "o": [
+      "Poikilothermic vs. Homoeothermic",
+      "Homoeothermic vs. Poikilothermic",
+      "Anaerobic vs. Aerobic",
+      "Endothermic vs. Isothermal"
+    ],
+    "a": 1,
+    "e": "Birds and mammals are homoeothermic (constant body temperature), while frogs and snakes are poikilothermic (variable body temperature)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal human body temperature, and how does rectal temperature compare to oral temperature?",
+    "o": [
+      "37°C; rectal temperature is about 0.5°C higher than oral temperature",
+      "37°C; rectal temperature is about 0.5°C lower than oral temperature",
+      "35°C; both are identical",
+      "38.5°C; oral is 1°C higher than rectal"
+    ],
+    "a": 0,
+    "e": "Normal human temperature is 37°C (varying by ~0.5°C in an individual), and rectal temperature is about 0.5°C higher than oral temperature."
+  },
+  {
+    "t": "MCQ",
+    "q": "At what time of day is human body temperature typically lower?",
+    "o": [
+      "In the morning",
+      "At midday",
+      "In the late afternoon",
+      "Right after heavy exercise"
+    ],
+    "a": 0,
+    "e": "Body temperature depends on time of day and is normally lower in the morning."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the four main physical mechanisms by which the body loses heat through the skin?",
+    "o": [
+      "Oxidation, diffusion, osmosis, and filtration",
+      "Convection, conduction, radiation, and evaporation",
+      "Shivering, vasoconstriction, respiration, and excretion",
+      "Anabolism, catabolism, work, and power"
+    ],
+    "a": 1,
+    "e": "The body loses heat mainly through convection, conduction, radiation, and evaporation at the skin."
+  },
+  {
+    "t": "MCQ",
+    "q": "If the temperature of the surroundings is GREATER than skin temperature, what happens via radiation and conduction, and what is the ONLY way the body can lose heat?",
+    "o": [
+      "Body loses heat by radiation/conduction; only gains by evaporation",
+      "Body gains heat by radiation/conduction; evaporation is the only means of heat loss",
+      "All four mechanisms stop",
+      "Conduction cools the body faster"
+    ],
+    "a": 1,
+    "e": "When surroundings are hotter than skin, the body gains heat by radiation and conduction; evaporation of perspiration is the only way to lose heat."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does evaporation of perspiration cool the skin?",
+    "o": [
+      "By releasing radiation into the skin",
+      "By absorbing the latent heat of evaporation from the skin",
+      "By increasing blood viscosity",
+      "By blocking air motion"
+    ],
+    "a": 1,
+    "e": "Evaporating sweat absorbs the latent heat of evaporation from the skin, thereby cooling it."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure in the brain acts like a thermostat to control and maintain constant body temperature?",
+    "o": [
+      "Cerebellum",
+      "Hypothalamus",
+      "Medulla oblongata",
+      "Hippocampus"
+    ],
+    "a": 1,
+    "e": "The hypothalamus in the brain acts like a thermostat to regulate core body temperature."
+  },
+  {
+    "t": "MCQ",
+    "q": "After heavy exercise when the body is overheated, which two responses does the hypothalamus initiate?",
+    "o": [
+      "Shivering and vasoconstriction",
+      "Sweating and vasodilation",
+      "Reduced breathing and fat storage",
+      "Hypothermia and sleep"
+    ],
+    "a": 1,
+    "e": "When overheated, the hypothalamus initiates sweating (evaporative cooling) and vasodilation (increasing blood supply to the skin)."
+  },
+  {
+    "t": "MCQ",
+    "q": "When environmental temperature drops, how does the body respond via skin thermoreceptors and the hypothalamus?",
+    "o": [
+      "Induces sweating and vasodilation",
+      "Induces shivering to increase body temperature",
+      "Decreases BMR by 30% immediately",
+      "Stops blood flow to the brain"
+    ],
+    "a": 1,
+    "e": "Skin thermoreceptors signal the hypothalamus when environmental temperature drops, inducing shivering to generate heat and raise body temperature."
+  }
+]

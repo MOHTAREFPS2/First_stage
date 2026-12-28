@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "How is pressure fundamentally defined in physics?",
+    "o": [
+      "Force multiplied by area",
+      "Force per unit area",
+      "Mass per unit volume",
+      "Work done per unit time"
+    ],
+    "a": 1,
+    "e": "Pressure is defined as the force acting perpendicularly per unit area (P = F/A)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which equation calculates the pressure P under a column of liquid of density ρ and height h?",
+    "o": [
+      "P = ρ / (g h)",
+      "P = ρ g h",
+      "P = g h / ρ",
+      "P = ρ g / h"
+    ],
+    "a": 1,
+    "e": "Hydrostatic pressure under a column of liquid is given by P = ρ g h, where ρ is liquid density, g is gravitational acceleration, and h is column height."
+  },
+  {
+    "t": "MCQ",
+    "q": "What height of a water column produces the same pressure as 120 mmHg (density of Hg = 13.6 g/cm³, water = 1 g/cm³)?",
+    "o": [
+      "120 cm H2O",
+      "163 cm H2O",
+      "76 cm H2O",
+      "136 cm H2O"
+    ],
+    "a": 1,
+    "e": "Using ρ_Hg h_Hg = ρ_H2O h_H2O, h_H2O = (13.6 × 12 cm) / 1 = 163.2 cm H2O (approximately 163 cm H2O)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Standard atmospheric pressure (1 atm) is equivalent to which of the following in N/m²?",
+    "o": [
+      "1.01 × 10³ N/m²",
+      "1.01 × 10⁴ N/m²",
+      "1.01 × 10⁵ N/m²",
+      "1.01 × 10⁶ N/m²"
+    ],
+    "a": 2,
+    "e": "1 atm = 760 mmHg = 0.76 m Hg; P = ρgh = 13600 kg/m³ × 9.8 m/s² × 0.76 m ≈ 1.01 × 10⁵ N/m²."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is gauge pressure?",
+    "o": [
+      "Total pressure including atmospheric pressure",
+      "Pressure lower than atmospheric pressure",
+      "The excess pressure over atmospheric pressure",
+      "The partial pressure of dissolved gases"
+    ],
+    "a": 2,
+    "e": "Gauge pressure is defined as the excess pressure above atmospheric pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is negative pressure in the context of human physiology?",
+    "o": [
+      "Pressure equal to zero absolute",
+      "Any pressure lower than atmospheric pressure",
+      "Excess pressure over atmospheric pressure",
+      "Pressure greater than 1 atm"
+    ],
+    "a": 1,
+    "e": "Negative pressure refers to any pressure lower than atmospheric pressure, such as lung pressure during inspiration."
+  },
+  {
+    "t": "MCQ",
+    "q": "During inspiration (breathing in), the pressure inside the lungs must be:",
+    "o": [
+      "Equal to atmospheric pressure",
+      "Higher than atmospheric pressure",
+      "Lower than atmospheric pressure (negative)",
+      "At least 120 mmHg"
+    ],
+    "a": 2,
+    "e": "During inspiration, lung pressure drops a few centimeters of water below atmospheric pressure so air flows into the lungs."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the most common clinical instrument used to measure blood pressure?",
+    "o": [
+      "Tonometer",
+      "Sphygmomanometer",
+      "Barometer",
+      "Spirometer"
+    ],
+    "a": 1,
+    "e": "The sphygmomanometer is the most common clinical instrument used for measuring arterial blood pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is a general instrument that measures pressure, commonly consisting of a U-shaped tube containing fluid?",
+    "o": [
+      "Thermometer",
+      "Manometer",
+      "Calorimeter",
+      "Hygrometer"
+    ],
+    "a": 1,
+    "e": "A manometer measures pressure and commonly consists of a U-shaped tube filled with a fluid connected to the pressure source."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical normal range for maximum (systolic) arterial blood pressure?",
+    "o": [
+      "60–90 mmHg",
+      "100–140 mmHg",
+      "3–7 mmHg",
+      "12–23 mmHg"
+    ],
+    "a": 1,
+    "e": "Typical normal systolic (maximum) arterial blood pressure ranges from 100 to 140 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical normal range for minimum (diastolic) arterial blood pressure?",
+    "o": [
+      "100–140 mmHg",
+      "60–90 mmHg",
+      "5–12 mmHg",
+      "20–40 mmHg"
+    ],
+    "a": 1,
+    "e": "Typical normal diastolic (minimum) arterial blood pressure ranges from 60 to 90 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical normal venous blood pressure in the human body?",
+    "o": [
+      "3–7 mmHg",
+      "12–23 mmHg",
+      "60–90 mmHg",
+      "100–140 mmHg"
+    ],
+    "a": 0,
+    "e": "Normal venous blood pressure is typically between 3 and 7 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical normal pressure in the middle ear?",
+    "o": [
+      "20 mmHg",
+      "5–12 mmHg",
+      "Less than 1 mmHg",
+      "3–7 mmHg"
+    ],
+    "a": 2,
+    "e": "Normal middle ear gauge pressure is less than 1 mmHg so that it stays equalized with outside air pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical normal cerebrospinal fluid (CSF) pressure inside the brain?",
+    "o": [
+      "Less than 1 mmHg",
+      "5–12 mmHg",
+      "20–40 mmHg",
+      "60–90 mmHg"
+    ],
+    "a": 1,
+    "e": "Typical normal CSF pressure inside the brain ranges from 5 to 12 mmHg."
+  },
+  {
+    "t": "MCQ",
+    "q": "Approximately how much cerebrospinal fluid (CSF) does the brain contain?",
+    "o": [
+      "50 cm³",
+      "150 cm³",
+      "300 cm³",
+      "500 cm³"
+    ],
+    "a": 1,
+    "e": "The brain contains approximately 150 cm³ of cerebrospinal fluid (CSF) within interconnected openings called ventricles."
+  },
+  {
+    "t": "MCQ",
+    "q": "What are the interconnected openings inside the brain that hold cerebrospinal fluid (CSF) called?",
+    "o": [
+      "Alveoli",
+      "Ventricles",
+      "Trabeculae",
+      "Sinuses"
+    ],
+    "a": 1,
+    "e": "CSF is contained in a series of interconnected cavities in the brain called ventricles."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which part of the CSF ventricular pathway is especially narrow and, if blocked at birth, causes CSF to be trapped inside the skull?",
+    "o": [
+      "Eustachian tube",
+      "Aqueduct",
+      "Pylorus",
+      "Urethra"
+    ],
+    "a": 1,
+    "e": "The aqueduct is especially narrow; blockage at birth traps CSF inside the skull, increasing internal pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "What serious condition occurs when CSF is trapped inside the skull, increasing intracranial pressure and causing the skull to enlarge?",
+    "o": [
+      "Glaucoma",
+      "Hydrocephalus",
+      "Decompression sickness",
+      "Gas gangrene"
+    ],
+    "a": 1,
+    "e": "Trapped CSF increases internal skull pressure and enlarges the infant's skull, a serious condition called hydrocephalus."
+  },
+  {
+    "t": "MCQ",
+    "q": "How can hydrocephalus often be corrected?",
+    "o": [
+      "Hyperbaric oxygen therapy",
+      "Surgically installing a bypass drainage system for CSF",
+      "Using a tonometer",
+      "Performing gastric intubation"
+    ],
+    "a": 1,
+    "e": "Hydrocephalus is commonly treated by surgically installing a bypass (shunt) drainage system to drain excess CSF."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal skull circumference measured just above the ears in newborn infants using the crude method?",
+    "o": [
+      "20–25 cm",
+      "32–37 cm",
+      "42–48 cm",
+      "50–55 cm"
+    ],
+    "a": 1,
+    "e": "Normal newborn skull circumference just above the ears is 32–37 cm; a larger value may indicate hydrocephalus."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which qualitative method detects hydrocephalus by utilizing the light-scattering properties of clear CSF inside the skull?",
+    "o": [
+      "Tonometry",
+      "Transillumination",
+      "Sphygmomanometry",
+      "Intubation"
+    ],
+    "a": 1,
+    "e": "Transillumination shines a bright light through the skull and uses the light-scattering properties of clear CSF to detect fluid accumulation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which clear fluids in the eyeball transmit light to the retina and maintain the eyeball's fixed size and shape?",
+    "o": [
+      "Synovial and pleural fluids",
+      "Aqueous and vitreous humors",
+      "Cerebrospinal and interstitial fluids",
+      "Lymph and plasma"
+    ],
+    "a": 1,
+    "e": "The aqueous and vitreous humors are clear fluids under pressure that transmit light to the retina and maintain the eyeball's shape."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the normal range of intraocular pressure (IOP) in healthy eyes?",
+    "o": [
+      "3–7 mmHg",
+      "5–12 mmHg",
+      "12–23 mmHg",
+      "30–50 mmHg"
+    ],
+    "a": 2,
+    "e": "Normal intraocular pressure ranges from 12 to 23 mmHg (with a typical value around 20 mmHg)."
+  },
+  {
+    "t": "MCQ",
+    "q": "A partial blockage of the eye's drainage system increases intraocular pressure and restricts blood supply to the retina, causing:",
+    "o": [
+      "Cataract",
+      "Glaucoma",
+      "Hydrocephalus",
+      "Myopia"
+    ],
+    "a": 1,
+    "e": "Blocked drainage raises intraocular pressure and restricts retinal blood supply, resulting in glaucoma."
+  },
+  {
+    "t": "MCQ",
+    "q": "In glaucoma, what visual defects are associated with moderate and severe cases, respectively?",
+    "o": [
+      "Myopia and hyperopia",
+      "Tunnel vision and blindness",
+      "Color blindness and double vision",
+      "Blurred vision and night blindness"
+    ],
+    "a": 1,
+    "e": "Moderate glaucoma causes tunnel vision, whereas severe glaucoma can lead to complete blindness."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which instrument is specifically used to measure intraocular pressure (IOP)?",
+    "o": [
+      "Sphygmomanometer",
+      "Tonometer",
+      "Pneumograph",
+      "Barometer"
+    ],
+    "a": 1,
+    "e": "A tonometer is the instrument used to measure intraocular pressure (IOP), besides the older physician fingertip estimation method."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does pressure in most parts of the gastrointestinal (GI) tract compare to atmospheric pressure?",
+    "o": [
+      "Lower than atmospheric pressure",
+      "Greater than atmospheric pressure",
+      "Always equal to zero",
+      "Negative throughout the entire tract"
+    ],
+    "a": 1,
+    "e": "Pressure in the gastrointestinal (GI) system is greater than atmospheric pressure in most parts, except the esophagus."
+  },
+  {
+    "t": "MCQ",
+    "q": "In which part of the digestive system is the pressure usually less than atmospheric pressure?",
+    "o": [
+      "Stomach",
+      "Small intestine",
+      "Esophagus",
+      "Large intestine"
+    ],
+    "a": 2,
+    "e": "Esophagus pressure is usually less than atmospheric pressure because it passes through the thoracic cavity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What causes burping or belching according to the physics of stomach pressure?",
+    "o": [
+      "Bacterial gas production in the colon",
+      "Air swallowed during eating increasing stomach pressure",
+      "Pyloric valve failure",
+      "Negative pressure in the stomach"
+    ],
+    "a": 1,
+    "e": "Air swallowed during eating increases pressure in the stomach, which is relieved by burping or belching."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the role of the pylorus valve in the digestive system?",
+    "o": [
+      "It prevents air from entering the esophagus",
+      "It prevents food from flowing back into the stomach from the small intestine",
+      "It equalizes pressure in the colon",
+      "It releases bile into the stomach"
+    ],
+    "a": 1,
+    "e": "The pylorus is a valve that prevents the backflow of food from the small intestine into the stomach."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why can a blockage in the small or large intestine become fatal?",
+    "o": [
+      "It lowers gut pressure below atmospheric pressure",
+      "High pressure between the blockage and pylorus can block blood flow to critical organs",
+      "It stops bacterial gas production",
+      "It causes immediate stomach collapse"
+    ],
+    "a": 1,
+    "e": "An intestinal blockage builds high pressure between the blockage and the pylorus, which can cut off blood flow to critical organs and cause death."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two treatments are used to relieve dangerous high pressure from an intestinal blockage?",
+    "o": [
+      "Tonometry and transillumination",
+      "Intubation and surgery in a pressure-controlled operating room",
+      "Hyperbaric oxygen and catheterization",
+      "Centrifugation and dialysis"
+    ],
+    "a": 1,
+    "e": "Intestinal blockage pressure is treated by intubation (hollow tube through nose, stomach, and pylorus) or surgery in a pressure-controlled operating room."
+  },
+  {
+    "t": "MCQ",
+    "q": "Where are the highest pressures in the human body found?",
+    "o": [
+      "Inside the skull",
+      "In the weight-bearing bone joints",
+      "In the venous system",
+      "In the middle ear"
+    ],
+    "a": 1,
+    "e": "The highest pressures in the human body occur in weight-bearing bone joints; for example, knee joint pressure may exceed 10 atm."
+  },
+  {
+    "t": "MCQ",
+    "q": "How do bones at weight-bearing joints and finger bones adapt to reduce pressure according to P = F/A?",
+    "o": [
+      "By decreasing their surface area",
+      "By having a larger surface area (wider joint ends and flat finger bones) to distribute force",
+      "By increasing their density",
+      "By shortening their length"
+    ],
+    "a": 1,
+    "e": "Bones have larger surface areas at joints and flat shapes in the fingers to distribute force over a larger area, reducing pressure (P = F/A)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the typical maximum urine volume in an adult urinary bladder before voiding, and at what pressure does the micturition reflex occur?",
+    "o": [
+      "200 ml and 10 cm H2O",
+      "500 ml and nearly 30 cm H2O",
+      "1000 ml and 60 cm H2O",
+      "300 ml and 150 cm H2O"
+    ],
+    "a": 1,
+    "e": "In adults, the typical maximum bladder volume before voiding is 500 ml, and the micturition reflex occurs at nearly 30 cm H2O."
+  },
+  {
+    "t": "MCQ",
+    "q": "During the micturition reflex, muscular contraction of the bladder wall can produce a momentary pressure of up to:",
+    "o": [
+      "30 cm H2O",
+      "60 cm H2O",
+      "100 cm H2O",
+      "150 cm H2O"
+    ],
+    "a": 3,
+    "e": "The sizable muscular contraction of the bladder wall during micturition produces a momentary pressure of up to 150 cm H2O."
+  },
+  {
+    "t": "MCQ",
+    "q": "What advantage does measuring bladder pressure via a needle through the abdominal wall have over passing a catheter through the urethra?",
+    "o": [
+      "It is completely non-invasive",
+      "It gives information about the function of the exit valves",
+      "It measures urine volume directly",
+      "It requires no pressure sensor"
+    ],
+    "a": 1,
+    "e": "Inserting a needle through the abdominal wall directly into the bladder provides information about the function of the exit valves that cannot be obtained with a urethral catheter."
+  },
+  {
+    "t": "MCQ",
+    "q": "Normal voiding pressure is 20–40 cm H2O, whereas in men with prostate obstruction of the urinary passage it may exceed:",
+    "o": [
+      "50 cm H2O",
+      "75 cm H2O",
+      "100 cm H2O",
+      "250 cm H2O"
+    ],
+    "a": 2,
+    "e": "In men suffering from prostate obstruction of the urinary passage, voiding pressure may exceed 100 cm H2O."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why do sudden pressure changes during diving mainly affect gas cavities in the body rather than solid tissues and liquids?",
+    "o": [
+      "Gas cavities are located near the skin",
+      "Solids and liquids are nearly incompressible, whereas gases change volume significantly with pressure",
+      "Liquids expand under high pressure",
+      "Solids absorb dissolved nitrogen faster"
+    ],
+    "a": 1,
+    "e": "The body is mostly solids and liquids which are nearly incompressible, while gas cavities obey Boyle's law and experience profound effects."
+  },
+  {
+    "t": "MCQ",
+    "q": "According to Boyle's law (P1V1 = P2V2) at constant temperature, if the absolute pressure on a fixed quantity of gas is doubled, its volume is:",
+    "o": [
+      "Doubled",
+      "Halved",
+      "Quadrupled",
+      "Unchanged"
+    ],
+    "a": 1,
+    "e": "Boyle's law states PV = constant at fixed temperature; doubling the absolute pressure halves the gas volume."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which structure normally equalizes air pressure in the middle ear during swallowing, chewing, or yawning?",
+    "o": [
+      "Aqueduct",
+      "Eustachian tube",
+      "Trachea",
+      "Cochlear duct"
+    ],
+    "a": 1,
+    "e": "Air flows through the Eustachian tube (normally closed except during swallowing, chewing, and yawning) to equalize middle ear pressure."
+  },
+  {
+    "t": "MCQ",
+    "q": "A pressure difference of 120 mmHg across the eardrum, which can cause eardrum rupture, occurs at approximately what depth of water?",
+    "o": [
+      "0.5 m",
+      "1.7 m",
+      "10 m",
+      "30 m"
+    ],
+    "a": 1,
+    "e": "A 120 mmHg pressure difference across the eardrum occurs at about 1.7 m of water and can rupture the eardrum."
+  },
+  {
+    "t": "MCQ",
+    "q": "At a diving depth of 30 m, what are the absolute air pressure and the partial pressure of O2?",
+    "o": [
+      "2 atm absolute and 0.4 atm O2",
+      "3 atm absolute and 0.6 atm O2",
+      "4 atm absolute and 0.8 atm O2",
+      "5 atm absolute and 1.0 atm O2"
+    ],
+    "a": 2,
+    "e": "At 30 m depth, absolute air pressure is 4 atm (1 atm + 3 atm water) and partial pressure of O2 (20%) is 0.8 atm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two conditions can result from excess dissolved nitrogen (N2) in the blood and tissues when breathing air at a depth of 30 m?",
+    "o": [
+      "Glaucoma and hydrocephalus",
+      "Nitrogen narcosis and decompression sickness (the bends)",
+      "Oxygen poisoning and carbon monoxide poisoning",
+      "Gas gangrene and edema"
+    ],
+    "a": 1,
+    "e": "Excess N2 dissolved in blood and tissues at 30 m depth can cause nitrogen narcosis (intoxication effect) and the bends (decompression sickness)."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does Henry's law state?",
+    "o": [
+      "Pressure times volume is constant at fixed temperature",
+      "The amount of gas that dissolves in a liquid is proportional to the partial pressure of the gas in contact with the liquid",
+      "Pressure under a liquid equals ρgh",
+      "Force equals mass times acceleration"
+    ],
+    "a": 1,
+    "e": "Henry's law states that the amount of gas dissolved in a liquid is directly proportional to the partial pressure of the gas in contact with it."
+  },
+  {
+    "t": "MCQ",
+    "q": "Why is Hyperbaric Oxygen Therapy (HOT) effective in treating gas gangrene and carbon monoxide poisoning?",
+    "o": [
+      "It cools the blood and slows metabolism",
+      "The gas gangrene bacillus cannot survive in oxygen, and HOT increases O2 partial pressure by a factor of 15 to dissolve enough O2 in blood",
+      "It replaces hemoglobin with nitrogen",
+      "It lowers atmospheric pressure around the patient"
+    ],
+    "a": 1,
+    "e": "In gas gangrene, the bacillus cannot survive in oxygen; in CO poisoning, HOT increases O2 partial pressure by a factor of 15 so enough dissolved O2 meets body needs."
+  },
+  {
+    "t": "MCQ",
+    "q": "Assume you are a shallow water diver preparing for a 10 m dive into salt water. What gauge pressure and absolute pressure will you experience? (End-of-Lecture Question)",
+    "o": [
+      "Gauge = 0.5 atm, Absolute = 1.5 atm",
+      "Gauge = 1 atm, Absolute = 2 atm",
+      "Gauge = 2 atm, Absolute = 3 atm",
+      "Gauge = 10 atm, Absolute = 11 atm"
+    ],
+    "a": 1,
+    "e": "Gauge pressure = ρgh = 1000 × 10 × 10 = 10⁵ N/m² = 1 atm. Absolute pressure = Gauge + Atmospheric = 1 atm + 1 atm = 2 atm."
+  },
+  {
+    "t": "MCQ",
+    "q": "Normally your lungs have an available volume of 6 liters at the surface (1 atm). During a 10 m dive (absolute pressure = 2 atm), what will happen to that lung volume? (End-of-Lecture Question)",
+    "o": [
+      "It will expand to 12 L",
+      "It will be compressed to 3 L",
+      "It will remain 6 L",
+      "It will drop to 1.5 L"
+    ],
+    "a": 1,
+    "e": "By Boyle's law (P1V1 = P2V2), 1 atm × 6 L = 2 atm × V2, so V2 = 3 L."
+  },
+  {
+    "t": "MCQ",
+    "q": "Suppose during a 10 m dive you cannot equalize the pressure in your middle ear. What will happen during the dive? (End-of-Lecture Question)",
+    "o": [
+      "The Eustachian tube will widen permanently",
+      "The eardrum will rupture",
+      "Nothing will happen until 30 m depth",
+      "Oxygen poisoning will occur immediately"
+    ],
+    "a": 1,
+    "e": "Without equalization, the large pressure difference across the eardrum (far exceeding the 120 mmHg rupture threshold at ~1.7 m) will cause the eardrum to rupture."
+  },
+  {
+    "t": "MCQ",
+    "q": "A blood transfusion container is placed 1 m above a vein with a venous pressure of 2 mmHg. If the density of blood is 1.04 g/cm³, what is the approximate net pressure acting to transfer blood into the vein? (End-of-Lecture Question)",
+    "o": [
+      "About 25 mmHg",
+      "About 50 mmHg",
+      "About 74.5 mmHg",
+      "About 120 mmHg"
+    ],
+    "a": 2,
+    "e": "Hydrostatic pressure of 1 m blood = ρgh = 1040 × 9.8 × 1 = 10,192 Pa ≈ 76.5 mmHg. Subtracting the 2 mmHg venous pressure gives a net driving pressure of approximately 74.5 mmHg."
+  }
+]

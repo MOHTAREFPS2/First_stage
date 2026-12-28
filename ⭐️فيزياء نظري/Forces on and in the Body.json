@@ -1,0 +1,602 @@
+[
+  {
+    "t": "MCQ",
+    "q": "What is the primary muscular force that helps drive blood circulation in the body? (End-of-Lecture Question)",
+    "o": [
+      "Skeletal Muscle",
+      "Cardiac Muscle",
+      "Smooth Muscle",
+      "Voluntary Muscle"
+    ],
+    "a": 1,
+    "e": "Cardiac muscle in the heart provides the primary muscular force that pumps and circulates blood throughout the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the role of calcium atoms in bone health? (End-of-Lecture Question)",
+    "o": [
+      "They provide energy for muscle contraction",
+      "They form crystals that strengthen bones",
+      "They create electrical charges in cells",
+      "They are responsible for blood circulation"
+    ],
+    "a": 1,
+    "e": "Bones contain many crystals of bone mineral that require calcium atoms, trapped by electrical forces, to form and strengthen bone."
+  },
+  {
+    "t": "MCQ",
+    "q": "What condition is often caused by the effects of gravity on leg veins? (End-of-Lecture Question)",
+    "o": [
+      "Osteoporosis",
+      "Varicose veins",
+      "Arthritis",
+      "Hypertension"
+    ],
+    "a": 1,
+    "e": "An important medical effect of gravity is the formation of varicose veins in the legs as venous blood travels upward against gravity toward the heart."
+  },
+  {
+    "t": "MCQ",
+    "q": "What determines the electrical potential difference across a cell membrane? (End-of-Lecture Question)",
+    "o": [
+      "Muscle contraction",
+      "Differences in ion concentration",
+      "Blood pressure",
+      "Friction in joints"
+    ],
+    "a": 1,
+    "e": "Cells in the body maintain an electrical potential difference across the cell membrane due to differences in ion concentrations inside and outside the cell."
+  },
+  {
+    "t": "MCQ",
+    "q": "What effect does arthritis have on joints? (End-of-Lecture Question)",
+    "o": [
+      "Decreases lubrication",
+      "Reduces friction",
+      "Increases friction",
+      "Strengthens bones"
+    ],
+    "a": 2,
+    "e": "Some diseases of the body, such as arthritis, increase the friction in bone joints."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary function of synovial fluid in the joints? (End-of-Lecture Question)",
+    "o": [
+      "It provides nutrients to the bones",
+      "It acts as a lubricant to reduce friction",
+      "It helps in blood circulation",
+      "It supports bone growth"
+    ],
+    "a": 1,
+    "e": "Synovial fluid in the joints is involved in lubrication to minimize friction during joint movement."
+  },
+  {
+    "t": "MCQ",
+    "q": "What type of substance lubricates the internal organs to minimize friction during movement? (End-of-Lecture Question)",
+    "o": [
+      "Saliva",
+      "Synovial fluid",
+      "Mucus",
+      "Blood"
+    ],
+    "a": 2,
+    "e": "Moving internal organs such as the heart and lungs are lubricated by a slippery mucus covering to minimize friction."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the angle of the forearm affect the muscle force required from the biceps? (End-of-Lecture Question)",
+    "o": [
+      "It has no effect on the force required",
+      "It increases the force required",
+      "It decreases the force required",
+      "It affects the length of the biceps muscle, which influences force capacity"
+    ],
+    "a": 3,
+    "e": "If the biceps pulls vertically, the forearm angle does not change the required force M, but it changes the length of the biceps muscle, affecting its ability to provide that force."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the optimal length for muscle contraction to produce maximum force? (End-of-Lecture Question)",
+    "o": [
+      "Shorter than resting length",
+      "At resting length",
+      "Longer than resting length",
+      "At double its natural length"
+    ],
+    "a": 1,
+    "e": "At its resting length L, a muscle is close to its optimum length for producing maximum force."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the force at the fifth lumbar vertebra (L5) when the body is tipped forward at 60° with a weight of 225 N in the hands? (End-of-Lecture Question)",
+    "o": [
+      "225 N",
+      "800 N",
+      "3800 N",
+      "4500 N"
+    ],
+    "a": 2,
+    "e": "With the body tipped forward at 60° to the vertical holding 225 N, the calculated resultant force at L5 approaches 3800 N."
+  },
+  {
+    "t": "MCQ",
+    "q": "Vertebral bone collapse is more likely to occur in which population? (End-of-Lecture Question)",
+    "o": [
+      "Young athletes",
+      "Elderly women",
+      "Middle-aged men",
+      "Infants"
+    ],
+    "a": 1,
+    "e": "Vertebral bone collapse rather than disc damage often happens in elderly women who suffer from weakened bones."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is NOT an effect of acceleration on the body? (End-of-Lecture Question)",
+    "o": [
+      "Change in body weight",
+      "Compression of bones",
+      "Distortion of elastic tissues",
+      "Separation of suspended solids in a liquid"
+    ],
+    "a": 1,
+    "e": "The four listed effects of acceleration are apparent weight change, changes in internal hydrostatic pressure, distortion of elastic tissues, and separation of suspended solids of different densities."
+  },
+  {
+    "t": "MCQ",
+    "q": "What phenomenon occurs when an organ is vibrated at its resonant frequency? (End-of-Lecture Question)",
+    "o": [
+      "Increased strength",
+      "Pain or discomfort",
+      "Enhanced function",
+      "Accelerated healing"
+    ],
+    "a": 1,
+    "e": "Pain or discomfort occurs if a particular organ is vibrated vigorously at or near its resonant frequency."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sedimentation velocity of small spherical objects in a liquid is influenced by which of the following factors? (End-of-Lecture Question)",
+    "o": [
+      "Square of cell radius",
+      "Difference between densities of the cell and plasma",
+      "Inverse of fluid viscosity",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "From V = (2a² / 9η) g (ρ - ρ0), sedimentation velocity is proportional to a², (ρ - ρ0), and 1/η."
+  },
+  {
+    "t": "MCQ",
+    "q": "In rheumatic heart disease, what happens to red blood cells that affects their sedimentation velocity? (End-of-Lecture Question)",
+    "o": [
+      "They become smaller",
+      "They clump together, increasing their effective radius",
+      "They remain unaffected",
+      "They lose their color"
+    ],
+    "a": 1,
+    "e": "In rheumatic heart disease, red blood cells clump together, increasing their effective radius and thus increasing sedimentation velocity."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does sickle cell anemia affect the sedimentation rate of red blood cells? (End-of-Lecture Question)",
+    "o": [
+      "It increases the rate of sedimentation",
+      "It decreases the rate of sedimentation",
+      "It has no effect on sedimentation",
+      "It causes the cells to become larger"
+    ],
+    "a": 1,
+    "e": "In sickle cell anemia and hemolytic jaundice, red blood cells change shape and break, decreasing their radius and making sedimentation slower than normal."
+  },
+  {
+    "t": "MCQ",
+    "q": "The determination of hematocrit measures what percentage of blood? (End-of-Lecture Question)",
+    "o": [
+      "Plasma",
+      "White blood cells",
+      "Red blood cells",
+      "Platelets"
+    ],
+    "a": 2,
+    "e": "Hematocrit is the determination of the percentage of red blood cells in blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the centrifuge equation g_eff = 4π²f²r, what does f represent? (End-of-Lecture Question)",
+    "o": [
+      "The force of gravity",
+      "The rotation rate in revolutions per second",
+      "The position on the radius",
+      "The density of the fluid"
+    ],
+    "a": 1,
+    "e": "In g_eff = 4π²f²r, f is the rotation rate in revolutions per second and r is the radial position in the centrifuge."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the standard method for determining hematocrit using centrifugation? (End-of-Lecture Question)",
+    "o": [
+      "10 minutes at 1500 rpm",
+      "30 minutes at 3000 rpm with a radius of 22 cm",
+      "60 minutes at 4000 rpm",
+      "15 minutes at 2500 rpm"
+    ],
+    "a": 1,
+    "e": "One standard hematocrit method utilizes centrifugation for 30 minutes at 3000 rpm with a radius r = 22 cm."
+  },
+  {
+    "t": "MCQ",
+    "q": "A hematocrit value lower than 40% indicates which condition? (End-of-Lecture Question)",
+    "o": [
+      "Polycythemia vera",
+      "Anemia",
+      "Dehydration",
+      "Infection"
+    ],
+    "a": 1,
+    "e": "A normal hematocrit is 40–60%; a value lower than 40% indicates anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What determines the resonant frequency of a major organ? (End-of-Lecture Question)",
+    "o": [
+      "Age of the individual",
+      "Mass and elastic forces acting on the organ",
+      "Temperature of the body",
+      "Blood flow to the organ"
+    ],
+    "a": 1,
+    "e": "Each major organ has its own resonant frequency (or natural period) depending on its mass and the elastic forces acting on it."
+  },
+  {
+    "t": "MCQ",
+    "q": "What can occur if an organ is vibrated at its resonant frequency? (End-of-Lecture Question)",
+    "o": [
+      "Enhanced function of the organ",
+      "Pain or discomfort",
+      "Decreased metabolic rate",
+      "Increased oxygen supply"
+    ],
+    "a": 1,
+    "e": "Vigorous vibration of an organ at its resonant frequency causes pain or discomfort."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary effect of red blood cell clumping in rheumatic heart disease? (End-of-Lecture Question)",
+    "o": [
+      "Decrease in blood viscosity",
+      "Increase in effective radius of red blood cells",
+      "Formation of new blood cells",
+      "Decrease in sedimentation velocity"
+    ],
+    "a": 1,
+    "e": "Red blood cell clumping increases the effective radius a, which increases sedimentation velocity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following is a clinical indicator that may be increased in patients with rheumatic heart disease? (End-of-Lecture Question)",
+    "o": [
+      "Hemoglobin levels",
+      "Blood pressure",
+      "Erythrocyte sedimentation rate (ESR)",
+      "Platelet count"
+    ],
+    "a": 2,
+    "e": "Because red blood cells clump together in rheumatic heart disease, the erythrocyte sedimentation rate (ESR) increases."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary purpose of centrifuging a blood sample? (End-of-Lecture Question)",
+    "o": [
+      "To increase blood volume",
+      "To separate components of blood",
+      "To measure blood pressure",
+      "To enhance oxygen delivery"
+    ],
+    "a": 1,
+    "e": "Centrifugation artificially increases effective gravitational acceleration to separate suspended components of different densities in blood."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does the sedimentation velocity equation help in diagnosing rheumatic heart disease? (End-of-Lecture Question)",
+    "o": [
+      "By measuring heart rate",
+      "By indicating inflammation through increased sedimentation rates",
+      "By assessing oxygen levels in blood",
+      "By calculating cardiac output"
+    ],
+    "a": 1,
+    "e": "Increased sedimentation velocity due to RBC clumping indicates inflammatory conditions such as rheumatic heart disease."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following factors can lead to an increased sedimentation velocity, indicating potential rheumatic heart disease? (End-of-Lecture Question)",
+    "o": [
+      "Increased red blood cell clumping",
+      "Decreased plasma proteins",
+      "Normal red blood cell shape",
+      "Low body temperature"
+    ],
+    "a": 0,
+    "e": "Increased clumping of red blood cells increases their effective radius a, raising sedimentation velocity (proportional to a²)."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does centrifugation affect red blood cells? (End-of-Lecture Question)",
+    "o": [
+      "It causes them to dissolve",
+      "It leads to their packing at the bottom of the tube",
+      "It makes them larger in size",
+      "It increases their lifespan"
+    ],
+    "a": 1,
+    "e": "Centrifugation accelerates sedimentation and packs the denser red blood cells at the bottom of the tube."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a centrifuge, what happens to red blood cells when subjected to effective acceleration? (End-of-Lecture Question)",
+    "o": [
+      "They remain suspended in the plasma",
+      "They are pushed to the outer edge of the centrifuge tube",
+      "They float on top of the plasma",
+      "They burst due to pressure"
+    ],
+    "a": 1,
+    "e": "Under high centrifugal acceleration g_eff, denser red blood cells are forced outward to the outer edge (bottom) of the centrifuge tube."
+  },
+  {
+    "t": "MCQ",
+    "q": "What does hematocrit measure? (End-of-Lecture Question)",
+    "o": [
+      "The total volume of blood",
+      "The percentage of red blood cells in blood",
+      "The concentration of white blood cells",
+      "The plasma protein level"
+    ],
+    "a": 1,
+    "e": "Hematocrit measures the percentage of red blood cells in a blood sample."
+  },
+  {
+    "t": "MCQ",
+    "q": "A normal hematocrit is between which values? (End-of-Lecture Question)",
+    "o": [
+      "20–30%",
+      "30–40%",
+      "40–60%",
+      "60–80%"
+    ],
+    "a": 2,
+    "e": "According to the lecture, a normal hematocrit value is 40–60%."
+  },
+  {
+    "t": "MCQ",
+    "q": "What condition is indicated by a hematocrit value lower than 40%? (End-of-Lecture Question)",
+    "o": [
+      "Polycythemia vera",
+      "Anemia",
+      "Dehydration",
+      "Leukemia"
+    ],
+    "a": 1,
+    "e": "A hematocrit below 40% indicates anemia."
+  },
+  {
+    "t": "MCQ",
+    "q": "What effect does increasing the speed or duration of centrifugation have on the packing of red blood cells? (End-of-Lecture Question)",
+    "o": [
+      "It decreases the packing density",
+      "It has no effect on packing density",
+      "It leads to more dense packing or a smaller hematocrit",
+      "It causes the red blood cells to lyse"
+    ],
+    "a": 2,
+    "e": "Increasing centrifuge radius, speed, or duration leads to denser packing of red blood cells and a smaller measured hematocrit."
+  },
+  {
+    "t": "MCQ",
+    "q": "What might a high hematocrit value indicate? (End-of-Lecture Question)",
+    "o": [
+      "Anemia",
+      "Polycythemia vera",
+      "Blood loss",
+      "Normal hydration"
+    ],
+    "a": 1,
+    "e": "An abnormally high hematocrit value may indicate polycythemia vera."
+  },
+  {
+    "t": "MCQ",
+    "q": "How can infrasound from ceiling fans potentially cause headaches? (End-of-Lecture Question)",
+    "o": [
+      "By producing high-frequency sounds",
+      "By creating vibrations that resonate with the brain's natural frequencies",
+      "By increasing air temperature",
+      "By blocking higher frequency sounds"
+    ],
+    "a": 1,
+    "e": "Low-frequency vibrations (around 8 Hz or less) from fans or vehicles can resonate with body organs/head natural frequencies, causing discomfort and headaches."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which of the following statements is true regarding the impact of infrasound on human health? (End-of-Lecture Question)",
+    "o": [
+      "Infrasound has no effect on human health",
+      "Infrasound can cause discomfort and health issues, including headaches",
+      "Infrasound is only harmful at frequencies above 20 Hz",
+      "Infrasound can improve cognitive performance"
+    ],
+    "a": 1,
+    "e": "Low-frequency vibrations/infrasound can cause fatigue, discomfort, visual disturbances, and headaches."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is one hypothesis for why infrasound might cause headaches? (End-of-Lecture Question)",
+    "o": [
+      "It interferes with sleep patterns",
+      "It alters blood pressure",
+      "It stimulates the vestibular system",
+      "It enhances cognitive function"
+    ],
+    "a": 2,
+    "e": "Stimulation of the vestibular system by low-frequency infrasound vibrations is one hypothesis for infrasound-induced headaches and discomfort."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which two of the four fundamental forces of physics are important in studying forces affecting the human body?",
+    "o": [
+      "Strong nuclear and weak nuclear forces",
+      "Gravitational and electrical forces",
+      "Gravitational and strong nuclear forces",
+      "Electrical and weak nuclear forces"
+    ],
+    "a": 1,
+    "e": "Only gravitational and electrical forces are important in studying forces affecting the human body."
+  },
+  {
+    "t": "MCQ",
+    "q": "How much weaker is the gravitational force compared to the electrical force?",
+    "o": [
+      "By a factor of 10¹⁰",
+      "By a factor of 10²⁰",
+      "By a factor of 10³⁹",
+      "By a factor of 10⁶"
+    ],
+    "a": 2,
+    "e": "Gravitational force is much weaker than the electrical force by a factor of 10³⁹."
+  },
+  {
+    "t": "MCQ",
+    "q": "What equation describes the force of friction F_f between two surfaces?",
+    "o": [
+      "F_f = N / μ",
+      "F_f = μ N",
+      "F_f = μ / N",
+      "F_f = m a"
+    ],
+    "a": 1,
+    "e": "The force of friction is given by F_f = μN, where μ is the coefficient of friction and N is the normal force."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which class of lever is the most common in the human body?",
+    "o": [
+      "First-class lever",
+      "Second-class lever",
+      "Third-class lever",
+      "Fourth-class lever"
+    ],
+    "a": 2,
+    "e": "Third-class levers (where the muscular force M is between the fulcrum F and the weight W, as in the forearm) are the most common in the human body."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the forearm model neglecting the weight of the forearm and hand, if the biceps inserts 4 cm from the elbow joint and a weight W is held 30 cm from the joint, what is the required biceps force M?",
+    "o": [
+      "M = 3.5 W",
+      "M = 7.5 W",
+      "M = 12 W",
+      "M = 30 W"
+    ],
+    "a": 1,
+    "e": "Summing torques about the elbow joint: 4M - 30W = 0, which gives M = 7.5 W."
+  },
+  {
+    "t": "MCQ",
+    "q": "When the weight of the forearm and hand H (acting at 14 cm from the elbow) is included in the biceps lever equation, what is the muscle force M?",
+    "o": [
+      "M = 3.5 H + 7.5 W",
+      "M = 7.5 H + 3.5 W",
+      "M = 14 H + 30 W",
+      "M = 4 H + 30 W"
+    ],
+    "a": 0,
+    "e": "4M = 14H + 30W, dividing by 4 gives M = 3.5H + 7.5W."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to a muscle if it is stretched to about twice its natural resting length (2L)?",
+    "o": [
+      "It produces maximum force",
+      "It experiences irreversible tearing",
+      "Its force increases by 20%",
+      "It contracts automatically"
+    ],
+    "a": 1,
+    "e": "A very large stretch of about 2L produces irreversible tearing of the muscle."
+  },
+  {
+    "t": "MCQ",
+    "q": "In the shoulder joint model where the deltoid muscle holds the arm horizontally, what equation calculates the deltoid tension T?",
+    "o": [
+      "T = (W1 + W2) / cos α",
+      "T = (2W1 + 4W2) / sin α",
+      "T = (4W1 + 2W2) / sin α",
+      "T = (2W1 + 4W2) sin α"
+    ],
+    "a": 1,
+    "e": "Summing torques about the shoulder joint (18 cm, 36 cm, 72 cm) yields T = (2W1 + 4W2) / sin α."
+  },
+  {
+    "t": "MCQ",
+    "q": "What mechanical function does the kneecap (patella) perform for the muscles that straighten the leg?",
+    "o": [
+      "It acts as a first-class lever",
+      "It serves as a pulley to change force direction and increase mechanical advantage",
+      "It reduces blood flow to the knee",
+      "It prevents tendon stretching"
+    ],
+    "a": 1,
+    "e": "The patella serves as a pulley that changes the direction of tendon force and increases the mechanical advantage of the leg-straightening muscles."
+  },
+  {
+    "t": "MCQ",
+    "q": "In a deep squatting position, the tension in the tendons passing over the patella may exceed:",
+    "o": [
+      "Half of body weight",
+      "Equal to body weight",
+      "Two times body weight",
+      "Ten times body weight"
+    ],
+    "a": 2,
+    "e": "In a deep squatting position, tension in the patellar tendons may be more than two times a person's weight."
+  },
+  {
+    "t": "MCQ",
+    "q": "What can happen if a person is accelerated head-first at a large acceleration?",
+    "o": [
+      "Increased blood flow to the brain",
+      "Blackout due to lack of blood flow to the brain",
+      "Improved vision",
+      "Decreased heart rate"
+    ],
+    "a": 1,
+    "e": "Under large head-first acceleration, blood pools away from the head and the lack of blood flow to the brain can cause blackout."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the natural resonant frequency of the human breast that female athletes dampen using special sports bras while jogging?",
+    "o": [
+      "About 0.5 Hz",
+      "About 2 Hz (period 0.5 s)",
+      "About 8 Hz",
+      "About 20 Hz"
+    ],
+    "a": 1,
+    "e": "The natural resonant frequency of the breast is about 2 Hz (period 0.5 s), which is near the jogging frequency."
+  },
+  {
+    "t": "MCQ",
+    "q": "Which laboratory tube is illustrated in the lecture for measuring the erythrocyte sedimentation rate (ESR)?",
+    "o": [
+      "Venturi tube",
+      "Westergren tube",
+      "Cathode ray tube",
+      "Eustachian tube"
+    ],
+    "a": 1,
+    "e": "The Westergren tube (30 cm long, 2.5 mm diameter, marked 0–20 cm) on a rack is used to measure sedimentation rate."
+  }
+]
