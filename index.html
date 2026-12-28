@@ -5,16 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical MCQs & T/F Questions</title>
     <link rel="manifest" href="manifest.json">
-    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-<script>
-    window.OneSignalDeferred = window.OneSignalDeferred || [];
-    OneSignalDeferred.push(async function(OneSignal) {
-        await OneSignal.init({
-            appId: "ad04e279-b959-4c88-81fd-b10a05d2978f",
-        });
-    });
-</script>
-    
     <script>
         (function() {
             const savedTheme = localStorage.getItem('theme');
@@ -203,11 +193,6 @@
         .icon-btn:hover {
             border-color: var(--border-focus);
             transform: scale(1.05);
-        }
-
-        .icon-btn.active {
-            border-color: var(--primary);
-            background: var(--primary-glow);
         }
 
         .list-container {
@@ -703,7 +688,6 @@
     <header class="app-header">
         <h1 id="main-title">Medical MCQs & T/F Hub</h1>
         <div class="header-actions">
-            <button id="notif-toggle" class="icon-btn" onclick="requestNotificationPermission()" aria-label="Notifications" title="إشعارات الأسئلة الجديدة">🔔</button>
             <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Toggle theme">🌙</button>
             <button id="install-btn" class="icon-btn" style="display: none;" aria-label="Install App" title="تثبيت كتطبيق">📱</button>
         </div>
@@ -813,6 +797,40 @@ if (isStandalone) {
 
 // --- DATA START ---
 const siteData = {"Anatomy lectures": ["0-أسئلة سنين السابقة", "1- Anterior Abdominal Wall & Inguinal Canal (72 Questions)", "10-Perineum and Anal Canal MCQs", "11-Ureter, Urinary Bladder & Urethra MCQs", "2- Peritoneum (48 Questions)", "3- Stomach (44 Questions)", "4- Small & Large Intestine (73 Questions)", "5- Liver, GB, Pancreas & Spleen (141 Questions)", "6- Kidney, Ureter & Suprarenal (47 Questions)", "7- Posterior Abdominal Wall & Vessels (81 Questions)", "8-The Pelvis MCQs", "9-The Rectum MCQs", "Perineum and Anal Canal MCQs", "Perineum and Anal Canal T&F", "The Pelvis MCQs", "The Pelvis T&F", "The Rectum MCQs", "The Rectum T&F", "Ureter Urinary Bladder and Urethra MCQs", "Ureter Urinary Bladder and Urethra T&F"], "Histology labs": ["1-Histo Lab MCQs", "1-Histo Lab T&F", "2-Epithial system MCQs", "2-Epithial system T&F"], "Biochemistry lectures": ["1-lipids metabolism MCQs", "1-lipids metabolism T&F", "10-Diagnostic Enzymology Liver Enzymes Part B MCQs", "10-Diagnostic Enzymology Liver Enzymes Part B T&F", "10-Diagnostic Enzymology Part B Liver Enzymes MCQs", "10-Diagnostic Enzymology_Part B Liver Enzymes T&F", "11-Diagnostic_Enzymology_Part_C_Pancreatic_Bone_Prostate_MCQs", "11-Diagnostic_Enzymology_Part_C_Pancreatic_Bone_Prostate_T&F", "2- Lipid Metabolism MCQs", "2- Lipid Metabolism T&F", "3-Lipid metabolism MCQs", "3-Lipid metabolism T&F", "4-Vitamins MCQs", "4-Vitamins T&F", "5-Renal function MCQs", "5-Renal function T&F", "6-Renal Diseases and Renal Function Test (Part 2) MCQs", "6-Renal Diseases and Renal Function Test (Part 2) T&F", "7-Amino Acid Metabolism Part A MCQs", "7-Amino Acid Metabolism Part A T&F", "8-Amino Acid Metabolism Part B MCQs", "8-Amino Acid Metabolism Part B T&F", "9-Cardiac Diagnostic Enzymology Part A MCQs", "9-Cardiac Diagnostic Enzymology Part A T&F"], "Physiology lectures": ["0-أسئلة عن فسلجة الخلية سنين سابقة", "0-الأسئلة الي دزها دكتور عادل للفاينل", "Cell physiology MCQs", "Cell physiology T&F", "GIT 1 MCQs", "GIT 1 T&F", "GIT 2 MCQs", "GIT 2 T&F", "GIT 5 MCQs", "GIT 5 T&F", "GIT 6 MCQs", "GIT 6 T&F", "Immunity System MCQs", "Immunity System T&F", "Introductionand Homeostasis MCQs", "Reproductive System 1 MCQs", "Reproductive System 1 T&F", "Reproductive System 2 MCQs", "Reproductive System 2 T&F", "blood physiology MCQs", "blood physiology T&F"], "Pelvis anatomy (سنين سابقة)": ["Accessory Sex glands", "Male-Reproductive system", "Perineal Pouches & Ur Diaphragm", "Perineum and anal canal", "The Pelvis", "The rectum", "Ureter, Urinary Bladder & Urethra", "female reproductive system"], "Physiology labs": ["1-RBC_Cunt MCQs", "1-RBC_Cunt T&F", "2-Total WBC count MCQs", "2-Total WBC count T&F", "3-Diff_WBCs MCQs", "3-Diff_WBCs T&F"], "Computer Science lectures": ["0-أسئلة سنين سابقة وفق مادة المد", "1-Lecture ONE MCQs", "1-Lecture ONE T&F", "2-Lectuer TWO MCQs", "2-Lectuer TWO T&F", "3- Lectures Three MCQs", "3- Lectures Three T&F"], "Abdominal anatomy (سنين سابقة)": ["1-Anterior abdominal wall and inguinal canal", "2-Peritoneum", "3-Stomach", "4-Small and Large intestine", "5-Liver, Pancreas and Spleen", "6-Kidney, Ureter and Suprarenal gland", "7-Posterior abdominal wall"], "Embryology lectures": ["0-أسئلة سنين سابقة", "1-Gametogenesis(هاي الأسئلة مسويها بالذكاء من الملزمة يعني مو مصدر)", "1-أسئلة المصدر لإمتحان المد"], "Histology lectures": ["0-أسئلة المصدر دكتور خالد يجيب منه", "1-intro Histology MCQs", "1-intro Histology T&F", "2-Cell MCQs", "2-Cell T&F", "3-epithelium MCQs", "3-epithelium T&F", "4-connective tissue MCQs", "4-connective tissue T&F", "5-Connective Tissue MCQs", "5-Connective Tissue T&F", "6-Bone Tissue MCQs", "6-Bone Tissue T&F", "7-Cartilage Tissue MCQs", "7-Cartilage Tissue T&F", "8-Nervous System 1 MCQs", "8-Nervous System 1 T&F"], "جرائم البعث": ["أسئلة السنين السابقة"], "عربي": ["أسئلة السنين السابقة"], "Biochemistry labs": ["0-أسئلة السنين السابقة", "1- Collection and handling of blood and urine samples", "10- Lipase enzyme", "11- Enzymes (Serum Amylase)", "12- D-Dimer Test", "2- Lipids profile tests (Triglycerides test)", "3- Total Cholesterol Test", "4- Lipids profile tests (HDL cholesterol test)", "5- Kidney function tests (Serum Creatinine)", "6- Renal function test (Determination of Urea Concentration in Serum)", "7- Total Serum Protein", "8- Total protein (Albumin test)", "9- Vitamins Practical Lab & Quantitative Vitamin D3 Assay"]}; // END_DATA
+
+// توليد معرّف قصير وثابت (حروف إنجليزية وأرقام فقط) لأي نص عربي أو إنجليزي
+function shortId(str) {
+    let hash = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+        hash ^= str.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+    }
+    return (hash >>> 0).toString(36);
+}
+
+// بناء رابط قصير للمادة أو المحاضرة
+function buildUrl(subject, quiz = null) {
+    if (subject === 'RandomExam') return '?screen=random-setup';
+    let query = `?s=${shortId(subject)}`;
+    if (quiz) query += `&q=${shortId(quiz)}`;
+    return query;
+}
+
+// قراءة الرابط (يدعم الروابط القصيرة الجديدة + الروابط القديمة)
+function resolveUrlParams(urlParams) {
+    let subject = urlParams.get('subject');
+    let quiz = urlParams.get('quiz');
+    const sHash = urlParams.get('s');
+    const qHash = urlParams.get('q');
+
+    if (!subject && sHash) {
+        subject = Object.keys(siteData).find(key => shortId(key) === sHash) || null;
+    }
+    if (subject && siteData[subject] && !quiz && qHash) {
+        quiz = siteData[subject].find(item => shortId(item) === qHash) || null;
+    }
+    return { subject, quiz };
+}
 
 let currentSubject = "";
 let currentQuiz = "";
@@ -924,62 +942,6 @@ if (window.matchMedia) {
     });
 }
 
-function updateNotifButton() {
-    const btn = document.getElementById('notif-toggle');
-    if (!btn || !("Notification" in window)) return;
-    
-    if (Notification.permission === "granted") {
-        btn.classList.add('active');
-        btn.title = "الإشعارات مفعلة";
-    } else {
-        btn.classList.remove('active');
-        btn.title = "اضغط لتفعيل إشعارات نزول الأسئلة الجديدة";
-    }
-}
-
-async function requestNotificationPermission() {
-    window.OneSignalDeferred = window.OneSignalDeferred || [];
-    OneSignalDeferred.push(async function(OneSignal) {
-        await OneSignal.Notifications.requestPermission();
-        updateNotifButton();
-    });
-}
-
-async function checkNewQuizzes() {
-    const cachedDataRaw = localStorage.getItem('cached_site_data');
-    if (!cachedDataRaw) {
-        localStorage.setItem('cached_site_data', JSON.stringify(siteData));
-        return;
-    }
-
-    try {
-        const cachedData = JSON.parse(cachedDataRaw);
-        let newItems = [];
-
-        for (const subject in siteData) {
-            const currentList = siteData[subject] || [];
-            const previousList = cachedData[subject] || [];
-            const diff = currentList.filter(quiz => !previousList.includes(quiz));
-
-            diff.forEach(quiz => {
-                newItems.push({ subject, quiz });
-                downloadSpecificFile(subject, quiz);
-            });
-        }
-        
-        if (newItems.length > 0 && "Notification" in window && Notification.permission === "granted") {
-            newItems.forEach(item => {
-                new Notification("تمت إضافة وتحميل أسئلة جديدة! 📝", {
-                    body: `أضيفت محاضرة: "${item.quiz}" في قسم: "${item.subject}"`
-                });
-            });
-        }
-        localStorage.setItem('cached_site_data', JSON.stringify(siteData));
-    } catch (e) {
-        localStorage.setItem('cached_site_data', JSON.stringify(siteData));
-    }
-}
-
 function escapeHtml(str) {
     return String(str)
         .replace(/&/g, '&amp;')
@@ -991,14 +953,11 @@ function escapeHtml(str) {
 
 window.onload = function() {
     updateThemeIcon(document.documentElement.getAttribute('data-theme') || 'light');
-    updateNotifButton();
-    checkNewQuizzes();
     downloadAllFilesAutomatically(); 
 
     const urlParams = new URLSearchParams(window.location.search);
     const screen = urlParams.get('screen');
-    const subject = urlParams.get('subject');
-    const quiz = urlParams.get('quiz');
+    const { subject, quiz } = resolveUrlParams(urlParams);
 
     history.replaceState({ screen: 'home' }, '', window.location.pathname);
 
@@ -1018,8 +977,8 @@ window.onload = function() {
         }
         renderHomeScreen();
     } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
-        history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
-        history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+        history.pushState({ screen: 'subject', subject }, '', buildUrl(subject));
+        history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
         
         const savedState = getSavedQuizState(subject, quiz);
         if (savedState && savedState.questions && savedState.questions.length > 0) {
@@ -1032,7 +991,7 @@ window.onload = function() {
         }
         renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
-        history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
+        history.pushState({ screen: 'subject', subject }, '', buildUrl(subject));
         renderSubjectScreen(subject);
     } else {
         renderHomeScreen();
@@ -1043,8 +1002,9 @@ window.addEventListener('popstate', function(event) {
     const state = event.state;
     const urlParams = new URLSearchParams(window.location.search);
     const screen = urlParams.get('screen') || (state && state.screen);
-    const subject = urlParams.get('subject') || (state && state.subject);
-    const quiz = urlParams.get('quiz') || (state && state.quiz);
+    const resolved = resolveUrlParams(urlParams);
+    const subject = resolved.subject || (state && state.subject);
+    const quiz = resolved.quiz || (state && state.quiz);
 
     if (screen === 'random-setup') {
         openRandomSetup(false);
@@ -1073,11 +1033,10 @@ window.addEventListener('popstate', function(event) {
 });
 
 function shareLink(subject, quiz = null) {
-    let url = window.location.origin + window.location.pathname + `?subject=${encodeURIComponent(subject)}`;
-    let titleMsg = subject;
+    let url = window.location.origin + window.location.pathname + buildUrl(subject, quiz);
+    let titleMsg = subject === 'RandomExam' ? 'الاختبار العشوائي' : subject;
     
     if (quiz) {
-        url += `&quiz=${encodeURIComponent(quiz)}`;
         titleMsg = `${subject} - ${quiz}`;
     }
     
@@ -1333,7 +1292,7 @@ async function renderSubjectScreen(subject) {
             } catch (e) {}
         }
         
-        const safeId = file.replace(/[^a-zA-Z0-9]/g, '');
+        const safeId = shortId(file);
         
         item.innerHTML = `
             <button class="main-btn bidi-auto">
@@ -1363,7 +1322,7 @@ async function downloadSpecificFile(subject, file) {
         const response = await fetch(fileUrl);
         if (response.ok) {
             await cache.put(fileUrl, response);
-            const safeId = file.replace(/[^a-zA-Z0-9]/g, '');
+            const safeId = shortId(file);
             const btn = document.getElementById(`dl-btn-${safeId}`);
             if (btn) {
                 btn.innerHTML = '✅';
@@ -1376,7 +1335,7 @@ async function downloadSpecificFile(subject, file) {
 }
 
 function openSubject(subject) {
-    history.pushState({ screen: 'subject', subject }, '', `?subject=${encodeURIComponent(subject)}`);
+    history.pushState({ screen: 'subject', subject }, '', buildUrl(subject));
     renderSubjectScreen(subject);
 }
 
@@ -1394,14 +1353,14 @@ function loadQuiz(subject, quiz) {
     const savedState = getSavedQuizState(subject, quiz);
     if (savedState && savedState.questions && savedState.questions.length > 0) {
         if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
-            history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+            history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
             restoreQuizState(savedState);
             return;
         } else {
             removeSavedQuizState(subject, quiz);
         }
     }
-    history.pushState({ screen: 'quiz', subject, quiz }, '', `?subject=${encodeURIComponent(subject)}&quiz=${encodeURIComponent(quiz)}`);
+    history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
     renderQuizScreen(subject, quiz, true);
 }
 
