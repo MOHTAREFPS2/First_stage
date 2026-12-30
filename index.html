@@ -842,65 +842,6 @@ let isMarked = [];
 let activeIndices = [];
 let currentPtr = 0;
 
-// دوال إدارة حفظ التقدم لكل محاضرة بشكل مستقل (يعمل Online و Offline)
-function getQuizStorageKey(subject, quiz) {
-    return `saved_quiz_${subject}__${quiz}`;
-}
-
-function getSavedQuizState(subject, quiz) {
-    try {
-        const key = getQuizStorageKey(subject, quiz);
-        const raw = localStorage.getItem(key);
-        if (raw) {
-            return JSON.parse(raw);
-        }
-        // دعم التوافق مع المفتاح القديم إن وجد
-        const legacyRaw = localStorage.getItem('saved_quiz_state');
-        if (legacyRaw) {
-            const legacyState = JSON.parse(legacyRaw);
-            if (legacyState && legacyState.subject === subject && legacyState.quiz === quiz) {
-                return legacyState;
-            }
-        }
-    } catch (e) {
-        console.error("Failed to read saved state", e);
-    }
-    return null;
-}
-
-function removeSavedQuizState(subject, quiz) {
-    try {
-        localStorage.removeItem(getQuizStorageKey(subject, quiz));
-        const legacyRaw = localStorage.getItem('saved_quiz_state');
-        if (legacyRaw) {
-            const legacyState = JSON.parse(legacyRaw);
-            if (legacyState && legacyState.subject === subject && legacyState.quiz === quiz) {
-                localStorage.removeItem('saved_quiz_state');
-            }
-        }
-    } catch (e) {}
-}
-
-function saveQuizProgress() {
-    if (!currentSubject || !currentQuiz || !questions || questions.length === 0) return;
-    const state = {
-        subject: currentSubject,
-        quiz: currentQuiz,
-        userAnswers,
-        isMarked,
-        currentPtr,
-        activeIndices,
-        questions
-    };
-    try {
-        const serialized = JSON.stringify(state);
-        localStorage.setItem(getQuizStorageKey(currentSubject, currentQuiz), serialized);
-        localStorage.setItem('saved_quiz_state', serialized);
-    } catch (e) {
-        console.error("Failed to save quiz state", e);
-    }
-}
-
 function getSubjectEmoji(name) {
     const lower = name.toLowerCase();
     if (lower.includes('anatomy')) return '🦴';
@@ -964,31 +905,10 @@ window.onload = function() {
     if (screen === 'random-setup') {
         openRandomSetup(true);
     } else if (screen === 'random-quiz') {
-        const legacyRaw = localStorage.getItem('saved_quiz_state');
-        if (legacyRaw) {
-            try {
-                const state = JSON.parse(legacyRaw);
-                if (state && state.quiz === 'Random Exam') {
-                    history.pushState({ screen: 'random-quiz' }, '', '?screen=random-quiz');
-                    restoreQuizState(state);
-                    return;
-                }
-            } catch (e) {}
-        }
         renderHomeScreen();
     } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
         history.pushState({ screen: 'subject', subject }, '', buildUrl(subject));
         history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
-        
-        const savedState = getSavedQuizState(subject, quiz);
-        if (savedState && savedState.questions && savedState.questions.length > 0) {
-            if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
-                restoreQuizState(savedState);
-                return;
-            } else {
-                removeSavedQuizState(subject, quiz);
-            }
-        }
         renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
         history.pushState({ screen: 'subject', subject }, '', buildUrl(subject));
@@ -1019,12 +939,7 @@ window.addEventListener('popstate', function(event) {
             renderHomeScreen();
         }
     } else if (subject && quiz && siteData[subject] && siteData[subject].includes(quiz)) {
-        const savedState = getSavedQuizState(subject, quiz);
-        if (savedState && savedState.questions && savedState.questions.length > 0) {
-            restoreQuizState(savedState);
-        } else {
-            renderQuizScreen(subject, quiz);
-        }
+        renderQuizScreen(subject, quiz);
     } else if (subject && siteData[subject]) {
         renderSubjectScreen(subject);
     } else {
@@ -1193,7 +1108,6 @@ async function startGeneratedRandomExam() {
         
         renderNav();
         renderQuestion();
-        saveQuizProgress();
 
     } catch (e) {
         alert("حدث خطأ أثناء تجميع الأسئلة. تأكد من توفر الملفات (أو تحميلها مسبقاً للعمل أوفلاين).");
@@ -1350,40 +1264,8 @@ function shuffleOptions(q) {
 }
 
 function loadQuiz(subject, quiz) {
-    const savedState = getSavedQuizState(subject, quiz);
-    if (savedState && savedState.questions && savedState.questions.length > 0) {
-        if (confirm("يوجد تقدم محفوظ سابقاً لهذا الاختبار، هل تريد إكماله؟ (اختر 'لا' للبدء من جديد)")) {
-            history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
-            restoreQuizState(savedState);
-            return;
-        } else {
-            removeSavedQuizState(subject, quiz);
-        }
-    }
     history.pushState({ screen: 'quiz', subject, quiz }, '', buildUrl(subject, quiz));
     renderQuizScreen(subject, quiz, true);
-}
-
-function restoreQuizState(state) {
-    currentSubject = state.subject;
-    currentQuiz = state.quiz;
-    questions = state.questions;
-    TOTAL_QS = questions.length;
-    userAnswers = state.userAnswers;
-    isMarked = state.isMarked;
-    activeIndices = state.activeIndices;
-    currentPtr = state.currentPtr;
-
-    document.getElementById('home-screen').style.display = 'none';
-    document.getElementById('subject-screen').style.display = 'none';
-    document.getElementById('result-screen').style.display = 'none';
-    document.getElementById('random-setup-screen').style.display = 'none';
-    document.getElementById('quiz-screen').style.display = 'block';
-    document.getElementById('main-title').innerText = currentQuiz;
-
-    renderNav();
-    renderQuestion();
-    saveQuizProgress();
 }
 
 async function renderQuizScreen(subject, quiz, revertOnError = false) {
@@ -1443,14 +1325,7 @@ async function renderQuizScreen(subject, quiz, revertOnError = false) {
         
         renderNav();
         renderQuestion();
-        saveQuizProgress();
     } catch (e) {
-        // في حال انقطاع الإنترنت وتعذر الجلب، نفحص إن كان محفوظاً في localStorage كخط دفاع أخير
-        const backupState = getSavedQuizState(subject, quiz);
-        if (backupState && backupState.questions && backupState.questions.length > 0) {
-            restoreQuizState(backupState);
-            return;
-        }
         alert("تعذر تحميل أسئلة الاختبار. تأكد من اتصالك بالإنترنت أو تحميل المحاضرة مسبقاً.");
         if (revertOnError) history.back();
     }
@@ -1475,7 +1350,6 @@ function renderNav() {
             currentPtr = ptr;
             renderNav();
             renderQuestion();
-            saveQuizProgress();
         };
         navContainer.appendChild(btn);
     });
@@ -1575,7 +1449,6 @@ window.selectOption = function(oIdx) {
     userAnswers[realIdx] = oIdx;
     renderNav();
     renderQuestion();
-    saveQuizProgress();
 };
 
 window.markCurrent = function() {
@@ -1583,7 +1456,6 @@ window.markCurrent = function() {
     isMarked[realIdx] = !isMarked[realIdx];
     renderNav();
     renderQuestion();
-    saveQuizProgress();
 };
 
 window.prevQuestion = function() {
@@ -1591,7 +1463,6 @@ window.prevQuestion = function() {
         currentPtr--;
         renderNav();
         renderQuestion();
-        saveQuizProgress();
     }
 };
 
@@ -1600,7 +1471,6 @@ window.nextQuestion = function() {
         currentPtr++;
         renderNav();
         renderQuestion();
-        saveQuizProgress();
     }
 };
 
@@ -1610,7 +1480,6 @@ window.showResults = function() {
         if (!confirm(`You have ${missed.length} unanswered questions. Are you sure you want to submit?`)) return;
     }
 
-    removeSavedQuizState(currentSubject, currentQuiz);
 
     document.getElementById('quiz-screen').style.display = 'none';
     document.getElementById('result-screen').style.display = 'block';
@@ -1657,7 +1526,6 @@ window.startReExam = function() {
     
     renderNav();
     renderQuestion();
-    saveQuizProgress();
 };
 </script>
 </body>
