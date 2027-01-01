@@ -1,0 +1,508 @@
+[
+  {
+    "t": "MCQ",
+    "q": "Oscillatory Motion: for small oscillation amplitudes, the period of a simple pendulum is T = 2π(L/g)^(1/2). Which of the following is true?",
+    "o": [
+      "Pain or discomfort occurs if a particular organ is vibrated vigorously at its resonant frequency.",
+      "Each of our major organs has its own resonant frequency which depends on its temperature.",
+      "Shock absorbers are devices to increase vibrational effects."
+    ],
+    "a": 0,
+    "e": "Pain or discomfort occurs when an organ is vibrated vigorously at its resonant frequency (which depends on mass and elastic forces, not temperature; shock absorbers reduce vibrational effects)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Bone (Which of the following is false):",
+    "o": [
+      "The large percentage of calcium in bone.",
+      "Calcium has a much heavier nucleus than most elements of the body.",
+      "The surrounding soft tissue absorbs x-rays much better than the bone.",
+      "It absorbs x-rays much better than the surrounding soft tissue."
+    ],
+    "a": 2,
+    "e": "Because bone contains a large percentage of calcium, which has a much heavier nucleus than most elements in soft tissue, bone absorbs x-rays much better than surrounding soft tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "When a piece of bone is placed under increasing tension:",
+    "o": [
+      "Its strain L/ΔL increases linearly",
+      "Its strain ΔL/L decreases linearly",
+      "It breaks in two at 120 N/mm²",
+      "It breaks in two at 20 N/mm²"
+    ],
+    "a": 2,
+    "e": "Under increasing tension, bone strain ΔL/L increases linearly at first (Hooke's law) and then more rapidly until it breaks in two at about 120 N/mm²."
+  },
+  {
+    "t": "MCQ",
+    "q": "An often abused part of the body is the lumbar region. The calculated force at the fifth lumbar vertebra with the body tipped forward at 60° to the vertical and with a weight of 225 N in the hands can approach:",
+    "o": [
+      "3800 dyne",
+      "3800 N",
+      "380 N",
+      "225 N"
+    ],
+    "a": 1,
+    "e": "When lifting a 225 N weight with the body tipped forward at 60° to the vertical, the calculated compressive force at the fifth lumbar vertebra (L5) can approach 3800 N."
+  },
+  {
+    "t": "MCQ",
+    "q": "One very appealing method of obtaining a thermogram is to measure the radiation emitted from the body:",
+    "o": [
+      "In the infrared (IR) region",
+      "In the visible region",
+      "In the ultraviolet (UV) region",
+      "In the radio frequency region"
+    ],
+    "a": 0,
+    "e": "Thermography maps body surface temperature by measuring the infrared (IR) radiation emitted from the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "Thermograph - mapping the body's temperature (Select the true statement):",
+    "o": [
+      "It was found that most breast cancer could be characterized by decreased skin temperature in the region of the cancer.",
+      "The surface temperature above a tumor was typically about 1°C lower than above nearby normal tissue.",
+      "A basic thermographic unit is used to measure the gamma radiation emitted from part of the body.",
+      "The basic equation describing the radiation emitted by the body is W = eσT⁴."
+    ],
+    "a": 3,
+    "e": "Thermal radiation emitted by the body follows the Stefan-Boltzmann law W = eσT⁴. Breast tumors typically show elevated (about 1°C higher) skin temperature and are measured using IR, not gamma radiation."
+  },
+  {
+    "t": "MCQ",
+    "q": "Thermograph - mapping the body's temperature (Select the true statement):",
+    "o": [
+      "A cold region indicates the possibility of a malignant tumor.",
+      "A warm region indicates a benign mass.",
+      "The surface temperature above the tumor was typically about 1°C higher than above nearby normal tissue.",
+      "A basic thermographic unit is used to measure the gamma radiation emitted from part of the body."
+    ],
+    "a": 2,
+    "e": "In thermography, the surface temperature above a malignant tumor is typically about 1°C higher than above nearby normal tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "The lubricating properties of a fluid depend on its viscosity. Which of the following is true?",
+    "o": [
+      "Thick oil is less viscous and a better lubricant than thin oil.",
+      "Thin oil is less viscous and a better lubricant than thick oil.",
+      "The viscosity of the synovial fluid increases under the large shear stresses found in the joint.",
+      "When the synovial fluid was removed, the coefficient of friction decreased considerably."
+    ],
+    "a": 1,
+    "e": "Thin oil is less viscous and a better lubricant than thick oil. Synovial fluid viscosity decreases under large shear stresses, and removing synovial fluid increases friction."
+  },
+  {
+    "t": "MCQ",
+    "q": "Some Effects of Gravity on the Body (Select the true statement):",
+    "o": [
+      "One of the important medical effects of gravity is the formation of varicose veins in the legs as the venous blood travels against the force of gravity on its way to the heart.",
+      "One of the important medical effects of gravity is the formation of varicose veins in the legs as the arterial blood travels against the force of gravity on its way to the heart.",
+      "Gravitational force is very much stronger than the electrical force.",
+      "Gravitational force is very much stronger than the nuclear force."
+    ],
+    "a": 0,
+    "e": "Varicose veins form in the legs because venous blood must travel upward against gravity on its way back to the heart; gravity is actually much weaker than electrical and nuclear forces."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sedimentation velocity V = (2a²/9η) g(ρ - ρ₀) can be used as a guide to the behavior of particles with a more complicated shape. Which of the following is true?",
+    "o": [
+      "In some forms of disease such as hemolytic jaundice and sickle cell anemia, the red blood cells clump together and the effective radius increases; thus an increased sedimentation velocity occurs.",
+      "In other diseases such as rheumatic fever and rheumatic heart disease, the red blood cells change shape or break; the radius decreases, thus the rate of sedimentation is slower than normal.",
+      "In some forms of disease such as rheumatic fever and rheumatic heart disease, the red blood cells clump together and the effective radius increases; thus an increased sedimentation velocity occurs.",
+      "The sedimentation velocity is directly proportional to the viscosity."
+    ],
+    "a": 2,
+    "e": "In rheumatic fever and rheumatic heart disease, red blood cells clump together, increasing the effective radius (a) and thus increasing sedimentation velocity. Velocity is inversely proportional to viscosity."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cryosurgery has several advantages. Which of the following is false?",
+    "o": [
+      "There is little pain sensation because low temperatures tend to desensitize the nerves.",
+      "There is more bleeding in the destroyed area.",
+      "There is little bleeding in the destroyed area."
+    ],
+    "a": 1,
+    "e": "Cryosurgery produces little bleeding in the destroyed area, not more bleeding, and desensitizes nerves to reduce pain."
+  },
+  {
+    "t": "MCQ",
+    "q": "Thermograph - mapping the body's temperature (Select the true statement):",
+    "o": [
+      "It was found that most breast cancer could be characterized by increased (elevated) skin temperature in the region of the cancer.",
+      "The basic equation describing the radiation emitted by the body is W = 1/(eσT).",
+      "A basic thermographic unit is used to measure the gamma radiation emitted from part of the body.",
+      "The surface temperature above the tumor was typically about 1°C lower than above nearby normal tissue."
+    ],
+    "a": 0,
+    "e": "Most breast cancers are characterized by elevated skin temperature in the region of the cancer due to increased metabolic activity and blood flow."
+  },
+  {
+    "t": "MCQ",
+    "q": "When a piece of bone is placed under increasing tension, its strain ΔL/L increases linearly at first (Hooke's law) and then more rapidly just before it breaks in two at:",
+    "o": [
+      "120 N/mm²",
+      "120 N/m²",
+      "120 N/cm²",
+      "0.015"
+    ],
+    "a": 0,
+    "e": "The ultimate tensile breaking stress of bone is approximately 120 N/mm² (at a breaking strain of about 0.015)."
+  },
+  {
+    "t": "MCQ",
+    "q": "Heat therapy effects that take place in a heated area:",
+    "o": [
+      "There is a decrease in blood flow",
+      "There is a decrease in metabolism resulting in a relaxation of the capillary system",
+      "The blood flow remains steady",
+      "There is an increase in metabolism resulting in a relaxation of the capillary system"
+    ],
+    "a": 3,
+    "e": "Heat therapy causes an increase in metabolism resulting in relaxation of the capillary system (vasodilation) and an increase in blood flow."
+  },
+  {
+    "t": "MCQ",
+    "q": "When a bone is fractured, the body can repair it if the fracture region is immobilized. Which of the following is true?",
+    "o": [
+      "Piezoelectricity may be the physical stimulus for bone growth and repair.",
+      "Compton effect may be the physical stimulus for bone growth and repair.",
+      "Photoelectric effect may be the physical stimulus for bone growth and repair.",
+      "Bone healing slows down if electricity is applied across the break."
+    ],
+    "a": 0,
+    "e": "Piezoelectricity (electrical charge generated when bone is stressed/bent) is thought to be the physical stimulus for bone growth and repair, and applying electricity speeds up healing."
+  },
+  {
+    "t": "MCQ",
+    "q": "Cryogenics is the science and technology of producing and using very low temperatures. Which of the following is true?",
+    "o": [
+      "Cryosurgery advantage is more bleeding in the destroyed area.",
+      "The study of high temperature effects in biology and medicine is called cryobiology.",
+      "The volume of tissue destroyed can be controlled by the thermocouple.",
+      "The study of low temperature effects in biology and medicine is called cryobiology."
+    ],
+    "a": 3,
+    "e": "Cryobiology is the study of low-temperature effects in biology and medicine."
+  },
+  {
+    "t": "MCQ",
+    "q": "Force of friction F is described by F = μN. Which of the following is true?",
+    "o": [
+      "Some diseases of the body, such as arthritis, increase the friction in the bone joints.",
+      "Friction must be decreased when joints move.",
+      "Friction for normal joints is very large.",
+      "Synovial fluid in the joint is involved in lubrication to maximize friction."
+    ],
+    "a": 0,
+    "e": "Diseases such as arthritis increase joint friction. Normal joint friction is very small, friction must be overcome when joints move, and synovial fluid minimizes friction."
+  },
+  {
+    "t": "MCQ",
+    "q": "The maximum tension for a bone with a cross-sectional area of 4 cm² could withstand just prior to fracture is:",
+    "o": [
+      "48000",
+      "3000 N",
+      "48 × 10⁸ dyne",
+      "3 × 10⁸ dyne"
+    ],
+    "a": 2,
+    "e": "Stress = F/A ⇒ F = 120 N/mm² × 400 mm² = 48,000 N = 4.8 × 10⁴ N × 10⁵ dyne/N = 48 × 10⁸ dyne (option 1 lacks a unit)."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sedimentation rate of red blood cells is determined by:",
+    "o": [
+      "V = (2a²g / 9η)(ρ - ρ₀)",
+      "A₁ × V₁ = A₂ × V₂",
+      "g_eff = 4π²f²r",
+      "V = Kη / ρR"
+    ],
+    "a": 0,
+    "e": "The terminal sedimentation velocity of small spherical objects (such as red blood cells) in a liquid is given by V = (2a²g / 9η)(ρ - ρ₀)."
+  },
+  {
+    "t": "MCQ",
+    "q": "One standard method utilizes centrifugation for 30 min at 3000 rpm with r = 2 cm. A normal hematocrit is 40 to 60:",
+    "o": [
+      "A value between 45 to 55 indicates polycythemia vera",
+      "A value between 45 to 55 indicates anemia",
+      "A value lower than 40 indicates anemia, and a high value may indicate polycythemia vera",
+      "A value lower than 40 indicates polycythemia vera, and a high value may indicate anemia"
+    ],
+    "a": 2,
+    "e": "A hematocrit lower than 40 indicates anemia, while a high value (above 60) may indicate polycythemia vera."
+  },
+  {
+    "t": "MCQ",
+    "q": "What phenomenon occurs when an organ is vibrated at its resonant frequency?",
+    "o": [
+      "Increased strength",
+      "Pain or discomfort",
+      "Enhanced function",
+      "Accelerated healing"
+    ],
+    "a": 1,
+    "e": "Vibrating a major organ vigorously at its resonant frequency causes pain or discomfort."
+  },
+  {
+    "t": "MCQ",
+    "q": "The sedimentation velocity of small spherical objects in a liquid is influenced by which of the following factors:",
+    "o": [
+      "Square of cell radius",
+      "Difference between densities of the cell and plasma",
+      "Inverse of fluid viscosity",
+      "All of the above"
+    ],
+    "a": 3,
+    "e": "From V = (2a²g / 9η)(ρ - ρ₀), sedimentation velocity depends on a², (ρ - ρ₀), and 1/η."
+  },
+  {
+    "t": "MCQ",
+    "q": "In rheumatic heart disease, what happens to red blood cells that affects their sedimentation velocity?",
+    "o": [
+      "They become smaller",
+      "They clump together, increasing their effective radius",
+      "They remain unaffected",
+      "They lose their color"
+    ],
+    "a": 1,
+    "e": "In rheumatic fever and rheumatic heart disease, red blood cells clump together, increasing their effective radius and raising sedimentation velocity."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the force at the fifth lumbar vertebra (L5) when the body is tipped forward at 60° with a weight of 225 N in the hands?",
+    "o": [
+      "3380",
+      "800 N",
+      "3800 N",
+      "4500 N"
+    ],
+    "a": 2,
+    "e": "The calculated compressive force on the fifth lumbar vertebra (L5) in this posture with a 225 N load is approximately 3800 N."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary muscular force that helps drive blood circulation in the body?",
+    "o": [
+      "Skeletal Muscle",
+      "Cardiac Muscle",
+      "Smooth Muscle",
+      "Voluntary Muscle"
+    ],
+    "a": 1,
+    "e": "Cardiac muscle contraction generates the primary muscular force that drives blood circulation through the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "The area under the peak in a gamma ray intensity graph indicates what?",
+    "o": [
+      "The density of bone",
+      "The amount of calcium in the body",
+      "The energy of the gamma rays",
+      "The volume of bone"
+    ],
+    "a": 1,
+    "e": "In in-vivo neutron activation analysis, the area under the calcium gamma-ray intensity peak is proportional to the amount of calcium in the body."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the viscosity of synovial fluid under large shear stress?",
+    "o": [
+      "It increases",
+      "It decreases",
+      "It remains constant",
+      "It solidifies"
+    ],
+    "a": 1,
+    "e": "Synovial fluid is shear-thinning: its viscosity decreases under the large shear stresses found in joints."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary factor that determines the strength of bone?",
+    "o": [
+      "The amount of collagen present",
+      "The mass of bone mineral",
+      "The hydration level of bone",
+      "The density of bone marrow"
+    ],
+    "a": 1,
+    "e": "The strength of bone depends primarily on the mass of bone mineral present."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the purpose of injecting radioactive fluorine (¹⁸F / 14F) into a patient?",
+    "o": [
+      "To strengthen bones",
+      "To identify bone tumors",
+      "To enhance bone mineral density",
+      "To treat osteoporosis"
+    ],
+    "a": 1,
+    "e": "Radioactive fluorine concentrates in regions of active bone mineral turnover, allowing bone tumors to be identified before they are visible on standard x-rays."
+  },
+  {
+    "t": "MCQ",
+    "q": "What effect does applying a cold probe to the lens have in cataract treatment?",
+    "o": [
+      "It cures the cataract completely",
+      "It makes the lens easy to remove",
+      "It enhances vision immediately",
+      "It prevents lens growth"
+    ],
+    "a": 1,
+    "e": "In cryosurgery for cataracts, touching the cold probe to the darkened lens freezes it to the probe, making the lens easy to remove."
+  },
+  {
+    "t": "MCQ",
+    "q": "What chemical messenger is lost in Parkinson's disease?",
+    "o": [
+      "Serotonin",
+      "Adrenaline",
+      "Dopamine",
+      "Norepinephrine"
+    ],
+    "a": 2,
+    "e": "Parkinson's disease is characterized by the loss of dopamine-producing nerve cells in the brain."
+  },
+  {
+    "t": "MCQ",
+    "q": "What happens to the nerve cells in the brain as a result of Parkinson's disease?",
+    "o": [
+      "They multiply excessively",
+      "They become inflamed",
+      "They lose the ability to produce dopamine",
+      "They regenerate rapidly"
+    ],
+    "a": 2,
+    "e": "In Parkinson's disease, affected brain nerve cells degenerate and lose the ability to produce dopamine."
+  },
+  {
+    "t": "MCQ",
+    "q": "How does magnetic induction transfer energy into the body during short-wave diathermy?",
+    "o": [
+      "By direct contact with heated surfaces",
+      "Through an alternating magnetic field generated by a coil",
+      "By conductive heating from liquids",
+      "Through infrared radiation"
+    ],
+    "a": 1,
+    "e": "In magnetic induction short-wave diathermy, a coil placed around the body region generates an alternating magnetic field that induces eddy currents and deep heating in tissue."
+  },
+  {
+    "t": "MCQ",
+    "q": "What is the primary therapeutic effect of heat therapy?",
+    "o": [
+      "Decrease in metabolism",
+      "Increase in metabolism and vasodilation",
+      "Compaction of capillaries",
+      "Increase in skin temperature only"
+    ],
+    "a": 1,
+    "e": "Heat therapy increases local metabolism and causes vasodilation (relaxation of capillaries), increasing blood flow to the heated area."
+  },
+  {
+    "t": "MCQ",
+    "q": "When a piece of bone is placed under increasing tension (partial options visible in source screenshot):",
+    "o": [
+      "Young's modulus is given by the equation Y = LA / FΔL",
+      "Its strain ΔL/L increases linearly at first (Hooke's law) and then more rapidly just before it breaks in two at about 120 N/mm²"
+    ],
+    "a": 1,
+    "e": "Under tension, bone strain ΔL/L increases linearly at first (Hooke's law) and breaks at about 120 N/mm². Young's modulus is Y = FL / AΔL, not LA / FΔL."
+  },
+  {
+    "t": "TF",
+    "q": "Thermistors are occasionally placed in the nose to monitor the breathing rate of patients by showing the temperature change between inspired warm air and expired cool air. This instrument is called a pneumograph.",
+    "a": false,
+    "e": "False. A pneumograph detects the temperature change between inspired cool air and expired warm air (not inspired warm and expired cool)."
+  },
+  {
+    "t": "TF",
+    "q": "When a bone is bent, it generates an electrical charge on its surfaces due to the piezoelectricity phenomenon.",
+    "a": true,
+    "e": "True. Bending bone produces an electrical charge on its surfaces via the piezoelectric effect."
+  },
+  {
+    "t": "TF",
+    "q": "Trabecular bone is considerably weaker than compact bone due to the reduced amount of bone in a given volume.",
+    "a": true,
+    "e": "True. Because trabecular (spongy) bone has less bone material per unit volume, it is weaker than compact bone, though it is more flexible and absorbs more energy."
+  },
+  {
+    "t": "TF",
+    "q": "The study of low-temperature effects in biology and medicine is called cryobiology.",
+    "a": true,
+    "e": "True. Cryobiology is the study of the effects of low temperatures on living organisms and medical applications."
+  },
+  {
+    "t": "TF",
+    "q": "Heat therapy effects: there is an increase in metabolism resulting in a relaxation of the capillary system (vasodilation), and there is a decrease in blood flow.",
+    "a": false,
+    "e": "False. Vasodilation and increased metabolism in heat therapy result in an increase in blood flow, not a decrease."
+  },
+  {
+    "t": "TF",
+    "q": "Due to the principle of heat therapy, the relaxation and increased blood flow are harmful to damaged tissue.",
+    "a": false,
+    "e": "False. Capillary relaxation and increased blood flow in heat therapy are beneficial to damaged tissue, aiding healing."
+  },
+  {
+    "t": "TF",
+    "q": "Each of our major organs has its own resonant frequency. Pain occurs if a particular organ is vibrated slowly at its resonant frequency.",
+    "a": false,
+    "e": "False. Pain or discomfort occurs when an organ is vibrated vigorously (not slowly) at its resonant frequency."
+  },
+  {
+    "t": "TF",
+    "q": "Because of the small size of the crystals, bone mineral has a very large surface area.",
+    "a": true,
+    "e": "True. The very small size of bone mineral crystals gives bone a large exposed surface area for rapid chemical exchange with body fluids."
+  },
+  {
+    "t": "TF",
+    "q": "When bone is bent, it generates an electrical charge on its surfaces due to the photoelectric effect.",
+    "a": false,
+    "e": "False. The electrical charge generated when bone is bent is due to piezoelectricity, not the photoelectric effect."
+  },
+  {
+    "t": "TF",
+    "q": "The bone mineral mass (BM) at any point in the beam is given by BM (g/cm²) = K log(I/I₀), where I is the transmitted intensity of the beam.",
+    "a": false,
+    "e": "False. The correct photon absorptiometry formula is BM (g/cm²) = K log(I₀/I), where I₀ is the initial intensity and I is the transmitted intensity."
+  },
+  {
+    "t": "TF",
+    "q": "Synovial fluid in the joint is involved in lubrication.",
+    "a": true,
+    "e": "True. Synovial fluid lubricates bone joints and reduces friction."
+  },
+  {
+    "t": "TF",
+    "q": "Compact bones are relatively flexible and can absorb more energy when large forces are involved such as in walking.",
+    "a": false,
+    "e": "False. Trabecular (spongy) bone—not compact bone—is relatively flexible and can absorb more energy under large forces such as walking."
+  },
+  {
+    "t": "TF",
+    "q": "The bone mineral mass (BM) at any point in the beam is given by BM (g/cm²) = K log(I₀/I), where I is the transmitted intensity of the beam.",
+    "a": true,
+    "e": "True. In photon absorptiometry, bone mineral mass is given by BM = K log(I₀/I)."
+  },
+  {
+    "t": "TF",
+    "q": "Experiments have shown that bone heals faster if electricity is applied across the break.",
+    "a": true,
+    "e": "True. Applying electrical stimulation across a fracture site accelerates bone healing."
+  },
+  {
+    "t": "TF",
+    "q": "Thermistors monitor breathing rate by showing the temperature change between inspired cool air and expired warm air. This instrument is called a pneumograph.",
+    "a": true,
+    "e": "True. A thermistor placed in the nose detects the temperature difference between inspired cool air and expired warm air, forming a pneumograph."
+  }
+]
